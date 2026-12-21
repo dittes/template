@@ -1,0 +1,738 @@
+=== cat:business
+--- en
+## Which business template do you need?
+
+Most paperwork in a small company follows one sale from first contact to money in the bank. Pick the step you are at.
+
+| You want to … | Take | Good to know |
+|=|4|3|5|
+| tell a customer what it will cost | {quote|Quote} | Set an expiry date, or the price stays open |
+| order goods from a supplier | {purchase-order|Purchase order} | Its number goes on the supplier's invoice |
+| ask for payment in advance or clear customs | {proforma-invoice|Proforma invoice} | Not a tax invoice |
+| get paid for work done | {invoice|Invoice} | Consecutive number, date and payment term |
+| confirm that you have been paid | {receipt|Receipt} | Needed above all for cash |
+| chase an unpaid bill | {payment-reminder|Payment reminder} | Friendly first, then firm with a date |
+
+## Meetings and decisions
+
+An {meeting-agenda|agenda} before and {meeting-minutes|minutes} after are worth it as soon as more than three people meet. For work that must be done the same way every time, write a {sop|standard operating procedure} once instead of explaining it ten times.
+
+## Starting a business
+
+Use the {business-model-canvas|business model canvas} to test an idea in an afternoon. Write the {business-plan|business plan} when a bank, a grant office or a landlord wants to see numbers. The {one-pager|one-pager} is the short version for everyone else.
+--- de
+## Welche Geschäftsvorlage brauchst du?
+
+Der meiste Papierkram folgt einem Verkauf vom ersten Kontakt bis zum Geldeingang. Such dir den Schritt aus, an dem du gerade bist.
+
+| Du willst … | Nimm | Gut zu wissen |
+|=|4|3|5|
+| sagen, was es kostet | {quote|Angebot} | Ohne Ablaufdatum bist du länger gebunden, als dir lieb ist |
+| beim Lieferanten bestellen | {purchase-order|Bestellung} | Die Bestellnummer gehört später auf die Rechnung |
+| Vorkasse oder Zollpapiere | {proforma-invoice|Proformarechnung} | Ist keine Rechnung im Sinne der Umsatzsteuer |
+| für deine Leistung bezahlt werden | {invoice|Rechnung} | Pflichtangaben stehen in § 14 UStG |
+| eine Barzahlung bestätigen | {receipt|Quittung} | Unterschrift und Betrag in Worten |
+| an eine offene Rechnung erinnern | {payment-reminder|Zahlungserinnerung und Mahnung} | Erst freundlich, dann mit Frist |
+
+## Besprechungen und Abläufe
+
+Eine {meeting-agenda|Tagesordnung} vorher und ein {meeting-minutes|Protokoll} danach lohnen sich, sobald mehr als drei Leute zusammensitzen. Was immer gleich ablaufen soll, schreibst du einmal als {sop|Arbeitsanweisung} auf, statt es zehnmal zu erklären.
+
+## Gründung
+
+Mit dem {business-model-canvas|Business Model Canvas} prüfst du eine Idee an einem Nachmittag. Den {business-plan|Businessplan} brauchst du, sobald Bank, Agentur für Arbeit oder Förderstelle Zahlen sehen wollen. Für alle anderen reicht der {one-pager|One-Pager}.
+
+src: § 14 UStG: Ausstellung von Rechnungen | https://www.gesetze-im-internet.de/ustg_1980/__14.html
+=== cat:application
+--- en
+## Resume, CV or biodata?
+
+| Document | Length | Used for |
+|=|3|2|6|
+| {resume|Resume} | One page, two with long experience | Jobs in the US and Canada |
+| {cv|CV} | Two pages | Jobs in the UK, Ireland, Australia and most of Europe |
+| {student-resume|Student resume} | One page | First job, internship, part-time work |
+| {biodata|Marriage biodata} | One page | Introducing yourself to another family |
+
+## What goes with it
+
+A {cover-letter|cover letter} explains why this job and why you. A {motivation-letter|motivation letter} is for universities, scholarships and voluntary service and says more about your goals. If you apply by email, keep the {application-email|message itself} to five lines and attach the rest as one PDF.
+
+## Before you send it
+
+- Compare the job advert with your resume line by line. The three most important requirements should appear in the top half.
+- Replace duties with results. "Cut late deliveries by a third" says more than "responsible for deliveries".
+- Ask for a {recommendation-letter|recommendation} early. Good ones take two weeks.
+- Leave out age, religion and marital status in the US. The US equal employment agency advises employers not to ask about such things, because it can look like discrimination.
+
+src: EEOC: What shouldn't I ask when hiring? | https://www.eeoc.gov/employers/small-business/what-shouldnt-i-ask-when-hiring
+--- de
+## Was gehört in eine Bewerbung?
+
+| Unterlage | Umfang | Wann nötig |
+|=|3|2|6|
+| {resume|Tabellarischer Lebenslauf} | 1 bis 2 Seiten | Immer |
+| {cv|Moderner Lebenslauf mit Profil} | 2 Seiten | Bei viel Berufserfahrung oder Führungsrollen |
+| {student-resume|Schüler-Lebenslauf} | 1 Seite | Praktikum, Ausbildung, Nebenjob |
+| {cover-letter|Anschreiben} | höchstens 1 Seite | Fast immer, außer es ist ausdrücklich freiwillig |
+| {motivation-letter|Motivationsschreiben} | 1 Seite | Studium, Stipendium, Freiwilligendienst |
+
+## In welcher Reihenfolge?
+
+Anschreiben, Lebenslauf, Zeugnisse, alles zusammen in einer PDF-Datei. Die {application-email|E-Mail} dazu bleibt kurz, denn das Anschreiben hängt ja schon an. Zeugnisse sortierst du vom neuesten zum ältesten.
+
+## Vor dem Absenden
+
+- Leg Stellenanzeige und Lebenslauf nebeneinander. Die drei wichtigsten Anforderungen sollten in der oberen Hälfte auftauchen.
+- Schreib Ergebnisse statt Aufgaben: „Fehlerquote halbiert“ sagt mehr als „zuständig für Qualität“.
+- Foto, Geburtsdatum und Familienstand sind freiwillig.
+- Lass jemanden gegenlesen, der die Stelle nicht kennt. Versteht die Person, was du kannst, versteht es auch die Personalabteilung.
+=== cat:work
+--- en
+## From hiring to the last day
+
+| Stage | Template | What it settles |
+|=|3|4|6|
+| Looking for someone | {job-description|Job description} | Tasks, requirements and pay range |
+| Agreed with someone | {job-offer-letter|Job offer letter} | The key terms before the contract |
+| First day | {employment-contract|Employment contract}, {onboarding-plan|onboarding plan} | Rights, duties and who helps with what |
+| Everyday work | {work-schedule|Work schedule}, {timesheet|timesheet}, {vacation-request|leave request} | Who is here and which hours count |
+| Once or twice a year | {performance-review|Performance review} | What went well and what comes next |
+| Leaving | {resignation-letter|Resignation letter}, {employment-certificate|employment certificate} | Last day, handover and proof of the job |
+
+## Two rules worth knowing
+
+In the UK, employees and workers must receive the main terms of the job in writing on their first day. The page linked below lists what has to be in it.
+
+If you resign in the UK after more than a month in the job, the legal minimum is one week's notice. Your contract may ask for more.
+
+src: GOV.UK: Written statement of employment particulars | https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars
+src: GOV.UK: Giving notice | https://www.gov.uk/handing-in-your-notice/giving-notice
+--- de
+## Von der Stellenanzeige bis zum Zeugnis
+
+| Phase | Vorlage | Was sie regelt |
+|=|3|4|6|
+| Suchen | {job-description|Stellenbeschreibung} | Aufgaben, Anforderungen, Gehaltsrahmen |
+| Einig werden | {job-offer-letter|Jobangebot} | Eckdaten vor dem Vertrag |
+| Erster Tag | {employment-contract|Arbeitsvertrag}, {onboarding-plan|Einarbeitungsplan} | Rechte, Pflichten und wer wobei hilft |
+| Alltag | {work-schedule|Dienstplan}, {timesheet|Stundenzettel}, {vacation-request|Urlaubsantrag} | Wer da ist und welche Stunden zählen |
+| Ein- bis zweimal im Jahr | {performance-review|Mitarbeitergespräch} | Was gut lief und was als Nächstes kommt |
+| Abschied | {resignation-letter|Kündigung}, {arbeitszeugnis|Arbeitszeugnis} | Letzter Tag, Übergabe und Beurteilung |
+
+## Welche Schriftform gilt?
+
+Hier passieren die teuersten Fehler. Eine Kündigung braucht Papier und eine eigenhändige Unterschrift, eine E-Mail oder ein Scan macht sie unwirksam (§ 623 BGB). Auch eine Befristung muss vor Arbeitsbeginn auf Papier unterschrieben sein. Die wesentlichen Arbeitsbedingungen dürfen dagegen in Textform kommen, wenn das Dokument gespeichert und gedruckt werden kann und der Arbeitgeber um eine Empfangsbestätigung bittet. Beim Arbeitszeugnis ist die elektronische Form mit Einwilligung erlaubt.
+
+src: § 623 BGB: Schriftform der Kündigung | https://www.gesetze-im-internet.de/bgb/__623.html
+src: § 2 NachwG: Nachweispflicht | https://www.gesetze-im-internet.de/nachwg/__2.html
+src: § 14 TzBfG: Befristung | https://www.gesetze-im-internet.de/tzbfg/__14.html
+src: § 109 GewO: Zeugnis | https://www.gesetze-im-internet.de/gewo/__109.html
+=== cat:letters
+--- en
+## Letter or email?
+
+Send an email when speed matters and nobody will argue about it later. Send a letter when you need a signature, a deadline or proof. If in doubt, do both and say so in the text.
+
+| Situation | Template | Best sent as |
+|=|4|4|3|
+| End a contract | {cancellation-letter|Cancellation letter} | Letter with proof of delivery |
+| Something is broken or late | {complaint-letter|Complaint letter} | Email first, letter if ignored |
+| Someone collects something for you | {authorization-letter|Authorization letter} | Paper with signature |
+| Writing to an authority or school | {formal-letter|Formal letter}, {school-absence|absence note} | As they ask for it |
+| Everyday business | {formal-email|Formal email} | Email |
+| You are away | {out-of-office|Out-of-office message} | Automatic reply |
+
+## The pattern behind every good letter
+
+1. Say in the first sentence what you want.
+2. Give the facts: dates, numbers, names, reference.
+3. Say what should happen next, and by when.
+4. Thank them and sign.
+
+Anything that does not fit into one of these four steps can usually go. For a stack of envelopes, the {address-labels|address labels} save you the handwriting.
+--- de
+## Brief oder E-Mail?
+
+Eine E-Mail reicht, wenn es schnell gehen soll und später niemand darüber streitet. Ein Brief ist besser, sobald es um Unterschrift, Frist oder Nachweis geht.
+
+| Anlass | Vorlage | Am besten als |
+|=|4|4|3|
+| Vertrag beenden | {cancellation-letter|Kündigung} | Brief mit Nachweis, bei Online-Verträgen über den Kündigungsbutton |
+| Online-Kauf rückgängig machen | {withdrawal-letter|Widerruf} | E-Mail oder Widerrufsbutton, Datum sichern |
+| Ware defekt | {complaint-letter|Reklamation} | E-Mail, dann Einschreiben |
+| Jemand holt etwas für dich ab | {authorization-letter|Vollmacht} | Papier mit Unterschrift |
+| Kind ist krank | {school-absence|Entschuldigung} | Wie es die Schule verlangt |
+| Alltag im Büro | {formal-email|Formelle E-Mail} | E-Mail |
+
+## Zwei Buttons, die Briefe ersparen
+
+Wer Verträge mit laufenden Kosten online anbietet, muss auf der Website eine Schaltfläche „Verträge hier kündigen“ bereitstellen (§ 312k BGB). Für den Widerruf von Verträgen, die online geschlossen wurden, verlangt § 356a BGB eine Schaltfläche „Vertrag widerrufen“. Du bekommst dort eine Bestätigung mit Datum. Speichere sie.
+
+## So ist jeder gute Brief gebaut
+
+1. Der erste Satz sagt, was du willst.
+2. Dann kommen die Fakten: Datum, Nummer, Namen.
+3. Danach, was bis wann geschehen soll.
+4. Gruß und Unterschrift.
+
+src: § 312k BGB: Kündigung im elektronischen Geschäftsverkehr | https://www.gesetze-im-internet.de/bgb/__312k.html
+src: § 356a BGB: Elektronische Widerrufsfunktion | https://www.gesetze-im-internet.de/bgb/__356a.html
+src: § 355 BGB: Widerrufsrecht | https://www.gesetze-im-internet.de/bgb/__355.html
+=== cat:contracts
+--- en
+## Which agreement fits?
+
+| You want to … | Take | Watch out for |
+|=|4|4|5|
+| sell a car privately | {car-bill-of-sale|Car bill of sale} | Mileage, known faults, time of handover |
+| sell anything else of value | {sales-contract|Sales contract} | Condition and serial number |
+| lend money to someone you know | {loan-agreement|Loan agreement} | Repayment plan and what happens if it stops |
+| only record a debt | {promissory-note|Promissory note} | Signed by the borrower, original with the lender |
+| rent out a room | {lease-agreement|Room rental agreement} | Permission from the main landlord |
+| move out | {lease-termination|Lease termination letter} | Notice period in your lease |
+| share an idea safely | {nda|NDA} | Who may see what, and for how long |
+| work as a freelancer | {freelance-contract|Freelance contract} | Rounds of changes and who owns the result |
+| let someone act for you | {power-of-attorney|Power of attorney} | Limits and end date |
+
+## When a template is not enough
+
+These are general samples in plain language, and no lawyer has adapted them to your case. Get advice when land or a house is involved, when the sum would hurt you to lose, when children or a business depend on it, or when the other side sends a contract of its own. An hour of advice costs less than most disputes.
+
+## Signing properly
+
+- Print one copy for each side and initial every page.
+- Fill in every blank or cross it out. Empty lines invite additions.
+- Exchange signed copies before money or keys change hands.
+--- de
+## Welcher Vertrag passt?
+
+| Du willst … | Nimm | Achte auf |
+|=|4|4|5|
+| ein Auto privat verkaufen | {car-bill-of-sale|Kfz-Kaufvertrag} | Ausschluss der Sachmängelhaftung und Uhrzeit der Übergabe |
+| etwas anderes verkaufen | {sales-contract|Kaufvertrag} | Zustand und Seriennummer |
+| Geld verleihen | {loan-agreement|Darlehensvertrag} | Raten und was bei Verzug gilt |
+| nur eine Schuld festhalten | {promissory-note|Schuldschein} | Unterschrift auf Papier |
+| ein Zimmer untervermieten | {lease-agreement|Untermietvertrag} | Erlaubnis des Vermieters |
+| deine Wohnung kündigen | {lease-termination|Kündigung Mietvertrag} | Zugang bis zum dritten Werktag |
+| Vertrauliches teilen | {nda|Geheimhaltungsvereinbarung} | Was geheim ist und wie lange |
+| für jemanden handeln lassen | {power-of-attorney|Vollmacht} | Umfang und Ende |
+
+## Schriftform, Textform, Notar
+
+| Form | Was das heißt | Beispiele |
+|=|2|5|5|
+| **Textform** | Lesbar gespeichert, Name dabei, keine Unterschrift nötig. E-Mail reicht. | Viele Verbraucherverträge, Erlaubnisse |
+| **Schriftform** | Papier und eigenhändige Unterschrift | Kündigung von Wohnung und Arbeitsvertrag, Schuldanerkenntnis |
+| **Eigenhändig** | Alles mit der Hand geschrieben | {last-will|Privates Testament} |
+| **Notar** | Beurkundung | Kauf von Haus und Grundstück, Ehevertrag |
+
+## Wann eine Vorlage nicht reicht
+
+Die Muster sind allgemein gehalten und ersetzen keine Beratung. Lass dir helfen, wenn es um Immobilien, Erbe, Kinder oder Beträge geht, deren Verlust dir weh täte. Verbraucherzentralen und Mietervereine sind oft günstiger als eine Kanzlei.
+
+src: § 568 BGB: Form der Kündigung von Wohnraum | https://www.gesetze-im-internet.de/bgb/__568.html
+src: § 781 BGB: Schuldanerkenntnis | https://www.gesetze-im-internet.de/bgb/__781.html
+src: § 2247 BGB: Eigenhändiges Testament | https://www.gesetze-im-internet.de/bgb/__2247.html
+=== cat:finance
+--- en
+## Which sheet answers your question?
+
+| Your question | Template | Period |
+|=|5|4|3|
+| Where does my money go? | {monthly-budget|Monthly budget} | Month |
+| Does the business earn anything? | {profit-loss|Profit and loss} | Year, by month |
+| Will the account run dry? | {cash-flow|Cash flow forecast} | The next 12 months |
+| What do we own and owe? | {balance-sheet|Balance sheet} | One day |
+| What does this loan really cost? | {loan-calculator|Loan calculator} | Until paid off |
+| What do I get back from work? | {expense-report|Expense report} | Trip or month |
+
+Profit and cash are different things. A business can earn well on paper and still be unable to pay the rent, because customers pay late. If you run a business, use the first two together.
+
+## Working with these sheets
+
+- Fill in the yellow cells only. Everything else is a formula.
+- Overwrite the sample numbers once you have seen how the totals react.
+- Keep one file per year and copy it on 1 January.
+- Keep the receipts that belong to the figures. In the US, three years after filing is the general rule for tax records, but some cases need six or seven years.
+
+src: IRS: How long should I keep records? | https://www.irs.gov/businesses/small-businesses-self-employed/how-long-should-i-keep-records
+src: IRS: What kind of records should I keep? | https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep
+--- de
+## Welche Tabelle beantwortet deine Frage?
+
+| Deine Frage | Vorlage | Zeitraum |
+|=|5|4|3|
+| Wo bleibt mein Geld? | {monthly-budget|Haushaltsbuch} | Monat |
+| Verdient die Firma etwas? | {profit-loss|GuV} | Jahr, nach Monaten |
+| Wird das Konto leer? | {cash-flow|Liquiditätsplan} | Die nächsten 12 Monate |
+| Was gehört uns, was schulden wir? | {balance-sheet|Bilanz} | Ein Stichtag |
+| Was kostet der Kredit wirklich? | {loan-calculator|Kreditrechner} | Bis zur letzten Rate |
+| Was bekomme ich erstattet? | {expense-report|Reisekostenabrechnung} | Reise oder Monat |
+
+Gewinn und Geld auf dem Konto sind zweierlei. Eine Firma kann auf dem Papier gut verdienen und trotzdem die Miete nicht zahlen, weil Kunden spät überweisen. Selbstständige nutzen GuV und Liquiditätsplan deshalb am besten zusammen.
+
+## Muss ich eine Bilanz machen?
+
+Viele nicht. Einzelkaufleute, die an zwei Abschlussstichtagen hintereinander höchstens 800.000 € Umsatz und höchstens 80.000 € Jahresüberschuss haben, sind von der Buchführung nach dem Handelsgesetzbuch befreit. Freiberufler ermitteln ihren Gewinn meist mit der Einnahmenüberschussrechnung. Eine GmbH bilanziert immer.
+
+## So arbeitest du damit
+
+- Fülle nur die gelben Zellen aus. Der Rest sind Formeln.
+- Überschreibe die Beispielzahlen, sobald du gesehen hast, wie die Summen reagieren.
+- Lege pro Jahr eine Datei an.
+- Trag Beträge einmal pro Woche ein. Nach einem Monat weiß niemand mehr, was die 23,40 € waren.
+
+src: § 241a HGB: Befreiung von der Buchführung | https://www.gesetze-im-internet.de/hgb/__241a.html
+=== cat:projects
+--- en
+## From idea to closing report
+
+| Phase | Question | Template |
+|=|3|5|5|
+| Idea | Is it worth doing? | {swot|SWOT analysis}, {mind-map|mind map} |
+| Goal | How will we know we are done? | {smart-goals|SMART goals}, {prd|product requirements} |
+| Plan | Who does what, and when? | {project-plan|Project plan}, {gantt-chart|Gantt chart}, {raci|RACI matrix} |
+| Risks | What could go wrong? | {risk-register|Risk register} |
+| Work | Where do we stand? | {status-report|Status report}, {user-story|user stories} |
+| Trouble | Why did it happen? | {root-cause-analysis|Root cause analysis}, {fishbone|fishbone diagram} |
+
+## How much planning is enough?
+
+For two people and two weeks, a list with names and dates will do. Take the project plan and the Gantt chart once several people wait for each other. Add risks and responsibilities as soon as other departments or outside companies are involved. More documents than that only help if somebody reads them.
+
+## Three habits that matter more than the tool
+
+- One name per task. "The team" never does anything.
+- Update on a fixed day, even if nothing has changed.
+- Write down what is not part of the project. That sentence saves the most arguments.
+--- de
+## Von der Idee bis zum Abschluss
+
+| Phase | Frage | Vorlage |
+|=|3|5|5|
+| Idee | Lohnt es sich? | {swot|SWOT-Analyse}, {mind-map|Mindmap} |
+| Ziel | Woran merken wir, dass wir fertig sind? | {smart-goals|SMARTe Ziele}, {prd|Lastenheft} |
+| Plan | Wer macht was bis wann? | {project-plan|Projektplan}, {gantt-chart|Gantt-Diagramm}, {raci|RACI-Matrix} |
+| Risiken | Was kann schiefgehen? | {risk-register|Risikobewertung} |
+| Umsetzung | Wo stehen wir? | {status-report|Statusbericht}, {user-story|User Storys} |
+| Probleme | Wie kam es dazu? | {root-cause-analysis|Ursachenanalyse}, {fishbone|Fischgrätendiagramm} |
+
+## Wie viel Planung ist genug?
+
+Für zwei Leute und zwei Wochen reicht eine Liste mit Namen und Terminen. Projektplan und Gantt-Diagramm lohnen sich, sobald mehrere aufeinander warten. Risiken und Zuständigkeiten kommen dazu, wenn andere Abteilungen oder Firmen beteiligt sind. Alles darüber hinaus hilft nur, wenn es jemand liest.
+
+## Drei Gewohnheiten, die mehr bringen als jedes Werkzeug
+
+- Ein Name pro Aufgabe. „Das Team“ erledigt nie etwas.
+- Aktualisiert an einem festen Tag, auch wenn sich nichts geändert hat.
+- Schreibt auf, was nicht zum Projekt gehört. Dieser Satz erspart den meisten Streit.
+=== cat:planner
+--- en
+## Which planner suits you?
+
+| If you … | Take | Refill |
+|=|5|4|3|
+| forget appointments | {calendar-2027|Calendar 2027} | Once a year |
+| have too much in one week | {weekly-planner|Weekly planner} | Every Sunday |
+| lose the day to small things | {daily-planner|Daily planner} | Every evening |
+| carry tasks around in your head | {todo-list|To-do list} | Whenever it is full |
+| want to build a habit | {habit-tracker|Habit tracker} | Every month |
+| wonder every day what to cook | {meal-planner|Meal planner} with {shopping-list|shopping list} | Every week |
+| share a household | {cleaning-schedule|Cleaning schedule} | Every month |
+
+Begin with one page. People who start with five planners usually drop all of them by the second week.
+
+## For special occasions
+
+Before a trip, use the {travel-itinerary|travel itinerary} and the {packing-list|packing list}. Before a move, start with the {moving-checklist|moving checklist} eight weeks ahead. Expecting a baby? The {birth-plan|birth plan} helps you talk to the midwife.
+
+## Printing tips
+
+Choose the PDF in your paper size, Letter or A4, and print at 100%. Pages you want to reuse go into a clear sleeve, and a whiteboard marker wipes off. For the wall, enlarge the PDF as far as you like. Lines stay sharp.
+--- de
+## Welcher Planer passt zu dir?
+
+| Wenn du … | Nimm | Neu ausfüllen |
+|=|5|4|3|
+| Termine vergisst | {calendar-2027|Kalender 2027} | Einmal im Jahr |
+| zu viel in einer Woche hast | {weekly-planner|Wochenplaner} | Jeden Sonntag |
+| den Tag an Kleinkram verlierst | {daily-planner|Tagesplaner} | Jeden Abend |
+| Aufgaben im Kopf herumträgst | {todo-list|To-do-Liste} | Wenn sie voll ist |
+| eine Gewohnheit aufbauen willst | {habit-tracker|Habit Tracker} | Jeden Monat |
+| täglich überlegst, was es zu essen gibt | {meal-planner|Essensplan} mit {shopping-list|Einkaufsliste} | Jede Woche |
+| mit anderen wohnst | {cleaning-schedule|Putzplan} | Jeden Monat |
+
+Fang mit einem Blatt an. Wer mit fünf Planern startet, legt meist in der zweiten Woche alle weg.
+
+## Für besondere Anlässe
+
+Vor einer Reise helfen {travel-itinerary|Reiseplan} und {packing-list|Packliste}. Vor einem Umzug beginnst du acht Wochen vorher mit der {moving-checklist|Umzugscheckliste}. Kommt ein Baby, ist der {birth-plan|Geburtsplan} eine gute Grundlage für das Gespräch mit der Hebamme.
+
+## Tipps zum Drucken
+
+Drucke mit 100 % auf DIN A4. Seiten, die du oft brauchst, steckst du in eine Klarsichthülle und beschreibst sie mit einem Whiteboard-Stift. Für die Wand kannst du jedes PDF auf A3 vergrößern, die Linien bleiben scharf.
+=== cat:slides
+--- en
+## Start with the situation
+
+| You are … | Take | Number of slides |
+|=|5|4|3|
+| reporting to colleagues or customers | {business-presentation|Business presentation} | 8 layouts |
+| looking for money for a start-up | {pitch-deck|Pitch deck} | 10 |
+| showing your work | {portfolio|Portfolio} | 8 |
+| speaking in class | {school-presentation|School presentation} | 6 |
+| explaining when things happen | {timeline|Timeline and roadmap} | 3 |
+| turning numbers into pictures | {infographic|Infographic} | 5 |
+
+Need just one chart? The {org-chart|org chart}, {flowchart|flowchart} and {swot|SWOT analysis} are single slides that you can copy into any deck.
+
+## What makes slides work
+
+- Write the message as the title. "Sales have doubled since spring" beats "Sales figures".
+- One thought per slide. If you need the word "and" in the title, make two slides.
+- Nothing smaller than 18 points. Test it from the back of the room.
+- Put details into the notes or a handout. People cannot read and listen at the same time.
+
+## Using them in Google Slides or Keynote
+
+Upload the .pptx file to Google Drive and open it with Google Slides, or double-click it on a Mac to open it in Keynote. All shapes stay editable. Check line breaks once, because fonts can differ slightly.
+--- de
+## Beginne mit der Situation
+
+| Du … | Nimm | Folien |
+|=|5|4|3|
+| berichtest im Team oder bei Kunden | {business-presentation|Präsentation} | 8 Layouts |
+| suchst Geld für eine Gründung | {pitch-deck|Pitch Deck} | 10 |
+| zeigst deine Arbeiten | {portfolio|Portfolio} | 8 |
+| hältst ein Referat | {school-presentation|Schulpräsentation} | 6 |
+| erklärst, was wann passiert | {timeline|Zeitstrahl und Roadmap} | 3 |
+| machst aus Zahlen Bilder | {infographic|Infografik} | 5 |
+
+Du brauchst nur ein Schaubild? {org-chart|Organigramm}, {flowchart|Flussdiagramm} und {swot|SWOT-Analyse} sind Einzelfolien, die du in jede Präsentation kopieren kannst.
+
+## Was gute Folien ausmacht
+
+- Der Titel ist die Aussage. „Der Umsatz hat sich verdoppelt“ ist besser als „Umsatzentwicklung“.
+- Ein Gedanke pro Folie. Steht ein „und“ im Titel, werden es zwei Folien.
+- Nichts unter 18 Punkt. Prüfe es aus der letzten Reihe.
+- Einzelheiten kommen in die Notizen oder ins Handout. Niemand kann gleichzeitig lesen und zuhören.
+
+## In Google Präsentationen oder Keynote öffnen
+
+Lade die .pptx-Datei in Google Drive hoch und öffne sie mit Google Präsentationen oder klicke sie auf dem Mac doppelt an. Alle Formen bleiben bearbeitbar. Schau einmal auf die Zeilenumbrüche, weil Schriften leicht abweichen können.
+=== cat:school
+--- en
+## For students
+
+| Task | Template |
+|=|4|6|
+| Taking notes | {cornell-notes|Cornell notes}, {lined-paper|lined paper}, {graph-paper|graph paper} |
+| Planning the week | {timetable|Class schedule} |
+| Writing an essay | {essay-outline|Essay outline} |
+| Writing a paper in APA style | {apa-paper|APA format template}, {annotated-bibliography|annotated bibliography} |
+| Reading | {book-review|Book review} |
+| Comparing and planning stories | {venn-diagram|Venn diagram}, {storyboard|storyboard}, {comic-strip|comic strip} |
+
+## For teachers
+
+Prepare with the {lesson-plan|lesson plan}, keep track with the {attendance-sheet|attendance sheet} and {gradebook|gradebook}, and finish with a {certificate|certificate}. For the first day, the {all-about-me|All About Me page} and {bingo|bingo} break the ice without much preparation.
+
+## Copying for a class
+
+All files may be printed and copied for lessons, in any number and without asking. Print lined and graph paper at 100%, otherwise the spacing is no longer right. If you share a page online with pupils, link to it rather than uploading the file again, so everyone gets the latest version.
+--- de
+## Zum Lernen
+
+| Aufgabe | Vorlage |
+|=|4|6|
+| Mitschreiben | {cornell-notes|Cornell-Notizen}, {lined-paper|liniertes Papier}, {graph-paper|kariertes Papier} |
+| Die Woche planen | {timetable|Stundenplan} |
+| Eine Erörterung schreiben | {essay-outline|Gliederung} |
+| Eine Hausarbeit schreiben | {hausarbeit|Hausarbeit mit Deckblatt und Erklärung} |
+| Ein Buch vorstellen | {book-review|Buchvorstellung} |
+| Vergleichen und Geschichten planen | {venn-diagram|Venn-Diagramm}, {storyboard|Storyboard}, {comic-strip|Comic} |
+
+## Zum Unterrichten
+
+Den Anfang macht der {lesson-plan|Unterrichtsentwurf}, im Alltag helfen {attendance-sheet|Anwesenheitsliste} und {gradebook|Notentabelle}, zum Schluss gibt es eine {certificate|Urkunde}. Für den ersten Schultag eignen sich {all-about-me|Steckbrief} und {bingo|Bingo} fast ohne Vorbereitung.
+
+## Kopieren für die Klasse
+
+Du darfst alle Dateien für den Unterricht drucken und kopieren, so oft du willst und ohne zu fragen. Drucke liniertes und kariertes Papier mit 100 %, sonst stimmen die Abstände nicht. Namen, Noten und Fehlzeiten sind personenbezogene Daten. Bewahre ausgefüllte Listen so auf, wie es deine Schule vorgibt.
+=== cat:events
+--- en
+## Weddings, from first notice to the table
+
+| When | Template |
+|=|3|6|
+| 8 to 12 months before | {save-the-date|Save the date}, {wedding-planner|wedding planner} |
+| 2 to 3 months before | {wedding-invitation|Wedding invitation} |
+| 1 to 2 weeks before | {menu|Menu}, {name-tags|name tags} |
+| Afterwards | {thank-you-letter|Thank-you letter} |
+
+The planner keeps guests, budget and tasks in one file, so you only enter the names once.
+
+## Birthdays and small parties
+
+A {birthday-invitation|birthday invitation} needs five things: who, when, where, until when and a phone number for replies. The {wanted-poster|wanted poster} goes well with a treasure hunt. Short of a present? A {gift-certificate|gift certificate} for your time is often the best one.
+
+## Family
+
+The {family-tree|family tree} makes a good project for a visit to the grandparents. For farewells, there are an {obituary|obituary} and a {funeral-program|funeral program} with gentle wording that you can adapt.
+
+## Printing invitations
+
+Use paper of 200 to 300 g/m² (80 to 110 lb cover) and check first what your printer can feed. Print one, read it aloud, and let someone else check date and address. For more than fifty cards, a print shop is usually cheaper than ink.
+--- de
+## Hochzeit: was wann dran ist
+
+| Zeitpunkt | Vorlage |
+|=|3|6|
+| 8 bis 12 Monate vorher | {save-the-date|Save-the-Date-Karte}, {wedding-planner|Hochzeitsplaner} |
+| 2 bis 3 Monate vorher | {wedding-invitation|Hochzeitseinladung} |
+| 1 bis 2 Wochen vorher | {menu|Menükarte}, {name-tags|Namensschilder} |
+| Danach | {thank-you-letter|Dankesschreiben} |
+
+Im Planer stehen Gäste, Budget und Aufgaben in einer Datei. Die Namen trägst du also nur einmal ein.
+
+## Geburtstage und kleine Feste
+
+In eine {birthday-invitation|Geburtstagseinladung} gehören fünf Dinge: wer, wann, wo, bis wann und eine Nummer für die Antwort. Zur Schatzsuche passt das {wanted-poster|Gesucht-Plakat}. Kein Geschenk gefunden? Ein {gift-certificate|Gutschein} über gemeinsame Zeit ist oft das beste.
+
+## Familie
+
+Der {family-tree|Stammbaum} ist ein schönes Vorhaben für den nächsten Besuch bei den Großeltern. Für den Abschied gibt es {obituary|Traueranzeige, Nachruf und Danksagung} und ein {funeral-program|Programm für die Trauerfeier} mit behutsamen Texten zum Anpassen.
+
+## Einladungen drucken
+
+Papier mit 200 bis 300 g/m² wirkt wertig. Schau vorher nach, was dein Drucker schafft. Drucke eine Karte, lies sie laut vor und lass jemanden Datum und Adresse prüfen. Ab etwa fünfzig Karten ist eine Druckerei meist günstiger als Tinte.
+=== cat:crafts
+--- en
+## Ideas by season
+
+| Season | Shapes |
+|=|2|7|
+| Spring | {easter-egg|Easter egg}, {flower|flower}, {butterfly|butterfly} |
+| Summer | {postcard|Postcard}, {photo-frame|photo frame}, {t-shirt|T-shirt} |
+| Autumn | {leaf|Leaves}, {pumpkin|pumpkin} |
+| Winter | {snowflake|Snowflake}, {star|star}, {christmas-tree|Christmas tree}, {gingerbread-house|gingerbread house} |
+| All year | {heart|Heart}, {circles|circles}, {box|box}, {envelope|envelope}, {gift-tags|gift tags}, {bookmark|bookmark}, {cupcake|cupcake wrapper} |
+
+## Which paper for what?
+
+| Project | Weight |
+|=|4|5|
+| Folding stars and snowflakes | 70 to 100 g/m², ordinary printer paper |
+| Garlands, window pictures, bookmarks | 130 to 200 g/m² |
+| Boxes, cards, stencils | 200 to 300 g/m² |
+
+Check the highest weight your printer accepts. If your card is too thick, print on normal paper and trace the outline.
+
+## PDF or SVG?
+
+Take the PDF if you cut with scissors. It prints at true size when scaling is set to 100%. Take the SVG for a Cricut or Silhouette, for laser cutters and for drawing programs. The outlines are real paths, so there is nothing to trace. After uploading, check the size once, because some programs change the units.
+--- de
+## Ideen nach Jahreszeit
+
+| Zeit | Formen |
+|=|2|7|
+| Frühling | {easter-egg|Osterei}, {flower|Blume}, {butterfly|Schmetterling} |
+| Sommer | {postcard|Postkarte}, {photo-frame|Fotorahmen}, {t-shirt|T-Shirt} |
+| Herbst | {leaf|Blätter}, {pumpkin|Kürbis} |
+| Winter | {snowflake|Schneeflocke}, {star|Stern}, {christmas-tree|Tannenbaum}, {gingerbread-house|Lebkuchenhaus} |
+| Das ganze Jahr | {heart|Herz}, {circles|Kreise}, {box|Schachtel}, {envelope|Briefumschlag}, {gift-tags|Geschenkanhänger}, {bookmark|Lesezeichen}, {cupcake|Cupcake-Banderole} |
+
+## Welches Papier wofür?
+
+| Vorhaben | Gewicht |
+|=|4|5|
+| Sterne und Schneeflocken falten | 70 bis 100 g/m², normales Druckerpapier |
+| Girlanden, Fensterbilder, Lesezeichen | 130 bis 200 g/m², Tonpapier |
+| Schachteln, Karten, Schablonen | 200 bis 300 g/m², Tonkarton |
+
+Schau nach, welches Gewicht dein Drucker schafft. Ist der Karton zu dick, druckst du auf normales Papier und überträgst den Umriss.
+
+## PDF oder SVG?
+
+Zum Schneiden mit der Schere nimmst du das PDF. Mit 100 % Skalierung stimmt die Größe. Die SVG-Datei ist für Plotter wie Cricut und Silhouette, für Lasercutter und Zeichenprogramme. Die Umrisse sind echte Pfade, du musst nichts nachzeichnen. Prüfe nach dem Hochladen einmal die Maße, weil manche Programme die Einheit ändern.
+=== cat:docx
+--- en
+## Filling in a Word template
+
+There are two ways. Type into the yellow fields on the page here and download the finished document, or download the empty file and edit it in Word. The first way is quicker, the second lets you change the layout.
+
+- To replace the same word everywhere in Word, press Ctrl+H (on a Mac: Edit, Find, Replace).
+- To keep a template as your own blank, save it as .dotx. A double click then opens a new copy each time.
+- To send it, save as PDF. The layout stays put and nobody changes the text by accident.
+
+## Opening them without Word
+
+| Program | How |
+|=|3|7|
+| Google Docs | Upload to Drive, right-click, Open with Google Docs |
+| LibreOffice Writer | Open directly |
+| Apple Pages | Double-click; save again as Word if others need to edit |
+| Word on the web | Free with a Microsoft account |
+
+Fonts are Arial, Georgia and Times New Roman, which almost every computer has. That keeps line breaks the same nearly everywhere.
+
+## Popular starting points
+
+{resume|Resume}, {invoice|invoice}, {cover-letter|cover letter}, {resignation-letter|resignation letter}, {meeting-minutes|meeting minutes} and {business-card|business cards}.
+--- de
+## So füllst du eine Word-Vorlage aus
+
+Es gibt zwei Wege. Du tippst hier auf der Seite in die gelben Felder und lädst das fertige Dokument herunter, oder du nimmst die leere Datei und bearbeitest sie in Word. Der erste Weg ist schneller, beim zweiten kannst du auch die Gestaltung ändern.
+
+- Dasselbe Wort überall ersetzen: Strg+H, auf dem Mac über Bearbeiten, Suchen, Ersetzen.
+- Als eigene Vorlage behalten: als .dotx speichern. Ein Doppelklick öffnet dann jedes Mal eine neue Kopie.
+- Verschicken: als PDF speichern. So bleibt das Aussehen erhalten und niemand ändert versehentlich den Text.
+
+## Ohne Word öffnen
+
+| Programm | So geht es |
+|=|3|7|
+| Google Docs | In Drive hochladen, Rechtsklick, Öffnen mit Google Docs |
+| LibreOffice Writer | Direkt öffnen |
+| Apple Pages | Doppelklick, zum Weitergeben wieder als Word exportieren |
+| Word im Browser | Kostenlos mit Microsoft-Konto |
+
+Verwendet werden nur Arial, Georgia und Times New Roman. Diese Schriften sind auf fast jedem Rechner vorhanden, deshalb bleiben die Umbrüche meist gleich.
+
+## Beliebt zum Einstieg
+
+{resume|Lebenslauf}, {invoice|Rechnung}, {cover-letter|Bewerbungsschreiben}, {resignation-letter|Kündigung}, {meeting-minutes|Protokoll} und {business-card|Visitenkarten}.
+=== cat:xlsx
+--- en
+## How the sheets are built
+
+Yellow cells are for you, white and green ones calculate. There are no macros, no hidden sheets and no passwords, so you can look at every formula and change it.
+
+| Task | Template |
+|=|5|5|
+| Plan and compare money | {monthly-budget|Monthly budget}, {cash-flow|cash flow}, {profit-loss|profit and loss}, {balance-sheet|balance sheet} |
+| Bill customers | {invoice|Invoice}, {quote|quote} |
+| Plan people and time | {gantt-chart|Gantt chart}, {work-schedule|work schedule}, {timesheet|timesheet} |
+| Keep lists | {inventory|Inventory}, {gradebook|gradebook}, {content-calendar|content calendar} |
+
+## If something looks wrong
+
+- **#####** means the column is too narrow. Double-click the line between two column letters.
+- **#VALUE!** usually means there is text where a number belongs, often a space or a currency sign typed by hand.
+- **Dates turn into numbers:** choose a date format for the cell.
+- **Commas and points:** Excel follows the language of your computer. Type decimals the way you normally do.
+
+## In Google Sheets and LibreOffice
+
+Upload the file to Drive and open it with Google Sheets, or open it directly in LibreOffice Calc. The formulas used here exist in all three. Colours that depend on values, such as the bars in the Gantt chart, are carried over too.
+--- de
+## So sind die Tabellen aufgebaut
+
+Gelbe Zellen sind für dich, weiße und grüne rechnen. Es gibt keine Makros, keine versteckten Blätter und keine Passwörter. Du kannst jede Formel ansehen und ändern.
+
+| Aufgabe | Vorlage |
+|=|5|5|
+| Geld planen und vergleichen | {monthly-budget|Haushaltsbuch}, {cash-flow|Liquiditätsplan}, {profit-loss|GuV}, {balance-sheet|Bilanz} |
+| Kunden abrechnen | {invoice|Rechnung}, {quote|Angebot} |
+| Menschen und Zeit planen | {gantt-chart|Gantt-Diagramm}, {work-schedule|Dienstplan}, {timesheet|Stundenzettel} |
+| Listen führen | {inventory|Inventarliste}, {gradebook|Notentabelle}, {content-calendar|Redaktionsplan} |
+
+## Wenn etwas komisch aussieht
+
+- **#####** heißt: Die Spalte ist zu schmal. Doppelklick auf die Linie zwischen zwei Spaltenbuchstaben.
+- **#WERT!** bedeutet meist, dass Text steht, wo eine Zahl hingehört, oft ein Leerzeichen oder ein getipptes Eurozeichen.
+- **Aus einem Datum wird eine Zahl:** Stell für die Zelle ein Datumsformat ein.
+- **Komma oder Punkt:** Excel richtet sich nach der Sprache deines Rechners. Auf Deutsch tippst du 12,50.
+
+## In Google Tabellen und LibreOffice
+
+Lade die Datei in Drive hoch und öffne sie mit Google Tabellen oder öffne sie direkt in LibreOffice Calc. Die Formeln funktionieren in allen drei Programmen und werden automatisch übersetzt. Auch die Balken im Gantt-Diagramm bleiben erhalten.
+=== cat:pptx
+--- en
+## Changing colours and fonts
+
+Every slide is made of ordinary shapes, so a click and a new fill colour are enough. To swap one colour in the whole deck, copy the format with the brush (double-click it to use it several times). Fonts can be exchanged in one go under Home, Replace, Replace Fonts.
+
+- Set your company colours once as theme colours under Design, Variants, Colours. They then show up in every palette.
+- Charts are real charts. Right-click and choose Edit Data to enter your own figures.
+- Replace a grey picture field by selecting it and inserting your picture on top in the same size.
+
+## Whole deck or single slide?
+
+| Whole decks | Single charts |
+|=|5|5|
+| {business-presentation|Business presentation} | {org-chart|Org chart} |
+| {pitch-deck|Pitch deck} | {flowchart|Flowchart} |
+| {portfolio|Portfolio} | {swot|SWOT analysis} |
+| {school-presentation|School presentation} | {business-model-canvas|Business model canvas} |
+| {infographic|Infographic} | {timeline|Timeline} |
+
+To move a single slide into your own deck, copy it in the slide list and paste it with "Use Destination Theme".
+
+## Sharing the result
+
+Send a PDF for reading and the .pptx only to people who should edit it. For a talk on someone else's computer, take both, plus a copy on a USB stick.
+--- de
+## Farben und Schrift ändern
+
+Jede Folie besteht aus gewöhnlichen Formen. Anklicken, neue Füllfarbe wählen, fertig. Soll eine Farbe überall wechseln, hilft der Pinsel „Format übertragen“, mit Doppelklick bleibt er aktiv. Schriften tauschst du auf einmal unter Start, Ersetzen, Schriftarten ersetzen.
+
+- Hinterlege deine Hausfarben unter Entwurf, Varianten, Farben. Dann stehen sie in jeder Farbauswahl oben.
+- Diagramme sind echte Diagramme. Rechtsklick, Daten bearbeiten, eigene Zahlen eintragen.
+- Graue Bildfelder ersetzt du, indem du dein Bild in gleicher Größe darüberlegst.
+
+## Ganze Präsentation oder Einzelfolie?
+
+| Ganze Präsentationen | Einzelne Schaubilder |
+|=|5|5|
+| {business-presentation|Präsentation} | {org-chart|Organigramm} |
+| {pitch-deck|Pitch Deck} | {flowchart|Flussdiagramm} |
+| {portfolio|Portfolio} | {swot|SWOT-Analyse} |
+| {school-presentation|Schulpräsentation} | {business-model-canvas|Business Model Canvas} |
+| {infographic|Infografik} | {timeline|Zeitstrahl} |
+
+Eine einzelne Folie kopierst du links in der Folienliste und fügst sie in deiner Datei mit „Zieldesign verwenden“ ein.
+
+## Weitergeben
+
+Zum Lesen verschickst du ein PDF, die .pptx nur an Leute, die daran arbeiten. Für einen Vortrag an einem fremden Rechner nimm beides mit und zusätzlich eine Kopie auf einem USB-Stick.
+=== cat:print
+--- en
+## Getting the right size
+
+Most printing problems have one cause: the printer driver shrinks the page. Look for "Actual size", "100%" or "No scaling" in the print window. This matters for {lined-paper|lined paper}, {graph-paper|graph paper}, {circles|circles}, {box|boxes} and anything you want to put together.
+
+| You see | Do this |
+|=|4|6|
+| Edges are cut off | Choose the PDF for your paper: Letter in the US and Canada, A4 elsewhere |
+| Everything is slightly small | Switch off "Fit to page" |
+| The back is upside down | Change from "flip on long edge" to "short edge" |
+| Lines look grey and thin | Turn off toner or ink saving |
+
+## Making pages last
+
+Put a page you use every week into a clear sleeve and write on it with a whiteboard marker. For the fridge, laminate it. For a notebook, print two pages per sheet and fold it in the middle.
+
+## Good first picks
+
+{calendar-2027|Calendar 2027} for the wall, {weekly-planner|weekly planner} for the desk, {meal-planner|meal planner} for the kitchen, {snowflake|snowflakes} for the window and {bingo|bingo} for a rainy afternoon.
+--- de
+## Damit die Größe stimmt
+
+Fast alle Druckprobleme haben eine Ursache: Der Druckertreiber verkleinert die Seite. Such im Druckfenster nach „Tatsächliche Größe“ oder „100 %“. Wichtig ist das bei {lined-paper|liniertem} und {graph-paper|kariertem Papier}, {circles|Kreisen}, {box|Schachteln} und allem, was zusammengebaut wird.
+
+| Das siehst du | Das hilft |
+|=|4|6|
+| Der Rand fehlt | Im Druckfenster DIN A4 statt Letter einstellen |
+| Alles ist etwas zu klein | „An Seite anpassen“ ausschalten |
+| Die Rückseite steht kopf | Von „lange Kante“ auf „kurze Kante“ umstellen |
+| Linien sind blass | Sparmodus für Tinte oder Toner ausschalten |
+
+## Seiten mehrmals nutzen
+
+Was du jede Woche brauchst, kommt in eine Klarsichthülle und wird mit einem Whiteboard-Stift beschrieben. Für den Kühlschrank lohnt sich Laminieren. Fürs Notizbuch druckst du zwei Seiten auf ein Blatt und faltest es in der Mitte.
+
+## Gut zum Anfangen
+
+{calendar-2027|Kalender 2027} für die Wand, {weekly-planner|Wochenplaner} für den Schreibtisch, {meal-planner|Essensplan} für die Küche, {snowflake|Schneeflocken} fürs Fenster und {bingo|Bingo} für einen verregneten Nachmittag.

@@ -10,9 +10,14 @@ export function parse(body) {
   const last = () => out[out.length - 1];
   const list = (t, x) => { if (last()?.t === t && !para && !gap) last().items.push(x); else out.push({ t, items: [x] }); };
   let gap = true;
+  let grid = null;
   for (const raw of lines) {
     const l = raw.trimEnd();
     let m;
+    // Sheets of cards or labels: @grid 2x5 88.9x50.8 0x0 215.9x279.4 (count, size, gap, paper in mm). The lines below fill every card.
+    if ((m = l.match(/^@grid (\d+)x(\d+) ([\d.]+)x([\d.]+) ([\d.]+)x([\d.]+) ([\d.]+)x([\d.]+)$/))) { const n = m.slice(1).map(Number); grid = { t: 'grid', c: n[0], r: n[1], w: n[2], h: n[3], gx: n[4], gy: n[5], pw: n[6], ph: n[7], lines: [] }; out.push(grid); continue; }
+    if (grid) { grid.lines.push(l.startsWith('# ') ? ['big', l.slice(2)] : l.startsWith('^ ') ? ['small', l.slice(2)] : ['', l]); continue; }
+    if (l.trim() === '=') { out.push({ t: 'p', al: 'c', lines: ['\u00a0'] }); para = null; gap = false; continue; }
     if (!l.trim()) { para = null; gap = true; continue; }
     if ((m = l.match(/^(#{1,3}) (.*)/))) { out.push({ t: 'h', l: m[1].length, x: m[2] }); para = null; }
     else if (l === '----') { out.push({ t: 'hr' }); para = null; }
@@ -33,7 +38,7 @@ export function parse(body) {
       else out.push({ t: 'table', w: null, border: true, head: null, rows: [cells] });
       para = null;
     } else {
-      const al = l.startsWith('> ') ? 'r' : l.startsWith('= ') ? 'c' : '';
+      const al = l.startsWith('> ') ? 'r' : l.startsWith('< ') ? 'hang' : l.startsWith('= ') ? 'c' : '';
       const x = al ? l.slice(2) : l;
       if (para && para.al === al) para.lines.push(x);
       else { para = { t: 'p', al, lines: [x] }; out.push(para); }
@@ -63,6 +68,8 @@ export function runs(s, values = {}) {
 
 export function fields(body) {
   const seen = new Map();
+  const g = body.match(/^@grid (\d+)x(\d+)/m);
+  if (g && body.includes(' #')) body = Array.from({ length: g[1] * g[2] }, (_, i) => body.replaceAll(' #', ` ${i + 1}`)).join('\n');
   for (const m of body.matchAll(FIELD)) if (!seen.has(m[1]) || (m[2] && !seen.get(m[1]))) seen.set(m[1], m[2] || '');
   return [...seen].map(([label, ex]) => ({ label, ex }));
 }
@@ -72,13 +79,15 @@ const inline = (s) => runs(s).map((r) => {
   if (r.f) h = `<span class="f" data-f="${esc(r.f)}">${h}</span>`;
   return r.b ? `<strong>${h}</strong>` : h;
 }).join('');
-const cell = (s) => s.split(' // ').map(inline).join('<br>');
+export const gridCells = (b) => Array.from({ length: b.c * b.r }, (_, i) => b.lines.map(([k, x]) => [k, x.replaceAll(' #', ` ${i + 1}`)]));
+const cell = (s) => s.split(/(?:^| )\/\/(?= |$)/).map((x) => inline(x.trim())).join('<br>');
 
 // Heading level 1 is a paragraph on purpose: the page around the preview owns the real <h1>.
 export function toHtml(blocks) {
   return blocks.map((b) => {
     switch (b.t) {
       case 'h': return `<p class="h${b.l}">${inline(b.x)}</p>`;
+      case 'grid': { const u = (mm) => `${(mm / b.pw * 100).toFixed(3)}cqw`; return `<div class="cardgrid" style="grid-template-columns:repeat(${b.c},${u(b.w)});grid-auto-rows:${u(b.h)};gap:${u(b.gy)} ${u(b.gx)};padding-top:${u((b.ph - b.r * b.h - (b.r - 1) * b.gy) / 2)};height:${u(b.ph)}">${gridCells(b).map((c) => `<div>${c.map(([k, x]) => `<p class="${k}">${inline(x) || '&nbsp;'}</p>`).join('')}</div>`).join('')}</div>`; }
       case 'hr': return '<hr>';
       case 'pb': return '<div class="pb"></div>';
       case 'note': return `<p class="note">${inline(b.x)}</p>`;
@@ -107,10 +116,11 @@ export function toPages(blocks, style) {
 
 export function toText(blocks, values = {}) {
   const t = (s) => runs(s, values).map((r) => r.x).join('');
-  const c = (s) => t(s).split(' // ').join(', ');
+  const c = (s) => t(s).split(/(?:^| )\/\/(?= |$)/).map((x) => x.trim()).filter(Boolean).join(', ');
   return blocks.map((b) => {
     switch (b.t) {
       case 'h': case 'note': return t(b.x);
+      case 'grid': return gridCells(b).slice(0, b.lines.some((x) => x[1].includes(' #')) ? undefined : 1).map((c) => c.map((x) => t(x[1])).filter(Boolean).join('\n')).join('\n\n');
       case 'hr': return '----------';
       case 'p': return b.lines.map(t).join('\n');
       case 'ul': return b.items.map((i) => `- ${t(i)}`).join('\n');

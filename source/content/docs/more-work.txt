@@ -1,0 +1,1066 @@
+=== employment-contract
+cat: work
+pop: 79
+style: plain
+--- en
+slug: employment-contract-template
+title: Employment Contract Template
+kw: work contract, employment agreement, job contract, working contract, contract of employment, employer agreement
+desc: Free employment contract template for Word and PDF with pay, hours, leave, notice and confidentiality in plain language.
+intro: A plain-language contract for a permanent or fixed-term job. It covers the points that cause arguments later: hours, overtime, leave, sickness and notice.
+tips:
+- Agree on the contract before the first working day. In the UK the main terms are due on day one.
+- Write down how overtime is treated. "By arrangement" is what people argue about.
+- Compare pay, leave and notice with the legal minimum where the person works, not where the company sits.
+- Cross out clauses you do not need instead of leaving them blank.
+faq:
+? Does an employment contract have to be in writing?
+! In many countries an oral contract is valid, but the main terms still have to be given in writing. In the UK this statement is due on the first day. Most US states have no such duty, yet a written agreement protects both sides.
+? Is this template valid everywhere?
+! No. It is a general structure. Minimum pay, leave, notice and what may be agreed at all differ by country and state. Have the final version checked before you use it.
+? What is at-will employment?
+! In most US states either side may end the job at any time without a reason, unless a contract says otherwise. If you want to keep it that way, replace section 8 accordingly.
+doc:
+# Employment contract
+
+between **[Employer=Company name and address]** ("employer") and **[Employee=Name and address]** ("employee")
+
+## 1. Job and start
+
+The employee starts on [Start date] as [Job title]. The main duties are [Main duties]. The place of work is [Place of work].
+
+## 2. Duration and probation
+
+The contract is [Duration=permanent]. The first [Probation period=three months] are a probation period, during which either side may end the contract with [Notice in probation=one week's] notice.
+
+## 3. Hours
+
+The weekly working time is [Weekly hours=40] hours, normally [Working days=Monday to Friday]. Overtime is worked only if agreed beforehand and is [Overtime rule=paid at the normal hourly rate or taken as time off within three months].
+
+## 4. Pay
+
+The gross pay is [Gross pay] per [Pay period=month], paid by [Payment day=the last working day of the month]. Additional benefits: [Benefits=none].
+
+## 5. Leave
+
+The employee has [Leave days] days of paid leave per calendar year, in addition to public holidays. Leave is requested in advance and approved by [Approver=the line manager].
+
+## 6. Sickness
+
+The employee reports an absence before the start of work on the first day and provides a medical certificate from day [Certificate from day=4]. Sick pay follows [Sick pay rule=the statutory rules].
+
+## 7. Confidentiality and property
+
+Business secrets remain confidential during and after the employment. Equipment, keys and data are returned on the last working day.
+
+## 8. Notice
+
+After probation, either side may end the contract with [Notice period] notice. Longer statutory periods apply to both sides. Notice must be given in writing.
+
+## 9. Other work and changes
+
+Paid work for others needs the employer's consent if it affects this job. Changes to this contract are made in writing. If one clause is invalid, the others remain in force.
+
+Law: [Governing law]. Collective agreements that apply: [Collective agreements=none].
+
+sign: Place, date, employer | Place, date, employee
+--- de
+slug: arbeitsvertrag-vorlage
+title: Arbeitsvertrag Vorlage
+kw: Arbeitsvertrag Muster, unbefristeter Arbeitsvertrag, Arbeitsvertrag Word, Anstellungsvertrag, Vertrag Arbeitnehmer, Teilzeitvertrag
+desc: Kostenlose Arbeitsvertrag-Vorlage für Word und PDF, unbefristet, mit den wesentlichen Bedingungen nach § 2 Nachweisgesetz.
+intro: Ein unbefristeter Arbeitsvertrag in klarer Sprache für Voll- und Teilzeit ohne Tarifbindung. Er enthält die wesentlichen Bedingungen, die das Nachweisgesetz verlangt, einschließlich des Hinweises zur Kündigungsschutzklage.
+tips:
+- Prüfe, ob ein Tarifvertrag gilt oder für allgemeinverbindlich erklärt ist. Er geht diesem Muster vor.
+- Rechne nach, ob der Lohn für alle vereinbarten Stunden über dem Mindestlohn liegt.
+- Für eine Befristung brauchst du einen anderen Text und unbedingt die Unterschrift beider Seiten auf Papier vor dem ersten Arbeitstag (§ 14 Abs. 4 TzBfG).
+- Lass den Vertrag prüfen, bevor du ihn mehrfach verwendest. Klauseln, die du mehrfach einsetzt, werden strenger kontrolliert.
+faq:
+? Muss ein Arbeitsvertrag schriftlich sein?
+! Ein unbefristeter Vertrag ist auch mündlich wirksam. Die wesentlichen Bedingungen muss der Arbeitgeber aber nachweisen. Das geht schriftlich oder in Textform, wenn das Dokument zugänglich, speicherbar und druckbar ist und um eine Empfangsbestätigung gebeten wird (§ 2 NachwG).
+? Wie viele Urlaubstage sind das Minimum?
+! 24 Werktage im Jahr bei einer Sechstagewoche (§ 3 BUrlG). Bei fünf Arbeitstagen pro Woche entspricht das 20 Arbeitstagen.
+? Wie lang darf die Probezeit sein?
+! Höchstens sechs Monate. In dieser Zeit beträgt die Kündigungsfrist zwei Wochen (§ 622 Abs. 3 BGB).
+doc:
+# Arbeitsvertrag
+
+zwischen **[Arbeitgeber=Firma und Anschrift]** und **[Arbeitnehmer/in=Name und Anschrift]**
+
+## § 1 Beginn und Tätigkeit
+
+Das Arbeitsverhältnis beginnt am [Beginn] und ist unbefristet. [Name=Die beschäftigte Person] arbeitet als [Tätigkeit]. Zu den Aufgaben gehören [Aufgaben]. Arbeitsort ist [Arbeitsort].
+
+## § 2 Probezeit
+
+Die ersten [Probezeit=sechs] Monate gelten als Probezeit. In dieser Zeit kann das Arbeitsverhältnis von beiden Seiten mit einer Frist von zwei Wochen gekündigt werden.
+
+## § 3 Arbeitszeit
+
+Die regelmäßige Arbeitszeit beträgt [Wochenstunden=40] Stunden pro Woche, in der Regel [Arbeitstage=Montag bis Freitag]. Pausen: [Pausen=30 Minuten ab sechs Stunden]. Überstunden werden nur auf Anordnung oder mit Zustimmung geleistet und [Überstunden=innerhalb von drei Monaten durch Freizeit ausgeglichen oder mit dem Stundenlohn bezahlt].
+
+## § 4 Vergütung
+
+Das Bruttogehalt beträgt [Bruttogehalt] pro Monat und wird zum [Zahltag=Monatsende] auf das angegebene Konto überwiesen. Weitere Leistungen: [Weitere Leistungen=keine].
+
+## § 5 Urlaub
+
+Der Urlaub beträgt [Urlaubstage=28] Arbeitstage im Kalenderjahr bei [Tage pro Woche=fünf] Arbeitstagen pro Woche. Er umfasst zuerst den gesetzlichen Mindesturlaub.
+
+## § 6 Krankheit
+
+Eine Arbeitsunfähigkeit und ihre voraussichtliche Dauer sind unverzüglich mitzuteilen. Dauert sie länger als drei Kalendertage, ist sie spätestens am folgenden Arbeitstag ärztlich feststellen zu lassen. Die Entgeltfortzahlung richtet sich nach dem Gesetz.
+
+## § 7 Verschwiegenheit und Nebentätigkeit
+
+Geschäftsgeheimnisse sind auch nach dem Ende des Arbeitsverhältnisses vertraulich zu behandeln. Eine bezahlte Nebentätigkeit ist vorher anzuzeigen. Sie darf untersagt werden, wenn berechtigte Interessen des Arbeitgebers entgegenstehen.
+
+## § 8 Kündigung
+
+Nach der Probezeit gelten die gesetzlichen Kündigungsfristen des § 622 BGB. Verlängerte Fristen gelten für beide Seiten. Die Kündigung muss schriftlich erfolgen, die elektronische Form ist ausgeschlossen. Wer geltend machen will, dass eine Kündigung unwirksam ist, muss innerhalb von drei Wochen nach Zugang der schriftlichen Kündigung Klage beim Arbeitsgericht erheben (§ 4 KSchG).
+
+## § 9 Weitere Angaben
+
+Betriebliche Altersversorgung: [Altersversorgung=Entgeltumwandlung auf Wunsch, Versorgungsträger: Name und Anschrift]. Vereinbarte Fortbildungen: [Fortbildungen=keine]. Anwendbare Tarifverträge und Betriebsvereinbarungen: [Tarifverträge=keine].
+
+## § 10 Schlussbestimmungen
+
+Änderungen sollen aus Beweisgründen in Textform festgehalten werden. Individuelle Vereinbarungen gehen vor. Ist eine Regelung unwirksam, bleiben die übrigen gültig.
+
+sign: Ort, Datum, Arbeitgeber | Ort, Datum, Arbeitnehmer/in
+=== arbeitszeugnis
+cat: work
+pop: 83
+style: plain
+--- de
+slug: arbeitszeugnis-vorlage
+title: Arbeitszeugnis Vorlage
+kw: qualifiziertes Arbeitszeugnis, Zwischenzeugnis, Arbeitszeugnis Muster, Zeugnis schreiben, einfaches Zeugnis, Schlussformel
+desc: Kostenlose Vorlage für ein qualifiziertes Arbeitszeugnis in Word und PDF, mit Zwischenzeugnis, einfachem Zeugnis und Notenformeln.
+intro: Drei Fassungen in einer Datei: qualifiziertes Zeugnis, Zwischenzeugnis und einfaches Zeugnis. Die üblichen Formeln für Leistung und Verhalten stehen dabei, sortiert nach Note.
+tips:
+- Beschreibe die Aufgaben so genau, dass eine fremde Person sich die Stelle vorstellen kann.
+- Setze das Datum auf den letzten Arbeitstag. Ein späteres Datum lässt auf Streit schließen.
+- Verzichte auf Geheimzeichen und Doppeldeutigkeiten. Sie sind nach § 109 GewO unzulässig.
+- Lies den fertigen Text auf Lücken: Fehlt das Verhalten gegenüber Vorgesetzten, fällt das Fachleuten sofort auf.
+faq:
+? Wer hat Anspruch auf ein Arbeitszeugnis?
+! Alle Beschäftigten beim Ende des Arbeitsverhältnisses (§ 109 GewO). Das einfache Zeugnis nennt Art und Dauer der Tätigkeit. Auf Verlangen muss es sich auch auf Leistung und Verhalten erstrecken.
+? Darf das Zeugnis per E-Mail oder digital kommen?
+! Mit Einwilligung der beschäftigten Person ist die elektronische Form erlaubt. Sie verlangt eine qualifizierte elektronische Signatur, ein PDF mit eingescannter Unterschrift genügt also nicht.
+? Welche Formel steht für die Note „sehr gut“?
+! Üblich ist „stets zu unserer vollsten Zufriedenheit“. „Stets zu unserer vollen Zufriedenheit“ steht für gut, „zu unserer vollen Zufriedenheit“ für befriedigend.
+? Habe ich Anspruch auf Dank und gute Wünsche am Schluss?
+! Nach der Rechtsprechung des Bundesarbeitsgerichts gibt es darauf keinen Anspruch. Die Formel ist trotzdem üblich, und ihr Fehlen wird bemerkt.
+doc:
+[Unternehmen]
+[Anschrift Unternehmen]
+
+> [Ort], [Letzter Arbeitstag]
+
+## Zeugnis
+
+[Name], geboren am [Geburtsdatum], war vom [Beschäftigt von] bis zum [Letzter Arbeitstag] als [Position] in unserem Unternehmen tätig.
+
+[Über das Unternehmen=Wir sind ein Handwerksbetrieb mit 40 Beschäftigten und fertigen Möbel für Büros.]
+
+Zu den Aufgaben gehörten:
+
+- [Aufgabe 1]
+- [Aufgabe 2]
+- [Aufgabe 3]
+- [Aufgabe 4]
+
+[Fachwissen=Name verfügt über ein umfassendes Fachwissen und setzte es stets sicher ein.] [Arbeitsweise=Die Arbeitsweise war jederzeit sorgfältig, selbstständig und zuverlässig.] [Erfolge=Besonders hervorzuheben ist die Einführung der neuen Lagerverwaltung.]
+
+[Gesamtnote=Die übertragenen Aufgaben wurden stets zu unserer vollen Zufriedenheit erledigt.]
+
+[Verhalten=Das Verhalten gegenüber Vorgesetzten, Kollegen und Kunden war jederzeit einwandfrei.]
+
+[Beendigung=Das Arbeitsverhältnis endet auf eigenen Wunsch.] [Schlussformel=Wir bedauern das Ausscheiden, danken für die gute Zusammenarbeit und wünschen beruflich und persönlich alles Gute und weiterhin viel Erfolg.]
+
+sign: [Name der unterzeichnenden Person], [Position der unterzeichnenden Person]
+
+~~~
+
+## Zwischenzeugnis
+
+[Name], geboren am [Geburtsdatum], ist seit dem [Beschäftigt von] als [Position] in unserem Unternehmen tätig.
+
+Aufgaben, Leistung und Verhalten werden wie oben beschrieben, aber in der Gegenwart: „erledigt die übertragenen Aufgaben stets zu unserer vollen Zufriedenheit“.
+
+Dieses Zwischenzeugnis wird auf Wunsch ausgestellt. [Anlass=Anlass ist ein Wechsel der Führungskraft.] Wir danken für die bisherige Zusammenarbeit und freuen uns auf die weitere.
+
+## Einfaches Zeugnis
+
+[Name], geboren am [Geburtsdatum], war vom [Beschäftigt von] bis zum [Letzter Arbeitstag] als [Position] beschäftigt. Zu den Aufgaben gehörten [Aufgaben in einem Satz].
+
+## Formeln nach Note
+
+| Note | Leistung | Verhalten |
+|=|1|4|4|
+| Sehr gut | stets zu unserer vollsten Zufriedenheit | war stets vorbildlich |
+| Gut | stets zu unserer vollen Zufriedenheit | war stets einwandfrei |
+| Befriedigend | zu unserer vollen Zufriedenheit | war einwandfrei |
+| Ausreichend | zu unserer Zufriedenheit | gab keinen Anlass zu Beanstandungen |
+
+^ Diese Seite mit den Formeln vor dem Ausdrucken löschen.
+=== professional-bio
+cat: application
+pop: 74
+style: plain
+--- en
+slug: professional-bio-template
+title: Professional Bio Templates
+kw: short biography, biography template, bio, about me, speaker bio, linkedin summary, author bio, short bio
+desc: Free bio templates in four lengths: one line, 50 words, 100 words and a full speaker bio. With examples to replace.
+intro: Event organisers, websites and magazines all ask for a bio, and each wants another length. These four versions share the same fields, so you write your details once and get all of them.
+tips:
+- Write in the third person for events and the press, in the first person for your own site.
+- Say what you do before you say what you are called. Titles mean little outside your company.
+- Pick two achievements a stranger can picture. Leave out the rest.
+- Put a reminder in your calendar to update it twice a year.
+faq:
+? How long should a professional bio be?
+! Ask first. If nobody tells you, send 100 words plus a one-line version. That covers programmes, websites and introductions on stage.
+? Should I mention private things?
+! One detail is enough and helps people start a conversation. Leave out family details you would not tell a stranger.
+doc:
+## One line
+
+[Full name=Jordan Ellis] [What you do in a few words=helps small warehouses deliver on time].
+
+## About 50 words
+
+[Full name=Jordan Ellis] is [Role=an operations coordinator] at [Company=Summit Freight]. [Short name=Jordan] [Main achievement=cut late deliveries by a third with a planning board made of cardboard] and now [Current work=trains teams in other branches]. [Short name=Jordan] lives in [City=Denver].
+
+## About 100 words
+
+[Full name=Jordan Ellis] is [Role=an operations coordinator] at [Company=Summit Freight], where [Short name=Jordan] [Responsibility=plans routes for 24 drivers].
+
+Before that, [Short name=Jordan] [Earlier work=worked in customer service at Parcel Point and learned what a late parcel feels like on the other end of the phone]. [Short name=Jordan] is best known for [Main achievement=cutting late deliveries by a third with a planning board made of cardboard].
+
+[Short name=Jordan] studied [Studies=business administration] at [University=Colorado State University], lives in [City=Denver] and [Private detail=restores old radios at the weekend].
+
+## Speaker bio
+
+[Full name=Jordan Ellis] works on [Topic=calm planning in busy seasons]. At [Company=Summit Freight], [Short name=Jordan] [Main achievement=cut late deliveries by a third with a planning board made of cardboard].
+
+In this talk, [Short name=Jordan] shows [What the audience learns=three planning rules that work without software].
+
+Website: [Website] | Photo: [Link to a photo]
+
+## First person, for your own site
+
+Hello, I am [Short name=Jordan]. I [What I do for people=help small warehouses deliver on time]. I started out [How it began=answering the phone when parcels were late], and that is why I care about [What I care about=plans people actually follow]. If you would like to talk, write to [Email].
+--- de
+slug: kurzbiografie-vorlage
+title: Kurzbiografie und Kurzprofil Vorlagen
+kw: Kurzprofil, Über mich Text, Kurzvita, Biografie schreiben, Autorenprofil, Referentenprofil, Kurzbiographie
+desc: Kostenlose Vorlagen für Kurzbiografie und Kurzprofil in vier Längen: ein Satz, 50 Wörter, 100 Wörter und Vortragsprofil.
+intro: Veranstalter, Websites und Verlage fragen alle nach einer Kurzvita, und jeder will eine andere Länge. Diese Fassungen nutzen dieselben Felder: Du schreibst deine Angaben einmal und bekommst alle Versionen.
+tips:
+- Schreib für Veranstaltungen und Presse in der dritten Person, auf der eigenen Website in der ersten.
+- Sag zuerst, was du tust, und dann, wie deine Stelle heißt. Titel sagen Fremden wenig.
+- Wähle zwei Erfolge, die man sich vorstellen kann. Den Rest lässt du weg.
+- Trag dir zweimal im Jahr einen Termin ein, um den Text zu aktualisieren.
+faq:
+? Wie lang ist eine Kurzbiografie?
+! Frag nach. Wenn niemand etwas vorgibt, schicke 100 Wörter und einen einzelnen Satz. Damit lassen sich Programmheft, Website und Anmoderation bestücken.
+? Gehört Privates hinein?
+! Ein Detail genügt und hilft beim Einstieg ins Gespräch. Familienangaben, die du Fremden nicht erzählen würdest, lässt du weg.
+? Ist das dasselbe wie das Kurzprofil im Lebenslauf?
+! Fast. Im Lebenslauf stehen drei bis vier Zeilen ganz oben, zugeschnitten auf die Stelle. Dafür eignet sich die Fassung mit 50 Wörtern.
+doc:
+## Ein Satz
+
+[Voller Name=Jana Ellermann] [Was du tust=sorgt dafür, dass kleine Lager pünktlich liefern].
+
+## Etwa 50 Wörter
+
+[Voller Name=Jana Ellermann] arbeitet als [Rolle=Disponentin] bei [Firma=Nordfracht]. [Größter Erfolg=Mit einer Plantafel aus Pappe hat sie die verspäteten Lieferungen um ein Drittel gesenkt.] Heute [Aktuelle Arbeit=schult sie Teams an anderen Standorten]. Wohnort: [Stadt=Bremen].
+
+## Etwa 100 Wörter
+
+[Voller Name=Jana Ellermann] ist [Rolle=Disponentin] bei [Firma=Nordfracht] und [Verantwortung=plant dort die Touren von 24 Fahrerinnen und Fahrern].
+
+[Frühere Station=Zuvor arbeitete sie im Kundenservice und lernte am Telefon, wie sich ein verspätetes Paket anfühlt.] [Größter Erfolg=Mit einer Plantafel aus Pappe hat sie die verspäteten Lieferungen um ein Drittel gesenkt.]
+
+[Ausbildung=Sie hat Betriebswirtschaft in Bremen studiert.] [Privates Detail=Am Wochenende repariert sie alte Radios.]
+
+## Für einen Vortrag
+
+[Voller Name=Jana Ellermann] beschäftigt sich mit [Thema=ruhiger Planung in hektischen Zeiten]. [Größter Erfolg=Mit einer Plantafel aus Pappe hat sie die verspäteten Lieferungen um ein Drittel gesenkt.]
+
+Im Vortrag geht es um [Nutzen für das Publikum=drei Planungsregeln, die ohne Software funktionieren].
+
+Website: [Website] | Foto: [Link zum Foto]
+
+## Ich-Form für die eigene Website
+
+Hallo, ich bin [Vorname=Jana]. [Was ich für andere tue=Ich sorge dafür, dass kleine Lager pünktlich liefern.] [Wie es anfing=Angefangen habe ich am Telefon, wenn Pakete zu spät kamen.] Deshalb ist mir wichtig: [Was mir wichtig ist=Pläne, an die sich Menschen wirklich halten]. Schreib mir an [E-Mail].
+=== biodata
+cat: application
+pop: 82
+style: resume
+--- en
+slug: marriage-biodata-template
+title: Marriage Biodata Template
+kw: biodata for marriage, matrimony biodata, bio data, biodata format, marriage bio data word, matrimonial profile
+desc: Free marriage biodata template for Word and PDF. One clean page for personal, family and education details, filled in on this page.
+intro: One respectful page with the details families usually exchange: about you, your education and work, your family and what you hope for. Fill it in here and download it as Word, without an account.
+tips:
+- Write two honest sentences about yourself. They say more than a list of hobbies.
+- Keep it to one page. More can be told in the first conversation.
+- Share the full address and phone number only with families you have already spoken to.
+- Leave out any line you are not comfortable with. Nothing here is compulsory.
+faq:
+? What does a biodata contain?
+! Usually name, age, height, education, work, a short family section and contact details of a parent or relative. Religion, community and horoscope details are common in some families and optional here.
+? Should I add a photo?
+! If you like. Insert a recent, simple portrait at the top right of the Word file. A natural picture works better than a studio one.
+? Is my data stored when I fill it in here?
+! No. The form works in your browser only. Your entries are gone when you close the page.
+doc:
+# [Full name=Ananya Sharma]
+
+[One sentence about you=Calm, curious and always the last one to leave a bookshop.]
+
+## Personal details
+
+|~|1|2|
+| **Date of birth** | [Date of birth=12 March 1999] |
+| **Height** | [Height=5 ft 5 in] |
+| **Languages** | [Languages=Hindi, English] |
+| **Lives in** | [Lives in=Pune] |
+| **Religion or community** | [Religion or community=Optional] |
+| **Diet** | [Diet=Optional] |
+
+## Education and work
+
+|~|1|2|
+| **Education** | [Education=B.Tech, Pune University, 2021] |
+| **Work** | [Work=Software engineer, City Bank] |
+| **Income** | [Income=Optional] |
+
+## Family
+
+|~|1|2|
+| **Father** | [Father=Name, occupation] |
+| **Mother** | [Mother=Name, occupation] |
+| **Brothers and sisters** | [Brothers and sisters=One younger brother, student] |
+| **Family from** | [Family from=Jaipur] |
+
+## About me and my hopes
+
+[About me=I enjoy long walks, cooking on Sundays and good questions.]
+
+[Hopes=I am looking for a kind partner who values both family and work and who laughs easily.]
+
+## Contact
+
+[Contact person=Name and relationship], [Contact phone], [Contact email]
+=== obituary
+cat: events
+pop: 73
+style: plain
+--- en
+slug: obituary-template
+title: Obituary Template
+kw: obituary, death notice, in loving memory, memorial, obituary examples, funeral notice, death announcement
+desc: Free obituary templates for Word and PDF: a short death notice and a full obituary, with gentle wording for every part.
+intro: Two versions, a short notice for the newspaper and a full obituary that tells a life. The sentences are there; you only fill in the person.
+tips:
+- Ask three people for one story each. The best line is often one you did not know.
+- Leave out the full birth date, the mother's maiden name and the home address. They are used for identity theft.
+- Have a second person check names, times and places before it is printed.
+- Ask the newspaper for the price per line first. The short version may be all you need there.
+faq:
+? What is the difference between an obituary and a death notice?
+! A death notice announces the death and the service in a few lines. An obituary tells the story of the person's life.
+? In which order are relatives named?
+! Usually partner, children with their partners, grandchildren, parents, brothers and sisters. Those who died earlier are often mentioned in a separate sentence.
+? Who may write it?
+! Anyone close to the person. Newspapers often ask the funeral home to confirm the death before they print.
+doc:
+## Short notice
+
+**[Full name]**, [Age], of [Town], died on [Date of death]. [Pronoun=They] will be missed by [Closest relatives=partner, children and grandchildren].
+
+The service will be held on [Service date] at [Service time] at [Service place]. [Flowers or donations=Instead of flowers, please consider a donation to the local hospice.]
+
+~~~
+
+## Full obituary
+
+**[Full name]**
+[Year of birth] to [Year of death]
+
+[Full name], [Age], died [How=peacefully at home] on [Date of death], [With whom=surrounded by family].
+
+Born in [Birthplace], [First name] [Early years=grew up on a farm as the third of five children and learned to drive a tractor before a bicycle].
+
+[Work and calling=For more than thirty years, First name taught at the village school. Half the town learned to read there.]
+
+[Family story=In 1974 came the marriage to Alex, whom First name had met waiting for a delayed train.]
+
+[What the person loved=First name loved the first coffee before sunrise, crossword puzzles in pen and winning at cards.] [A small habit=Nobody left the house without a sandwich for the road.]
+
+[First name] is survived by [Survived by]. [Died before=First name's brother died before them.]
+
+A [Type of service=memorial service] will be held on [Service date] at [Service time] at [Service place]. [Afterwards=Everyone is invited for coffee afterwards.]
+
+[Flowers or donations=Instead of flowers, please consider a donation to the local hospice.]
+
+[Closing line=The family thanks the nurses of ward 4 for their patience and warmth.]
+--- de
+slug: traueranzeige-vorlage
+title: Traueranzeige Vorlage
+kw: Todesanzeige, Traueranzeige Muster, Nachruf, Trauerkarte Text, Danksagung Trauer, Todesanzeige Text
+desc: Kostenlose Vorlagen für Traueranzeige, Nachruf und Danksagung in Word und PDF, mit einfühlsamen Formulierungen zum Anpassen.
+intro: Drei Texte für eine schwere Zeit: die Anzeige für die Zeitung, ein Nachruf, der von einem Leben erzählt, und die Danksagung danach. Die Sätze stehen schon da, du ergänzt nur den Menschen.
+tips:
+- Bitte drei Menschen um je eine Erinnerung. Oft ist die schönste Zeile eine, die du nicht kanntest.
+- Nenne die Privatadresse nur, wenn Post dorthin kommen soll. Während der Beisetzung steht das Haus leer, und auch Einbrecher lesen Anzeigen.
+- Lass Namen, Uhrzeit und Ort vor dem Druck von einer zweiten Person prüfen.
+- Frag die Zeitung zuerst nach Preis und Format. Danach richtet sich, wie viel Text passt.
+faq:
+? Was gehört in eine Traueranzeige?
+! Name, bei Bedarf Geburtsname, Lebensdaten, die Namen der Angehörigen sowie Zeit und Ort der Trauerfeier. Ein Spruch und Hinweise zu Blumen oder Spenden sind freiwillig.
+? In welcher Reihenfolge werden Angehörige genannt?
+! Üblich ist: Partner oder Partnerin, Kinder mit Partnern, Enkel, Eltern, Geschwister, dann „und alle Angehörigen“.
+? Wann verschickt man die Danksagung?
+! Meist vier bis sechs Wochen nach der Beisetzung. Eine feste Regel gibt es nicht.
+doc:
+## Traueranzeige
+
+= [Spruch=Was bleibt, ist die Liebe.]
+
+= [Einleitung=Wir nehmen Abschied von]
+= **[Name]**
+= [Geburtsname=geb. Beispiel]
+= [Geburtsdatum] – [Sterbedatum]
+
+= [Abschiedssatz=Du fehlst uns.]
+= [Angehörige=Vornamen der engsten Angehörigen]
+= [Weitere Angehörige=und alle, die sie lieb hatten]
+
+= Die Trauerfeier findet am [Datum Trauerfeier] um [Uhrzeit Trauerfeier] Uhr in [Ort Trauerfeier] statt.
+= [Blumen oder Spenden=Statt Blumen bitten wir um eine Spende für das Hospiz.]
+
+~~~
+
+## Nachruf
+
+**[Name]**
+[Geburtsjahr] bis [Sterbejahr]
+
+Am [Sterbedatum] ist [Name] im Alter von [Alter] Jahren gestorben, [Umstände=zu Hause und im Kreis der Familie].
+
+[Kindheit=Aufgewachsen auf einem Hof bei Bremen, als drittes von fünf Kindern, saß sie früher auf dem Traktor als auf dem Fahrrad.]
+
+[Beruf und Berufung=Mehr als dreißig Jahre unterrichtete sie an der Dorfschule. Das halbe Dorf hat bei ihr lesen gelernt.]
+
+[Familie=1974 heiratete sie Alex, den sie beim Warten auf einen verspäteten Zug kennengelernt hatte.]
+
+[Was die Person liebte=Sie liebte den ersten Kaffee vor Sonnenaufgang, Kreuzworträtsel mit Kugelschreiber und Siege beim Kartenspiel.] [Kleine Gewohnheit=Niemand verließ das Haus ohne ein Brot für unterwegs.]
+
+[Dank=Die Familie dankt dem Team der Station 4 für Geduld und Wärme.]
+
+## Danksagung
+
+= **Danke**
+
+= für ein stilles Gebet, für tröstende Worte, gesprochen oder geschrieben, für einen Händedruck, wenn Worte fehlten, und für alle Zeichen der Liebe und Freundschaft.
+
+= [Besonderer Dank=Unser besonderer Dank gilt dem Hospizdienst.]
+
+= Im Namen der Familie
+= [Unterzeichnet von]
+= [Ort und Monat]
+=== travel-itinerary
+cat: planner
+pop: 79
+style: modern
+--- en
+slug: travel-itinerary-template
+title: Travel Itinerary Template
+kw: trip itinerary, itinerary, vacation planner, travel plan, trip planner, holiday itinerary, travel schedule
+desc: Free travel itinerary template for Word and PDF: flights, stays, day plans, budget and emergency contacts on two pages.
+intro: Two pages that keep a trip together. First what you must not lose, such as bookings and numbers, then a plan for each day with a morning, an afternoon and an evening.
+tips:
+- Plan one fixed thing per day and leave the rest open. Full plans break with the first delay.
+- Write addresses in the local language too, to show to a taxi driver.
+- Print one copy and leave another with someone at home.
+- Note the time zone next to every flight.
+faq:
+? What should a travel itinerary contain?
+! Dates, transport with booking codes, addresses of your accommodation, one or two plans per day and emergency contacts. For a visa, embassies mostly want dates, places and proof of bookings.
+? Should I write my passport number on it?
+! Better not on the page you carry around. Keep a photo of the passport in a protected folder and write only where to find it.
+doc:
+# [Trip name=Five days in Lisbon]
+
+[Dates=10 to 14 May 2027] | [Travellers=Jordan, Sam]
+
+## Getting there and back
+
+| | Date and time | From / to | No. | Booking code |
+|=|2|4|4|2|3|
+| Out | [Out time=10 May, 08:20 to 10:55] | [Out route=London to Lisbon] | [Out number] | [Out code] |
+| Back | [Back time=14 May, 19:10 to 21:50] | [Back route=Lisbon to London] | [Back number] | [Back code] |
+
+## Where we stay
+
+|=|1|3|
+| **Name and address** | [Hotel=Casa Azul, Rua do Exemplo 12] |
+| **Check-in / check-out** | [Check-in=from 3 pm] / [Check-out=until 11 am] |
+| **Booking code, phone** | [Hotel code], [Hotel phone] |
+
+## Important numbers
+
+|=|1|3|
+| **Emergency on site** | [Emergency number=112] |
+| **Insurance** | [Insurance phone and policy] |
+| **Card blocking** | [Card blocking number] |
+| **Person at home** | [Contact at home] |
+
+~~~
+
+## Day by day
+
+| Day | Morning | Afternoon | Evening |
+|=|2|4|4|4|
+| [Day 1=Mon 10] | [Day 1 morning=Arrival, luggage to the hotel] | [Day 1 afternoon=Walk along the river] | [Day 1 evening=Dinner nearby] |
+| [Day 2=Tue 11] | [Day 2 morning=Tiles museum, opens at 10] | [Day 2 afternoon] | [Day 2 evening] |
+| [Day 3=Wed 12] | [Day 3 morning=Train to the coast] | [Day 3 afternoon] | [Day 3 evening] |
+| [Day 4=Thu 13] | [Day 4 morning] | [Day 4 afternoon] | [Day 4 evening] |
+| [Day 5=Fri 14] | [Day 5 morning] | [Day 5 afternoon=Bus to the airport at 4 pm] | [Day 5 evening=Flight home] |
+
+## Budget
+
+| | Planned | Spent |
+|=|3|2|2|
+| Travel | [Travel planned] | [Travel spent] |
+| Accommodation | [Accommodation planned] | [Accommodation spent] |
+| Food | [Food planned] | [Food spent] |
+| Tickets and fun | [Tickets planned] | [Tickets spent] |
+
+## If it rains
+
+- [Rain plan 1]
+- [Rain plan 2]
+--- de
+slug: reiseplan-vorlage
+title: Reiseplan Vorlage
+kw: Reiseplaner, Reiseroute, Urlaubsplaner Vorlage, Reiseplanung, Reiseverlauf, Tagesplan Urlaub, Itinerary
+desc: Kostenlose Reiseplan-Vorlage für Word und PDF: An- und Abreise, Unterkunft, Tagesplan, Budget und Notfallnummern auf zwei Seiten.
+intro: Zwei Seiten, die eine Reise zusammenhalten. Vorn alles, was nicht verloren gehen darf, also Buchungen und Nummern, hinten jeder Tag mit Vormittag, Nachmittag und Abend.
+tips:
+- Plane pro Tag eine feste Sache und lass den Rest offen. Volle Pläne scheitern an der ersten Verspätung.
+- Schreib Adressen auch in der Landessprache auf, dann kannst du sie im Taxi zeigen.
+- Druck den Plan zweimal und lass ein Exemplar zu Hause bei jemandem, dem du vertraust.
+- Notiere bei Flügen die Zeitzone.
+faq:
+? Was gehört in einen Reiseplan?
+! Daten, Verbindungen mit Buchungscode, die Adresse der Unterkunft, ein bis zwei Vorhaben pro Tag und Notfallnummern. Für ein Visum verlangen Konsulate meist Daten, Orte und Buchungsnachweise.
+? Welche Notrufnummer gilt im Ausland?
+! In der gesamten EU erreichst du unter 112 kostenlos Hilfe. Für andere Länder schau vor der Abreise nach und trag die Nummer vorn ein. Karten sperrst du über den deutschen Sperr-Notruf +49 116 116.
+doc:
+# [Name der Reise=Fünf Tage Lissabon]
+
+[Zeitraum=10. bis 14. Mai 2027] | [Reisende=Jana, Tom]
+
+## An- und Abreise
+
+| | Datum und Zeit | Strecke | Nr. | Buchungscode |
+|=|2|4|4|2|3|
+| Hin | [Hinreise=10. Mai, 08:20 bis 10:55] | [Strecke hin=Hamburg nach Lissabon] | [Nummer hin] | [Code hin] |
+| Zurück | [Rückreise=14. Mai, 19:10 bis 23:35] | [Strecke zurück=Lissabon nach Hamburg] | [Nummer zurück] | [Code zurück] |
+
+## Unterkunft
+
+|=|1|3|
+| **Name und Adresse** | [Unterkunft=Casa Azul, Rua do Exemplo 12] |
+| **Check-in / Check-out** | [Check-in=ab 15 Uhr] / [Check-out=bis 11 Uhr] |
+| **Buchungscode, Telefon** | [Code Unterkunft], [Telefon Unterkunft] |
+
+## Wichtige Nummern
+
+|=|1|3|
+| **Notruf vor Ort** | [Notruf=112] |
+| **Karten sperren** | [Sperr-Notruf=+49 116 116] |
+| **Versicherung** | [Versicherung mit Nummer] |
+| **Kontakt zu Hause** | [Kontakt zu Hause] |
+
+~~~
+
+## Tag für Tag
+
+| Tag | Vormittag | Nachmittag | Abend |
+|=|2|4|4|4|
+| [Tag 1=Mo 10.] | [Vormittag 1=Ankunft, Gepäck ins Hotel] | [Nachmittag 1=Spaziergang am Fluss] | [Abend 1=Essen in der Nähe] |
+| [Tag 2=Di 11.] | [Vormittag 2=Kachelmuseum, öffnet um 10] | [Nachmittag 2] | [Abend 2] |
+| [Tag 3=Mi 12.] | [Vormittag 3=Mit dem Zug ans Meer] | [Nachmittag 3] | [Abend 3] |
+| [Tag 4=Do 13.] | [Vormittag 4] | [Nachmittag 4] | [Abend 4] |
+| [Tag 5=Fr 14.] | [Vormittag 5] | [Nachmittag 5=Bus zum Flughafen um 16 Uhr] | [Abend 5=Rückflug] |
+
+## Budget
+
+| | Geplant | Ausgegeben |
+|=|3|2|2|
+| Fahrt und Flug | [Fahrt geplant] | [Fahrt ausgegeben] |
+| Unterkunft | [Unterkunft geplant] | [Unterkunft ausgegeben] |
+| Essen | [Essen geplant] | [Essen ausgegeben] |
+| Eintritt und Spaß | [Eintritt geplant] | [Eintritt ausgegeben] |
+
+## Falls es regnet
+
+- [Regenplan 1]
+- [Regenplan 2]
+=== root-cause-analysis
+cat: projects
+pop: 63
+style: modern
+--- en
+slug: root-cause-analysis-template
+title: Root Cause Analysis Template (5 Whys, 8D)
+kw: rca, 5 whys, five whys, 8d report, corrective action, root causes, problem solving report
+desc: Free root cause analysis template for Word and PDF: problem statement, 5 Whys, containment, corrective action and proof that it worked.
+intro: A two-page report for problems that keep coming back. It leads from the facts to the cause and then asks for proof that the fix worked, which is the step most reports forget.
+tips:
+- Describe the problem in numbers: what, where, since when, how often. Leave out guesses.
+- If an answer to "why" is a person, ask again. Why could that mistake happen?
+- Separate the quick fix from the lasting one. Both are needed, and they are not the same.
+- Set the date for the check when you write the report, not later.
+faq:
+? Do I always need exactly five whys?
+! No. Stop when you reach a cause that you can change and that explains the problem. That can take three questions or seven.
+? How does this relate to an 8D report?
+! The sections follow the same order as the eight disciplines: team, problem, containment, cause, actions, proof, prevention, closing. For a customer who asks for 8D, number the headings D1 to D8.
+doc:
+# Root cause analysis
+
+|=|1|2|1|2|
+| **Title** | [Title=Wrong labels on pallets] | **No.** | [Report number=2027-04] |
+| **Date** | [Date] | **Owner** | [Owner] |
+
+## 1. Team
+
+[Team=Names and what each person knows about the process]
+
+## 2. Problem
+
+|=|1|3|
+| **What happens?** | [What=Pallets carry the label of the previous order] |
+| **Where?** | [Where=Packing line 2] |
+| **Since when, how often?** | [When=Since 4 January, 3 to 5 times a week] |
+| **What does it cost?** | [Cost=One return delivery each, about $120] |
+| **What is not affected?** | [Not affected=Line 1, single parcels] |
+
+## 3. Containment
+
+[Containment=A second person checks every label on line 2 until the cause is fixed.]
+
+## 4. Five whys
+
+| | Why? | Because … | Evidence |
+|=|1|5|6|4|
+| 1 | [Why 1=Why is the wrong label on the pallet?] | [Because 1=The printer still had the old order.] | [Evidence 1=Printer log] |
+| 2 | [Why 2=Why did it still have the old order?] | [Because 2] | [Evidence 2] |
+| 3 | [Why 3] | [Because 3] | [Evidence 3] |
+| 4 | [Why 4] | [Because 4] | [Evidence 4] |
+| 5 | [Why 5] | [Because 5] | [Evidence 5] |
+
+**Root cause:** [Root cause]
+
+~~~
+
+## 5. Corrective actions
+
+| Action | Who | By when | Done |
+|=|6|3|2|1|
+| [Action 1] | [Who 1] | [When 1] | |
+| [Action 2] | [Who 2] | [When 2] | |
+| [Action 3] | [Who 3] | [When 3] | |
+
+## 6. Did it work?
+
+|=|1|3|
+| **We measure** | [Measure=Wrong labels per week on line 2] |
+| **Before** | [Before=3 to 5] |
+| **Target** | [Target=0 in four weeks] |
+| **Checked on, result** | [Check date], [Result] |
+
+## 7. Prevention
+
+[Prevention=Which other lines, products or sites could have the same problem? What goes into the work instruction?]
+
+sign: Owner, date | Approved by, date
+--- de
+slug: ursachenanalyse-8d-report-vorlage
+title: Ursachenanalyse Vorlage (5 Why, 8D-Report)
+kw: 5-Why-Methode, 8D Report, Fünf mal Warum, Fehleranalyse, Root Cause Analysis, Korrekturmaßnahme, Reklamationsbericht
+desc: Kostenlose Vorlage für Ursachenanalyse und 8D-Report in Word und PDF: Problem, 5-Why, Sofortmaßnahme, Abstellmaßnahme, Wirksamkeit.
+intro: Ein Bericht auf zwei Seiten für Fehler, die immer wiederkommen. Er führt von den Tatsachen zur Ursache und verlangt am Ende den Nachweis, dass die Maßnahme wirkt. Genau dieser Schritt fehlt oft.
+tips:
+- Beschreibe das Problem in Zahlen: was, wo, seit wann, wie oft. Vermutungen gehören nicht hinein.
+- Lautet die Antwort auf „Warum?“ ein Name, frag weiter. Warum konnte der Fehler passieren?
+- Trenne Sofortmaßnahme und dauerhafte Lösung. Du brauchst beide.
+- Lege den Termin für die Wirksamkeitsprüfung gleich beim Schreiben fest.
+faq:
+? Wofür stehen die acht D?
+! D1 Team, D2 Problembeschreibung, D3 Sofortmaßnahmen, D4 Ursachenanalyse, D5 Auswahl der Abstellmaßnahmen, D6 Einführung und Nachweis, D7 Vorbeugung, D8 Abschluss und Würdigung. Die Abschnitte der Vorlage tragen diese Nummern.
+? Müssen es genau fünf Warum-Fragen sein?
+! Nein. Du kannst aufhören, wenn du bei einer Ursache ankommst, die du ändern kannst und die das Problem erklärt.
+doc:
+# Ursachenanalyse / 8D-Report
+
+|=|1|2|1|2|
+| **Titel** | [Titel=Falsche Etiketten auf Paletten] | **Nr.** | [Berichtsnummer=2027-04] |
+| **Datum** | [Datum] | **Leitung** | [Leitung] |
+
+## D1 Team
+
+[Team=Namen und was jede Person über den Ablauf weiß]
+
+## D2 Problem
+
+|=|1|3|
+| **Was passiert?** | [Was=Paletten tragen das Etikett des vorigen Auftrags] |
+| **Wo?** | [Wo=Packlinie 2] |
+| **Seit wann, wie oft?** | [Wann=Seit 4. Januar, drei- bis fünfmal pro Woche] |
+| **Was kostet es?** | [Kosten=Je eine Rücklieferung, etwa 120 €] |
+| **Was ist nicht betroffen?** | [Nicht betroffen=Linie 1, Einzelpakete] |
+
+## D3 Sofortmaßnahme
+
+[Sofortmaßnahme=Eine zweite Person prüft an Linie 2 jedes Etikett, bis die Ursache behoben ist.]
+
+## D4 Ursache: fünfmal Warum
+
+| | Warum? | Weil … | Beleg |
+|=|1|5|6|4|
+| 1 | [Warum 1=Warum klebt das falsche Etikett?] | [Weil 1=Im Drucker war noch der alte Auftrag.] | [Beleg 1=Druckerprotokoll] |
+| 2 | [Warum 2=Warum war er noch im Drucker?] | [Weil 2] | [Beleg 2] |
+| 3 | [Warum 3] | [Weil 3] | [Beleg 3] |
+| 4 | [Warum 4] | [Weil 4] | [Beleg 4] |
+| 5 | [Warum 5] | [Weil 5] | [Beleg 5] |
+
+**Grundursache:** [Grundursache]
+
+~~~
+
+## D5 Abstellmaßnahmen
+
+| Maßnahme | Wer | Bis wann | Erledigt |
+|=|6|3|2|2|
+| [Maßnahme 1] | [Wer 1] | [Bis 1] | |
+| [Maßnahme 2] | [Wer 2] | [Bis 2] | |
+| [Maßnahme 3] | [Wer 3] | [Bis 3] | |
+
+## D6 Wirksamkeit
+
+|=|1|3|
+| **Wir messen** | [Messgröße=Falsche Etiketten pro Woche an Linie 2] |
+| **Vorher** | [Vorher=3 bis 5] |
+| **Ziel** | [Ziel=0 in vier Wochen] |
+| **Geprüft am, Ergebnis** | [Prüfdatum], [Ergebnis] |
+
+## D7 Vorbeugung
+
+[Vorbeugung=Welche anderen Linien, Produkte oder Standorte könnten dasselbe Problem haben? Was kommt in die Arbeitsanweisung?]
+
+## D8 Abschluss
+
+[Abschluss=Was haben wir gelernt, und wem danken wir?]
+
+sign: Leitung, Datum | Freigabe, Datum
+=== prd
+cat: projects
+pop: 61
+style: modern
+--- en
+slug: product-requirements-document-template
+title: Product Requirements Document (PRD) Template
+kw: prd, product requirement, product spec, requirements document, product documentation, feature spec, specification
+desc: Free PRD template for Word and PDF: problem, users, goals, requirements by priority, what is out of scope and open questions.
+intro: Three pages that make a team agree on what is being built and why. The section on what you will not build is the one that saves the most time.
+tips:
+- Write the problem before the solution. If you cannot, the document is too early.
+- Phrase requirements so that somebody can test them with yes or no.
+- Give every requirement a priority. If all are "must", none is.
+- Keep a list of open questions with a name next to each. Empty answers are fine, missing names are not.
+faq:
+? What is the difference between a PRD and a user story?
+! The PRD explains the whole product or feature: problem, goals, limits. User stories cut that into small pieces a team can finish in a few days.
+? Who writes the PRD?
+! Usually the product manager, together with design and engineering. In small teams the person who has the idea writes it and two others take it apart.
+doc:
+# [Product or feature=Reorder button]
+
+|=|1|2|1|2|
+| **Owner** | [Owner] | **Status** | [Status=Draft] |
+| **Version, date** | [Version=0.1] | **Release** | [Release=Q2 2027] |
+
+## 1. Problem
+
+[Problem=Regular customers order the same items every month and have to search for them each time.]
+
+**How do we know?** [Evidence=38% of orders in 2026 matched an earlier one exactly. Support gets ten requests a week.]
+
+## 2. For whom
+
+| User | Situation | Need |
+|=|2|3|3|
+| [User 1=Office manager] | [Situation 1=Orders coffee and paper every month] | [Need 1=Finish in under a minute] |
+| [User 2] | [Situation 2] | [Need 2] |
+
+## 3. Goals
+
+| Goal | Measure | Today | Target |
+|=|3|3|2|2|
+| [Goal 1=Repeat orders are quicker] | [Measure 1=Median time to order] | [Today 1=4:10 min] | [Target 1=1:00 min] |
+| [Goal 2] | [Measure 2] | [Today 2] | [Target 2] |
+
+## 4. Not included
+
+- [Not included 1=Subscriptions and automatic orders]
+- [Not included 2]
+
+~~~
+
+## 5. Requirements
+
+| No. | Requirement | Priority | Accepted when |
+|=|1|5|2|5|
+| 1 | [Requirement 1=Customers can repeat an earlier order] | [Priority 1=Must] | [Accepted 1=All available items are in the basket after one click] |
+| 2 | [Requirement 2=Unavailable items are pointed out] | [Priority 2=Must] | [Accepted 2] |
+| 3 | [Requirement 3] | [Priority 3=Should] | [Accepted 3] |
+| 4 | [Requirement 4] | [Priority 4=Could] | [Accepted 4] |
+
+## 6. Limits
+
+|=|1|3|
+| **Technology** | [Technology] |
+| **Law and privacy** | [Law and privacy] |
+| **Accessibility** | [Accessibility=Works with keyboard and screen reader] |
+| **Budget and time** | [Budget and time] |
+
+## 7. Risks and open questions
+
+| Question or risk | Who finds out | By when |
+|=|5|2|2|
+| [Question 1=What happens if prices have changed?] | [Who 1] | [When 1] |
+| [Question 2] | [Who 2] | [When 2] |
+
+## 8. Schedule
+
+| Step | Date |
+|=|4|2|
+| [Step 1=Prototype tested with five customers] | [Date 1] |
+| [Step 2=Release to 10% of customers] | [Date 2] |
+| [Step 3=Release to everyone] | [Date 3] |
+--- de
+slug: lastenheft-prd-vorlage
+title: Lastenheft Vorlage (PRD)
+kw: Lastenheft Muster, Pflichtenheft, Anforderungsdokument, Product Requirements Document, Anforderungskatalog, Spezifikation
+desc: Kostenlose Lastenheft-Vorlage für Word und PDF: Ausgangslage, Nutzer, Ziele, Anforderungen mit Priorität, Abgrenzung und offene Fragen.
+intro: Drei Seiten, mit denen sich Team und Auftragnehmer darauf einigen, was gebaut wird und warum. Der Abschnitt darüber, was nicht dazugehört, spart am meisten Zeit.
+tips:
+- Beschreibe zuerst das Problem und dann die Lösung. Geht das nicht, ist es für ein Lastenheft zu früh.
+- Formuliere Anforderungen so, dass man sie mit Ja oder Nein prüfen kann.
+- Vergib Prioritäten. Wenn alles „Muss“ ist, ist nichts wichtig.
+- Führe offene Fragen mit einem Namen dahinter. Leere Antworten sind in Ordnung, fehlende Namen nicht.
+faq:
+? Was unterscheidet Lastenheft und Pflichtenheft?
+! Das Lastenheft schreibt der Auftraggeber: was er braucht und wofür. Das Pflichtenheft schreibt der Auftragnehmer als Antwort: wie und womit er es umsetzt.
+? Wie ausführlich muss es sein?
+! So, dass zwei Anbieter vergleichbare Angebote abgeben können. Für kleine Software reichen drei bis fünf Seiten, für Maschinen und öffentliche Aufträge braucht es deutlich mehr.
+doc:
+# Lastenheft: [Produkt oder Projekt=Knopf zum Nachbestellen]
+
+|=|1|2|1|2|
+| **Auftraggeber** | [Auftraggeber] | **Ansprechperson** | [Ansprechperson] |
+| **Version, Datum** | [Version=0.1] | **Gewünschter Termin** | [Termin=2. Quartal 2027] |
+
+## 1. Ausgangslage und Problem
+
+[Problem=Stammkunden bestellen jeden Monat dieselben Artikel und müssen sie jedes Mal neu suchen.]
+
+**Woher wissen wir das?** [Beleg=38 % der Bestellungen 2026 stimmten mit einer früheren überein. Zehn Anfragen pro Woche im Service.]
+
+## 2. Für wen
+
+| Nutzergruppe | Situation | Bedarf |
+|=|2|3|3|
+| [Gruppe 1=Büroleitung] | [Situation 1=Bestellt monatlich Kaffee und Papier] | [Bedarf 1=In unter einer Minute fertig sein] |
+| [Gruppe 2] | [Situation 2] | [Bedarf 2] |
+
+## 3. Ziele
+
+| Ziel | Messgröße | Heute | Ziel |
+|=|3|3|2|2|
+| [Ziel 1=Nachbestellen geht schneller] | [Messgröße 1=Dauer einer Bestellung] | [Heute 1=4:10 min] | [Zielwert 1=1:00 min] |
+| [Ziel 2] | [Messgröße 2] | [Heute 2] | [Zielwert 2] |
+
+## 4. Nicht enthalten
+
+- [Nicht enthalten 1=Abos und automatische Bestellungen]
+- [Nicht enthalten 2]
+
+~~~
+
+## 5. Anforderungen
+
+| Nr. | Anforderung | Priorität | Erfüllt, wenn |
+|=|1|5|2|5|
+| 1 | [Anforderung 1=Kunden können eine frühere Bestellung wiederholen] | [Priorität 1=Muss] | [Erfüllt 1=Nach einem Klick liegen alle lieferbaren Artikel im Warenkorb] |
+| 2 | [Anforderung 2=Auf fehlende Artikel wird hingewiesen] | [Priorität 2=Muss] | [Erfüllt 2] |
+| 3 | [Anforderung 3] | [Priorität 3=Soll] | [Erfüllt 3] |
+| 4 | [Anforderung 4] | [Priorität 4=Kann] | [Erfüllt 4] |
+
+## 6. Rahmenbedingungen
+
+|=|1|3|
+| **Technik** | [Technik] |
+| **Recht und Datenschutz** | [Recht und Datenschutz] |
+| **Barrierefreiheit** | [Barrierefreiheit=Bedienbar mit Tastatur und Screenreader] |
+| **Budget und Zeit** | [Budget und Zeit] |
+
+## 7. Offene Fragen und Risiken
+
+| Frage oder Risiko | Wer klärt es | Bis wann |
+|=|5|2|2|
+| [Frage 1=Was passiert bei geänderten Preisen?] | [Wer 1] | [Bis 1] |
+| [Frage 2] | [Wer 2] | [Bis 2] |
+
+## 8. Lieferung und Abnahme
+
+[Abnahme=Was wird geliefert, wer prüft es wie lange und wann gilt es als abgenommen?]
+=== survey
+cat: business
+pop: 69
+style: modern
+--- en
+slug: survey-questionnaire-template
+title: Survey Questionnaire Template
+kw: questionnaire, customer survey, feedback form, satisfaction survey, open ended survey, employee survey, survey form
+desc: Free survey template for Word and PDF: customer feedback with rating scale, multiple choice, recommendation score and open questions.
+intro: One page of tested question types: a five-point scale, multiple choice, the 0 to 10 recommendation question and two open questions. Written for customer feedback and easy to turn into a team or event survey.
+tips:
+- Decide first what you will do with each answer. Drop every question that changes nothing.
+- Ask one thing at a time. "Was it quick and friendly?" cannot be answered with yes or no.
+- Keep all scales in the same direction, or people tick the wrong end.
+- Test it with three people and watch where they hesitate.
+faq:
+? How many questions should a survey have?
+! As few as possible. Five to ten questions take about three minutes, and many people give up beyond that.
+? What is the 0 to 10 question for?
+! It measures how likely people are to recommend you. Answers of 9 and 10 count as promoters, 0 to 6 as critics. The share of promoters minus the share of critics is the score.
+? What about privacy?
+! Do not ask for names if you do not need them, and say so at the top. If you collect personal data in the EU or UK, explain who processes it, why and for how long.
+doc:
+# [Survey title=How was your visit?]
+
+[Introduction=Three minutes that help us get better. Your answers are anonymous.]
+
+## 1. How satisfied are you with …
+
+| | Very | Rather | Neutral | Not very | Not at all |
+|=|5|2|2|2|2|2|
+| [Aspect 1=the advice] | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [Aspect 2=the waiting time] | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [Aspect 3=the price] | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [Aspect 4=opening hours] | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+## 2. [Choice question=How did you hear about us?]
+
+[ ] [Choice 1=Friends or colleagues]
+[ ] [Choice 2=Search engine]
+[ ] [Choice 3=Passing by]
+[ ] Other: ____________________
+
+## 3. How likely are you to recommend us? (0 = not at all, 10 = certainly)
+
+|=|1|1|1|1|1|1|1|1|1|1|1|
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+
+## 4. [Open question 1=What was the most important reason for your score?]
+
+|=|1|
+| // // |
+
+## 5. [Open question 2=What is one thing we should change?]
+
+|=|1|
+| // // |
+
+## 6. About you (optional)
+
+[ ] First visit
+[ ] Several times a year
+[ ] Every month
+
+[Thanks=Thank you. Please put the sheet in the box at the exit or send it to:] [Return address]
+--- de
+slug: fragebogen-umfrage-vorlage
+title: Fragebogen und Umfrage Vorlage
+kw: Umfragebogen, Kundenzufriedenheit Fragebogen, Feedbackbogen, Mitarbeiterbefragung, Umfrage Word, Zufriedenheitsumfrage
+desc: Kostenlose Fragebogen-Vorlage für Word und PDF: Kundenumfrage mit Skala, Mehrfachauswahl, Weiterempfehlung und offenen Fragen.
+intro: Eine Seite mit bewährten Fragetypen: Fünferskala, Auswahl, die Frage nach der Weiterempfehlung von 0 bis 10 und zwei offene Fragen. Für Kundenfeedback formuliert und schnell für Team oder Veranstaltung angepasst.
+tips:
+- Überlege bei jeder Frage, was du mit der Antwort tust. Ändert sie nichts, streich sie.
+- Frag immer nur eine Sache. „War es schnell und freundlich?“ lässt sich nicht mit Ja oder Nein beantworten.
+- Lass alle Skalen in dieselbe Richtung laufen, sonst wird falsch angekreuzt.
+- Teste den Bogen mit drei Leuten und schau, wo sie zögern.
+faq:
+? Wie viele Fragen sind sinnvoll?
+! Fünf bis zehn. Das dauert etwa drei Minuten. Danach brechen viele ab.
+? Was muss ich beim Datenschutz beachten?
+! Frag nicht nach Namen, wenn du sie nicht brauchst, und schreib das dazu. Erhebst du personenbezogene Daten, müssen die Befragten erfahren, wer sie zu welchem Zweck und wie lange verarbeitet (Art. 13 DSGVO).
+? Darf ich Beschäftigte so befragen?
+! Ja, freiwillig und möglichst anonym. Gibt es einen Betriebsrat, beziehe ihn früh ein, denn bei Personalfragebögen hat er mitzureden (§ 94 BetrVG).
+doc:
+# [Titel der Umfrage=Wie war dein Besuch?]
+
+[Einleitung=Drei Minuten, die uns helfen, besser zu werden. Deine Antworten sind anonym.]
+
+## 1. Wie zufrieden bist du mit …
+
+| | Sehr | Eher | Teils | Eher nicht | Gar nicht |
+|=|5|2|2|2|2|2|
+| [Aspekt 1=der Beratung] | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [Aspekt 2=der Wartezeit] | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [Aspekt 3=dem Preis] | ☐ | ☐ | ☐ | ☐ | ☐ |
+| [Aspekt 4=den Öffnungszeiten] | ☐ | ☐ | ☐ | ☐ | ☐ |
+
+## 2. [Auswahlfrage=Wie hast du von uns erfahren?]
+
+[ ] [Auswahl 1=Freunde oder Kollegen]
+[ ] [Auswahl 2=Suchmaschine]
+[ ] [Auswahl 3=Im Vorbeigehen]
+[ ] Anders: ____________________
+
+## 3. Wie wahrscheinlich empfiehlst du uns weiter? (0 = gar nicht, 10 = sicher)
+
+|=|1|1|1|1|1|1|1|1|1|1|1|
+| 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 |
+
+## 4. [Offene Frage 1=Was war der wichtigste Grund für deine Bewertung?]
+
+|=|1|
+| // // |
+
+## 5. [Offene Frage 2=Was sollten wir als Erstes ändern?]
+
+|=|1|
+| // // |
+
+## 6. Über dich (freiwillig)
+
+[ ] Zum ersten Mal hier
+[ ] Mehrmals im Jahr
+[ ] Jeden Monat
+
+[Dank=Danke. Bitte wirf den Bogen in die Box am Ausgang oder schick ihn an:] [Rücksendeadresse]

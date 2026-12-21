@@ -35,9 +35,9 @@ export async function makeFiles(templates, root, only) {
     if (c.doc) {
       const blocks = parse(c.doc); const st = t.style || 'plain'; const P = t.land ? { w: SIZE[size].h, h: SIZE[size].w } : SIZE[size];
       put(`${s}.docx`, await Packer.toBuffer(buildDocx(blocks, { style: st, lang, landscape: !!t.land, title: c.title })), 'docx');
-      const body = `<div class="paper ${st}">${toPages(blocks, st)}</div>`; const el = st === 'elegant'; const vars = `.paper{--fh:${P.h - 20.5}mm}.frame+.frame{margin-top:0!important}`;
-      await set(html(body, `@page{size:${P.w}mm ${P.h}mm;margin:${el ? '10mm' : '18mm 20mm'}}${vars}.paper .pb{border:0;margin:0}.paper .f{background:none}`)); put(`${s}.pdf`, Buffer.from(await page.pdf({ preferCSSPageSize: true, printBackground: true, tagged: true })), 'pdf');
-      const w = Math.round(P.w * MM); const h = Math.round(P.h * MM); await set(html(`<div style="padding:${el ? '10mm' : '18mm 20mm'};width:${w}px;height:${h}px;overflow:hidden">${body}</div>`, `${vars}.frame+.frame{display:none!important}.paper .f{background:none}.paper .pb{visibility:hidden;height:2000px}`), w);
+      const body = `<div lang="${lang}" class="paper ${st}">${toPages(blocks, st)}</div>`; const el = st === 'elegant'; const full = st === 'cards' || st === 'labels' || st === 'panels'; const pad = full ? '0' : el ? '10mm' : st === 'essay' ? '25.4mm' : '18mm 20mm'; const vars = `.paper{--fh:${P.h - 20.5}mm}.frame+.frame{margin-top:0!important}`;
+      await set(html(body, `@page{size:${P.w}mm ${P.h}mm;margin:${pad}${st === 'essay' ? ';@top-right{content:counter(page);font:12pt Times New Roman;vertical-align:middle}' : ''}}${vars}${st === 'labels' ? '.labels .cardgrid>div{outline:0!important}' : ''}.paper .pb{border:0;margin:0}.paper .f{background:none;color:inherit}`)); put(`${s}.pdf`, Buffer.from(await page.pdf({ preferCSSPageSize: true, printBackground: true, tagged: true })), 'pdf');
+      const w = Math.round(P.w * MM); const h = Math.round(P.h * MM); await set(html(`<div style="padding:${pad};width:${w}px;height:${h}px;overflow:hidden">${body}</div>`, `${vars}.frame+.frame{display:none!important}.paper .f{background:none;color:inherit}.paper .pb{visibility:hidden;height:2000px}`), w);
       thumb = await shot(`${s}.webp`, { x: 0, y: 0, width: w, height: h }, t.land ? 640 : 480);
     }
     if (t.slides) {

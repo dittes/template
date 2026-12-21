@@ -1,0 +1,1023 @@
+=== business-card
+cat: business
+pop: 87
+style: cards
+--- en
+slug: business-card-template
+title: Business Card Template for Word
+kw: visiting card, company card, name card, business card word, printable business cards, 10 per sheet, avery 5371 size
+desc: Free business card template for Word: 10 cards per US Letter sheet, 3.5 x 2 inches. Type your details once and all ten cards fill in.
+intro: Ten cards on one Letter sheet, 3.5 × 2 inches each. Type your name once and every card on the sheet changes with it. Use pre-cut card sheets or cut along the dashed lines.
+tips:
+- Print one sheet on plain paper first and hold it against the card sheet in front of a window. If it is off, check that scaling is set to 100%.
+- Leave out what people will not use. A name, what you do, one phone number and one web address are enough for most cards.
+- Keep text at least 1/8 inch away from the edge, so nothing is lost when cutting.
+- For a sturdy card use paper of 110 lb cover (about 300 g/m²), if your printer accepts it.
+faq:
+? Which card sheets fit this template?
+! Sheets with ten cards of 2 x 3.5 inches in two columns, the layout sold as Avery 5371 and by many other brands.
+? How do I add a logo?
+! Open the Word file, insert the logo into the first cell, then copy that cell into the other nine.
+? Can I make cards for several people on one sheet?
+! Yes. In the Word file every card is a separate table cell, so you can type a different name into each.
+doc:
+@grid 2x5 88.9x50.8 0x0 215.9x279.4
+# [Name=Jordan Ellis]
+[What you do=Furniture maker]
+
+[Phone=(303) 555-0142]
+[Email=jordan@example.com]
+[Website=example.com]
+^ [Address=12 Mill Lane, Denver, CO 80202]
+--- de
+slug: visitenkarten-vorlage
+title: Visitenkarten Vorlage für Word
+kw: Visitenkarte Word, Visitenkarten drucken, Visitenkarten selber machen, Firmenkarte, 85 x 55, 10 Stück pro Blatt
+desc: Kostenlose Visitenkarten-Vorlage für Word: 10 Karten im Format 85 x 55 mm auf DIN A4. Einmal tippen, alle zehn Karten sind ausgefüllt.
+intro: Zehn Karten auf einem Blatt DIN A4, jede 85 × 55 mm. Du tippst deinen Namen einmal ein und alle Karten ändern sich mit. Zum Schneiden entlang der gestrichelten Linien.
+tips:
+- Drucke zuerst auf normales Papier und miss eine Karte nach. Sie muss 85 mm breit sein, sonst steht die Skalierung nicht auf 100 %.
+- Lass weg, was niemand nutzt. Name, Tätigkeit, eine Telefonnummer und eine Webadresse reichen meistens.
+- Halte 4 mm Abstand zum Rand, damit beim Schneiden nichts verloren geht.
+- Ab 250 g/m² fühlt sich die Karte wertig an. Prüfe vorher, welches Papiergewicht dein Drucker verträgt.
+faq:
+? Welche Größe hat eine Visitenkarte in Deutschland?
+! Üblich sind 85 × 55 mm. Das entspricht fast genau einer Scheckkarte und passt in jedes Kartenfach.
+? Passt die Vorlage auf vorgestanztes Papier?
+! Nur, wenn der Bogen zehn Karten mit 85 × 55 mm ohne Zwischenraum hat. Vergleiche die Maße auf der Packung, denn die Ränder sind je nach Hersteller verschieden.
+? Wie füge ich ein Logo ein?
+! Öffne die Word-Datei, setze das Logo in die erste Zelle und kopiere diese Zelle dann in die neun anderen.
+doc:
+@grid 2x5 85x55 0x0 210x297
+# [Name=Jana Ellermann]
+[Tätigkeit=Tischlermeisterin]
+
+[Telefon=030 1234567]
+[E-Mail=jana@example.com]
+[Website=example.com]
+^ [Adresse=Mühlenweg 12, 28195 Bremen]
+=== address-labels
+cat: letters
+pop: 86
+style: labels
+--- en
+slug: address-label-template
+title: Address Label Template (30 per Sheet)
+kw: avery 5160, 5160 labels, avery labels, mailing labels, return address labels, label template word, 1 x 2 5/8, shipping labels
+desc: Free address label template for Word: 30 labels of 1 x 2 5/8 inches, the size of Avery 5160 sheets. Fill in once for a full sheet.
+intro: A sheet of 30 address labels, each 1 × 2⅝ inches with the gaps in the right places. Type your return address once and print a whole sheet, or type a different address into each label in Word.
+tips:
+- Set the print scaling to 100% or "actual size". "Fit to page" shifts every row a little more than the one before.
+- Test on plain paper and hold it against the label sheet in front of a light.
+- Feed a label sheet through the printer only once. Labels that have been heated before can come off inside.
+- Three lines are ideal at this size. With four lines, reduce the type to 8 points.
+faq:
+? Which label sheets fit?
+! Letter sheets with 30 labels in three columns, 1 x 2 5/8 inches each. That is the size of Avery 5160, and many brands copy it. This template is not made by or connected with Avery.
+? How do I print a list of different addresses?
+! Use Mailings, Start Mail Merge, Labels in Word and connect your address list. For a handful of addresses it is quicker to type them straight into the cells.
+doc:
+@grid 3x10 66.675x25.4 3.175x0 215.9x279.4
+**[Name=The Harper Family]**
+[Street=48 Station Road]
+[City=Springfield, IL 62701]
+--- de
+slug: adressetiketten-vorlage
+title: Adressetiketten Vorlage für Word (24 pro Blatt)
+kw: Etiketten Vorlage, Etiketten Word, Adressaufkleber, Absenderetiketten, 70 x 37, Etikettenvorlage A4, Aufkleber drucken
+desc: Kostenlose Etiketten-Vorlage für Word: 24 Adressetiketten mit 70 x 37 mm auf DIN A4. Absender einmal eintippen und einen Bogen drucken.
+intro: Ein Bogen mit 24 Etiketten zu 70 × 37 mm, dem verbreitetsten Format für Adressen. Tippe deinen Absender einmal ein und drucke den ganzen Bogen, oder schreibe in Word in jedes Etikett eine andere Adresse.
+tips:
+- Stelle die Skalierung auf 100 % oder „Tatsächliche Größe“. Bei „An Seite anpassen“ verrutscht jede Reihe ein Stück mehr.
+- Drucke zuerst auf normales Papier und halte es mit dem Etikettenbogen gegen das Licht.
+- Schicke einen Bogen nur einmal durch den Laserdrucker. Angewärmte Etiketten können sich im Gerät lösen.
+- Viele Drucker lassen am Blattrand 4 mm frei. Deshalb steht der Text in den Etiketten etwas eingerückt.
+faq:
+? Welche Etikettenbögen passen?
+! A4-Bögen mit 3 × 8 Etiketten zu je 70 × 37 mm ohne Zwischenraum. Vergleiche die Maße auf der Packung, bevor du druckst.
+? Wie drucke ich viele verschiedene Adressen?
+! In Word über Sendungen, Seriendruck starten, Etiketten. Dort verbindest du eine Excel-Liste mit den Adressen. Bei wenigen Adressen tippst du sie schneller direkt in die Zellen.
+doc:
+@grid 3x8 70x37 0x0 210x297
+**[Name=Familie Lohmann]**
+[Straße=Bahnhofstraße 48]
+[Ort=30159 Hannover]
+=== name-tags
+cat: events
+pop: 71
+style: cards
+--- en
+slug: name-tag-template
+title: Name Tag Template for Word
+kw: name badge, name badge template, printable name tags, conference badge, visitor badge, hello my name is, name label
+desc: Free name tag template for Word: 8 badges per Letter sheet for conferences, classes and parties. Type a different name into each.
+intro: Eight name tags on one sheet, 3⅜ × 2⅓ inches each, the common size for plastic badge holders. The event name fills in on all of them; every tag has its own field for the person.
+tips:
+- Make the first name large. It is the only thing people read from two steps away.
+- Print a few blank tags for guests who were not on the list, and put a thick marker next to them.
+- Sort the tags alphabetically by last name before the event and lay them out in rows.
+- Hang badges high. A tag at belt height forces everyone to look down.
+faq:
+? What size is a name badge?
+! There is no single standard. Common inserts are 2 1/3 x 3 3/8 inches, 3 x 4 inches and 2 1/4 x 3 1/2 inches. Measure your holder before you print.
+? How do I print fifty names from a list?
+! In Word, use Mailings, Start Mail Merge with an Excel list. Alternatively, fill in this page several times and print each sheet.
+doc:
+@grid 2x4 85.7x59.3 6x4 215.9x279.4
+^ [Event=Summer Workshop 2027]
+# [Name #]
+[Role or company #]
+--- de
+slug: namensschilder-vorlage
+title: Namensschilder Vorlage für Word
+kw: Namensschild Vorlage, Namensschilder drucken, Namenskarten, Konferenz Badge, Besucherausweis, Namensetiketten, Schulung
+desc: Kostenlose Vorlage für Namensschilder in Word: 8 Stück mit 90 x 55 mm auf DIN A4, für Tagung, Kurs und Feier. Jeder Name mit eigenem Feld.
+intro: Acht Namensschilder auf einem Blatt, je 90 × 55 mm und damit passend für die meisten Kunststoffhüllen. Der Name der Veranstaltung erscheint überall, für jede Person gibt es ein eigenes Feld.
+tips:
+- Schreibe den Vornamen groß. Mehr liest auf zwei Schritte Abstand niemand.
+- Drucke ein paar leere Schilder für spontane Gäste und lege einen dicken Stift dazu.
+- Sortiere die Schilder vorher nach Nachnamen und lege sie in Reihen aus.
+- Befestige Schilder möglichst weit oben. Auf Gürtelhöhe schaut man ungern hin.
+faq:
+? Wie groß ist ein Namensschild?
+! Eine feste Norm gibt es nicht. Verbreitet sind Einsteckkarten mit 90 × 55 mm, daneben 75 × 40 mm und bei Messen A6. Miss die Hülle nach, bevor du druckst.
+? Wie drucke ich fünfzig Namen aus einer Liste?
+! In Word über Sendungen, Seriendruck starten mit einer Excel-Tabelle. Oder du füllst diese Seite mehrmals aus und druckst jedes Blatt einzeln.
+doc:
+@grid 2x4 90x55 6x5 210x297
+^ [Veranstaltung=Sommerwerkstatt 2027]
+# [Name #]
+[Funktion oder Firma #]
+=== letterhead
+cat: business
+pop: 78
+style: plain
+--- en
+slug: letterhead-template
+title: Letterhead Template for Word
+kw: letter head, headed paper, company letterhead, business letterhead, letterhead word, headed letter
+desc: Free letterhead template for Word with company details at the top and registration and bank details at the foot. Plain and easy to change.
+intro: A quiet letterhead that works in black and white: name and contact at the top, the letter in the middle, registration and bank details in a line at the foot. Fill it in once and save it as your own blank.
+tips:
+- Save the finished file as a Word template (.dotx). Every double click then opens a fresh letter.
+- Insert the logo at the top left and keep it under 1 inch high. Larger logos push the text down.
+- Test a photocopy. If the header is still readable, the design is robust enough.
+- Send letters as PDF, so nobody can change them and the layout stays put.
+faq:
+? What has to be on a company letterhead?
+! That depends on the country and the legal form. UK limited companies must show the full registered name, company number, registered office and place of registration. US rules are looser, but the legal name and an address are standard.
+? Should the header repeat on every page?
+! No. Use the full header on the first page and only a page number on the following ones. In Word, tick "Different First Page" in the header settings.
+doc:
+**[Company=Northfield Studio Ltd]**
+[Address=12 Mill Lane, Bristol BS1 4QA] | [Phone=0117 496 0123] | [Email=hello@example.com] | [Website=example.com]
+
+----
+
+[Recipient name]
+[Recipient address]
+
+[Date]
+
+**[Subject]**
+
+Dear [Salutation],
+
+[First paragraph=Say in one or two sentences why you are writing.]
+
+[Second paragraph=Give the details the reader needs to decide or act.]
+
+[Third paragraph=Say what happens next and by when.]
+
+Yours sincerely,
+
+sign: [Your name], [Your position]
+
+----
+
+^ [Company=Northfield Studio Ltd] | Registered in [Place of registration=England and Wales] no. [Company number=01234567] | Registered office: [Registered office=12 Mill Lane, Bristol BS1 4QA] | Tax no. [Tax number]
+--- de
+slug: briefkopf-vorlage
+title: Briefkopf Vorlage für Word
+kw: Briefpapier Vorlage, Geschäftsbrief Vorlage, Briefkopf Word, Firmenbriefkopf, Pflichtangaben Geschäftsbrief, DIN 5008, Briefbogen
+desc: Kostenlose Briefkopf-Vorlage für Word mit Absenderzeile, Bezugszeile und Pflichtangaben für GmbH und Einzelunternehmen im Fuß.
+intro: Ein ruhiger Briefbogen, der auch schwarz-weiß funktioniert: oben Firma und Kontakt, darunter Empfänger und Betreff, im Fuß die Pflichtangaben und die Bankverbindung. Einmal ausfüllen und als eigene Vorlage speichern.
+tips:
+- Speichere die fertige Datei als Word-Vorlage (.dotx). Ein Doppelklick öffnet dann jedes Mal einen neuen Brief.
+- Prüfe mit einem Fensterumschlag, ob die Empfängeradresse im Fenster sitzt, bevor du viele Briefe druckst.
+- Halte das Logo unter 25 mm Höhe. Größere Logos schieben den Text nach unten.
+- Lösche im Fuß alles, was auf deine Rechtsform nicht zutrifft.
+faq:
+? Welche Angaben sind auf Geschäftsbriefen einer GmbH Pflicht?
+! Rechtsform und Sitz, Registergericht, Handelsregisternummer und alle Geschäftsführer mit Nachnamen und mindestens einem ausgeschriebenen Vornamen, dazu gegebenenfalls der Vorsitz des Aufsichtsrats (§ 35a GmbHG). Das gilt auch für E-Mails und Bestellscheine.
+? Was müssen Einzelunternehmen und Freiberufler angeben?
+! Ohne Eintrag im Handelsregister gibt es keine vergleichbare Liste. Üblich und sinnvoll sind Vor- und Nachname, Anschrift und Kontakt. Auf Rechnungen kommen die Angaben nach § 14 UStG dazu.
+? Muss ich mich an DIN 5008 halten?
+! Nein, die Norm ist freiwillig. Sie sorgt dafür, dass Adresse und Fensterumschlag zusammenpassen und Briefe vertraut aussehen.
+doc:
+**[Firma=Studio Nordfeld GmbH]**
+[Anschrift=Mühlenweg 12, 28195 Bremen] | [Telefon=0421 123456] | [E-Mail=hallo@example.com] | [Website=example.com]
+
+----
+
+[Empfänger]
+[Empfängeradresse]
+
+> [Ort=Bremen], [Datum]
+
+**[Betreff]**
+
+[Anrede=Sehr geehrte Damen und Herren],
+
+[Erster Absatz=Sag in ein bis zwei Sätzen, worum es geht.]
+
+[Zweiter Absatz=Nenne die Einzelheiten, die für eine Entscheidung nötig sind.]
+
+[Dritter Absatz=Schreib, was als Nächstes passiert und bis wann.]
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name], [Funktion]
+
+----
+
+^ [Firma=Studio Nordfeld GmbH] | Sitz: [Sitz=Bremen] | Registergericht: [Registergericht=Amtsgericht Bremen], [HRB-Nummer=HRB 12345] | Geschäftsführung: [Geschäftsführung=Vorname Nachname] | USt-IdNr. [USt-IdNr.] | IBAN [IBAN]
+=== email-signature
+cat: letters
+pop: 77
+style: plain
+--- en
+slug: email-signature-template
+title: Email Signature Templates
+kw: signature template, email sign off, signature block, outlook signature, gmail signature, professional email signature
+desc: Free email signature templates to copy: professional, short, freelance, student and out-of-hours. Fill in once and paste into Outlook or Gmail.
+intro: Five signatures for different situations, from a full company block to a two-line version for replies. Type your details once and copy the one you need into your mail program.
+tips:
+- Four lines are plenty. Long signatures look like the message itself on a phone.
+- Use text rather than a picture. Many programs block images, and nobody can tap a phone number in one.
+- Set up a second, shorter signature for replies.
+- Send yourself a test message and open it on your phone before you use it.
+faq:
+? How do I add a signature in Outlook?
+! Open Settings, search for "Signature", paste the text and choose whether it is used for new messages, replies or both. In classic Outlook you find it under File, Options, Mail, Signatures.
+? How do I add a signature in Gmail?
+! Open Settings, See all settings, General, and scroll to Signature. Create a new one, paste the text and select it below as the default.
+? What must a business signature contain?
+! Rules differ. In the UK, limited companies must give the registered name, number, office and place of registration in emails. In Germany, GmbHs need the details of a business letter.
+doc:
+## Professional
+
+[Your name=Jordan Ellis]
+[Job title=Project Manager], [Company=Northfield Studio]
+[Phone=+1 303 555 0142] | [Email=jordan@example.com]
+[Website=example.com]
+
+## Company with legal details
+
+[Your name=Jordan Ellis] | [Job title=Project Manager]
+[Company=Northfield Studio] | [Company address=12 Mill Lane, Denver, CO 80202]
+[Phone=+1 303 555 0142] | [Website=example.com]
+[Legal line=Registered name, number and office, if your country requires them]
+
+## Short, for replies
+
+[Your name=Jordan Ellis], [Company=Northfield Studio]
+[Phone=+1 303 555 0142]
+
+## Freelancer with a call to action
+
+[Your name=Jordan Ellis]
+[What you do=I build websites for small workshops]
+See recent work: [Portfolio link=example.com/work]
+Book a call: [Booking link=example.com/call]
+
+## Student
+
+[Your name=Jordan Ellis]
+[Course=BSc Biology], [Year of study=second year]
+[University=State University] | [Email=jordan@example.com]
+--- de
+slug: e-mail-signatur-vorlage
+title: E-Mail-Signatur Vorlagen
+kw: Email Signatur, Signatur Muster, Outlook Signatur, Gmail Signatur, geschäftliche Signatur, Pflichtangaben E-Mail Signatur
+desc: Kostenlose Vorlagen für E-Mail-Signaturen zum Kopieren: GmbH mit Pflichtangaben, Kurzform, Selbstständige und Studium.
+intro: Fünf Signaturen für verschiedene Lagen, von der GmbH mit allen Pflichtangaben bis zum Zweizeiler für Antworten. Einmal ausfüllen, passende Signatur kopieren und im Mailprogramm einfügen.
+tips:
+- Vier Zeilen genügen, wenn du keine Pflichtangaben brauchst. Auf dem Handy wirken lange Signaturen wie eine zweite Nachricht.
+- Nimm Text statt eines Bildes. Viele Programme blockieren Bilder, und eine Telefonnummer im Bild lässt sich nicht antippen.
+- Lege für Antworten eine zweite, kürzere Signatur an.
+- Schick dir eine Testmail und öffne sie auf dem Handy.
+faq:
+? Welche Pflichtangaben braucht eine GmbH in E-Mails?
+! Geschäftliche E-Mails an bestimmte Empfänger gelten als Geschäftsbriefe. Nötig sind Rechtsform, Sitz, Registergericht, Handelsregisternummer und alle Geschäftsführer mit Vor- und Nachnamen (§ 35a GmbHG).
+? Wie richte ich die Signatur in Outlook ein?
+! Öffne die Einstellungen, suche nach „Signatur“, füge den Text ein und wähle, ob er bei neuen Nachrichten, Antworten oder beidem erscheint. Im klassischen Outlook: Datei, Optionen, E-Mail, Signaturen.
+? Und in Gmail?
+! Einstellungen, Alle Einstellungen aufrufen, Allgemein, dann bis zu „Signatur“ scrollen, neu anlegen und darunter als Standard auswählen.
+doc:
+## GmbH mit Pflichtangaben
+
+[Dein Name=Jana Ellermann]
+[Funktion=Projektleitung]
+[Firma=Studio Nordfeld GmbH] | [Anschrift=Mühlenweg 12, 28195 Bremen]
+[Telefon=0421 123456] | [Website=example.com]
+Sitz: [Sitz=Bremen] | [Registergericht=Amtsgericht Bremen], [HRB-Nummer=HRB 12345]
+Geschäftsführung: [Geschäftsführung=Vorname Nachname]
+
+## Selbstständig
+
+[Dein Name=Jana Ellermann]
+[Was du machst=Websites für kleine Werkstätten]
+[Telefon=0421 123456] | [Website=example.com]
+
+## Kurz, für Antworten
+
+[Dein Name=Jana Ellermann], [Firma=Studio Nordfeld GmbH]
+[Telefon=0421 123456]
+
+## Mit Terminlink
+
+[Dein Name=Jana Ellermann]
+[Funktion=Projektleitung], [Firma=Studio Nordfeld GmbH]
+Termin buchen: [Terminlink=example.com/termin]
+
+## Studium
+
+[Dein Name=Jana Ellermann]
+[Studiengang=B.Sc. Biologie], [Fachsemester=3. Fachsemester]
+[Hochschule=Universität Bremen] | Matrikelnr. [Matrikelnummer]
+=== formal-email
+cat: letters
+pop: 76
+style: plain
+--- en
+slug: formal-email-template
+title: Formal Email Templates
+kw: email template, professional email, business email, email format, follow up email, request email, email examples
+desc: Free formal email templates to copy: request, follow-up, meeting, apology and bad news. With subject lines that get opened.
+intro: Six complete emails for the messages people put off writing. Each has a subject line, a first sentence that gets to the point and a clear request at the end.
+tips:
+- Put the request in the first two sentences. Many people read no further on their phone.
+- One email, one topic. Two questions usually get one answer.
+- Name a date. "By Thursday, 14 January" gets a reply sooner than "as soon as possible".
+- Write the subject last, and make it a summary rather than a heading.
+faq:
+? How do I start when I do not know the name?
+! "Hello" plus the team works well, such as "Hello support team". "Dear Sir or Madam" is still correct in very formal letters but sounds distant in an email.
+? How long should I wait before following up?
+! Three to five working days for normal matters. Reply to your own message so the history stays attached.
+? What is the difference between CC and BCC?
+! Everyone can see who is in CC. Addresses in BCC stay hidden, which is what you want when you write to people who do not know each other.
+doc:
+## Request for information
+
+Subject: Question about [Topic=your delivery times]
+
+Dear [Name],
+
+I am planning [Project=an order of 40 chairs] and need to know [Question=whether you can deliver before 15 March].
+
+Could you let me know by [Reply date]? If you need more details, I am happy to call.
+
+Kind regards,
+[Your name]
+
+## Follow-up without an answer
+
+Subject: Following up: [Topic=your delivery times]
+
+Dear [Name],
+
+I wrote to you on [Date of first email] about [Topic=your delivery times]. Has the message reached the right person?
+
+A short answer is enough: [Question=can you deliver before 15 March]?
+
+Kind regards,
+[Your name]
+
+## Asking for a meeting
+
+Subject: 30 minutes about [Meeting topic]?
+
+Dear [Name],
+
+I would like to talk to you about [Meeting topic], because [Reason]. Would [Option one] or [Option two] suit you?
+
+I will send a short agenda beforehand.
+
+Kind regards,
+[Your name]
+
+## Apology
+
+Subject: Our mistake with [What went wrong]
+
+Dear [Name],
+
+we made a mistake: [What happened, in one sentence]. I am sorry for the trouble this caused you.
+
+We have already [What you have fixed]. To make sure it does not happen again, we will [What changes].
+
+Kind regards,
+[Your name]
+
+## Saying no
+
+Subject: Your enquiry about [Subject of enquiry]
+
+Dear [Name],
+
+thank you for your enquiry. We cannot take this on, because [Reason for no].
+
+[Alternative=I can recommend a colleague who may be able to help.]
+
+Kind regards,
+[Your name]
+
+## Thank you after a meeting
+
+Subject: Thank you, and our next steps
+
+Dear [Name],
+
+thank you for your time today. As agreed, I will [Your task] by [Your deadline], and you will [Their task] by [Their deadline].
+
+Have I missed anything? If not, we will speak again on [Next meeting].
+
+Kind regards,
+[Your name]
+--- de
+slug: formelle-e-mail-vorlage
+title: Formelle E-Mail Vorlagen
+kw: E-Mail Vorlage, geschäftliche E-Mail, E-Mail Muster, Nachfass E-Mail, Anfrage E-Mail, E-Mail schreiben Beispiel
+desc: Kostenlose Vorlagen für formelle E-Mails zum Kopieren: Anfrage, Nachfassen, Terminbitte, Entschuldigung und Absage mit Betreffzeilen.
+intro: Sechs fertige E-Mails für die Nachrichten, die man gern aufschiebt. Jede hat eine Betreffzeile, einen ersten Satz, der zur Sache kommt, und am Ende eine klare Bitte.
+tips:
+- Schreib die Bitte in die ersten beiden Sätze. Auf dem Handy lesen viele nicht weiter.
+- Eine E-Mail, ein Thema. Auf zwei Fragen kommt meist nur eine Antwort.
+- Nenne ein Datum. „Bis Donnerstag, 14. Januar“ wirkt besser als „zeitnah“.
+- Formuliere den Betreff zuletzt, und zwar als Zusammenfassung statt als Überschrift.
+faq:
+? Welche Anrede passt, wenn ich den Namen nicht kenne?
+! „Guten Tag“ mit dem Team, etwa „Guten Tag, liebes Serviceteam“. „Sehr geehrte Damen und Herren“ ist weiterhin richtig, klingt in E-Mails aber distanziert.
+? Kommt nach „Mit freundlichen Grüßen“ ein Komma?
+! Nein. Nach der Grußformel steht im Deutschen kein Komma, nach der Anrede dagegen schon, und danach geht es klein weiter.
+? Wann darf ich nachhaken?
+! Bei normalen Anliegen nach drei bis fünf Arbeitstagen. Antworte auf deine eigene Mail, damit der Verlauf erhalten bleibt.
+doc:
+## Anfrage
+
+Betreff: Frage zu [Thema=Ihren Lieferzeiten]
+
+Guten Tag [Name],
+
+ich plane [Vorhaben=eine Bestellung von 40 Stühlen] und möchte wissen, [Frage=ob Sie vor dem 15. März liefern können].
+
+Können Sie mir bis zum [Antwort bis] Bescheid geben? Für Rückfragen rufe ich gern an.
+
+Mit freundlichen Grüßen
+[Dein Name]
+
+## Nachfassen
+
+Betreff: Nachfrage zu [Thema=Ihren Lieferzeiten]
+
+Guten Tag [Name],
+
+am [Datum der ersten Mail] habe ich Ihnen zu [Thema=Ihren Lieferzeiten] geschrieben. Ist meine Nachricht an der richtigen Stelle angekommen?
+
+Eine kurze Antwort genügt mir.
+
+Mit freundlichen Grüßen
+[Dein Name]
+
+## Bitte um einen Termin
+
+Betreff: 30 Minuten zu [Gesprächsthema]?
+
+Guten Tag [Name],
+
+ich möchte mit Ihnen über [Gesprächsthema] sprechen, weil [Grund]. Passt Ihnen [Termin eins] oder [Termin zwei]?
+
+Eine kurze Agenda schicke ich vorab.
+
+Mit freundlichen Grüßen
+[Dein Name]
+
+## Entschuldigung
+
+Betreff: Unser Fehler bei [Worum es geht]
+
+Guten Tag [Name],
+
+uns ist ein Fehler passiert: [Was passiert ist]. Das tut mir leid.
+
+Wir haben bereits [Was erledigt ist]. Damit es nicht wieder vorkommt, werden wir [Was sich ändert].
+
+Mit freundlichen Grüßen
+[Dein Name]
+
+## Absage
+
+Betreff: Ihre Anfrage zu [Gegenstand der Anfrage]
+
+Guten Tag [Name],
+
+vielen Dank für Ihre Anfrage. Wir können sie leider nicht übernehmen, weil [Grund der Absage].
+
+[Alternative=Gern nenne ich Ihnen einen Kollegen, der helfen kann.]
+
+Mit freundlichen Grüßen
+[Dein Name]
+
+## Dank nach einem Gespräch
+
+Betreff: Danke und nächste Schritte
+
+Guten Tag [Name],
+
+vielen Dank für das Gespräch heute. Wie besprochen erledige ich [Deine Aufgabe] bis zum [Deine Frist], und Sie übernehmen [Aufgabe der anderen Seite] bis zum [Frist der anderen Seite].
+
+Fehlt etwas? Falls nicht, sprechen wir uns am [Nächster Termin] wieder.
+
+Mit freundlichen Grüßen
+[Dein Name]
+=== proforma-invoice
+cat: business
+pop: 74
+style: modern
+--- en
+slug: proforma-invoice-template
+title: Proforma Invoice Template
+kw: pro forma invoice, proforma, advance invoice, customs invoice, prepayment, export invoice
+desc: Free proforma invoice template for Word and PDF. For prepayment and customs, with country of origin, tariff code and incoterm.
+intro: A proforma invoice shows what an order will cost before anything is delivered. This one has the extra lines customs offices ask for: origin, tariff code, weight and delivery term.
+tips:
+- Write "Proforma invoice" clearly at the top and use a separate series of numbers, so nobody books it by mistake.
+- For customs, state a realistic value even for free samples. Goods worth nothing do not exist for customs.
+- Describe goods in plain words. "Wooden chair, oak, new" clears faster than an article number.
+- Send a normal invoice once you deliver or have been paid.
+faq:
+? Is a proforma invoice a real invoice?
+! No. It does not ask for payment in the legal sense and is not booked as revenue. It informs the customer or customs about a planned delivery.
+? What is the difference between a proforma invoice and a quote?
+! A quote offers a price that the customer can still accept or refuse. A proforma usually follows after the customer has said yes and needs a document for payment, import or a bank.
+doc:
+# Proforma invoice
+
+|~|3|2|
+| **[Your company=Northfield Studio]** // [Your address=12 Mill Lane, Bristol BS1 4QA, UK] // [Your email=billing@example.com] | **Proforma no.** [Proforma number=PF-2027-001] // **Date** [Date=15 January 2027] // **Valid until** [Valid until=14 February 2027] |
+
+|~|1|1|
+| **Buyer** // [Buyer name=Harper & Lowe Inc.] // [Buyer address=48 Station Road, Springfield, IL 62701, USA] | **Deliver to** // [Delivery address=Same as buyer] |
+
+| Description | Origin | Tariff code | Qty | Unit value | Total |
+|=|6|3|4|2|4|4|
+| [Item 1=Wooden chair, oak, new] | [Origin 1=UK] | [Code 1] | [Qty 1=4] | [Unit value 1=180.00] | [Total 1=720.00] |
+| [Item 2] | [Origin 2] | [Code 2] | [Qty 2] | [Unit value 2] | [Total 2] |
+| [Item 3] | [Origin 3] | [Code 3] | [Qty 3] | [Unit value 3] | [Total 3] |
+
+|~|5|3|2|
+| | Shipping | [Shipping=85.00] |
+| | **Total value** | **[Currency=GBP] [Total value=805.00]** |
+
+|=|1|2|
+| **Reason for export** | [Reason=Sale] |
+| **Delivery term (Incoterms)** | [Incoterm=DAP Springfield] |
+| **Net / gross weight** | [Net weight=28 kg] / [Gross weight=33 kg] |
+| **Payment terms** | [Payment terms=In advance] |
+
+This is not a tax invoice. An invoice follows with the delivery.
+
+sign: [Place and date], [Name and signature]
+--- de
+slug: proformarechnung-vorlage
+title: Proformarechnung Vorlage
+kw: Proforma Rechnung, Pro-forma-Rechnung, Zollrechnung, Vorkasse, Handelsrechnung, Export Schweiz
+desc: Kostenlose Vorlage für eine Proformarechnung in Word und PDF, für Vorkasse und Zoll: mit Ursprungsland, Zolltarifnummer und Lieferbedingung.
+intro: Eine Proformarechnung zeigt, was eine Lieferung kostet, bevor etwas geliefert ist. Diese Vorlage enthält auch die Zeilen für den Zoll: Ursprung, Tarifnummer, Gewicht und Lieferbedingung.
+tips:
+- Schreibe „Proformarechnung“ groß darüber und nutze einen eigenen Nummernkreis, damit sie niemand verbucht.
+- Weise keine Umsatzsteuer aus. Wer Steuer ausweist, ohne dazu berechtigt zu sein, kann sie dem Finanzamt schulden.
+- Gib für den Zoll auch bei Geschenken und Mustern einen realistischen Wert an.
+- Beschreibe die Ware in einfachen Worten: „Stuhl aus Eiche, neu“ hilft mehr als eine Artikelnummer.
+faq:
+? Muss der Kunde eine Proformarechnung bezahlen?
+! Sie löst für sich genommen keine Zahlungspflicht aus. Bei Vorkasse zahlt der Kunde aufgrund der Vereinbarung, die Proforma nennt ihm nur den Betrag. Die richtige Rechnung folgt danach.
+? Was ist der Unterschied zur Handelsrechnung?
+! Die Handelsrechnung gehört zu einem echten Verkauf und ist zugleich die Rechnung an den Kunden. Die Proforma begleitet Sendungen ohne Verkauf, zum Beispiel Muster, Geschenke oder Reparaturen, oder geht der Rechnung voraus.
+doc:
+# Proformarechnung
+
+|~|3|2|
+| **[Deine Firma=Studio Nordfeld]** // [Deine Anschrift=Mühlenweg 12, 28195 Bremen] // [Deine E-Mail=rechnung@example.com] | **Proforma-Nr.** [Proformanummer=PF-2027-001] // **Datum** [Datum=15.01.2027] // **Gültig bis** [Gültig bis=14.02.2027] |
+
+|~|1|1|
+| **Käufer** // [Käufer=Harms & Lohe AG] // [Anschrift Käufer=Bahnhofstrasse 48, 8001 Zürich, Schweiz] | **Lieferadresse** // [Lieferadresse=Wie Käufer] |
+
+| Ware | Ursprung | Zolltarifnr. | Menge | Einzelwert | Gesamt |
+|=|6|4|5|3|4|4|
+| [Ware 1=Stuhl aus Eiche, neu] | [Ursprung 1=DE] | [Tarifnr. 1] | [Menge 1=4] | [Wert 1=180,00 €] | [Gesamt 1=720,00 €] |
+| [Ware 2] | [Ursprung 2] | [Tarifnr. 2] | [Menge 2] | [Wert 2] | [Gesamt 2] |
+| [Ware 3] | [Ursprung 3] | [Tarifnr. 3] | [Menge 3] | [Wert 3] | [Gesamt 3] |
+
+|~|5|3|2|
+| | Versand | [Versandkosten=85,00 €] |
+| | **Gesamtwert** | **[Gesamtwert=805,00 €]** |
+
+|=|1|2|
+| **Grund der Ausfuhr** | [Ausfuhrgrund=Verkauf] |
+| **Lieferbedingung (Incoterms)** | [Incoterm=DAP Zürich] |
+| **Netto- / Bruttogewicht** | [Nettogewicht=28 kg] / [Bruttogewicht=33 kg] |
+| **Zahlung** | [Zahlungsbedingung=Vorkasse] |
+
+Dies ist keine Rechnung im Sinne des Umsatzsteuergesetzes. Die Rechnung folgt mit der Lieferung.
+
+sign: [Ort und Datum], [Name und Unterschrift]
+=== price-list
+cat: business
+pop: 62
+style: modern
+--- en
+slug: price-list-template
+title: Price List Template
+kw: price sheet, rate card, service price list, salon price list, price listing, pricing template
+desc: Free price list template for Word and PDF, for services and products. With groups, short descriptions and space for terms.
+intro: A one-page price list for a salon, workshop, studio or market stall. Prices are grouped, each with one line that says what is included.
+tips:
+- Name what is included next to every price. It answers the question before it is asked.
+- Put the service you want to sell most at the top of its group.
+- Write "from" only if you can say what the final price depends on.
+- Add a date. Old price lists live on in drawers and photos for years.
+faq:
+? Should I show prices with or without tax?
+! For private customers show the final price including tax wherever that is the rule, as in the EU and the UK. In the US, sales tax is normally added at the till.
+? How often should I update it?
+! Once a year is enough for most small businesses. Announce the change a few weeks ahead and state from which day the new prices apply.
+doc:
+# [Business name=Salon Northfield]
+
+Prices valid from [Valid from=1 January 2027]
+
+## [Group 1=Cutting]
+
+|=|5|1|
+| **[Service 1=Cut and finish]** // [Description 1=Wash, cut and blow-dry, about 60 minutes] | [Price 1=$48] |
+| **[Service 2=Short hair]** // [Description 2=Wash and cut, about 30 minutes] | [Price 2=$32] |
+| **[Service 3=Children up to 12]** // [Description 3=Cut only] | [Price 3=$20] |
+
+## [Group 2=Colour]
+
+|=|5|1|
+| **[Service 4=Roots]** // [Description 4=Up to one inch, with blow-dry] | [Price 4=$65] |
+| **[Service 5=Highlights]** // [Description 5=Depends on length and number] | [Price 5=from $90] |
+
+## [Group 3=Extras]
+
+|=|5|1|
+| [Service 6=Treatment] | [Price 6=$15] |
+| [Service 7=Beard trim] | [Price 7=$12] |
+
+[Terms=Please cancel at least 24 hours ahead. We accept cash and cards.]
+
+^ [Address] | [Phone] | [Opening hours]
+--- de
+slug: preisliste-vorlage
+title: Preisliste Vorlage
+kw: Preisliste Word, Preisliste Friseur, Preisliste Dienstleistung, Preistafel, Preisübersicht, Preisverzeichnis
+desc: Kostenlose Preisliste zum Ausfüllen in Word und PDF, für Dienstleistungen und Produkte. Mit Gruppen und kurzer Beschreibung je Preis.
+intro: Eine Seite für Salon, Werkstatt, Studio oder Marktstand. Die Preise sind gruppiert, und zu jedem steht in einer Zeile, was enthalten ist.
+tips:
+- Schreib neben jeden Preis, was dazugehört. Das beantwortet die Frage, bevor sie gestellt wird.
+- Setze die Leistung nach oben, die du am liebsten verkaufst.
+- Nutze „ab“ nur, wenn du sagen kannst, wovon der Endpreis abhängt.
+- Notiere, ab wann die Preise gelten. Alte Listen überleben jahrelang in Schubladen.
+faq:
+? Muss ich Bruttopreise angeben?
+! Gegenüber Verbrauchern ja. § 3 der Preisangabenverordnung verlangt den Gesamtpreis, also einschließlich Umsatzsteuer und aller sonstigen Preisbestandteile. Schlüsselst du den Preis auf, musst du den Gesamtpreis hervorheben.
+? Und bei Geschäftskunden?
+! Richtet sich die Liste nur an Unternehmen, sind Nettopreise üblich. Schreibe dann deutlich „zzgl. USt.“ dazu und sorge dafür, dass die Liste nicht an Verbraucher geht.
+doc:
+# [Name des Betriebs=Salon Nordfeld]
+
+Preise gültig ab [Gültig ab=1. Januar 2027], einschließlich Umsatzsteuer
+
+## [Gruppe 1=Schnitt]
+
+|=|5|1|
+| **[Leistung 1=Schneiden und Föhnen]** // [Beschreibung 1=Waschen, schneiden, föhnen, etwa 60 Minuten] | [Preis 1=48 €] |
+| **[Leistung 2=Kurzhaar]** // [Beschreibung 2=Waschen und schneiden, etwa 30 Minuten] | [Preis 2=32 €] |
+| **[Leistung 3=Kinder bis 12]** // [Beschreibung 3=Nur Schnitt] | [Preis 3=20 €] |
+
+## [Gruppe 2=Farbe]
+
+|=|5|1|
+| **[Leistung 4=Ansatz]** // [Beschreibung 4=Bis 2 cm, mit Föhnen] | [Preis 4=65 €] |
+| **[Leistung 5=Strähnen]** // [Beschreibung 5=Je nach Länge und Anzahl] | [Preis 5=ab 90 €] |
+
+## [Gruppe 3=Extras]
+
+|=|5|1|
+| [Leistung 6=Pflegekur] | [Preis 6=15 €] |
+| [Leistung 7=Bart trimmen] | [Preis 7=12 €] |
+
+[Hinweise=Bitte sag Termine 24 Stunden vorher ab. Du kannst bar und mit Karte zahlen.]
+
+^ [Adresse] | [Telefon] | [Öffnungszeiten]
+=== one-pager
+cat: business
+pop: 68
+style: modern
+--- en
+slug: one-pager-template
+title: One-Pager and Company Profile Template
+kw: company profile, business one pager, company overview, fact sheet, product one pager, backgrounder
+desc: Free one-pager template for Word and PDF: problem, offer, proof, numbers and contact on a single page. Also works as a company profile.
+intro: Everything a stranger should know about your company or project on one page: the problem, what you offer, proof that it works and what to do next.
+tips:
+- Write the headline as a promise to the customer, not as a description of the company.
+- One number with a source beats three adjectives.
+- Ask someone outside your trade to read it for 30 seconds and then tell you what you do.
+- Finish with one single request: call, visit, reply or invest.
+faq:
+? How is a one-pager different from a pitch deck?
+! The one-pager is read without you, the deck supports your talk. Send the page before a meeting and show the slides during it.
+? How long is a company profile?
+! One page is enough for customers and the press. Tenders and banks sometimes ask for two to four pages with figures, references and certificates.
+doc:
+# [Headline=Repaired chairs instead of new ones]
+
+**[Company=Northfield Studio]** | [Tagline=We restore office furniture for companies in Colorado]
+
+## The problem
+
+[Problem=Offices throw away chairs because one part is broken. New ones cost five times as much as a repair.]
+
+## What we do
+
+- [Offer 1=We collect, repair and return within ten days]
+- [Offer 2=Fixed price per chair, agreed in advance]
+- [Offer 3=Two-year guarantee on every repair]
+
+## In numbers
+
+|=|1|1|1|
+| **[Number 1=1,400]** // [Number 1 meaning=chairs repaired in 2026] | **[Number 2=62]** // [Number 2 meaning=companies as regular customers] | **[Number 3=80%]** // [Number 3 meaning=saved compared with buying new] |
+
+## What customers say
+
+"[Quote=They were quicker than our supplier could deliver a single new chair.]"
+[Quote source=Name, position, company]
+
+## Company facts
+
+|=|1|3|
+| **Founded** | [Founded=2021, Denver] |
+| **Team** | [Team=9 people] |
+| **Customers** | [Customers=Offices with 20 to 500 seats] |
+| **Managed by** | [Managed by] |
+
+## Next step
+
+[Next step=Send us a photo of one chair and you will have a price the same day.]
+[Contact name] | [Phone] | [Email] | [Website]
+--- de
+slug: firmenprofil-one-pager-vorlage
+title: Firmenprofil und One-Pager Vorlage
+kw: Unternehmensprofil, Firmenportrait, One Pager, Unternehmensvorstellung, Factsheet, Firmenbeschreibung
+desc: Kostenlose Vorlage für Firmenprofil und One-Pager in Word und PDF: Problem, Angebot, Belege, Zahlen und Kontakt auf einer Seite.
+intro: Alles, was Fremde über deine Firma oder dein Projekt wissen müssen, auf einer Seite: das Problem, dein Angebot, Belege dafür und der nächste Schritt.
+tips:
+- Formuliere die Überschrift als Nutzen für die Kundschaft und nicht als Beschreibung der Firma.
+- Eine Zahl mit Quelle schlägt drei Adjektive.
+- Lass jemanden ohne Fachwissen 30 Sekunden lesen und dann erklären, was ihr macht.
+- Bitte am Ende um genau eine Sache: anrufen, vorbeikommen, antworten oder investieren.
+faq:
+? Was gehört in ein Unternehmensprofil?
+! Was ihr anbietet und für wen, seit wann es euch gibt, wie viele Leute mitarbeiten, zwei bis drei belegte Zahlen, eine Referenz und ein Kontakt mit Namen.
+? Wann nehme ich einen One-Pager statt einer Präsentation?
+! Immer, wenn du nicht dabei bist: als Anhang, als Auslage am Messestand oder für die Presse. Die Präsentation begleitet dagegen deinen Vortrag.
+doc:
+# [Überschrift=Reparierte Stühle statt neuer]
+
+**[Firma=Studio Nordfeld]** | [Untertitel=Wir erneuern Büromöbel für Unternehmen in Bremen]
+
+## Das Problem
+
+[Problem=Büros werfen Stühle weg, weil ein Teil kaputt ist. Neue kosten fünfmal so viel wie eine Reparatur.]
+
+## Unser Angebot
+
+- [Angebot 1=Abholen, reparieren und zurückbringen in zehn Tagen]
+- [Angebot 2=Festpreis pro Stuhl, vorher vereinbart]
+- [Angebot 3=Zwei Jahre Garantie auf jede Reparatur]
+
+## In Zahlen
+
+|=|1|1|1|
+| **[Zahl 1=1.400]** // [Bedeutung Zahl 1=Stühle im Jahr 2026 repariert] | **[Zahl 2=62]** // [Bedeutung Zahl 2=Unternehmen als Stammkunden] | **[Zahl 3=80 %]** // [Bedeutung Zahl 3=günstiger als ein Neukauf] |
+
+## Das sagen Kunden
+
+„[Zitat=Ihr wart schneller, als unser Lieferant einen einzigen neuen Stuhl bringen konnte.]“
+[Quelle Zitat=Name, Funktion, Firma]
+
+## Steckbrief
+
+|=|1|3|
+| **Gegründet** | [Gegründet=2021 in Bremen] |
+| **Team** | [Team=9 Personen] |
+| **Kunden** | [Kunden=Büros mit 20 bis 500 Plätzen] |
+| **Leitung** | [Leitung] |
+
+## Nächster Schritt
+
+[Nächster Schritt=Schicken Sie uns ein Foto von einem Stuhl. Den Preis erhalten Sie noch am selben Tag.]
+[Ansprechperson] | [Telefon] | [E-Mail] | [Website]
+=== brochure
+cat: business
+pop: 75
+style: panels
+land: 1
+--- en
+slug: tri-fold-brochure-template
+title: Tri-Fold Brochure Template for Word
+kw: brochure, trifold brochure, pamphlet, leaflet, three fold brochure, flyer, pamphlet template, handbill
+desc: Free tri-fold brochure template for Word: two landscape pages with three panels each, in the right order for double-sided printing.
+intro: Two landscape pages with three panels each. The panels are already in the order that works after folding, which is where most home-made brochures go wrong. Outside first, inside second.
+tips:
+- Print double-sided and choose "flip on short edge". With the long edge the inside stands on its head.
+- Fold the right-hand panel of the inside in first, then close the left one over it.
+- The cover needs a promise and a picture, nothing else. Details belong inside.
+- Print one, fold it and give it to someone. If they turn it around twice, the order is wrong.
+faq:
+? In which order are the panels printed?
+! Outside page from left to right: the flap that folds in, the back, the cover. Inside page: the three panels from left to right as they are read.
+? What is the difference between a brochure, a leaflet and a flyer?
+! A flyer is a single unfolded sheet. A leaflet is folded, like this one. Brochure is often used for both, but strictly means several bound pages.
+? Can I fold it by hand?
+! Yes. A letter sheet folds into three panels of about 3 2/3 inches. Make the panel that folds inward 1/16 inch narrower, so it does not bulge.
+doc:
+|~|1|1|1|
+| **[Flap title=Did you know?]** // // [Flap text=A surprising fact or a short story that makes people open the brochure.] // // [Flap text 2=Two or three more sentences.] | **[Company=Northfield Studio]** // // [Address=12 Mill Lane, Denver, CO 80202] // [Phone=(303) 555-0142] // [Website=example.com] // // [Opening hours=Monday to Friday, 9 am to 5 pm] | // // // // **[Cover headline=Your promise in five words]** // // [Cover subline=For whom it is and what they get] // // [Picture on the cover] // // // [Company=Northfield Studio] |
+
+~~~
+
+|~|1|1|1|
+| **[Panel 1 title=The problem]** // // [Panel 1 text=Describe the situation your readers know from their own life.] // // [Panel 1 detail=Say what it costs them: time, money or nerves.] | **[Panel 2 title=What we do]** // // [Panel 2 text=Explain your offer in three short steps.] // // 1. [Step 1] // 2. [Step 2] // 3. [Step 3] | **[Panel 3 title=What it costs]** // // [Panel 3 text=Name a price or an example.] // // [Offer=Special offer with a date] // // **[Call to action=Call us or drop in]** // [Phone=(303) 555-0142] |
+--- de
+slug: faltblatt-flyer-vorlage
+title: Faltblatt Vorlage für Word (Wickelfalz)
+kw: Flyer Vorlage Word, Broschüre Vorlage, Folder Vorlage, Falzflyer, Prospekt, Dreifach gefaltet, Infoblatt
+desc: Kostenlose Faltblatt-Vorlage für Word: DIN A4 quer mit je drei Spalten vorn und hinten, richtig angeordnet für Wickelfalz und Duplexdruck.
+intro: Zwei Seiten DIN A4 quer mit je drei Spalten. Die Spalten stehen schon in der Reihenfolge, die nach dem Falten stimmt. Genau daran scheitern die meisten selbst gemachten Faltblätter. Erst außen, dann innen.
+tips:
+- Drucke beidseitig und wähle „Über kurze Kante spiegeln“. Bei der langen Kante steht die Innenseite auf dem Kopf.
+- Falte zuerst die rechte Spalte der Innenseite nach innen, dann die linke darüber.
+- Die Titelseite braucht ein Versprechen und ein Bild. Einzelheiten kommen nach innen.
+- Drucke eins, falte es und gib es jemandem. Wer es zweimal dreht, findet den Anfang nicht.
+faq:
+? In welcher Reihenfolge stehen die Seiten?
+! Außen von links nach rechts: eingeklappte Seite, Rückseite, Titel. Innen stehen die drei Spalten so, wie sie gelesen werden.
+? Wie breit sind die Seiten?
+! DIN A4 quer ergibt drei Spalten zu 99 mm. Die Seite, die nach innen geklappt wird, sollte 1 bis 2 mm schmaler sein, damit nichts knickt.
+? Brauche ich auf einem Flyer ein Impressum?
+! Für gedruckte Flyer gilt das Presserecht der Bundesländer. Es verlangt für viele Druckwerke Name und Anschrift von Druckerei und Verlag oder Herausgeber. Eine kleine Zeile mit Name und Adresse auf der Rückseite ist deshalb sinnvoll.
+doc:
+|~|1|1|1|
+| **[Titel Klappe=Wusstest du schon?]** // // [Text Klappe=Eine überraschende Tatsache oder kurze Geschichte, die neugierig macht.] // // [Text Klappe 2=Zwei oder drei weitere Sätze.] | **[Firma=Studio Nordfeld]** // // [Adresse=Mühlenweg 12, 28195 Bremen] // [Telefon=0421 123456] // [Website=example.com] // // [Öffnungszeiten=Montag bis Freitag, 9 bis 17 Uhr] // // [Herausgeber=V. i. S. d. P.: Name, Anschrift] | // // // // **[Titelzeile=Dein Versprechen in fünf Worten]** // // [Unterzeile=Für wen es ist und was es bringt] // // [Bild auf dem Titel] // // // [Firma=Studio Nordfeld] |
+
+~~~
+
+|~|1|1|1|
+| **[Titel Spalte 1=Das Problem]** // // [Text Spalte 1=Beschreibe eine Lage, die deine Leser aus dem eigenen Alltag kennen.] // // [Detail Spalte 1=Sag, was sie kostet: Zeit, Geld oder Nerven.] | **[Titel Spalte 2=Was wir tun]** // // [Text Spalte 2=Erkläre dein Angebot in drei kurzen Schritten.] // // 1. [Schritt 1] // 2. [Schritt 2] // 3. [Schritt 3] | **[Titel Spalte 3=Was es kostet]** // // [Text Spalte 3=Nenne einen Preis oder ein Beispiel.] // // [Aktion=Angebot mit Datum] // // **[Aufforderung=Ruf an oder komm vorbei]** // [Telefon=0421 123456] |
+=== newsletter
+cat: business
+pop: 72
+style: modern
+--- en
+slug: newsletter-template
+title: Newsletter Template for Word
+kw: newsletter word, school newsletter, company newsletter, club newsletter, printable newsletter, newsletter layout
+desc: Free newsletter template for Word and PDF, for clubs, schools and teams: lead story, short news, dates and a face of the month.
+intro: Two pages for a club, school, neighbourhood or team: one lead story, three short items, the dates and a portrait. Set the text once and reuse the frame every month.
+tips:
+- Start with the news that changes something for the readers, not with greetings from the board.
+- Keep short items under 60 words. Those who want more can ask or click.
+- Print names. People read a newsletter when somebody they know is in it.
+- Collect dates all month in one file, so the last page is finished before you start.
+faq:
+? How often should a newsletter come out?
+! As often as you have real news, and always on the same day. A reliable quarterly issue is better than a monthly one that skips.
+? May I email it to everybody?
+! Send it to members or customers who agreed to it. In the EU and the UK you need consent for advertising by email, and every issue needs a simple way to unsubscribe.
+doc:
+# [Newsletter name=Harbour Street News]
+
+[Issue=Issue 1] | [Month=January 2027] | [Publisher=Harbour Street Residents' Association]
+
+----
+
+## [Lead headline=The playground reopens on 6 March]
+
+[Lead opening=Say in two sentences what happened, when and for whom it matters.]
+
+[Lead body=Tell the story: how it came about, who did the work, what it cost. Quote one person.]
+
+[Lead next=Finish with what readers can do now and where to find out more.]
+
+## In brief
+
+|=|1|1|1|
+| **[Short 1 headline]** // [Short 1 text=Three or four sentences.] | **[Short 2 headline]** // [Short 2 text=Three or four sentences.] | **[Short 3 headline]** // [Short 3 text=Three or four sentences.] |
+
+~~~
+
+## Dates
+
+| Date | What | Where |
+|=|2|4|3|
+| [Date 1] | [Event 1] | [Place 1] |
+| [Date 2] | [Event 2] | [Place 2] |
+| [Date 3] | [Event 3] | [Place 3] |
+| [Date 4] | [Event 4] | [Place 4] |
+
+## Face of the month: [Person]
+
+[Portrait text=Three questions and three short answers. What are you working on? What do few people know about you? What do you wish for the street?]
+
+## Thank you
+
+[Thanks=Name the people who helped this month and what they did.]
+
+## Wanted
+
+- [Wanted 1=Two people for the kitchen on 6 March]
+- [Wanted 2=A ladder, for one weekend]
+
+----
+
+^ [Publisher=Harbour Street Residents' Association] | Editor: [Editor] | [Email] | Next issue: [Next issue]
+--- de
+slug: newsletter-vorlage
+title: Newsletter Vorlage für Word
+kw: Vereinszeitung, Newsletter Word, Rundbrief, Schulzeitung, Infobrief, Mitarbeiterzeitung, Vereinsnachrichten
+desc: Kostenlose Newsletter-Vorlage für Word und PDF, für Verein, Schule und Team: Aufmacher, Kurzmeldungen, Termine und Porträt.
+intro: Zwei Seiten für Verein, Schule, Nachbarschaft oder Team: ein Aufmacher, drei Kurzmeldungen, die Termine und ein Porträt. Einmal einrichten und jeden Monat wiederverwenden.
+tips:
+- Beginne mit der Nachricht, die für die Leser etwas ändert, und nicht mit Grüßen des Vorstands.
+- Halte Kurzmeldungen unter 60 Wörtern. Wer mehr wissen will, fragt nach.
+- Nenne Namen. Gelesen wird, worin Bekannte vorkommen.
+- Sammle Termine den ganzen Monat in einer Datei, dann ist die letzte Seite schon fertig.
+faq:
+? Darf ich den Newsletter an alle Adressen mailen?
+! Werbung per E-Mail braucht in der Regel eine Einwilligung (§ 7 UWG), und jede Ausgabe braucht eine einfache Abmeldung. Vereine dürfen Mitglieder über das Vereinsleben informieren, sollten Werbung für Dritte aber heraushalten.
+? Braucht eine Vereinszeitung ein Impressum?
+! Ja, in den meisten Fällen. Die Landespressegesetze verlangen bei regelmäßig erscheinenden Druckwerken Angaben zu Herausgeber und verantwortlicher Person. Im Fuß der Vorlage ist dafür Platz.
+doc:
+# [Name des Newsletters=Hafenstraße aktuell]
+
+[Ausgabe=Ausgabe 1] | [Monat=Januar 2027] | [Herausgeber=Nachbarschaftsverein Hafenstraße e. V.]
+
+----
+
+## [Schlagzeile=Der Spielplatz öffnet am 6. März]
+
+[Einstieg=Sag in zwei Sätzen, was passiert ist, wann und für wen es wichtig ist.]
+
+[Haupttext=Erzähl die Geschichte: wie es dazu kam, wer mitgemacht hat, was es gekostet hat. Lass eine Person zu Wort kommen.]
+
+[Ausblick=Schreib zum Schluss, was die Leser jetzt tun können und wo sie mehr erfahren.]
+
+## Kurz gemeldet
+
+|=|1|1|1|
+| **[Titel Meldung 1]** // [Meldung 1=Drei bis vier Sätze.] | **[Titel Meldung 2]** // [Meldung 2=Drei bis vier Sätze.] | **[Titel Meldung 3]** // [Meldung 3=Drei bis vier Sätze.] |
+
+~~~
+
+## Termine
+
+| Datum | Was | Wo |
+|=|2|4|3|
+| [Datum 1] | [Termin 1] | [Ort 1] |
+| [Datum 2] | [Termin 2] | [Ort 2] |
+| [Datum 3] | [Termin 3] | [Ort 3] |
+| [Datum 4] | [Termin 4] | [Ort 4] |
+
+## Gesicht des Monats: [Person]
+
+[Porträt=Drei Fragen, drei kurze Antworten. Woran arbeitest du? Was wissen wenige über dich? Was wünschst du dir für die Straße?]
+
+## Danke
+
+[Dank=Nenne die Leute, die diesen Monat geholfen haben, und was sie getan haben.]
+
+## Gesucht
+
+- [Gesuch 1=Zwei Leute für die Küche am 6. März]
+- [Gesuch 2=Eine Leiter für ein Wochenende]
+
+----
+
+^ Herausgeber: [Herausgeber=Nachbarschaftsverein Hafenstraße e. V.] | Verantwortlich: [Verantwortlich=Name, Anschrift] | [E-Mail] | Nächste Ausgabe: [Nächste Ausgabe]

@@ -1,0 +1,496 @@
+=== comic-strip
+cat: school
+pop: 72
+print: comic
+--- en
+slug: comic-strip-template
+title: Comic Strip Template to Print
+kw: blank comic strip, comic book page, comic panels, comic layout, storyboard for kids, speech bubbles, graphic novel page
+desc: Free printable comic strip templates: six panels, an action page, a nine-panel grid and a sheet of speech bubbles to cut out. PDF and SVG.
+intro: Three empty comic pages and one page of speech bubbles to cut out and glue in. Start with the six even panels; use the page with slanted frames when something exciting happens.
+tips:
+- Write the last panel first. A comic works when it moves towards something.
+- Put the first speaker on the left, because bubbles are read from left to right.
+- Draw the bubbles before the characters, otherwise there is never enough room for text.
+- Sketch in pencil, trace with a black pen, erase, then colour.
+faq:
+? How many panels does a comic strip have?
+! Newspaper strips have three or four. A full comic page usually has five to nine.
+? How can teachers use this?
+! Pupils can retell a chapter, a historical event or an experiment in six panels. It shows quickly who has understood the order of events.
+--- de
+slug: comic-vorlage
+title: Comic Vorlage zum Ausdrucken
+kw: Comic Vorlage leer, Comic Panels, Comicstrip, Comic zeichnen, Sprechblasen Vorlage, Bildergeschichte, Comic Seite
+desc: Kostenlose Comic-Vorlagen zum Ausdrucken: sechs Panels, Action-Seite, Neuner-Raster und Sprechblasen zum Ausschneiden. PDF und SVG.
+intro: Drei leere Comicseiten und eine Seite mit Sprechblasen zum Ausschneiden und Einkleben. Beginne mit den sechs gleichen Bildern. Die Seite mit den schrägen Rahmen passt, wenn etwas Spannendes passiert.
+tips:
+- Überlege dir zuerst das letzte Bild. Ein Comic braucht ein Ziel.
+- Wer zuerst spricht, steht links, denn Sprechblasen werden von links nach rechts gelesen.
+- Zeichne die Blasen vor den Figuren, sonst reicht der Platz für den Text nie.
+- Erst Bleistift, dann schwarzer Stift, radieren und zuletzt Farbe.
+faq:
+? Wie viele Bilder hat ein Comicstrip?
+! In Zeitungen drei bis vier. Eine ganze Comicseite hat meist fünf bis neun.
+? Wie lässt sich das im Unterricht nutzen?
+! Kinder erzählen ein Kapitel, ein Ereignis aus der Geschichte oder einen Versuch in sechs Bildern nach. Man sieht schnell, wer die Reihenfolge verstanden hat.
+=== wanted-poster
+cat: events
+pop: 73
+print: wanted
+--- en
+slug: wanted-poster-template
+title: Wanted Poster Template to Print
+kw: wild west poster, wanted sign, western poster, most wanted, pirate party poster, one piece style poster, reward poster
+desc: Free printable wanted poster in Western style with room for a photo, a name and a reward. In colour and in black outline. PDF and SVG.
+intro: A Wild West poster for birthdays, treasure hunts, classrooms and team walls. One page with an old-paper background, one with lines only for coloured paper.
+tips:
+- Print the line version on brown kraft paper. It looks older than any printed background.
+- For real edges, tear the paper along a ruler and dab it with cold black tea.
+- Take the portraits in front of a plain wall with a serious face. That is half the fun.
+faq:
+? What size is the photo area?
+! 118 by 104 mm. A 4 x 6 inch photo in landscape is a little too wide, so trim the sides.
+? What can I use it for in class?
+! For a character from a book, an author or a villain from history: draw the portrait, give the reason and set a fitting reward.
+--- de
+slug: steckbrief-gesucht-wanted-vorlage
+title: Wanted Poster Vorlage: Gesucht-Plakat
+kw: Wanted Plakat, Wilder Westen Steckbrief, Fahndungsplakat, Cowboy Geburtstag, Piratenparty Plakat, Kopfgeld Poster
+desc: Kostenloses Gesucht-Plakat im Westernstil zum Ausdrucken, mit Platz für Foto, Namen und Belohnung. Farbig und als Umriss. PDF, SVG.
+intro: Ein Plakat aus dem Wilden Westen für Geburtstag, Schatzsuche, Klassenzimmer oder Bürowand. Eine Seite mit altem Papier als Hintergrund, eine nur mit Linien für farbiges Papier.
+tips:
+- Drucke die Linienfassung auf Packpapier. Das wirkt älter als jeder gedruckte Hintergrund.
+- Reiß die Ränder am Lineal entlang und betupfe sie mit kaltem Schwarztee.
+- Mach die Porträts vor einer leeren Wand mit ernstem Blick. Das ist der halbe Spaß.
+faq:
+? Wie groß ist das Fotofeld?
+! 118 mal 104 mm. Ein Foto in 10 x 15 cm quer ist etwas zu breit, schneide es seitlich zu.
+? Wie passt das zum Unterricht?
+! Als Steckbrief für eine Romanfigur oder einen Bösewicht aus der Geschichte: Porträt zeichnen, Grund nennen, passende Belohnung aussetzen.
+=== vision-board
+cat: planner
+pop: 74
+print: vision
+--- en
+slug: vision-board-template
+title: Vision Board Template to Print
+kw: vision board, dream board, goal board, vision board 2027, vision board printable, manifestation board, mood board
+desc: Free printable vision board with eight areas of life, a word of the year and a second page that turns pictures into first steps. PDF, SVG.
+intro: Eight fields for pictures and one for the word of the year. The second page asks the question most vision boards leave out: what is the first small step?
+tips:
+- Collect more pictures than you need and throw out half. What is left matters.
+- Choose pictures of doing something, not only of having something.
+- Hang it where you stand still every day: next to the mirror, the kettle or the desk.
+- Fill in the second page the same evening, while you still know why you chose each picture.
+faq:
+? Does a vision board work?
+! It does not grant wishes. It helps you decide what matters and reminds you of it. Studies on goal setting favour concrete plans with a time and place, which is why page two is here.
+? Which size should I print?
+! One page fits a notebook. For the wall, enlarge the PDF to 11 x 17 inches; it stays sharp.
+--- de
+slug: vision-board-vorlage
+title: Vision Board Vorlage zum Ausdrucken
+kw: Visionboard, Zielcollage, Traumcollage, Vision Board 2027, Wunschcollage, Jahresziele, Moodboard
+desc: Kostenloses Vision Board zum Ausdrucken: acht Lebensbereiche, Wort des Jahres und eine zweite Seite für die ersten Schritte. PDF, SVG.
+intro: Acht Felder für Bilder und eines für das Wort des Jahres. Die zweite Seite stellt die Frage, die den meisten Vision Boards fehlt: Was ist der erste kleine Schritt?
+tips:
+- Sammle mehr Bilder, als du brauchst, und wirf die Hälfte wieder weg. Was bleibt, ist wichtig.
+- Nimm Bilder, auf denen etwas getan wird, statt nur Dinge zum Haben.
+- Häng es dorthin, wo du jeden Tag kurz stehst: neben Spiegel, Wasserkocher oder Schreibtisch.
+- Fülle die zweite Seite noch am selben Abend aus, solange du weißt, warum du jedes Bild gewählt hast.
+faq:
+? Bringt ein Vision Board etwas?
+! Es erfüllt keine Wünsche. Es hilft dir zu entscheiden, was zählt, und erinnert dich daran. Untersuchungen zu Zielen sprechen für konkrete Pläne mit Zeit und Ort. Dafür ist die zweite Seite da.
+? Welche Größe ist sinnvoll?
+! DIN A4 passt ins Notizbuch. Für die Wand kannst du das PDF ohne Verlust auf A3 vergrößern.
+=== gingerbread-house
+cat: crafts
+pop: 76
+print: gingerbread
+--- en
+slug: gingerbread-house-template
+title: Gingerbread House Template to Print
+kw: gingerbread house pattern, gingerbread cutouts, printable gingerbread house, cookie house, christmas baking, gingerbread house pieces
+desc: Free printable gingerbread house template with exact sizes: front, sides, roof, chimney, trees and building instructions. PDF and SVG.
+intro: All the pieces for a house about 6 inches wide and long, on three pages, plus trees, a window and a chimney. The pieces fit together, and the order for building is printed next to them.
+tips:
+- Build a paper model first with adhesive tape. It takes ten minutes and shows you how the parts go together.
+- Use a firm dough without much baking powder, so the walls do not puff up.
+- Trim the edges while the biscuits are still warm. Cold gingerbread breaks.
+- Make the icing so thick that a spoon stands in it: one egg white to about 200 g of icing sugar.
+faq:
+? How much dough do I need?
+! About 1 kg of finished dough, rolled out to 5 mm, is enough for the house and the extras.
+? Can I make the house larger?
+! Yes. Print at 125% on larger paper, but use the same scale for every page. Roll the dough to 6 or 7 mm then.
+? Why does the roof slide off?
+! The icing was too thin or the walls were not dry. Wait an hour before you add the roof and hold it with two cups or cans until it sets.
+--- de
+slug: lebkuchenhaus-vorlage
+title: Lebkuchenhaus Vorlage zum Ausdrucken
+kw: Knusperhaus Vorlage, Hexenhaus Schablone, Lebkuchenhaus Schablone, Lebkuchenhaus Maße, Pfefferkuchenhaus, Weihnachten backen
+desc: Kostenlose Lebkuchenhaus-Schablone mit genauen Maßen: Vorderseite, Wände, Dach, Schornstein, Bäume und Bauanleitung. PDF und SVG.
+intro: Alle Teile für ein Haus von etwa 14 cm Länge und 12 cm Breite auf drei Seiten, dazu Bäume, Fenster und Schornstein. Die Teile passen zusammen und die Reihenfolge beim Bauen steht daneben.
+tips:
+- Bau zuerst ein Modell aus Papier und Klebestreifen. Das dauert zehn Minuten und zeigt, was wohin gehört.
+- Nimm einen festen Teig mit wenig Triebmittel, damit die Wände gerade bleiben.
+- Schneide die Kanten nach, solange das Gebäck warm ist. Kalter Lebkuchen bricht.
+- Der Zuckerguss muss so dick sein, dass ein Löffel darin steht: ein Eiweiß auf etwa 200 g Puderzucker.
+faq:
+? Wie viel Teig brauche ich?
+! Etwa 1 kg fertiger Teig, 5 mm dick ausgerollt, reicht für Haus und Zubehör.
+? Kann ich das Haus größer machen?
+! Ja. Drucke alle Seiten mit derselben Vergrößerung, zum Beispiel 141 % von A4 auf A3, und rolle den Teig dann 7 mm dick aus.
+? Warum rutscht das Dach?
+! Der Guss war zu dünn oder die Wände noch nicht trocken. Warte eine Stunde und stütze das Dach mit Tassen, bis es fest ist.
+=== cupcake
+cat: crafts
+pop: 70
+print: cupcake
+--- en
+slug: cupcake-wrapper-topper-template
+title: Cupcake Wrapper and Topper Template
+kw: cupcake wrapper, cupcake toppers, cupcake template printable, birthday cupcake toppers, muffin wrapper, blank cupcake wrapper
+desc: Free printable cupcake wrappers and 2-inch toppers: scallops, hearts and blank ones, plus 15 toppers. PDF and SVG for cutting machines.
+intro: Wrappers for standard cupcakes and fifteen round toppers. One wrapper has a scalloped pattern, one has hearts and one is blank for your own design.
+tips:
+- Measure one of your baking cases first. The wrapper fits cases that are 5 cm wide at the bottom and 7 cm at the top.
+- Put the wrappers on shortly before serving. Fat from the cake shows through thin paper after a while.
+- For children, tape toppers to paper straws instead of toothpicks.
+- A 2-inch circle punch cuts the toppers in seconds.
+faq:
+? Which paper is best?
+! Card of 160 to 200 g/m² for both. It bends without creasing and stands up well.
+? Can I print directly with food colouring?
+! No, this is a paper template. The wrapper touches only the baking case and the topper sits on a stick above the icing.
+--- de
+slug: cupcake-topper-banderole-vorlage
+title: Cupcake Topper und Banderolen Vorlage
+kw: Muffin Topper, Cupcake Wrapper Vorlage, Muffin Banderole, Cupcake Deko Geburtstag, Topper zum Ausdrucken, Muffinförmchen Schablone
+desc: Kostenlose Banderolen und 5-cm-Topper für Cupcakes und Muffins: Muster, Herzen, blanko und 15 Topper. PDF und SVG zum Plotten.
+intro: Banderolen für normale Muffins und fünfzehn runde Topper. Eine Banderole hat ein Bogenmuster, eine hat Herzen und eine ist leer für deine eigene Idee.
+tips:
+- Miss zuerst eines deiner Förmchen. Die Banderole passt bei 5 cm unten und 7 cm oben.
+- Leg die Banderolen erst kurz vor dem Servieren an. Fett drückt sich durch dünnes Papier.
+- Für kleine Kinder klebst du die Topper besser an Papierhalme als an Zahnstocher.
+- Ein Kreisstanzer mit 5 cm spart viel Schneiderei.
+faq:
+? Welches Papier eignet sich?
+! Tonkarton oder Papier mit 160 bis 200 g/m². Es lässt sich biegen, ohne zu knicken.
+? Darf das Papier den Kuchen berühren?
+! Besser nicht, denn Druckfarbe gehört nicht an Lebensmittel. Die Banderole sitzt außen am Förmchen, der Topper steckt auf dem Stab über der Creme.
+=== t-shirt
+cat: crafts
+pop: 81
+print: tshirt
+--- en
+slug: t-shirt-template
+title: T-Shirt Template: Front and Back Outline
+kw: tshirt template, blank t shirt, shirt outline, t-shirt design template, blank tee, clothing template, order form t shirt
+desc: Free blank T-shirt template to print: front, back and an order sketch for the print shop. Clean outlines as PDF and SVG.
+intro: Outlines of a T-shirt from the front and the back, large enough to draw on. The third page puts both side by side with lines for sizes, colours and quantities, ready to hand to a print shop.
+tips:
+- Place the motif higher than feels right. About 3 inches below the collar looks centred when worn.
+- Draw the print area as a rectangle first. Common maximum sizes are around 12 x 16 inches.
+- Use the SVG if you design on a computer: every seam is its own path.
+- Count your colours. In screen printing each one costs extra.
+faq:
+? Which file should I use in a drawing program?
+! The SVG. It opens in Illustrator, Inkscape, Affinity Designer and Figma, and you can change size and colour without losing quality.
+? Can I use it commercially?
+! Yes, for mock-ups, order forms and lessons, without naming the source. Reselling the template itself is not allowed.
+--- de
+slug: t-shirt-vorlage
+title: T-Shirt Vorlage: Vorder- und Rückseite
+kw: Tshirt Vorlage leer, T-Shirt Umriss, T-Shirt gestalten, Shirt Schablone, Trikot Vorlage, T-Shirt Ausmalbild, Bestellformular T-Shirts
+desc: Kostenlose leere T-Shirt-Vorlage zum Ausdrucken: vorn, hinten und Skizze für die Druckerei. Saubere Umrisse als PDF und SVG.
+intro: Umrisse eines T-Shirts von vorn und hinten, groß genug zum Zeichnen. Die dritte Seite zeigt beide nebeneinander, mit Zeilen für Größen, Farben und Mengen. So kannst du sie direkt der Druckerei geben.
+tips:
+- Setze das Motiv höher, als es richtig scheint. Etwa 8 cm unter dem Kragen wirkt es getragen mittig.
+- Zeichne zuerst die Druckfläche als Rechteck ein. Üblich sind höchstens etwa 30 x 40 cm.
+- Am Computer nimmst du die SVG-Datei, dort ist jede Naht eine eigene Linie.
+- Zähl deine Farben. Im Siebdruck kostet jede extra.
+faq:
+? Mit welchem Programm kann ich die SVG bearbeiten?
+! Zum Beispiel mit Inkscape, Illustrator, Affinity Designer oder Figma. Größe und Farbe lassen sich ohne Qualitätsverlust ändern.
+? Eignet sich das für den Kunstunterricht?
+! Ja. Drucke vorn und hinten auf ein Blatt, lass die Klasse ein Motiv für einen Verein oder ein Buch entwerfen und die Wahl begründen.
+=== flower
+cat: crafts
+pop: 66
+print: flower
+--- en
+slug: flower-template
+title: Flower Template to Print and Cut Out
+kw: flower outline, paper flower template, flower cut out, flower stencil, printable flower, petal template, spring craft
+desc: Free printable flower templates in four sizes plus a layered paper flower with leaves. Clear outlines as PDF and SVG.
+intro: One large flower, a page of different shapes and a layered paper flower with leaves. Use them for windows, cards, felt or as something to colour in.
+tips:
+- For the layered flower, roll each petal over a pencil before you glue.
+- Turn every layer a little, so the petals sit in the gaps of the one below.
+- Use strong colours for window pictures and thin paper for lanterns.
+faq:
+? How do I make a stencil from it?
+! Print on card or an old plastic folder, cut out the inside of the shape and dab the paint on with a nearly dry sponge.
+? Does it work with a Cricut or Silhouette?
+! Yes. Upload the SVG. The centre circle is a separate path, so you can cut it from another colour.
+--- de
+slug: blume-vorlage
+title: Blume Vorlage zum Ausdrucken
+kw: Blumen Vorlage ausschneiden, Blüte Schablone, Papierblumen basteln, Blumen Umriss, Blumen Ausmalbild, Fensterbild Frühling
+desc: Kostenlose Blumen-Vorlagen in vier Größen und eine Papierblume in Lagen mit Blättern. Klare Umrisse als PDF und SVG.
+intro: Eine große Blüte, eine Seite mit verschiedenen Formen und eine mehrlagige Papierblume mit Blättern. Für Fensterbilder, Karten, Filz oder zum Ausmalen.
+tips:
+- Rolle bei der mehrlagigen Blume jedes Blütenblatt über einen Bleistift, bevor du klebst.
+- Dreh jede Lage etwas, damit die Blätter in den Lücken der unteren sitzen.
+- Für Fensterbilder eignet sich Transparentpapier hinter einem Rahmen aus Tonkarton.
+faq:
+? Wie mache ich daraus eine Schablone?
+! Drucke auf Karton oder zeichne die Form auf eine alte Klarsichthülle, schneide das Innere heraus und tupfe die Farbe mit einem fast trockenen Schwamm auf.
+? Kann ich sie mit dem Plotter schneiden?
+! Ja, mit der SVG-Datei. Die Mitte ist ein eigener Pfad und lässt sich in einer anderen Farbe schneiden.
+=== leaf
+cat: crafts
+pop: 60
+print: leaf
+--- en
+slug: leaf-template
+title: Leaf Template to Print
+kw: leaf outline, fall leaf template, maple leaf template, autumn leaves printable, oak leaf, leaf cut out, thankful tree leaves
+desc: Free printable leaf templates: maple, oak, birch, beech and ginkgo, large and small, with veins. PDF and SVG for cutting machines.
+intro: Five leaf shapes you find outside, drawn with their veins: maple, oak, birch, beech and ginkgo. A full-page maple leaf, four medium leaves and twelve small ones for garlands.
+tips:
+- Fold each cut-out along the middle vein. It gives the leaf a lifelike shape.
+- For a thankful tree, use the page of small leaves and write one thing on each.
+- Paint with watercolour and drop in a second colour while it is wet. No two leaves will look the same.
+faq:
+? How do I tell the leaves apart outdoors?
+! Maple has pointed lobes like a hand, oak has rounded ones. Birch is small with a sharp tip, beech is oval with a smooth edge, and ginkgo looks like a fan.
+? What size are the leaves?
+! The large one is about 18 cm wide, the medium ones 9 cm and the small ones 5 cm.
+--- de
+slug: blatt-vorlage
+title: Blätter Vorlage zum Ausdrucken
+kw: Herbstblätter Vorlage, Blatt Umriss, Ahornblatt Vorlage, Eichenblatt, Laubblätter ausschneiden, Herbst basteln, Blätter Schablone
+desc: Kostenlose Blätter-Vorlagen: Ahorn, Eiche, Birke, Buche und Ginkgo, groß und klein, mit Blattadern. PDF und SVG für den Plotter.
+intro: Fünf Blätter, die du draußen findest, mit ihren Adern gezeichnet: Ahorn, Eiche, Birke, Buche und Ginkgo. Ein großes Ahornblatt, vier mittlere und zwölf kleine für Girlanden.
+tips:
+- Falte jedes Blatt entlang der Mittelrippe. Dann wirkt es lebendig.
+- Für einen Wunschbaum nimmst du die Seite mit den kleinen Blättern und schreibst auf jedes einen Wunsch.
+- Male mit Wasserfarbe und tupfe eine zweite Farbe ins Nasse. So gleicht kein Blatt dem anderen.
+faq:
+? Woran erkenne ich die Blätter?
+! Ahorn hat spitze Lappen wie eine Hand, Eiche runde Buchten. Birke ist klein mit scharfer Spitze, Buche oval mit glattem Rand, Ginkgo sieht aus wie ein Fächer.
+? Wie groß sind die Blätter?
+! Das große ist rund 18 cm breit, die mittleren 9 cm, die kleinen 5 cm.
+=== easter-egg
+cat: crafts
+pop: 64
+print: egg
+--- en
+slug: easter-egg-template
+title: Easter Egg Template to Print
+kw: egg outline, blank easter egg, easter egg coloring page, egg cut out, easter craft, printable easter eggs, egg shape
+desc: Free printable Easter egg templates: a large blank egg, a patterned egg to colour and nine small eggs. Clean outlines, PDF and SVG.
+intro: A large blank egg for your own patterns, one with bands of zigzags, flowers, dots, hearts and scales to colour in, and a page of nine small eggs for garlands and egg hunts.
+tips:
+- Number the small eggs and use them as clues for the egg hunt.
+- Cut one egg in two with a zigzag line, join the halves with a paper fastener and hide a chick behind it.
+- Glue scraps of coloured paper on the blank egg and trim the edge afterwards. Even small children manage a neat result.
+faq:
+? How big are the eggs?
+! The large ones are 17.5 by 22.5 cm, the small ones 6 by 7.7 cm.
+? When is Easter in the next years?
+! In the Western churches Easter Sunday falls on 28 March 2027, 16 April 2028 and 1 April 2029.
+--- de
+slug: osterei-vorlage
+title: Osterei Vorlage zum Ausdrucken
+kw: Ostereier Vorlage, Osterei Ausmalbild, Ei Umriss, Ostereier ausschneiden, Osterei leer, Ostern basteln, Ei Schablone
+desc: Kostenlose Osterei-Vorlagen: großes leeres Ei, Ei mit Mustern zum Ausmalen und neun kleine Eier. Klare Umrisse, PDF und SVG.
+intro: Ein großes leeres Ei für eigene Muster, eines mit Bändern aus Zacken, Blüten, Punkten, Herzen und Schuppen zum Ausmalen und eine Seite mit neun kleinen Eiern für Girlanden und Eiersuche.
+tips:
+- Nummeriere die kleinen Eier und nutze sie als Hinweise bei der Eiersuche.
+- Schneide ein Ei im Zickzack durch, verbinde die Hälften mit einer Musterklammer und verstecke ein Küken dahinter.
+- Lass Kleinkinder bunte Papierschnipsel auf das leere Ei kleben und schneide den Rand danach sauber.
+faq:
+? Wie groß sind die Eier?
+! Die großen 17,5 mal 22,5 cm, die kleinen 6 mal 7,7 cm.
+? Wann ist Ostern in den nächsten Jahren?
+! Ostersonntag ist am 28. März 2027, am 16. April 2028 und am 1. April 2029.
+=== circles
+cat: crafts
+pop: 61
+print: circles
+--- en
+slug: circle-template
+title: Circle Template to Print (2.5 to 19 cm)
+kw: circle outline, round template, printable circles, 2 inch circle template, circle stencil, pie chart blank, clock face blank
+desc: Free printable circle templates from 2.5 to 19 cm with marked centres, plus a circle divided into 12 parts. PDF and SVG, true to size.
+intro: Circles with exact diameters, each with its centre marked and its size written inside. Also a circle in twelve equal parts for clocks, spinners and fractions.
+tips:
+- Set print scaling to 100%, then measure one circle before you cut a whole batch.
+- Turn the paper, not the scissors. The curve comes out much smoother.
+- For large numbers, trace one circle on card and use it as a pattern.
+faq:
+? Which sizes are included?
+! 19, 12, 9, 8, 6, 5, 4 and 2.5 cm. In inches that is about 7 1/2, 4 3/4, 3 1/2, 3 1/8, 2 3/8, 2, 1 5/8 and 1.
+? How do I get another diameter?
+! Divide the size you want by the size on the page and print at that percentage. For 7 cm from the 6 cm circle, that is 117%.
+--- de
+slug: kreis-vorlage
+title: Kreis Vorlage zum Ausdrucken (2,5 bis 19 cm)
+kw: Kreise zum Ausschneiden, runde Schablone, Kreisschablone, Kreis 10 cm, Zifferblatt leer, Kreisdiagramm leer, Glücksrad Vorlage
+desc: Kostenlose Kreis-Vorlagen von 2,5 bis 19 cm mit Mittelpunkt, dazu ein Kreis in 12 Teilen. PDF und SVG in Originalgröße.
+intro: Kreise mit genauem Durchmesser, jeweils mit markiertem Mittelpunkt und eingetragener Größe. Dazu ein Kreis in zwölf gleichen Teilen für Uhren, Glücksräder und Bruchrechnen.
+tips:
+- Stelle die Skalierung auf 100 % und miss einen Kreis nach, bevor du viele schneidest.
+- Dreh das Papier und nicht die Schere. So wird der Bogen glatt.
+- Für große Mengen überträgst du einen Kreis auf Karton und nimmst ihn als Schablone.
+faq:
+? Welche Größen sind dabei?
+! 19, 12, 9, 8, 6, 5, 4 und 2,5 cm Durchmesser.
+? Wie bekomme ich eine andere Größe?
+! Teile den gewünschten Durchmesser durch den auf der Seite und drucke mit diesem Prozentwert. Für 10 cm aus dem 9-cm-Kreis sind das 111 %.
+=== postcard
+cat: crafts
+pop: 67
+print: postcard
+--- en
+slug: postcard-template
+title: Postcard Template to Print
+kw: blank postcard, postcard back, postcard layout, printable postcard, postcard front and back, make your own postcard
+desc: Free printable postcard template, four per page: fronts with pictures, greeting and photo grid, backs with address lines. PDF and SVG.
+intro: Four postcards per sheet. The first page has the fronts: a landscape, a greeting, an empty card to draw on and a grid for photos. The second has the backs with a stamp box and address lines.
+tips:
+- Print both pages on one sheet of card, double-sided, and cut along the dashed lines.
+- Do one sheet on normal paper first and hold it up to the light to check that the cuts line up.
+- Write with a ballpoint pen. Gel ink smears on smooth card.
+faq:
+? What size are the cards?
+! A quarter of the sheet: 5 1/2 x 4 1/4 inches on Letter and 148 x 105 mm on A4.
+? Do they qualify for the US postcard rate?
+! The USPS accepts cards between 3 1/2 x 5 inches and 4 1/4 x 6 inches at that rate, if they are 0.007 to 0.016 inches thick. The Letter size fits, but use card of about 80 lb cover or more.
+--- de
+slug: postkarte-vorlage
+title: Postkarte Vorlage zum Ausdrucken
+kw: Postkarten Vorlage leer, Postkarte Rückseite, Postkarte selbst gestalten, Postkarte A6, Postkarte Vorder- und Rückseite, Grußkarte
+desc: Kostenlose Postkarten-Vorlage in A6, vier pro Blatt: Vorderseiten mit Motiv, Gruß und Fotoraster, Rückseite mit Adressfeld. PDF, SVG.
+intro: Vier Postkarten pro Blatt. Die erste Seite zeigt die Vorderseiten: eine Landschaft, einen Gruß, eine leere Karte zum Zeichnen und ein Raster für Fotos. Die zweite enthält die Rückseiten mit Markenfeld und Adresszeilen.
+tips:
+- Drucke beide Seiten auf ein Blatt Karton und schneide entlang der gestrichelten Linien.
+- Mach einen Probedruck auf normalem Papier und halte ihn gegen das Licht.
+- Schreib mit Kugelschreiber. Gelstifte verschmieren auf glattem Karton.
+faq:
+? Welche Größe haben die Karten?
+! DIN A6, also 148 mal 105 mm.
+? Kann ich sie normal verschicken?
+! Ja, wenn der Karton fest genug ist. Für Postkarten verlangt die Post ein Papiergewicht zwischen 150 und 500 g/m². Schau vor dem Versand auf die aktuellen Preise und Maße bei deutschepost.de.
+=== photo-frame
+cat: crafts
+pop: 65
+print: frame
+--- en
+slug: photo-frame-template
+title: Printable Photo Frame Template
+kw: instant photo template, photo card template, picture frame template, paper photo frame, photo strip, scrapbook frame, 4x6 frame
+desc: Free printable photo frames: instant-photo cards in two sizes and a decorated paper frame for 4 x 6 prints. PDF and SVG.
+intro: White frames in the style of instant photos, four large or twelve small ones per page, and a big frame with stars to colour in for a 4 × 6 inch photo.
+tips:
+- Cut out the window with a craft knife and glue the photo behind it, or simply stick the photo on top.
+- Write the place and date in the wide margin right away.
+- Hang a row on string with small pegs. It is easy to swap pictures later.
+- Print on card of 200 g/m² or more, so the frames do not curl.
+faq:
+? How large must the photos be?
+! 79 x 79 mm for the large cards and 48 x 48 mm for the small ones. Crop your picture to a square first.
+? How do I put a photo in on the computer?
+! Open the SVG in a drawing program or import the PDF, place your picture over the grey field and send the frame to the front.
+--- de
+slug: fotorahmen-vorlage
+title: Fotorahmen Vorlage zum Ausdrucken
+kw: Sofortbild Vorlage, Bilderrahmen Vorlage, Fotorahmen basteln, Papierrahmen, Fotokarte Vorlage, Passepartout, Scrapbook Rahmen
+desc: Kostenlose Fotorahmen zum Ausdrucken: Karten im Sofortbild-Stil in zwei Größen und ein Schmuckrahmen für 10 x 15 cm. PDF und SVG.
+intro: Weiße Rahmen im Stil von Sofortbildern, vier große oder zwölf kleine pro Seite, und ein großer Rahmen mit Sternen zum Ausmalen für ein Foto in 10 × 15 cm.
+tips:
+- Schneide das Fenster mit dem Cutter aus und klebe das Foto dahinter oder klebe es einfach oben auf.
+- Schreib Ort und Datum gleich auf den breiten Rand.
+- Mit kleinen Klammern an einer Schnur lassen sich die Bilder leicht austauschen.
+- Ab 200 g/m² wellen sich die Rahmen nicht.
+faq:
+? Wie groß müssen die Fotos sein?
+! 79 x 79 mm für die großen und 48 x 48 mm für die kleinen Karten. Schneide dein Bild vorher quadratisch zu.
+? Wie setze ich ein Foto am Computer ein?
+! Öffne die SVG in einem Zeichenprogramm, leg dein Bild über das graue Feld und schiebe den Rahmen in den Vordergrund.
+=== shopping-list
+cat: planner
+pop: 71
+print: shopping
+--- en
+slug: shopping-list-template
+title: Shopping List Template to Print
+kw: grocery list template, printable grocery list, weekly shopping list, shopping checklist, supermarket list, blank shopping list
+desc: Free printable shopping list sorted by supermarket aisle, plus a simple two-up list with tick boxes. PDF for Letter and A4.
+intro: One list sorted by the areas of a supermarket, so you walk each aisle only once, and one plain list that you cut in half for two weeks.
+tips:
+- Hang the list on the fridge and write things down when you open the last pack.
+- Plan the meals first, then the list. That is what saves money, not the list itself.
+- Look into the fridge and freezer before you go.
+- Write amounts next to the items if somebody else does the shopping.
+faq:
+? In which order should I shop?
+! Dry goods first, chilled and frozen food last, so the cold chain is broken as briefly as possible.
+? Can I reuse the page?
+! Yes. Laminate it or put it in a clear sleeve and write with a whiteboard marker.
+--- de
+slug: einkaufsliste-vorlage
+title: Einkaufsliste Vorlage zum Ausdrucken
+kw: Einkaufszettel Vorlage, Einkaufsliste leer, Wocheneinkauf Liste, Einkaufsliste PDF, Einkaufsplaner, Lebensmittel Liste
+desc: Kostenlose Einkaufsliste zum Ausdrucken, sortiert nach Abteilungen, dazu ein schlichter Einkaufszettel zum Halbieren. PDF in A4.
+intro: Eine Liste nach den Abteilungen im Supermarkt, damit du durch jeden Gang nur einmal gehst, und ein schlichter Zettel, den du halbierst und für zwei Wochen nutzt.
+tips:
+- Häng die Liste an den Kühlschrank und schreib auf, was fehlt, sobald du die letzte Packung öffnest.
+- Plane erst die Mahlzeiten und dann den Einkauf. Das spart Geld, nicht die Liste allein.
+- Schau vor dem Losgehen in Kühlschrank und Gefrierfach.
+- Notiere Mengen, wenn jemand anderes einkauft.
+faq:
+? In welcher Reihenfolge kaufe ich am besten ein?
+! Trockene Vorräte zuerst, Gekühltes und Gefrorenes zuletzt. So bleibt die Kühlkette möglichst kurz unterbrochen.
+? Kann ich das Blatt mehrmals benutzen?
+! Ja. Laminiere es oder steck es in eine Klarsichthülle und schreib mit einem Whiteboard-Stift.
+=== all-about-me
+cat: school
+pop: 63
+print: aboutme
+--- en
+slug: all-about-me-template
+title: All About Me Template to Print
+kw: all about me worksheet, about me page, get to know you, first day of school, student profile, friendship book, icebreaker
+desc: Free printable All About Me worksheet for the first day of school, plus a friendship page with twelve questions. PDF for Letter and A4.
+intro: One colourful page for younger children with a portrait and favourites, and one friendship page with twelve questions for older ones, classmates and teams.
+tips:
+- Fill in a page about yourself first and show it. Children then know how much to write.
+- Read the pages aloud without names and let the class guess who it is.
+- Keep a copy and repeat it on the last day of the year. The comparison is a lovely farewell.
+- "My family" can mean many things. Say so before you start, so nobody has to explain themselves.
+faq:
+? What age is it for?
+! The first page suits children from about five to nine, with help for those who do not write yet. The second works from about nine and also for adults.
+? Can I hang the pages up in class?
+! Ask first. Birthdays, home towns and family details are personal data. Hang up only the portrait half, or leave those lines blank.
+--- de
+slug: steckbrief-vorlage
+title: Steckbrief Vorlage zum Ausdrucken
+kw: Das bin ich, Steckbrief Schule, Steckbrief Kinder, Freundebuch Vorlage, Kennenlernen Grundschule, Steckbrief Schüler, Freundschaftsbuch
+desc: Kostenlose Steckbrief-Vorlage für Kinder und eine Freundebuch-Seite mit zwölf Fragen, zum Ausdrucken als PDF in A4.
+intro: Eine bunte Seite „Das bin ich“ für jüngere Kinder mit Porträt und Lieblingssachen und eine Freundebuch-Seite mit zwölf Fragen für ältere Kinder, Klassen und Teams.
+tips:
+- Fülle zuerst selbst eine Seite aus und zeig sie. Dann wissen die Kinder, wie viel sie schreiben sollen.
+- Lies die Steckbriefe ohne Namen vor und lass die Klasse raten.
+- Heb die Blätter auf und wiederhole das Ganze am letzten Schultag. Der Vergleich ist ein schöner Abschied.
+- „Meine Familie“ kann vieles heißen. Sag das vorher, damit sich niemand erklären muss.
+faq:
+? Für welches Alter eignet sich der Steckbrief?
+! Die erste Seite für etwa fünf bis neun Jahre, bei den Jüngsten mit Hilfe beim Schreiben. Die zweite ab etwa neun Jahren und auch für Erwachsene.
+? Darf ich die Steckbriefe in der Klasse aufhängen?
+! Frag vorher die Eltern. Geburtstag, Wohnort und Familie sind persönliche Daten. Oder du hängst nur die Hälfte mit dem Porträt auf.

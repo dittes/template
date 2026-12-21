@@ -1,0 +1,120 @@
+=== balance-sheet
+cat: finance
+pop: 69
+sheet: balance
+--- en
+slug: balance-sheet-template
+title: Balance Sheet Template for Excel
+kw: balance sheet excel, statement of financial position, assets and liabilities, simple balance sheet, small business balance sheet
+desc: Free balance sheet template for Excel and Google Sheets: two years side by side, automatic totals, a check that it balances and key ratios.
+intro: Assets on the left, equity and liabilities on the right, two years next to each other. The sheet adds everything up and turns red if both sides do not match.
+tips:
+- Pick one date and take every figure from that day: bank statement, stocktake, open invoices.
+- If the sheet does not balance, half the difference is often an amount entered on the wrong side.
+- Separate what is due within a year from long-term debt. Lenders look at that first.
+- Keep last year's column. A single balance sheet says little, the change says a lot.
+faq:
+? Why must both sides be equal?
+! The left side shows what the business owns, the right side who paid for it: the owners or the lenders. It is the same money seen from two directions.
+? What is a good equity ratio?
+! It varies by trade. Many lenders feel comfortable from about 20 to 30 percent. More important is whether it rises or falls.
+? Is this enough for official accounts?
+! No. It gives you an overview. Companies that must file accounts need them prepared under the rules of their country.
+--- de
+slug: bilanz-vorlage
+title: Bilanz Vorlage für Excel
+kw: Bilanz Excel, Bilanz Muster, Aktiva Passiva, Handelsbilanz Vorlage, Eröffnungsbilanz, Schlussbilanz, Bilanz Beispiel
+desc: Kostenlose Bilanz-Vorlage für Excel und Google Sheets: Aktiva und Passiva, zwei Jahre im Vergleich, Prüfung und Eigenkapitalquote.
+intro: Links die Aktiva, rechts die Passiva, zwei Jahre nebeneinander, angelehnt an die Gliederung des Handelsgesetzbuchs. Die Tabelle rechnet alle Summen und wird rot, wenn beide Seiten nicht übereinstimmen.
+tips:
+- Wähle einen Stichtag und nimm alle Zahlen von diesem Tag: Kontoauszug, Inventur, offene Rechnungen.
+- Geht die Bilanz nicht auf, steht oft ein Betrag in halber Höhe der Differenz auf der falschen Seite.
+- Übernimm die Vorjahreswerte. Eine einzelne Bilanz sagt wenig, die Veränderung viel.
+- Gleiche das Bankkonto auf den Cent ab. Damit findest du die meisten Fehler.
+faq:
+? Wer muss eine Bilanz aufstellen?
+! Vor allem Kapitalgesellschaften wie GmbH und UG sowie eingetragene Kaufleute. Freiberufler und kleine Gewerbetreibende kommen meist mit einer Einnahmenüberschussrechnung aus. Kleine Einzelkaufleute können nach § 241a HGB befreit sein.
+? Kann ich diese Bilanz veröffentlichen oder einreichen?
+! Dafür ist sie nicht gedacht. Sie gibt dir den Überblick und hilft im Gespräch mit Bank und Steuerberatung. Das Finanzamt verlangt die E-Bilanz in elektronischer Form.
+? Was ist eine gute Eigenkapitalquote?
+! Das hängt von der Branche ab. Viele Banken sehen Werte ab etwa 20 bis 30 Prozent gern. Wichtiger ist, ob sie steigt oder fällt.
+=== infographic
+cat: slides
+pop: 80
+slides: infographic
+--- en
+slug: infographic-template
+title: Infographic Template for PowerPoint
+kw: infographics, powerpoint infographic, process infographic, statistics infographic, data visualization slide, comparison infographic
+desc: Free infographic templates for PowerPoint and Google Slides: key numbers, five steps, people chart, before and after, five takeaways.
+intro: Five layouts that cover most infographics: three big numbers, a process in steps, a share of people, a before-and-after comparison and a list to remember. All shapes can be edited.
+tips:
+- Start with one sentence you want people to repeat. Then choose the layout that proves it.
+- Match lengths and areas to the numbers. A bar for 40 must be twice as long as one for 20.
+- Use one strong colour for what matters and grey for the rest.
+- Name the source. Without it, a number is only a claim.
+faq:
+? How do I save it as a picture?
+! In PowerPoint choose File, Export and then PNG, for the current slide only. In Google Slides use File, Download, PNG.
+? Can I make a tall infographic for social media?
+! Yes. Change the slide size under Design, Slide Size to 1080 x 1920 pixels or 4:5, choose "Ensure fit" and stack the blocks.
+? How do I show another share than 7 out of 10?
+! Recolour the figures: green for those who count, grey for the others.
+--- de
+slug: infografik-vorlage
+title: Infografik Vorlage für PowerPoint
+kw: Infografik PowerPoint, Infografik erstellen, Schaubild Vorlage, Prozess Grafik, Statistik Folie, Vorher Nachher Vorlage
+desc: Kostenlose Infografik-Vorlagen für PowerPoint und Google Slides: Kennzahlen, fünf Schritte, Anteile, Vorher-Nachher und Merkliste.
+intro: Fünf Layouts, die für die meisten Infografiken reichen: drei große Zahlen, ein Ablauf in Schritten, ein Anteil von Menschen, ein Vorher-Nachher-Vergleich und eine Merkliste. Alle Formen sind bearbeitbar.
+tips:
+- Beginne mit dem einen Satz, den sich alle merken sollen. Dann such das Layout, das ihn belegt.
+- Längen und Flächen müssen zu den Zahlen passen. Ein Balken für 40 ist doppelt so lang wie einer für 20.
+- Eine kräftige Farbe für das Wichtige, Grau für den Rest.
+- Nenne die Quelle. Ohne sie bleibt eine Zahl nur eine Behauptung.
+faq:
+? Wie speichere ich die Grafik als Bild?
+! In PowerPoint über Datei, Exportieren und dann PNG für die aktuelle Folie. In Google Präsentationen über Datei, Herunterladen, PNG.
+? Geht das auch im Hochformat?
+! Ja. Stell unter Entwurf, Foliengröße 1080 x 1920 Pixel ein, wähle „Passend skalieren“ und ordne die Blöcke untereinander an.
+? Wie ändere ich den Anteil von 7 aus 10?
+! Färbe die Figuren um: Grün für alle, die zählen, Grau für die anderen.
+=== portfolio
+cat: slides
+pop: 79
+slides: portfolio
+--- en
+slug: portfolio-template
+title: Portfolio Template for PowerPoint
+kw: portfolio, design portfolio, student portfolio, photography portfolio, art portfolio, work samples, portfolio pdf
+desc: Free portfolio template for PowerPoint and Google Slides: about me, project overview, case studies, process, client quote and contact.
+intro: Eight slides for designers, photographers, students and craftspeople. Each project gets a large picture and three questions: What was the task, what did you do yourself, and what came of it?
+tips:
+- Show four to six projects. The weakest one is what people remember.
+- Begin with the best work and end with the second best.
+- Say clearly what your own part was, especially in team projects.
+- Export as PDF under 10 MB, so it gets through every mailbox.
+faq:
+? What belongs in a portfolio?
+! A short introduction, a few projects with a picture, task, your part and result, and a way to contact you. Leave out school grades and long CVs, they belong in the resume.
+? What if I have no clients yet?
+! Show your own projects, course work or a redesign of something that annoys you. Mark it honestly as a personal project.
+? How do I turn it into a PDF?
+! File, Export or Save as, PDF. Choose "standard" quality for email and "high" for printing.
+--- de
+slug: portfolio-vorlage
+title: Portfolio Vorlage für PowerPoint
+kw: Portfolio erstellen, Bewerbungsmappe Design, Arbeitsproben, Fotografie Portfolio, Kunst Mappe, Portfolio PDF, Portfolio Schule
+desc: Kostenlose Portfolio-Vorlage für PowerPoint und Google Slides: Über mich, Übersicht, Projektseiten, Arbeitsweise, Zitat und Kontakt.
+intro: Acht Folien für Gestaltung, Fotografie, Studium und Handwerk. Jedes Projekt bekommt ein großes Bild und drei Fragen: Was war die Aufgabe, was hast du selbst gemacht und was kam dabei heraus?
+tips:
+- Zeig vier bis sechs Projekte. In Erinnerung bleibt das schwächste.
+- Beginne mit der besten Arbeit und schließe mit der zweitbesten.
+- Schreib klar, was dein eigener Anteil war, vor allem bei Teamarbeiten.
+- Speichere als PDF unter 5 MB. Viele Bewerbungsportale nehmen nicht mehr an.
+faq:
+? Was gehört in ein Portfolio?
+! Eine kurze Vorstellung, wenige Projekte mit Bild, Aufgabe, eigenem Anteil und Ergebnis sowie deine Kontaktdaten. Zeugnisse und Lebenslauf kommen in die Bewerbungsunterlagen.
+? Was zeige ich, wenn ich noch keine Kunden habe?
+! Eigene Projekte, Arbeiten aus dem Studium oder den Entwurf für etwas, das dich im Alltag stört. Kennzeichne es ehrlich als freie Arbeit.
+? Wie wird daraus ein PDF?
+! Datei, Exportieren oder Speichern unter, PDF. „Standard“ reicht für E-Mails, „Hoch“ brauchst du für den Druck.

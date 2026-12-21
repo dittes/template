@@ -17,6 +17,13 @@ function section(lines) {
   return o;
 }
 
+// Longer guides: content/guides/*.txt, entries "=== template-id" or "=== cat:business", sections "--- en".
+export function loadGuides() {
+  const out = {}; const d = new URL('../content/guides/', import.meta.url);
+  for (const f of fs.readdirSync(d).sort()) if (f.endsWith('.txt')) for (const e of fs.readFileSync(new URL(f, d), 'utf8').split(/^=== /m).slice(1)) { const [id, ...rest] = e.split(/\n--- /); out[id.trim()] = Object.fromEntries(rest.map((x) => [x.slice(0, 2), x.slice(3).trim()])); }
+  return out;
+}
+
 export function load() {
   const out = [];
   for (const f of fs.readdirSync(dir).sort()) {

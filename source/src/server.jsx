@@ -3,10 +3,11 @@ import React from 'react';
 import { renderToStaticMarkup, renderToString } from 'react-dom/server';
 import { Alert, Breadcrumb, Button, Tag } from 'antd';
 import { ArrowRightOutlined, DownloadOutlined } from '@ant-design/icons';
-import { CATS, FORMATS, LANGS, PAGES, SITE, T, TEXTS } from './i18n.mjs';
+import { CATS, FORMATS, LANGS, PAGES, ROOT_PAGE, SITE, T, TEXTS } from './i18n.mjs';
 import { Shell, Theme } from './Shell.jsx';
 import { Editor } from './Editor.jsx';
 import { Filter } from './Filter.jsx';
+import { guideHtml } from './guide.mjs';
 import { parse, toPages } from './blocks.mjs';
 
 const KIND = { docx: 'Word', xlsx: 'Excel', pptx: 'PowerPoint', pdf: 'PDF', svg: 'SVG' };
@@ -34,7 +35,7 @@ function page({ lang, path, alt, title, desc, body, active, ld = [], og, data = 
   const shell = { lang, active, alt: alt?.[lang === 'en' ? 'de' : 'en'], index };
   const app = renderToString(<Shell {...shell} html={html} />, { identifierPrefix: 's' });
   const e = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); const full = title.length < 46 ? `${title} | template.cool` : title; const self = SITE + path;
-  const langs = alt && Object.keys(alt).length > 1 ? [...Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${u}">`), `<link rel="alternate" hreflang="x-default" href="${SITE}${alt.en}">`].join('') : '';
+  const langs = alt && Object.keys(alt).length > 1 ? [...Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${u}">`), `<link rel="alternate" hreflang="x-default" href="${SITE}${alt.en === LANGS.en.base ? '/' : alt.en}">`].join('') : '';
   const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c'); const image = `${SITE}/img/${og || (lang === 'de' ? 'og-de.jpg' : 'og-en.jpg')}`;
   return `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(full)}</title><meta name="description" content="${e(desc)}">${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${self}"><meta name="robots" content="max-image-preview:large">`}${langs}
@@ -44,11 +45,11 @@ function page({ lang, path, alt, title, desc, body, active, ld = [], og, data = 
 <body><a class="skip" href="#main">${lang === 'de' ? 'Zum Inhalt' : 'Skip to content'}</a><div id="app">${app}</div><script type="application/json" id="data">${json({ shell, ...data })}</script></body></html>`;
 }
 
-export function render({ templates, man, assets }) {
+export function render({ templates, man, assets, guides }) {
   const out = {}; const alts = (fn, langs = ['en', 'de']) => Object.fromEntries(langs.map((l) => [l, fn(l)]));
   for (const lang of ['en', 'de']) {
     const t = T[lang]; const b = LANGS[lang].base; const list = templates.filter((x) => x[lang]); const M = (x) => man[`${x.id}.${lang}`]; const common = { lang, assets, index: assets.index[lang] };
-    const home = [t.home, b];
+    const home = [t.home, b]; const G = (k) => { const g = guides[k]?.[lang]; if (!g) return null; const r = guideHtml(g, (id) => { const x = templates.find((y) => y.id === id); if (!x?.[lang]) throw new Error(`Guide ${k} (${lang}) links to ${id}`); return url(x, lang); }); return <section className="guide"><div dangerouslySetInnerHTML={{ __html: r.html }} />{r.src.length > 0 && <div className="src"><h2>{t.sources}</h2><ul>{r.src.map(([n, u]) => <li key={u}><a href={u} rel="noopener">{n}</a></li>)}</ul><p>{t.checked}</p></div>}</section>; };
     const itemList = (l) => ({ '@type': 'ItemList', numberOfItems: l.length, itemListElement: l.map((x, i) => ({ '@type': 'ListItem', position: i + 1, name: x[lang].title, url: SITE + url(x, lang) })) });
 
     // Home
@@ -63,7 +64,7 @@ export function render({ templates, man, assets }) {
       </> });
 
     // Topics and file types
-    const listing = (key, c, l, path, alt) => { const cr = [home, [c[2]]]; out[path] = page({ ...common, path, alt, active: key, title: c[2], desc: c[3], ld: [crumbLd(cr, path), { '@type': 'CollectionPage', name: c[2], url: SITE + path, inLanguage: lang, mainEntity: itemList(l) }], body: <><Crumbs items={cr} /><h1>{c[2]}</h1><p className="lead">{c[4]}</p><Grid list={l} lang={lang} man={man} eager={6} H="h2" /></> }); };
+    const listing = (key, c, l, path, alt) => { const cr = [home, [c[2]]]; out[path] = page({ ...common, path, alt, active: key, title: c[2], desc: c[3], ld: [crumbLd(cr, path), { '@type': 'CollectionPage', name: c[2], url: SITE + path, inLanguage: lang, mainEntity: itemList(l) }], body: <><Crumbs items={cr} /><h1>{c[2]}</h1><p className="lead">{c[4]}</p><Grid list={l} lang={lang} man={man} eager={6} H="h2" />{G(`cat:${key}`)}</> }); };
     for (const [k, c] of Object.entries(CATS)) listing(k, c[lang], list.filter((x) => x.cat === k), `${b}${c[lang][1]}/`, alts((l) => `${LANGS[l].base}${c[l][1]}/`));
     for (const [k, c] of Object.entries(FORMATS)) listing(k, c[lang], list.filter((x) => filterKeys(x, M(x)).includes(k)), `${b}${c[lang][1]}/`, alts((l) => `${LANGS[l].base}${c[l][1]}/`));
 
@@ -93,7 +94,7 @@ export function render({ templates, man, assets }) {
             <p className="free">{count && <Tag>{count}</Tag>}{t.free} <a href={`${b}${PAGES.about[lang]}/`}>{t.terms}</a></p></div>
           <div className={editor ? 'work' : 'work solo'}>
             <section className="desk mat" aria-label={t.preview}>
-              {editor ? <div className={`paper ${editor.style}${editor.land ? ' land' : ''}`} id="paper" dangerouslySetInnerHTML={{ __html: toPages(parse(c.doc), editor.style) }} />
+              {editor ? <div className={`paper ${editor.style}${editor.land ? ' land' : ''}`} lang={lang} id="paper" dangerouslySetInnerHTML={{ __html: toPages(parse(c.doc), editor.style) }} />
                 : <div className={`pics ${m.pics.length > 1 ? 'many' : ''} ${big.w > big.h ? 'wide' : 'tall'}`}>{m.pics.map((p, i) => <figure key={p.name}><a href={`/img/${p.name}`}><img src={`/img/${p.name}`} width={p.w} height={p.h} alt={`${c.title}${m.pics.length > 1 ? `, ${p.title || (lang === 'de' ? (x.slides ? 'Folie' : 'Seite') : (x.slides ? 'slide' : 'page')) + ` ${i + 1}`}` : ''}`} loading={i > 1 ? 'lazy' : undefined} /></a>{p.title && m.pics.length > 1 && <figcaption>{p.title}</figcaption>}</figure>)}</div>}
             </section>
             {editor && <aside className="form"><h2>{t.fill}</h2><div id="editor" dangerouslySetInnerHTML={{ __html: '<!--editor-->' }} /></aside>}
@@ -104,11 +105,15 @@ export function render({ templates, man, assets }) {
             <section><h2>{t.faq}</h2>{c.faq.map((f) => <div key={f.q} className="qa"><h3>{f.q}</h3><p>{f.a}</p></div>)}</section>
             <section><h2>{t.use}</h2>{ks.filter((k) => t.how[k] && (k !== 'pdf' || x.print)).map((k) => <p key={k}>{t.how[k]}</p>)}</section>
           </div>
+          {G(x.id)}
           <section><h2>{t.related}</h2><Grid list={rel} lang={lang} man={man} /></section>
         </> });
     }
   }
-  { const t = T.en; const d = T.de; out['/404.html'] = page({ lang: 'en', assets, index: assets.index.en, path: '/404.html', noindex: true, title: t.nfH, desc: t.nfP, body: <><h1>{t.nfH}</h1><p className="lead">{t.nfP} <span lang="de">{d.nfP}</span></p><p className="more"><Button type="primary" size="large" href="/templates/">{t.seeAll}</Button> <Button size="large" href="/de/vorlagen/" lang="de">{d.seeAll}</Button></p></> }); }
+  { const t = T.en; const d = T.de; out['/404.html'] = page({ lang: 'en', assets, index: assets.index.en, path: '/404.html', noindex: true, title: t.nfH, desc: t.nfP, body: <><h1>{t.nfH}</h1><p className="lead">{t.nfP} <span lang="de">{d.nfP}</span></p><p className="more"><Button type="primary" size="large" href="/en/templates/">{t.seeAll}</Button> <Button size="large" href="/de/vorlagen/" lang="de">{d.seeAll}</Button></p></> }); }
+  // The start page only offers the two languages. There is no automatic redirect: visitors and Google can reach both.
+  out['/'] = page({ lang: 'en', assets, index: assets.index.en, path: '/', alt: alts((l) => LANGS[l].base), title: ROOT_PAGE.title, desc: ROOT_PAGE.desc, ld: [{ '@type': 'WebSite', '@id': `${SITE}/#site`, name: 'template.cool', url: `${SITE}/`, inLanguage: ['en', 'de'] }],
+    body: <><h1>{ROOT_PAGE.h}</h1><div className="two">{['en', 'de'].map((l) => { const t = T[l]; const list = templates.filter((x) => x[l]); return <section key={l} lang={l}><h2><a href={LANGS[l].base}>{t.enter}</a></h2><p className="lead">{t.heroP(list.length)}</p><Grid list={list.slice(0, 6)} lang={l} man={man} eager={3} /><p className="more"><Button type="primary" size="large" href={LANGS[l].base}>{t.enter} <ArrowRightOutlined /></Button></p></section>; })}</div></> });
   return out;
 }
 const short = (s) => s.replace(/\s*\((Printable|Gewohnheiten)\)/, '').replace(/ (Templates?|Vorlagen?)( zum Ausdrucken| zum Basteln| zum Ausschneiden)?$/, '');

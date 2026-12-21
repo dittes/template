@@ -1,0 +1,699 @@
+=== apa-paper
+cat: school
+pop: 85
+style: essay
+--- en
+slug: apa-format-template
+title: APA Format Template (7th Edition) for Word
+kw: apa 7 template, apa paper, apa title page, apa format word, apa style, student paper, apa reference page, research paper
+desc: Free APA 7 template for Word: student title page, double spacing, page numbers, all heading levels and a reference list with hanging indents.
+intro: A student paper in APA style, 7th edition, with everything set up: title page, page numbers, double spacing, heading levels and a reference list with hanging indents. Replace the text and the format stays.
+tips:
+- Type over the sample text instead of pasting. If you paste, choose "keep text only", otherwise foreign formats come along.
+- The abstract is usually not required in student papers. Delete the page unless your instructor asks for it.
+- Every source in the text belongs in the reference list, and the other way round. Search for each year in brackets to check.
+- Your instructor's rules come before the manual. Ask about font and length first.
+faq:
+? What belongs on an APA student title page?
+! The title in bold, then your name, department and university, course number and name, the instructor's name and the due date, all centred and double-spaced. The page number stands at the top right. A running head is only needed for papers sent to journals.
+? Which font does APA 7 allow?
+! Several, for example Times New Roman 12, Calibri 11, Arial 11 or Georgia 11. Use one font throughout. This template uses Times New Roman 12.
+? Is this an official APA file?
+! No. It follows the published rules but is not made or approved by the American Psychological Association.
+doc:
+=  
+
+=  
+
+= **[Title of the paper: One Clear Line in Title Case]**
+
+=  
+
+= [Your name]
+= [Department], [University]
+= [Course number]: [Course name]
+= [Instructor]
+= [Due date]
+
+~~~
+
+# Abstract
+
+[Abstract=Summarise the question, the method, the main result and the conclusion in one paragraph of up to 250 words. Delete this page if no abstract is required.]
+
+**Keywords:** [Keywords=three to five terms]
+
+~~~
+
+# [Title of the paper: One Clear Line in Title Case]
+
+[Opening=Begin with the topic and why it matters. An introduction has no heading of its own, because the title already stands above it.]
+
+[Background=Say what is known so far and name the sources (Harper, 2024). If two authors wrote a work, use both names (Harper & Lowe, 2023). From three authors on, use the first name and et al. (Morgan et al., 2022).]
+
+[Question=End the introduction with your question or thesis.]
+
+# Method
+
+### Participants
+
+[Participants=Describe who took part and how they were chosen.]
+
+### Procedure
+
+[Procedure=Describe what you did in an order that others can repeat.]
+
+# Results
+
+[Results=Report what you found, without interpreting it yet.]
+
+# Discussion
+
+[Discussion=Answer your question from the introduction. Name the limits of your work and what should follow.]
+
+[Quotation=A direct quotation needs the page: "Short quotations stay in the text" (Harper, 2024, p. 12). Quotations of 40 words or more become a block of their own without quotation marks.]
+
+~~~
+
+# References
+
+< [Book reference=Harper, J. (2024). Title of the book: Subtitle in sentence case. Publisher.]
+
+< [Article reference=Lowe, S., & Harper, J. (2023). Title of the article in sentence case. Title of the Journal, 12(3), 45–67. https://doi.org/10.0000/example]
+
+< [Web page reference=Morgan, A. (2022, May 4). Title of the web page. Name of the Site. https://example.com/page]
+=== annotated-bibliography
+cat: school
+pop: 73
+style: essay
+--- en
+slug: annotated-bibliography-template
+title: Annotated Bibliography Template (APA)
+kw: annotated bibliography, apa annotated bibliography, annotated bibliography example, source evaluation, literature notes
+desc: Free annotated bibliography template for Word in APA style, with hanging indents and a pattern for summary, assessment and use.
+intro: Three sources with annotations that follow one simple pattern: what the source says, how far you can trust it and what you will use it for. Spacing and hanging indents are already set.
+tips:
+- Write the annotation right after reading. A week later you will have to read the text again.
+- Use one sentence for each step: summary, assessment, use.
+- Order the entries alphabetically by the first author's last name.
+- Ask whether your instructor wants summaries only or an evaluation as well.
+faq:
+? How long is an annotation?
+! Usually 100 to 200 words, but it depends on the assignment. Some instructors want two sentences, others a page.
+? What is the difference between an annotation and an abstract?
+! The abstract was written by the authors and only summarises. Your annotation also judges the source and says what it does for your topic. Never copy the abstract.
+? Does it work for MLA?
+! The pattern does. The entries themselves are formatted differently in MLA, and the list is then headed "Annotated Bibliography" with a Works Cited style entry each.
+doc:
+= [Your name]
+= [Course and instructor]
+= [Due date]
+
+# Annotated Bibliography
+
+[Research question=State your topic or research question in one or two sentences.]
+
+< [Source 1=Harper, J. (2024). Title of the book: Subtitle in sentence case. Publisher.]
+
+[Summary 1=Harper examines how small libraries win new readers and compares 40 branches over five years.] [Assessment 1=The long period makes the study strong, although all branches are in one state.] [Use 1=I will use the figures on opening hours in my second section.]
+
+< [Source 2=Lowe, S., & Harper, J. (2023). Title of the article in sentence case. Title of the Journal, 12(3), 45–67.]
+
+[Summary 2=Say what the authors ask, how they work and what they find.] [Assessment 2=Say who wrote it, for whom, and what is missing.] [Use 2=Say which part of your paper it supports or challenges.]
+
+< [Source 3=Morgan, A. (2022, May 4). Title of the web page. Name of the Site. https://example.com/page]
+
+[Summary 3=Summary] [Assessment 3=Assessment] [Use 3=Use]
+=== hausarbeit
+cat: school
+pop: 80
+style: essay
+--- de
+slug: hausarbeit-vorlage
+title: Hausarbeit Vorlage für Word
+kw: Hausarbeit Deckblatt, Seminararbeit Vorlage, Deckblatt Uni, Eigenständigkeitserklärung, wissenschaftliche Arbeit Word, Bachelorarbeit Vorlage, Facharbeit
+desc: Kostenlose Hausarbeit-Vorlage für Word: Deckblatt, Gliederung, Kapitel, Zitierbeispiele, Literaturverzeichnis und Eigenständigkeitserklärung.
+intro: Das Gerüst einer Hausarbeit mit allem, was formal dazugehört: Deckblatt, Inhaltsverzeichnis, Einleitung bis Fazit, Literaturverzeichnis und Eigenständigkeitserklärung. Schrift, Zeilenabstand und Einzüge sind eingestellt.
+tips:
+- Lies zuerst den Leitfaden deines Instituts. Er geht jeder Vorlage vor, vor allem bei Rändern, Zitierweise und Erklärung.
+- Schreibe die Einleitung zuletzt. Erst dann weißt du, was du einleitest.
+- Trage jede Quelle sofort ins Literaturverzeichnis ein, nicht erst am Ende.
+- Ersetze das Inhaltsverzeichnis in Word durch ein automatisches: Referenzen, Inhaltsverzeichnis. Die Überschriften sind dafür schon als solche angelegt.
+faq:
+? Was gehört auf das Deckblatt?
+! Hochschule, Fakultät oder Institut, Titel des Seminars, Semester, Lehrperson, Titel der Arbeit sowie dein Name, Matrikelnummer, Studiengang, Kontakt und Abgabedatum.
+? Welche Schrift und welcher Zeilenabstand?
+! Häufig verlangt werden Times New Roman 12 oder Arial 11 mit 1,5-fachem Zeilenabstand und einem Rand für Korrekturen. Verbindlich ist der Leitfaden deines Fachs.
+? Muss ich angeben, dass ich KI benutzt habe?
+! Das regelt deine Hochschule. Viele verlangen inzwischen eine Angabe, welches Werkzeug du wofür eingesetzt hast. In der Erklärung am Ende ist dafür ein Satz vorgesehen.
+doc:
+[Hochschule]
+[Fakultät oder Institut]
+[Seminar]
+[Semester=Wintersemester 2026/27]
+Leitung: [Lehrperson]
+
+=  
+
+=  
+
+= **[Titel der Arbeit]**
+= [Untertitel]
+
+=  
+
+=  
+
+[Dein Name]
+Matrikelnummer: [Matrikelnummer]
+[Studiengang], [Fachsemester=3. Fachsemester]
+[E-Mail]
+Abgabe: [Abgabedatum]
+
+~~~
+
+# Inhaltsverzeichnis
+
+1. Einleitung
+2. [Kapitel 2=Begriffe und Forschungsstand]
+3. [Kapitel 3=Analyse]
+4. Fazit
+5. Literaturverzeichnis
+6. Eigenständigkeitserklärung
+
+~~~
+
+# 1 Einleitung
+
+[Einstieg=Führe mit einer Beobachtung, einem Zitat oder einem Widerspruch zum Thema hin.]
+
+[Fragestellung=Formuliere die Frage, die deine Arbeit beantwortet, in einem Satz.]
+
+[Aufbau=Erkläre, in welchen Schritten du vorgehst und warum.]
+
+# 2 [Kapitel 2=Begriffe und Forschungsstand]
+
+[Text Kapitel 2=Kläre die wichtigsten Begriffe und zeige, was bereits erforscht ist. Sinngemäße Übernahmen belegst du mit Vgl. (vgl. Beispiel 2023, S. 14), wörtliche mit genauer Seite: „Zitat“ (Beispiel 2023, S. 15).]
+
+# 3 [Kapitel 3=Analyse]
+
+## 3.1 [Abschnitt 3.1=Erster Gesichtspunkt]
+
+[Text 3.1=Behauptung, Beleg, Erklärung: Mit diesem Dreischritt trägt jeder Absatz etwas zur Antwort bei.]
+
+## 3.2 [Abschnitt 3.2=Zweiter Gesichtspunkt]
+
+[Text 3.2=Gehe auch auf das stärkste Argument gegen deine These ein.]
+
+# 4 Fazit
+
+[Fazit=Beantworte die Frage aus der Einleitung. Nenne, was offen bleibt. Neue Quellen gehören nicht hierher.]
+
+~~~
+
+# Literaturverzeichnis
+
+< [Buch=Beispiel, Anna (2023): Titel des Buches. Untertitel. 2. Aufl. Ort: Verlag.]
+
+< [Aufsatz=Muster, Kim (2022): Titel des Aufsatzes. In: Name der Zeitschrift 14 (3), S. 45–67.]
+
+< [Internetquelle=Vorlage, Toni (2024): Titel der Seite. Online unter https://example.com/seite, abgerufen am 12.01.2027.]
+
+~~~
+
+# Eigenständigkeitserklärung
+
+Hiermit erkläre ich, dass ich die vorliegende Arbeit selbstständig verfasst und keine anderen als die angegebenen Quellen und Hilfsmittel benutzt habe. Alle Stellen, die wörtlich oder sinngemäß aus anderen Werken übernommen wurden, sind als solche kenntlich gemacht. Die Arbeit wurde in gleicher oder ähnlicher Form noch keiner Prüfungsbehörde vorgelegt.
+
+[KI-Angabe=Folgende KI-Werkzeuge habe ich verwendet: Name des Werkzeugs, Zweck, betroffene Abschnitte. / Ich habe keine KI-Werkzeuge verwendet.]
+
+sign: Ort, Datum | Unterschrift
+=== essay-outline
+cat: school
+pop: 70
+style: plain
+--- en
+slug: essay-outline-template
+title: Essay Outline Template
+kw: essay plan, five paragraph essay, outline format, essay structure, argumentative essay outline, writing outline
+desc: Free essay outline template for Word and PDF: thesis, three arguments with evidence, counterargument and conclusion on two pages.
+intro: Plan the essay before you write it. The outline asks for a thesis, three arguments with evidence and the best objection to your own view. When it is full, the essay almost writes itself.
+tips:
+- Write the thesis as a sentence someone could disagree with.
+- Put your strongest argument last. It is the one readers remember.
+- Fill in the evidence first. An argument without evidence is a reason to change the thesis, not to write more.
+- Read only the topic sentences in a row. They should tell the whole story.
+faq:
+? How many paragraphs does an essay need?
+! As many as you have points. Five is a common school form: introduction, three arguments and conclusion. Longer essays give the objection a paragraph of its own.
+? How detailed should an outline be?
+! Notes are enough, but the thesis and the topic sentences should be complete sentences. They decide whether the order works.
+doc:
+# Essay outline
+
+|=|1|3|
+| **Name, course** | [Name and course] |
+| **Assignment** | [Assignment=Copy the exact wording] |
+| **Length, due date** | [Length and due date] |
+
+## Introduction
+
+**Hook:** [Hook=A question, a number or a short scene]
+
+**Context:** [Context=What readers need to know]
+
+**Thesis:** [Thesis=One sentence that takes a position]
+
+## Argument 1
+
+|=|1|4|
+| **Topic sentence** | [Topic sentence 1] |
+| **Evidence** | [Evidence 1=Quotation, figure or example, with source] |
+| **Explanation** | [Explanation 1=Why this supports the thesis] |
+
+## Argument 2
+
+|=|1|4|
+| **Topic sentence** | [Topic sentence 2] |
+| **Evidence** | [Evidence 2] |
+| **Explanation** | [Explanation 2] |
+
+~~~
+
+## Argument 3, the strongest
+
+|=|1|4|
+| **Topic sentence** | [Topic sentence 3] |
+| **Evidence** | [Evidence 3] |
+| **Explanation** | [Explanation 3] |
+
+## The other side
+
+|=|1|4|
+| **Best objection** | [Objection] |
+| **Your answer** | [Answer to the objection] |
+
+## Conclusion
+
+**Thesis in new words:** [Thesis again]
+
+**So what?** [So what=What follows from this for the reader]
+
+## Sources
+
+1. [Source 1]
+2. [Source 2]
+3. [Source 3]
+
+## Before you hand it in
+
+[ ] Every paragraph supports the thesis
+[ ] Every quotation has a source
+[ ] The conclusion adds nothing new
+[ ] Someone else has read it
+--- de
+slug: eroerterung-gliederung-vorlage
+title: Erörterung und Essay: Gliederung Vorlage
+kw: Erörterung Aufbau, Gliederung Aufsatz, Argumentation Vorlage, Essay Gliederung, These Argument Beispiel, dialektische Erörterung
+desc: Kostenlose Gliederung für Erörterung und Essay in Word und PDF: These, drei Argumente mit Beleg, Gegenargument und Schluss.
+intro: Plane den Text, bevor du ihn schreibst. Die Gliederung fragt nach These, drei Argumenten mit Beleg und dem besten Einwand gegen deine eigene Meinung. Ist sie voll, schreibt sich der Text fast von allein.
+tips:
+- Formuliere die These so, dass jemand widersprechen könnte.
+- Stell das stärkste Argument ans Ende deiner Seite. Es bleibt im Kopf.
+- Fülle zuerst die Belege aus. Fehlt einer, ist das Argument schwach und nicht der Platz zu klein.
+- Lies nur die ersten Sätze aller Absätze hintereinander. Sie müssen zusammen Sinn ergeben.
+faq:
+? Was ist der Unterschied zwischen linearer und dialektischer Erörterung?
+! Die lineare begründet nur eine Seite, meist vom schwächsten zum stärksten Argument. Die dialektische stellt Pro und Kontra gegenüber und endet mit deinem Urteil. Die Vorlage passt zu beiden, für die dialektische füllst du den Teil „Gegenseite“ mit drei Punkten.
+? Woraus besteht ein vollständiges Argument?
+! Aus Behauptung, Begründung und Beleg oder Beispiel. Oft folgt noch ein Satz, der zur Ausgangsfrage zurückführt.
+doc:
+# Gliederung
+
+|=|1|3|
+| **Name, Klasse** | [Name und Klasse] |
+| **Aufgabe** | [Aufgabe=Genauen Wortlaut abschreiben] |
+| **Umfang, Abgabe** | [Umfang und Abgabe] |
+
+## Einleitung
+
+**Aufhänger:** [Aufhänger=Eine Frage, eine Zahl oder eine kurze Szene]
+
+**Thema und Zusammenhang:** [Zusammenhang=Was die Leser wissen müssen]
+
+**These:** [These=Ein Satz, der Stellung bezieht]
+
+## Argument 1
+
+|=|1|4|
+| **Behauptung** | [Behauptung 1] |
+| **Begründung** | [Begründung 1=weil …] |
+| **Beleg oder Beispiel** | [Beleg 1=Zitat, Zahl oder Erfahrung mit Quelle] |
+
+## Argument 2
+
+|=|1|4|
+| **Behauptung** | [Behauptung 2] |
+| **Begründung** | [Begründung 2] |
+| **Beleg oder Beispiel** | [Beleg 2] |
+
+~~~
+
+## Argument 3, das stärkste
+
+|=|1|4|
+| **Behauptung** | [Behauptung 3] |
+| **Begründung** | [Begründung 3] |
+| **Beleg oder Beispiel** | [Beleg 3] |
+
+## Gegenseite
+
+|=|1|4|
+| **Bester Einwand** | [Einwand] |
+| **Deine Antwort** | [Antwort auf den Einwand] |
+
+## Schluss
+
+**Urteil:** [Urteil=Die These in neuen Worten, nach allem Abwägen]
+
+**Ausblick:** [Ausblick=Was folgt daraus?]
+
+## Quellen
+
+1. [Quelle 1]
+2. [Quelle 2]
+3. [Quelle 3]
+
+## Vor der Abgabe
+
+[ ] Jeder Absatz stützt die These
+[ ] Jedes Zitat hat eine Quelle
+[ ] Der Schluss bringt kein neues Argument
+[ ] Jemand hat Korrektur gelesen
+=== promissory-note
+cat: contracts
+pop: 70
+style: plain
+--- en
+slug: promissory-note-template
+title: Promissory Note Template
+kw: iou, i owe you, loan note, promise to pay, note payable, debt acknowledgment, personal loan note
+desc: Free promissory note template for Word and PDF: amount, interest, instalments, late payment and signatures, in plain language.
+intro: A written promise to pay back a sum of money. Shorter than a loan agreement and signed by the borrower, with a payment table so both sides can tick off what has been paid.
+tips:
+- Write the amount in figures and in words. If they differ, the words usually count.
+- Pay by bank transfer and keep the statements. Then nobody has to remember who paid when.
+- The lender keeps the original and returns it, marked "paid in full", after the last payment.
+- Check the maximum interest rate that is allowed where you live.
+faq:
+? What is the difference between a promissory note and a loan agreement?
+! The note is a one-sided promise by the borrower. A loan agreement binds both sides and also covers what the lender must do. For larger sums or security, use the agreement.
+? Does it need a witness or a notary?
+! Often not, but a witness makes it easier to prove who signed. Some states and countries have their own rules, so check before you lend a large sum.
+? Is an IOU the same thing?
+! An IOU only admits a debt. A promissory note also says when and how it will be paid back, which makes it much more useful.
+doc:
+# Promissory note
+
+|=|1|3|
+| **Borrower** | [Borrower name and address] |
+| **Lender** | [Lender name and address] |
+| **Amount** | [Amount in figures=$2,000.00] ([Amount in words=two thousand dollars]) |
+| **Date** | [Date] |
+
+## 1. Promise to pay
+
+For value received, the borrower promises to pay the lender the amount above with interest of [Interest rate=0] % per year on the unpaid balance.
+
+## 2. Repayment
+
+The borrower repays the amount in [Number of payments=10] payments of [Payment amount=$200.00], each due on [Due day=the first day of the month], starting on [First payment]. The last payment is due on [Last payment]. Payments go to [Account=bank account of the lender].
+
+## 3. Early and late payment
+
+The borrower may repay all or part of the amount early without a fee. If a payment is more than [Grace period=14] days late, the lender may demand the whole unpaid balance after a written reminder with [Final notice period=14] days' notice.
+
+## 4. Law
+
+This note is governed by the law of [Governing law].
+
+sign: Place, date, borrower | Witness (optional), name
+
+## Payments
+
+| No. | Due | Amount | Paid on | Lender's initials |
+|=|1|3|3|3|3|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+| 6 | | | | |
+--- de
+slug: schuldschein-vorlage
+title: Schuldschein Vorlage
+kw: Schuldschein Muster, Schuldanerkenntnis, Geld verleihen, Schuldversprechen, Schuldschein privat, Ratenzahlung Vereinbarung
+desc: Kostenlose Schuldschein-Vorlage für Word und PDF: Betrag, Rückzahlung in Raten, Verzug und Unterschrift. Mit Tabelle zum Abhaken.
+intro: Eine Seite, auf der jemand bestätigt, einen Betrag zu schulden, und verspricht, ihn zurückzuzahlen. Kürzer als ein Darlehensvertrag, mit einer Tabelle für die Raten.
+tips:
+- Schreib den Betrag in Ziffern und in Worten.
+- Überweise das Geld mit dem Verwendungszweck „Darlehen“. Der Kontoauszug beweist die Auszahlung.
+- Das Original behält, wer das Geld verliehen hat. Nach der letzten Rate gibt es das Papier mit dem Vermerk „erledigt“ zurück.
+- Unterschreibt auf Papier. Ein Foto oder eine E-Mail genügt nicht, wenn das Papier als Schuldanerkenntnis gelten soll.
+faq:
+? Muss ein Schuldschein handgeschrieben sein?
+! Nein. Wichtig ist die eigenhändige Unterschrift. Für ein selbstständiges Schuldversprechen oder Schuldanerkenntnis verlangt das Gesetz die Schriftform und schließt die elektronische Form aus (§§ 780, 781 BGB).
+? Was ist der Unterschied zum Darlehensvertrag?
+! Der Schuldschein beweist vor allem, dass eine Schuld besteht, und wird von einer Seite unterschrieben. Der Darlehensvertrag regelt die Pflichten beider Seiten. Bei größeren Beträgen, Zinsen oder Sicherheiten ist der Vertrag die bessere Wahl.
+? Wann verjährt die Forderung?
+! In der Regel nach drei Jahren, gerechnet ab dem Ende des Jahres, in dem sie fällig war (§§ 195, 199 BGB). Eine Rate zu zahlen oder die Schuld neu anzuerkennen lässt die Frist neu beginnen (§ 212 BGB).
+doc:
+# Schuldschein
+
+|=|1|3|
+| **Schuldner/in** | [Schuldner/in=Name, Geburtsdatum, Anschrift] |
+| **Gläubiger/in** | [Gläubiger/in=Name, Anschrift] |
+| **Betrag** | [Betrag in Ziffern=2.000,00 €] (in Worten: [Betrag in Worten=zweitausend Euro]) |
+
+## 1. Anerkenntnis
+
+Ich, [Name], erkenne an, [Name Gläubiger/in] den oben genannten Betrag zu schulden. Ich habe ihn am [Tag der Auszahlung] als [Grund=privates Darlehen] erhalten, und zwar [Art der Auszahlung=per Überweisung].
+
+## 2. Rückzahlung
+
+Ich zahle den Betrag in [Anzahl Raten=10] Raten zu je [Höhe der Rate=200,00 €] zurück, fällig jeweils am [Fälligkeit=1. des Monats], erstmals am [Erste Rate]. Die Zahlung geht auf das Konto [IBAN].
+
+Zinsen: [Zinsen=keine]. Eine frühere Rückzahlung ist jederzeit ohne Kosten möglich.
+
+## 3. Verzug
+
+Bin ich mit einer Rate länger als [Kulanz=14] Tage im Rückstand, wird nach einer schriftlichen Mahnung mit einer Frist von [Nachfrist=14] Tagen der gesamte Restbetrag fällig.
+
+sign: Ort, Datum, Schuldner/in | Zeuge oder Zeugin (freiwillig)
+
+## Zahlungen
+
+| Nr. | Fällig | Betrag | Bezahlt am | Kürzel Gläubiger/in |
+|=|1|3|3|3|3|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
+| 5 | | | | |
+| 6 | | | | |
+=== mou
+cat: contracts
+pop: 64
+style: plain
+--- en
+slug: memorandum-of-understanding-template
+title: Memorandum of Understanding (MOU) Template
+kw: mou, memorandum of agreement, letter of intent, loi, memo of understanding, cooperation agreement, statement of intent
+desc: Free MOU template for Word and PDF: aim, contributions, costs, timetable and which parts are binding. Also usable as a letter of intent.
+intro: Put on paper what you have agreed in principle before the contract is ready. The template states clearly which parts are only intentions and which already bind both sides.
+tips:
+- Say in plain words what is binding. That is the point most disputes are about.
+- Name one contact person on each side.
+- Set an end date. An open-ended MOU is forgotten and then used as an argument years later.
+- As soon as money or liability is involved, move on to a proper contract.
+faq:
+? Is an MOU legally binding?
+! It depends on the wording, not on the title. Courts look at whether the parties wanted to be bound. This template says section by section what applies.
+? What is the difference between an MOU and a letter of intent?
+! A letter of intent is usually written by one side and announces a planned deal. An MOU is signed by both and describes how they want to work together. The contents overlap a lot.
+doc:
+# Memorandum of understanding
+
+between **[Party A=Name and address]** and **[Party B=Name and address]**
+
+## 1. Background and aim
+
+[Background=Both parties work in adult education in the region.] Together they want to [Aim=offer a joint evening course in autumn 2027].
+
+## 2. Who contributes what
+
+| | [Short name A=Party A] | [Short name B=Party B] |
+|=|2|4|4|
+| **Tasks** | [Tasks A] | [Tasks B] |
+| **People** | [People A] | [People B] |
+| **Rooms, material** | [Rooms A] | [Rooms B] |
+| **Contact person** | [Contact A] | [Contact B] |
+
+## 3. Costs
+
+Each party bears its own costs. Exceptions: [Exceptions=printing costs are shared equally].
+
+## 4. Timetable
+
+| Step | Date |
+|=|4|2|
+| [Step 1=Course plan agreed] | [Date 1] |
+| [Step 2=Contract signed] | [Date 2] |
+| [Step 3=Course begins] | [Date 3] |
+
+## 5. Confidentiality
+
+Information marked as confidential is used only for this project and not passed on. This also applies for [Confidential for=two years] after this memorandum ends.
+
+## 6. Duration
+
+This memorandum applies from the date of signature until [End date]. Either party may end it with [Notice=30 days'] written notice.
+
+## 7. What is binding
+
+Sections 3, 5, 6 and 7 are binding. All other sections state intentions and create no legal obligations. Neither party must conclude a later contract.
+
+Governing law: [Governing law].
+
+sign: Place, date, party A | Place, date, party B
+--- de
+slug: absichtserklaerung-letter-of-intent-vorlage
+title: Absichtserklärung Vorlage (Letter of Intent)
+kw: Letter of Intent Muster, LOI Vorlage, MoU, Memorandum of Understanding, Kooperationsvereinbarung, Absichtserklärung Muster
+desc: Kostenlose Vorlage für Absichtserklärung, Letter of Intent und MoU in Word und PDF: Ziel, Beiträge, Zeitplan und was verbindlich ist.
+intro: Haltet schriftlich fest, worüber ihr euch grundsätzlich einig seid, bevor der Vertrag steht. Die Vorlage trennt klar, was nur Absicht ist und was schon jetzt gilt.
+tips:
+- Schreib ausdrücklich, was verbindlich ist. Genau darüber wird sonst gestritten.
+- Nennt auf jeder Seite eine Person, die zuständig ist.
+- Setzt ein Enddatum. Offene Erklärungen geraten in Vergessenheit und tauchen Jahre später als Argument wieder auf.
+- Geht es um Geld, Haftung oder Grundstücke, braucht ihr einen Vertrag, bei Grundstücken sogar vom Notar.
+faq:
+? Ist eine Absichtserklärung bindend?
+! Es kommt auf den Inhalt an, nicht auf die Überschrift. Wer sich erkennbar festlegen will, ist gebunden. Außerdem können schon Verhandlungen Pflichten zur Rücksicht begründen (§ 311 Abs. 2 BGB).
+? Was unterscheidet Letter of Intent und Memorandum of Understanding?
+! Der Letter of Intent ist meist das Schreiben einer Seite, das MoU unterschreiben beide. Im Alltag werden die Begriffe oft gleich verwendet, und diese Vorlage eignet sich für beides.
+doc:
+# Absichtserklärung
+
+zwischen **[Partei A=Name und Anschrift]** und **[Partei B=Name und Anschrift]**
+
+## 1. Hintergrund und Ziel
+
+[Hintergrund=Beide Parteien arbeiten in der Erwachsenenbildung in der Region.] Gemeinsam wollen sie [Ziel=im Herbst 2027 einen Abendkurs anbieten].
+
+## 2. Wer trägt was bei
+
+| | [Kurzname A=Partei A] | [Kurzname B=Partei B] |
+|=|2|4|4|
+| **Aufgaben** | [Aufgaben A] | [Aufgaben B] |
+| **Personal** | [Personal A] | [Personal B] |
+| **Räume, Material** | [Räume A] | [Räume B] |
+| **Ansprechperson** | [Ansprechperson A] | [Ansprechperson B] |
+
+## 3. Kosten
+
+Jede Partei trägt ihre eigenen Kosten. Ausnahmen: [Ausnahmen=Druckkosten werden geteilt].
+
+## 4. Zeitplan
+
+| Schritt | Termin |
+|=|4|2|
+| [Schritt 1=Kursplan steht] | [Termin 1] |
+| [Schritt 2=Vertrag unterschrieben] | [Termin 2] |
+| [Schritt 3=Kursbeginn] | [Termin 3] |
+
+## 5. Vertraulichkeit
+
+Als vertraulich gekennzeichnete Informationen werden nur für dieses Vorhaben genutzt und nicht weitergegeben. Das gilt auch noch [Dauer der Vertraulichkeit=zwei Jahre] nach dem Ende dieser Erklärung.
+
+## 6. Laufzeit
+
+Diese Erklärung gilt ab Unterschrift bis zum [Ende]. Jede Partei kann sie mit einer Frist von [Frist=30 Tagen] schriftlich beenden.
+
+## 7. Verbindlichkeit
+
+Verbindlich sind die Abschnitte 3, 5, 6 und 7. Alle anderen Abschnitte beschreiben Absichten und begründen keine Rechtspflichten. Niemand ist verpflichtet, später einen Vertrag zu schließen.
+
+sign: Ort, Datum, Partei A | Ort, Datum, Partei B
+=== missing-poster
+cat: events
+pop: 58
+style: elegant
+--- en
+slug: missing-poster-template
+title: Missing Poster Template for Lost Pets
+kw: lost dog poster, lost cat flyer, missing pet poster, lost and found poster, missing cat, lost pet flyer
+desc: Free missing poster template for Word and PDF for lost cats, dogs and other pets. Large text, room for a photo and clear contact details.
+intro: A poster that can be read from the other side of the street: the word MISSING, a photo, three facts and a phone number. Fill it in here and have it on lamp posts within the hour.
+tips:
+- Use one sharp photo from the side that shows markings. Print in colour if you can.
+- Hold back one special feature. Ask callers for it, so you know they have really seen your pet.
+- Put posters at eye level at crossings, vets, shelters, supermarkets and schools, and ask before you use private walls.
+- Take them down once your pet is home. People then keep looking at the next one.
+faq:
+? What else should I do besides posters?
+! Call nearby shelters, vets and the local animal control, tell the microchip register that your pet is missing, and look in sheds, garages and cellars close to home. Cats are often found within a few houses.
+? Should I offer a reward?
+! It can help, but do not name the sum on the poster. Never send money before you have your pet back. Asking for a photo first keeps out fraud.
+doc:
+# MISSING
+
+= [Photo=Insert a clear photo here in Word]
+
+## [Pet's name=Milo]
+
+= [Kind and look=Grey tabby cat with white paws]
+= [Collar and chip=Blue collar, microchipped]
+
+= Last seen on [Date and time=Friday, 8 January, 6 pm]
+= near [Place=Mill Lane, corner of Station Road]
+
+= [Behaviour=Shy. Please do not chase, just call.]
+
+## [Phone=(303) 555-0142]
+
+^ Day and night. Thank you for keeping your eyes open.
+--- de
+slug: suchplakat-vermisst-vorlage
+title: Vermisst: Suchplakat Vorlage für Katze und Hund
+kw: Suchplakat Katze, Katze entlaufen Vorlage, Hund entlaufen, Vermisst Plakat, Suchzettel, Katze vermisst Flyer
+desc: Kostenlose Suchplakat-Vorlage für Word und PDF, für vermisste Katzen, Hunde und andere Tiere. Große Schrift, Platz für ein Foto.
+intro: Ein Plakat, das man von der anderen Straßenseite lesen kann: das Wort VERMISST, ein Foto, drei Angaben und eine Telefonnummer. Hier ausfüllen und in einer Stunde aushängen.
+tips:
+- Nimm ein scharfes Foto von der Seite, auf dem man die Zeichnung erkennt, und drucke möglichst in Farbe.
+- Lass ein besonderes Merkmal weg und frag Anrufer danach. So merkst du, ob sie dein Tier wirklich gesehen haben.
+- Häng die Zettel auf Augenhöhe an Kreuzungen, in Tierarztpraxen, Supermärkten und Schulen auf. Frag bei privaten Flächen vorher.
+- Nimm alle Plakate ab, wenn dein Tier wieder da ist.
+faq:
+? Was sollte ich außer Plakaten noch tun?
+! Ruf Tierheime, Tierarztpraxen und das Fundbüro an, melde dein Tier beim Haustierregister als vermisst und schau in Kellern, Garagen und Schuppen der Nachbarschaft nach. Katzen sind oft nur wenige Häuser entfernt eingesperrt.
+? Darf ich Suchplakate an Laternen hängen?
+! Streng genommen braucht es dafür meist eine Erlaubnis der Gemeinde. Bei Suchmeldungen wird es häufig geduldet, wenn die Zettel bald wieder verschwinden. Nutze Klebeband statt Nägel und häng nichts an Verkehrszeichen.
+doc:
+# VERMISST
+
+= [Foto=Hier in Word ein scharfes Foto einfügen]
+
+## [Name des Tieres=Milo]
+
+= [Art und Aussehen=Grau getigerte Katze mit weißen Pfoten]
+= [Halsband und Chip=Blaues Halsband, gechippt]
+
+= Zuletzt gesehen am [Datum und Uhrzeit=Freitag, 8. Januar, 18 Uhr]
+= in der Nähe von [Ort=Mühlenweg, Ecke Bahnhofstraße]
+
+= [Verhalten=Scheu. Bitte nicht hinterherlaufen, nur anrufen.]
+
+## [Telefon=0421 123456]
+
+^ Tag und Nacht. Danke fürs Augenoffenhalten.

@@ -1,0 +1,1633 @@
+=== invoice
+--- en
+## How to write an invoice in five steps
+
+1. **Head:** your name or company, address and contact details, then the customer's name and address.
+2. **Numbers:** a unique invoice number, the invoice date and the date of delivery or service. Count up without gaps, for example 2027-001, 2027-002.
+3. **Lines:** what you delivered, how much of it and at what price. "Website design, three pages" is better than "services".
+4. **Total:** the sum before tax, the tax with its rate if you charge it, and the amount due in bold.
+5. **Payment:** a date instead of "30 days", your bank details and the reference to use.
+
+## What has to be on it?
+
+| Country | Core rule |
+|=|2|8|
+| UK | Number, both names and addresses, description, date of supply, invoice date, amounts, VAT if it applies, total. Sole traders add their own name, limited companies their full registered name. |
+| US | No federal form for ordinary invoices. Keep copies that show payee, amount, date and purpose, because the IRS wants to see them as records. |
+| EU | A longer list set by VAT law, including the VAT number and the tax per rate. |
+
+## Mistakes that delay payment
+
+- The order number the customer asked for is missing.
+- The invoice goes to the person who ordered instead of the accounts department.
+- There is no due date. In the UK, a business payment without an agreed date counts as late after 30 days, and you can then claim interest of 8% plus the Bank of England base rate.
+- Two invoices carry the same number.
+
+If the money does not arrive, send a {payment-reminder|payment reminder}. For prepayment use a {proforma-invoice|proforma invoice}, and once you have been paid in cash, a {receipt|receipt}.
+
+src: GOV.UK: Invoices, what they must include | https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include
+src: GOV.UK: Late commercial payments | https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt
+src: IRS: What kind of records should I keep? | https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep
+--- de
+## Pflichtangaben auf der Rechnung
+
+| Angabe | Beispiel |
+|=|5|5|
+| Name und Anschrift von dir und dem Kunden | vollständig, nicht nur der Firmenname |
+| Steuernummer oder USt-IdNr. | DE123456789 |
+| Ausstellungsdatum und Rechnungsnummer | 15.01.2027, 2027-001, jede Nummer nur einmal |
+| Menge und Art der Leistung | „Gestaltung Website, 3 Seiten“ |
+| Zeitpunkt der Leistung | Datum oder Monat, auch wenn er gleich dem Rechnungsdatum ist |
+| Nettobetrag, Steuersatz, Steuerbetrag | getrennt nach 19 % und 7 % |
+| Hinweis bei Steuerbefreiung | „Kein Ausweis von Umsatzsteuer nach § 19 UStG“ |
+
+Bei Beträgen bis 250 € brutto genügt weniger: dein Name mit Anschrift, Datum, Leistung, Gesamtbetrag und Steuersatz.
+
+## E-Rechnung: Was gilt 2027?
+
+Unter Unternehmen in Deutschland ist die E-Rechnung in einem strukturierten Format die Regel. Ein PDF ist keine E-Rechnung. Es gibt Übergangsfristen:
+
+- Für Leistungen bis Ende 2026 durftest du bis zum 31.12.2026 noch Papier oder, mit Zustimmung, PDF schicken.
+- Für Leistungen im Jahr 2027 geht das bis zum 31.12.2027 nur noch, wenn dein Gesamtumsatz im Vorjahr höchstens 800.000 € betrug.
+- Kleinbetragsrechnungen und Rechnungen von Kleinunternehmern dürfen weiterhin als sonstige Rechnung kommen, also auf Papier oder als PDF.
+- Rechnungen an Privatleute sind nicht betroffen.
+
+Diese Vorlage erzeugt Word, Excel und PDF, keine E-Rechnung. Für Geschäftskunden brauchst du nach Ablauf der Fristen ein Rechnungsprogramm, das XRechnung oder ZUGFeRD ausgibt.
+
+## Kleinunternehmer?
+
+Du darfst die Steuer weglassen, wenn dein Umsatz im Vorjahr höchstens 25.000 € betrug und im laufenden Jahr 100.000 € nicht übersteigt. Dann muss der Hinweis auf § 19 UStG auf die Rechnung und nirgends ein Steuerbetrag.
+
+## Wenn niemand zahlt
+
+Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ist der Kunde in Verzug, Privatleute aber nur, wenn die Rechnung darauf hinweist. Schreib den Satz also hinein. Danach hilft die {payment-reminder|Zahlungserinnerung}. Für Barzahlungen gibt es die {receipt|Quittung}.
+
+src: § 14 UStG: Ausstellung von Rechnungen | https://www.gesetze-im-internet.de/ustg_1980/__14.html
+src: § 27 Abs. 38 UStG: Übergangsfristen | https://www.gesetze-im-internet.de/ustg_1980/__27.html
+src: § 33 UStDV: Kleinbetragsrechnungen | https://www.gesetze-im-internet.de/ustdv_1980/__33.html
+src: § 34a UStDV: Rechnungen von Kleinunternehmern | https://www.gesetze-im-internet.de/ustdv_1980/__34a.html
+src: § 19 UStG: Kleinunternehmer | https://www.gesetze-im-internet.de/ustg_1980/__19.html
+src: § 286 BGB: Verzug | https://www.gesetze-im-internet.de/bgb/__286.html
+=== resume
+--- en
+## Write it in this order
+
+Do not start at the top. This order is quicker:
+
+1. **Experience.** List your jobs, newest first, with three to five results each.
+2. **Skills.** Take the words from the job advert that are true for you.
+3. **Education.** One line per degree. Leave out high school once you have a degree.
+4. **Summary.** Two or three lines, written last, because now you know what matters.
+
+## Turning duties into results
+
+| Before | After |
+|=|5|5|
+| Responsible for customer emails | Answered 60 customer emails a day, 95% within four hours |
+| Helped with stocktaking | Cut stocktaking from three days to one with a new shelf plan |
+| Worked in a team | Trained four new colleagues in the ticket system |
+
+The pattern is: verb, what, how much. If you have no number, name the effect. "So nobody had to work Sundays any more" is a result too.
+
+## One page or two?
+
+One page is enough for up to about ten years of experience. Take a second page if it contains results, not older jobs of the same kind. Anything that ended more than fifteen years ago can shrink to one line.
+
+## Final check
+
+- Do the three main requirements of the advert appear in the top half?
+- Are dates written the same way everywhere?
+- Can you select all text in the PDF? If so, software can read it.
+- Is the file called "Jordan-Ellis-Resume.pdf" and not "final2.pdf"?
+
+Send it with a {cover-letter|cover letter}. If you are still at school or college, the {student-resume|student resume} puts education first. For jobs in the UK or Europe, take the {cv|CV}.
+--- de
+## In welcher Reihenfolge schreiben?
+
+Fang nicht oben an. So geht es schneller:
+
+1. **Berufserfahrung:** neueste Stelle zuerst, je drei bis fünf Punkte.
+2. **Ausbildung:** höchster Abschluss zuerst. Die Grundschule lässt du weg.
+3. **Kenntnisse:** Sprachen mit Niveau (B2, C1), Programme, Führerschein, falls gefragt.
+4. **Persönliche Daten:** Name, Anschrift, Telefon, E-Mail. Mehr ist freiwillig.
+
+## Aufgaben in Ergebnisse verwandeln
+
+| Vorher | Nachher |
+|=|5|5|
+| Zuständig für Kundenmails | 60 Kundenmails am Tag beantwortet, 95 % innerhalb von vier Stunden |
+| Mithilfe bei der Inventur | Inventur mit neuem Regalplan von drei Tagen auf einen verkürzt |
+| Arbeit im Team | Vier neue Kolleginnen und Kollegen eingearbeitet |
+
+## Umgang mit Lücken
+
+Ab etwa zwei Monaten fragt jemand nach. Schreib deshalb selbst hin, was war: Elternzeit, Pflege, Arbeitssuche mit Weiterbildung, Reise. Ein ehrlicher Halbsatz genügt. Krankheiten musst du nicht nennen. Monatsangaben wie 03/2021 sind besser als nur Jahreszahlen, weil diese wie ein Versteck wirken.
+
+## Letzter Blick
+
+- Sind alle Zeiträume im selben Format?
+- Lässt sich der Text im PDF markieren? Dann kann ihn auch Software lesen.
+- Heißt die Datei „Lebenslauf_Jana_Ellermann.pdf“?
+- Passt das Datum unten zum Anschreiben?
+
+Dazu gehört ein {cover-letter|Bewerbungsschreiben}. Für Praktikum und Ausbildung gibt es den {student-resume|Schüler-Lebenslauf}, für viel Erfahrung den {cv|modernen Lebenslauf mit Profil}.
+=== cv
+--- en
+## What goes on which page
+
+**Page one** must stand on its own: contact, a profile of three or four lines, key skills and your current job. Many readers decide here.
+
+**Page two** holds earlier jobs, education, projects, languages and a line on references.
+
+## A profile that says something
+
+Answer three questions in three sentences: What are you? What are you known for? What are you looking for?
+
+*Weak:* Motivated team player with excellent communication skills.
+
+*Better:* Operations coordinator with six years in parcel logistics. Known for calm planning in peak season. Looking for a role with responsibility for a team of drivers.
+
+## Country habits
+
+| | US | UK and Ireland | Continental Europe |
+|=|3|3|3|4|
+| **Name** | Resume | CV | CV |
+| **Length** | 1 page | 2 pages | 2 pages |
+| **Photo** | No | No | Common in some countries, never required |
+| **References** | On request | On request | Rarely mentioned |
+
+In the US, "CV" usually means the long academic version with every publication. For an American company, take the one-page {resume|resume} instead.
+
+## Before you send it
+
+Read the CV aloud once. Anywhere you stumble, the sentence is too long. Then check that the file is a PDF, that your phone number has the country code and that the {cover-letter|cover letter} does not simply repeat page one.
+--- de
+## Klassisch oder modern?
+
+| | {resume|Klassisch} | Modern (diese Vorlage) |
+|=|3|4|4|
+| **Beginnt mit** | Persönlichen Daten | Profil und Kernkompetenzen |
+| **Passt zu** | Ausbildung, Verwaltung, erste Stellen | Fach- und Führungskräften, Quereinstieg |
+| **Umfang** | 1 bis 2 Seiten | 2 Seiten |
+| **Schwerpunkt** | Lückenloser Verlauf | Ergebnisse |
+
+## Ein Profil, das etwas aussagt
+
+Beantworte in drei Sätzen drei Fragen: Was bist du? Wofür kennt man dich? Was suchst du?
+
+*Schwach:* Motivierte Teamplayerin mit ausgeprägter Kommunikationsstärke.
+
+*Besser:* Disponentin mit sechs Jahren Erfahrung in der Paketlogistik. Bekannt für ruhige Planung in der Hochsaison. Sucht eine Aufgabe mit Verantwortung für ein Team.
+
+## Kompetenzen belegen
+
+Eine Liste mit „teamfähig, belastbar, flexibel“ glaubt niemand. Nenne vier bis sechs Fähigkeiten, die in der Anzeige stehen, und sorge dafür, dass jede davon unten in einer Station mit einem Ergebnis auftaucht. Steht „Verhandeln“ oben, gehört unten hin: „Frachtraten um 8 % gesenkt“.
+
+## Für Bewerbungen im Ausland
+
+Für britische und irische Firmen übersetzt du diese Fassung ins Englische und lässt Foto und Geburtsdatum weg. US-Firmen erwarten eine einzige Seite. Schreib Noten nicht um, sondern erkläre sie kurz, zum Beispiel „1.3 (best grade 1.0)“.
+=== cover-letter
+--- en
+## Three paragraphs, three jobs
+
+| Paragraph | Its job | Example |
+|=|2|4|6|
+| 1 | Why this company | "Your new depot in Aurora means 300 extra stops a day. Planning growth like that is what I have done for the last two years." |
+| 2 | Proof that you can do it | "At Summit Freight I plan routes for 24 drivers and cut late deliveries by a third." |
+| 3 | Next step | "I would like to show you how. I can start on 1 March and am free for a call any afternoon." |
+
+## Sentences to delete
+
+- "I am writing to apply for the position of …" They know. The subject line says so.
+- "I am a hard-working team player." Everyone writes that. Tell a two-line story instead.
+- "As you can see from my resume …" Then it does not need repeating.
+
+## Adapting it in ten minutes
+
+1. Copy the three most important requirements from the advert.
+2. Write one piece of proof next to each.
+3. Use the strongest in paragraph two and mention the other two briefly.
+4. Find one fact about the company that is not on its home page, such as an interview, a new branch or a customer review.
+5. Replace name, company and job title everywhere, then search the text for the last company's name.
+
+The letter goes together with your {resume|resume} or {cv|CV}. For a university or scholarship, the {motivation-letter|motivation letter} is the better form, and the {application-email|application email} carries both.
+--- de
+## Drei Absätze, drei Aufgaben
+
+| Absatz | Aufgabe | Beispiel |
+|=|2|4|6|
+| 1 | Warum diese Firma | „Ihr neues Depot in Bremen bringt 300 Stopps mehr am Tag. Genau solches Wachstum plane ich seit zwei Jahren.“ |
+| 2 | Beweis | „Bei Nordfracht plane ich Touren für 24 Fahrerinnen und Fahrer und habe die Verspätungen um ein Drittel gesenkt.“ |
+| 3 | Nächster Schritt | „Ich kann zum 1. März anfangen und freue mich auf ein Gespräch.“ |
+
+## Sätze, die du streichen kannst
+
+- „Hiermit bewerbe ich mich um …“ Das steht schon im Betreff.
+- „Ich bin teamfähig, flexibel und belastbar.“ Erzähl lieber in zwei Zeilen, wann das wichtig war.
+- „Wie Sie meinem Lebenslauf entnehmen können …“ Dann muss es hier nicht noch einmal stehen.
+
+## Form
+
+- Betreff mit Stellenbezeichnung und Kennziffer, ohne das Wort „Betreff“.
+- Nach der Anrede ein Komma, danach klein weiter.
+- Eintrittstermin und Gehaltswunsch nur, wenn die Anzeige danach fragt. Beim Gehalt nennst du ein Bruttojahresgehalt.
+- „Mit freundlichen Grüßen“ ohne Komma, darunter dein Name. „Anlagen“ genügt als Hinweis.
+
+## In zehn Minuten anpassen
+
+1. Schreib die drei wichtigsten Anforderungen aus der Anzeige heraus.
+2. Setz neben jede einen Beleg.
+3. Der stärkste kommt in Absatz zwei, die anderen erwähnst du kurz.
+4. Such nach dem Namen der letzten Firma im Text. Dieser Fehler kostet die meisten Gespräche.
+
+Dazu gehören {resume|Lebenslauf} und eine kurze {application-email|Bewerbungs-E-Mail}.
+=== resignation-letter
+--- en
+## Before you hand it in
+
+1. **Check your contract** for the notice period and the form it asks for.
+2. **Count the days.** In the UK, notice normally starts the day after you hand it in. If you have worked there for more than a month, the legal minimum is one week.
+3. **Tell your manager first,** in person or by phone. Colleagues should not hear it before.
+4. **Save what is yours,** such as payslips and private contacts, and nothing that belongs to the company.
+5. **Hand over the letter** and ask for a short confirmation with the date.
+
+## What to leave out
+
+The letter stays in your file for years. Do not write about bad managers, the new salary or other people. If something went wrong, say it in the exit interview or not at all. "I have decided to take up a new role" is a complete reason, and even that is optional.
+
+## Your last weeks
+
+| When | What |
+|=|2|7|
+| First week | Agree on the last day, remaining leave and who takes over |
+| Middle | Write down open tasks, passwords handled by the team, contacts |
+| Last week | Return laptop, keys and cards, get a receipt |
+| Last day | Send a short farewell, ask for a {recommendation-letter|reference} |
+
+## If they make a counter-offer
+
+Ask yourself whether money was the reason. If it was not, the reason will still be there in three months. Take a night to think and answer in writing.
+
+src: GOV.UK: Giving notice | https://www.gov.uk/handing-in-your-notice/giving-notice
+--- de
+## So wird die Kündigung wirksam
+
+1. **Papier und Unterschrift.** Die Kündigung braucht die Schriftform. E-Mail, WhatsApp, Fax oder ein Scan reichen nicht, die elektronische Form ist ausdrücklich ausgeschlossen (§ 623 BGB).
+2. **Frist ausrechnen.** Ohne andere Regelung im Vertrag gelten vier Wochen zum 15. oder zum Ende eines Kalendermonats. In einer vereinbarten Probezeit sind es zwei Wochen (§ 622 BGB).
+3. **Zugang sichern.** Es zählt, wann das Schreiben ankommt, nicht das Datum darauf. Gib es persönlich ab und lass dir den Empfang auf einer Kopie bestätigen.
+
+## Beispiel zur Frist
+
+Du willst zum 31. März 2027 aufhören, ein Mittwoch. Vier Wochen sind 28 Tage, also muss die Kündigung spätestens am 3. März da sein. Kommt sie am 4. März, endet das Arbeitsverhältnis erst zum 15. April. Längere Fristen im Vertrag oder Tarifvertrag gehen vor.
+
+## Bevor du unterschreibst
+
+- Sprich zuerst mit deiner Führungskraft, danach mit dem Team.
+- Melde dich bei der Agentur für Arbeit, wenn du noch keine neue Stelle hast. Das ist spätestens drei Monate vor dem Ende Pflicht, bei kürzerer Frist innerhalb von drei Tagen. Wer selbst kündigt, riskiert eine Sperrzeit.
+- Rechne Resturlaub und Überstunden aus und nenne die Zahl im Gespräch.
+- Bitte um ein qualifiziertes {arbeitszeugnis|Arbeitszeugnis}.
+
+## Was nicht hineingehört
+
+Kritik, Begründungen und das neue Gehalt. Das Schreiben bleibt jahrelang in der Personalakte. Ein Dank ist freundlich, aber freiwillig.
+
+src: § 623 BGB: Schriftform der Kündigung | https://www.gesetze-im-internet.de/bgb/__623.html
+src: § 622 BGB: Kündigungsfristen | https://www.gesetze-im-internet.de/bgb/__622.html
+src: § 38 SGB III: Meldung bei der Agentur für Arbeit | https://www.gesetze-im-internet.de/sgb_3/__38.html
+=== business-plan
+--- en
+## The sections, and what they must prove
+
+| Section | The reader wants to know |
+|=|3|6|
+| Executive summary | Is it worth reading on? Write this last. |
+| Company description | Which problem do you solve, and for whom? |
+| Market analysis | Are there enough customers, and who serves them now? |
+| Organization and management | Can these people do it? |
+| Service or product line | What exactly do you sell, and what does it cost to make? |
+| Marketing and sales | How does the first customer find you, and the hundredth? |
+| Funding request | How much do you need, for what, and when is it paid back? |
+| Financial projections | Do the numbers fit the story? |
+
+These are the headings the US Small Business Administration recommends for a traditional plan. It also describes a lean plan on one page. For that, use the {business-model-canvas|business model canvas}.
+
+## A sensible order of work
+
+1. Talk to ten possible customers before you write a line.
+2. Work out prices and costs with the {cash-flow|cash flow forecast}. If the numbers do not work, the text will not save them.
+3. Write the middle sections.
+4. Write the summary, one page at most.
+5. Give the plan to somebody critical and ask only: "Where did you stop believing me?"
+
+## What makes lenders doubt
+
+- "We only need one percent of the market." Count customers from the bottom up instead.
+- "We have no competitors." There is always one, even if it is doing nothing.
+- No salary for yourself in the plan.
+- Sales that grow from the first month without anyone selling.
+
+If you are presenting to investors, build the {pitch-deck|pitch deck} from the finished plan.
+
+src: SBA: Write your business plan | https://www.sba.gov/business-guide/plan-your-business/write-your-business-plan
+--- de
+## Die Kapitel und was sie zeigen müssen
+
+| Kapitel | Das wollen Leser wissen |
+|=|3|6|
+| Zusammenfassung | Lohnt sich das Weiterlesen? Schreib sie zuletzt. |
+| Gründungsperson | Warum kannst gerade du das? |
+| Angebot | Welches Problem löst du und für wen? |
+| Markt und Wettbewerb | Gibt es genug Kundschaft, und wer bedient sie heute? |
+| Marketing und Vertrieb | Wie findet dich der erste Kunde und wie der hundertste? |
+| Organisation und Recht | Rechtsform, Genehmigungen, Versicherungen |
+| Finanzplan | Passen die Zahlen zur Geschichte? |
+
+## Der Zahlenteil
+
+Er entscheidet meist. Du brauchst drei Dinge, und alle drei müssen zusammenpassen:
+
+- **Kapitalbedarf:** Was musst du kaufen, bevor der erste Umsatz kommt? Rechne die ersten Monate Lebenshaltung mit ein.
+- **Umsatz und Kosten:** Starte bei Stückzahlen. „40 Kunden im Monat zu je 60 €“ kann man prüfen, „1 % Marktanteil“ nicht.
+- **Liquidität:** Wann kommt das Geld wirklich an? Dafür ist der {cash-flow|Liquiditätsplan} da.
+
+## So gehst du vor
+
+1. Sprich mit zehn möglichen Kunden, bevor du schreibst.
+2. Rechne zuerst und schreib danach.
+3. Lass den Plan von einer kritischen Person lesen und frag nur: „An welcher Stelle hast du mir nicht mehr geglaubt?“
+4. Vereinbare einen Termin bei IHK, Handwerkskammer oder einer Gründungsberatung. Für den Gründungszuschuss brauchst du ohnehin eine fachkundige Stellungnahme.
+
+Zum Ausprobieren einer Idee reicht das {business-model-canvas|Business Model Canvas} auf einer Seite. Für Investoren machst du aus dem fertigen Plan ein {pitch-deck|Pitch Deck}.
+
+src: § 93 SGB III: Gründungszuschuss | https://www.gesetze-im-internet.de/sgb_3/__93.html
+=== monthly-budget
+--- en
+## Your first budget in 30 minutes
+
+1. **Income.** Write down what reaches your account, after tax. With irregular pay, take the lowest month of the last six.
+2. **Fixed costs.** Rent, insurance, loans, subscriptions. Go through your last two bank statements so you miss nothing.
+3. **Yearly costs.** Add car tax, gifts and repairs, divide by twelve, and put that amount aside every month.
+4. **Everyday costs.** Guess groceries, transport and fun. The first guess is always wrong, and that is fine.
+5. **What is left.** Decide now what happens to it: savings first, then the rest.
+
+## A rule of thumb to compare with
+
+| Part of net income | 50/30/20 | Example at $3,000 |
+|=|4|3|3|
+| Needs: housing, food, transport | 50% | $1,500 |
+| Wants: eating out, hobbies, travel | 30% | $900 |
+| Savings and paying off debt | 20% | $600 |
+
+In expensive cities, housing alone can swallow half. Then change the shares instead of giving up on the budget.
+
+## Keeping it going
+
+- Enter expenses twice a week, for five minutes each time.
+- Do not split hairs. "Groceries" is enough, no one needs a category for cheese.
+- At the end of the month look at one thing only: the category that was furthest off. Adjust that number.
+- Give yourself some money you do not have to explain.
+
+If debts weigh on you, list them with interest rates in the {loan-calculator|loan calculator} and pay off the most expensive one first.
+
+src: Consumer Financial Protection Bureau: How to create a budget (2019) | https://www.consumerfinance.gov/about-us/blog/budgeting-how-to-create-a-budget-and-stick-with-it/
+--- de
+## In 30 Minuten zum ersten Budget
+
+1. **Einnahmen.** Trag ein, was auf dem Konto ankommt, also netto. Bei schwankendem Einkommen nimmst du den schwächsten Monat des letzten halben Jahres.
+2. **Fixkosten.** Miete, Strom, Versicherungen, Kredite, Abos. Geh zwei Kontoauszüge durch, damit nichts fehlt.
+3. **Jährliche Kosten.** Kfz-Versicherung, Rundfunkbeitrag, Geschenke, Reparaturen: zusammenzählen, durch zwölf teilen, jeden Monat zurücklegen.
+4. **Alltag.** Schätze Lebensmittel, Mobilität und Freizeit. Die erste Schätzung stimmt nie, das ist in Ordnung.
+5. **Rest.** Entscheide jetzt, was damit passiert. Erst sparen, dann ausgeben.
+
+## Zum Vergleich: 50-30-20
+
+| Anteil am Nettoeinkommen | Regel | Bei 2.400 € |
+|=|5|2|3|
+| Bedarf: Wohnen, Essen, Mobilität | 50 % | 1.200 € |
+| Wünsche: Ausgehen, Hobbys, Reisen | 30 % | 720 € |
+| Sparen und Schulden tilgen | 20 % | 480 € |
+
+In teuren Städten frisst allein die Miete die Hälfte. Dann verschieb die Anteile, statt das Budget aufzugeben.
+
+## Damit du dranbleibst
+
+- Trag zweimal pro Woche fünf Minuten lang ein.
+- Halte die Kategorien grob. Für Käse braucht niemand eine eigene.
+- Schau am Monatsende nur auf den Posten, der am weitesten danebenlag, und passe ihn an.
+- Gönn dir einen Betrag, den du nicht erklären musst.
+
+Drücken Schulden, dann sprich früh mit einer anerkannten Schuldnerberatung. Bei Wohlfahrtsverbänden und Kommunen ist sie meist kostenlos. Was ein Kredit insgesamt kostet, zeigt der {loan-calculator|Kreditrechner}.
+=== meeting-minutes
+--- en
+## Taking minutes without missing the meeting
+
+1. **Before:** copy the {meeting-agenda|agenda} into the minutes. Half the work is done.
+2. **During:** write only when something is decided or promised. Ask at once if it is unclear: "So Kim will do that by Friday, right?"
+3. **At the end:** read decisions and tasks aloud. It takes two minutes and prevents most disputes.
+4. **Within 24 hours:** send it out. After three days nobody corrects anything any more.
+
+## What a usable entry looks like
+
+| Too vague | Useful |
+|=|4|6|
+| The website was discussed. | Decided: the new website goes live on 3 May. |
+| Marketing will look after it. | Kim writes the text for the home page by 14 April. |
+| There were concerns about the budget. | Open: does the budget cover photos? Sam clarifies by Friday. |
+
+## Clubs, boards and companies
+
+For general meetings and boards, the statutes or company law often say more: who was invited and when, whether enough people were present, the exact wording of motions and the votes for, against and abstaining. Note these things word for word and have the minutes signed as your rules require.
+
+## Recording the meeting?
+
+Ask everyone first. In many places, recording without consent is not allowed. Software that writes the summary saves time, but someone has to check names, figures and decisions before it goes out.
+--- de
+## Mitschreiben, ohne das Gespräch zu verpassen
+
+1. **Vorher:** Kopiere die {meeting-agenda|Tagesordnung} ins Protokoll. Damit steht die Hälfte.
+2. **Währenddessen:** Schreib nur, wenn etwas beschlossen oder zugesagt wird. Frag sofort nach: „Also Kim macht das bis Freitag, richtig?“
+3. **Am Ende:** Lies Beschlüsse und Aufgaben laut vor. Das dauert zwei Minuten und erspart den meisten Streit.
+4. **Innerhalb eines Tages:** Verschick es. Nach drei Tagen korrigiert niemand mehr etwas.
+
+## Welche Art von Protokoll?
+
+| Art | Inhalt | Geeignet für |
+|=|3|5|4|
+| **Ergebnisprotokoll** | Beschlüsse, Aufgaben, Termine | Teamrunden, Projekte (diese Vorlage) |
+| **Verlaufsprotokoll** | Zusätzlich die wichtigsten Argumente | Verhandlungen, Gremien |
+| **Wortprotokoll** | Jedes gesprochene Wort | Gerichte, Parlamente |
+
+## So klingt ein brauchbarer Eintrag
+
+| Zu ungenau | Besser |
+|=|4|6|
+| Die Website wurde besprochen. | Beschluss: Die neue Website geht am 3. Mai online. |
+| Marketing kümmert sich. | Kim schreibt bis 14. April den Text für die Startseite. |
+
+## Vereine und Gesellschaften
+
+Bei Mitglieder- und Gesellschafterversammlungen zählt mehr: ordnungsgemäße Einladung, Beschlussfähigkeit, genauer Wortlaut der Anträge und die Stimmen mit Ja, Nein und Enthaltung. Was genau nötig ist und wer unterschreibt, steht in der Satzung. Soll etwas ins Vereinsregister, prüft das Gericht genau diese Angaben.
+
+## Aufnahme mitlaufen lassen?
+
+Nur wenn alle vorher zugestimmt haben. Heimliche Tonaufnahmen nichtöffentlicher Gespräche sind strafbar (§ 201 StGB).
+
+src: § 201 StGB: Verletzung der Vertraulichkeit des Wortes | https://www.gesetze-im-internet.de/stgb/__201.html
+=== lease-agreement
+--- en
+## Settle these points before anyone moves in
+
+| Point | Question to answer |
+|=|3|7|
+| Permission | Does the main landlord agree in writing? |
+| Money | What is included in the rent: heating, internet, council or property taxes? |
+| Deposit | How much, where is it kept, when is it returned? |
+| Use | Which rooms are shared, and who may use the parking space? |
+| End | Fixed date or notice period? |
+| House rules | Guests, smoking, pets, cleaning, quiet hours |
+
+## On the day of the handover
+
+1. Walk through together and note every scratch, stain and broken handle.
+2. Take photos with the date. Include the inside of the oven and the fridge.
+3. Write down the meter readings and the number of keys.
+4. Both sign, both get a copy.
+
+Do the same on the last day. Deposits are lost over things nobody wrote down at the start.
+
+## Where the law sets limits
+
+Deposit limits, notice periods and rules on entering a rented room differ from country to country and, in the US, from state to state. Clauses that break them are usually void, even if both sides signed. Look up the rules for your place, and use a local contract for a whole house or flat.
+
+When it is time to leave, the {lease-termination|lease termination letter} does the job.
+--- de
+## Vor dem Einzug klären
+
+| Punkt | Frage |
+|=|3|7|
+| Erlaubnis | Hat der Hauptvermieter schriftlich zugestimmt? |
+| Miete | Pauschal oder mit Abrechnung? Sind Strom, Internet und Rundfunkbeitrag dabei? |
+| Kaution | Wie hoch, auf welchem Konto, wann zurück? |
+| Räume | Was wird allein genutzt und was gemeinsam? |
+| Ende | Befristet mit gutem Grund oder unbefristet mit Kündigungsfrist? |
+| Alltag | Besuch, Rauchen, Haustiere, Putzen, Ruhezeiten |
+
+## Was das Gesetz vorgibt
+
+- **Kaution:** höchstens drei Monatsmieten ohne Nebenkosten, zahlbar in drei gleichen Monatsraten. Der Vermieter muss sie getrennt von seinem Vermögen anlegen, die Zinsen stehen dem Mieter zu. Schlechtere Regeln für Mieter sind unwirksam.
+- **Schriftform:** Ein Vertrag für länger als ein Jahr, der nicht schriftlich geschlossen ist, gilt als unbefristet.
+- **Kündigung:** immer auf Papier mit Unterschrift.
+
+## Am Tag der Übergabe
+
+1. Geht gemeinsam durch und schreibt jeden Kratzer auf.
+2. Macht Fotos mit Datum, auch von Backofen und Kühlschrank.
+3. Notiert Zählerstände und Anzahl der Schlüssel.
+4. Beide unterschreiben, beide bekommen eine Kopie.
+
+Wer untervermietet, bleibt gegenüber dem eigenen Vermieter für alles verantwortlich, auch für Schäden durch den Untermieter. Zum Auszug passt die {lease-termination|Kündigung des Mietvertrags}.
+
+src: § 551 BGB: Mietsicherheiten | https://www.gesetze-im-internet.de/bgb/__551.html
+src: § 550 BGB: Form des Mietvertrags | https://www.gesetze-im-internet.de/bgb/__550.html
+src: § 568 BGB: Form der Kündigung | https://www.gesetze-im-internet.de/bgb/__568.html
+=== last-will
+--- en
+## How to make it valid
+
+In England and Wales, a will counts if you are 18 or over, make it voluntarily and of sound mind, put it in writing and sign it in front of two witnesses who are both over 18. The witnesses then sign in your presence. A witness, or the husband, wife or civil partner of a witness, cannot inherit anything from it.
+
+Rules elsewhere are similar but not the same. US states set their own requirements, and some accept handwritten wills without witnesses while others do not. Check the rules for the place where you live.
+
+## Prepare in an evening
+
+1. List what you own: accounts, property, vehicles, things with a story.
+2. List what you owe.
+3. Decide who gets what, in percentages rather than amounts. Balances change.
+4. Name a replacement for every person, in case someone dies before you.
+5. Ask the executor and the guardian for your children whether they accept.
+
+## Common mistakes
+
+- Pen corrections after signing. Changes need the same signing and witnessing as the will itself.
+- A will nobody can find. Tell the executor where the original is.
+- Forgetting life insurance and pensions. They often go to the person named in the contract, whatever the will says.
+- Not looking at it again after a wedding, a divorce, a birth or a house purchase.
+
+## When to see a lawyer
+
+If you own property abroad, have children from different relationships, run a business, want to leave someone out or need a trust, the fee is money well spent.
+
+src: GOV.UK: Make sure your will is legal | https://www.gov.uk/make-will/make-sure-your-will-is-legal
+--- de
+## Warum du es abschreiben musst
+
+Ein eigenhändiges Testament gilt nur, wenn du den ganzen Text selbst mit der Hand schreibst und unterschreibst (§ 2247 BGB). Ein ausgedrucktes und unterschriebenes Blatt ist wertlos, auch wenn alles andere stimmt. Schreib Ort und Datum dazu, denn bei mehreren Testamenten kommt es darauf an, welches das neueste ist. Unterschreib mit Vor- und Nachnamen, und zwar ganz am Ende.
+
+## Erben oder vermachen?
+
+| Begriff | Was es heißt | Beispiel |
+|=|2|5|5|
+| **Erbe** | Bekommt das Vermögen im Ganzen oder zu einem Anteil, auch die Schulden | „Meine Tochter Anna setze ich als Alleinerbin ein.“ |
+| **Vermächtnis** | Bekommt nur eine bestimmte Sache oder Summe | „Mein Bruder Jan erhält meine Gitarre.“ |
+| **Pflichtteil** | Mindestanspruch in Geld für Kinder, Ehepartner und unter Umständen Eltern | Hälfte des gesetzlichen Erbteils |
+
+Der häufigste Fehler ist, nur Gegenstände zu verteilen und niemanden als Erben zu nennen. Dann muss das Gericht raten.
+
+## In dieser Reihenfolge
+
+1. Vermögen und Schulden auflisten.
+2. Eine Person oder mehrere mit Anteilen als Erben bestimmen.
+3. Einen Ersatz benennen, falls jemand vor dir stirbt.
+4. Einzelne Dinge als Vermächtnis zuweisen.
+5. Alles mit der Hand abschreiben, Ort, Datum, Unterschrift.
+6. Beim Amtsgericht in amtliche Verwahrung geben. Dann wird es sicher gefunden.
+
+## Wann zum Notar
+
+Bei Immobilien, Firma, Patchworkfamilie, Vermögen im Ausland oder wenn jemand anzweifeln könnte, dass du klar entscheiden konntest. Ein notarielles Testament erspart den Erben zudem oft den Erbschein.
+
+src: § 2247 BGB: Eigenhändiges Testament | https://www.gesetze-im-internet.de/bgb/__2247.html
+src: § 2303 BGB: Pflichtteil | https://www.gesetze-im-internet.de/bgb/__2303.html
+=== lease-termination
+--- en
+## Work out your last day
+
+1. Find the notice period in your lease. With a fixed term, look for a break clause.
+2. Check what the period is counted from: the day the letter arrives, or the next rent day.
+3. Count forward and add a few days for delivery.
+4. Write that date into the letter, not "as soon as possible".
+
+**Example:** the lease asks for 30 days' notice to the end of a month. To leave on 30 April, the letter must arrive by 31 March.
+
+## Sending it safely
+
+Use the form the lease asks for. If it says nothing, send a letter with proof of delivery and a copy by email. Everyone who signed the lease should sign the notice too, otherwise it may not end the tenancy for all of you.
+
+## Getting your deposit back
+
+| When | What to do |
+|=|3|7|
+| Four weeks before | Ask what has to be cleaned, painted or repaired |
+| Last week | Clean, fill nail holes, photograph every room |
+| Handover | Walk through together, note meter readings, return all keys against a receipt |
+| Same day | Give the landlord your new address in writing |
+| After the legal deadline | Ask for the money in writing and set a date |
+
+Normal wear is not damage. Faded paint and light traces on the floor come with living there.
+
+The {moving-checklist|moving checklist} reminds you of everything else, from the electricity to the letterbox.
+--- de
+## Den richtigen Tag treffen
+
+Als Mieter kündigst du spätestens am dritten Werktag eines Monats zum Ablauf des übernächsten Monats (§ 573c BGB). Entscheidend ist, wann der Brief beim Vermieter ankommt.
+
+| Kündigung da bis | Mietende |
+|=|5|5|
+| 3. Werktag im Januar | 31. März |
+| 3. Werktag im Februar | 30. April |
+| 3. Werktag im März | 31. Mai |
+
+Regeln im Vertrag, die dich länger binden sollen, sind grundsätzlich unwirksam. Ausnahmen gibt es zum Beispiel bei einem wirksamen Kündigungsverzicht, bei Zeitmietverträgen und bei möblierten Zimmern in der Wohnung des Vermieters.
+
+## So geht nichts schief
+
+- **Papier:** Die Kündigung muss eigenhändig unterschrieben sein (§ 568 BGB). E-Mail und Fax sind unwirksam.
+- **Alle Namen:** Wer im Vertrag steht, muss unterschreiben, auch wenn eine Person schon ausgezogen ist.
+- **Nachweis:** Gib den Brief persönlich gegen Empfangsbestätigung ab oder wirf ihn mit einem Zeugen ein, der den Inhalt kennt.
+
+## Bis zur Übergabe
+
+1. Mietvertrag auf Schönheitsreparaturen prüfen. Viele Klauseln sind unwirksam, eine Beratung beim Mieterverein lohnt sich vor dem Streichen.
+2. Termin zur Vorabnahme anbieten.
+3. Bei der Übergabe Protokoll führen, Zählerstände und Schlüssel notieren, Fotos machen.
+4. Neue Adresse und IBAN für die Kaution mitteilen.
+
+Für die Kaution darf sich der Vermieter eine angemessene Zeit zum Prüfen nehmen, oft einige Monate. Für noch offene Nebenkosten darf er nur einen Teil behalten. Was sonst noch ansteht, zeigt die {moving-checklist|Umzugscheckliste}.
+
+src: § 573c BGB: Kündigungsfristen | https://www.gesetze-im-internet.de/bgb/__573c.html
+src: § 568 BGB: Form der Kündigung | https://www.gesetze-im-internet.de/bgb/__568.html
+=== car-bill-of-sale
+--- en
+## Selling a car privately, step by step
+
+1. **Papers:** find the title or registration document, service history, inspection report and all keys.
+2. **Loan:** if the car is still financed, talk to the lender first. You cannot sell what belongs to the bank.
+3. **Honest advert:** write down known faults. What you have disclosed, nobody can hold against you later.
+4. **Test drive:** look at the driver's licence, keep the buyer's ID or go along, and check that insurance covers it.
+5. **Money first:** hand over papers and keys only once the money has really arrived. A screenshot of a transfer proves nothing.
+6. **Bill of sale:** fill in two copies with date and time, sign both.
+7. **Report the sale** to the vehicle authority the same day.
+
+## Who has to be told?
+
+| Country | What the seller does |
+|=|2|8|
+| UK | Tell DVLA that you no longer own the vehicle, online or by post. Vehicle tax is cancelled and full months are refunded. It does not pass to the buyer. |
+| US | Rules depend on the state. Most want a release of liability or notice of sale, and you take off the plates in many of them. |
+
+Until the authority knows, parking tickets and tolls can still come to you.
+
+## Tricks to watch for
+
+- A cheque for more than the price, with a request to send back the difference.
+- A buyer who has not seen the car and sends "a shipping agent".
+- Cash at night in a car park. Meet at a bank during opening hours instead, where notes can be checked.
+
+src: GOV.UK: Tell DVLA you've sold a vehicle | https://www.gov.uk/sold-bought-vehicle
+--- de
+## Privat verkaufen, Schritt für Schritt
+
+1. **Papiere bereitlegen:** Zulassungsbescheinigung Teil I und II, HU-Bericht, Serviceheft, alle Schlüssel.
+2. **Finanzierung klären:** Liegt Teil II bei der Bank, musst du den Kredit vorher ablösen.
+3. **Mängel aufschreiben.** Was im Vertrag steht, kann dir später niemand vorwerfen. Wer einen bekannten Schaden verschweigt, haftet trotz Ausschluss.
+4. **Probefahrt:** Führerschein und Ausweis zeigen lassen, mitfahren oder den Ausweis dabehalten.
+5. **Erst Geld, dann Papiere.** Ein Foto der Überweisung ist kein Beweis. Bei Barzahlung trefft ihr euch in einer Bank.
+6. **Vertrag zweimal ausfüllen,** mit Datum und Uhrzeit, beide unterschreiben.
+7. **Verkauf melden:** noch am selben Tag bei Zulassungsstelle und Versicherung.
+
+## Angemeldet oder abgemeldet übergeben?
+
+| | Abgemeldet | Angemeldet |
+|=|2|5|5|
+| **Vorteil** | Danach kann dir nichts mehr passieren | Käufer kann sofort losfahren |
+| **Nachteil** | Käufer braucht Kurzzeitkennzeichen oder Anhänger | Steuer und Versicherung laufen weiter, bis umgemeldet ist |
+
+Verkaufst du an Fremde, ist abgemeldet die ruhigere Lösung. Übergibst du das Auto angemeldet, lass dir im Vertrag zusagen, bis wann es umgemeldet wird.
+
+## Der Satz, auf den es ankommt
+
+Ohne Ausschluss haftest du auch als Privatperson für Mängel, die bei der Übergabe schon da waren. Die Vorlage schließt die Sachmängelhaftung aus und nimmt Vorsatz, Arglist und Schäden an Leben, Körper und Gesundheit davon aus. Streiche diesen Zusatz nicht, sonst kann der ganze Ausschluss kippen. „Gekauft wie gesehen“ allein reicht nicht für versteckte Mängel.
+
+src: § 444 BGB: Haftungsausschluss | https://www.gesetze-im-internet.de/bgb/__444.html
+src: § 15 FZV: Mitteilungspflichten bei Änderungen | https://www.gesetze-im-internet.de/fzv_2023/__15.html
+=== gantt-chart
+--- en
+## Build your plan in five steps
+
+1. **Collect tasks.** Write down everything that has to be done. If a task takes longer than two weeks, split it.
+2. **Put them in order.** Ask for each one: what must be finished first?
+3. **Estimate days.** Ask the person who does the work, and add a buffer at the end, not to every task.
+4. **Enter start and duration.** The bars draw themselves.
+5. **Mark milestones** with one day: approval, delivery, opening.
+
+## A small example
+
+| Task | Start | Days | Waits for |
+|=|4|3|2|4|
+| Collect quotes | 4 January | 5 | nothing |
+| Choose supplier | 11 January | 2 | quotes |
+| Deliver material | 13 January | 10 | supplier |
+| Assemble | 27 January | 4 | material |
+| Buffer | 2 February | 3 | |
+| Opening | 5 February | 1 | everything |
+
+The chain from the first quote to the opening is the critical path. If one link slips by two days, so does the opening. Everything outside this chain has some slack.
+
+## Using it week by week
+
+Update the progress column on a fixed day. Look for bars that should already be darker than they are. Then change the plan openly: move the date, take something out or ask for help. A plan that has never been changed is one nobody looks at.
+
+## When not to use one
+
+If the work changes every week, a board with "to do, doing, done" suits you better. For responsibilities take the {raci|RACI matrix}, for goals and budget the {project-plan|project plan}, and for showing it to others the {timeline|timeline} for PowerPoint.
+--- de
+## In fünf Schritten zum Plan
+
+1. **Aufgaben sammeln.** Schreib alles auf. Dauert etwas länger als zwei Wochen, teile es.
+2. **Ordnen.** Frag bei jeder Aufgabe: Was muss vorher fertig sein?
+3. **Dauer schätzen.** Frag die Person, die es macht. Den Puffer setzt du ans Ende und nicht auf jede einzelne Aufgabe.
+4. **Beginn und Dauer eintragen.** Die Balken entstehen von selbst.
+5. **Meilensteine** mit einem Tag eintragen: Freigabe, Lieferung, Eröffnung.
+
+## Ein kleines Beispiel
+
+| Aufgabe | Beginn | Tage | Wartet auf |
+|=|4|3|2|4|
+| Angebote einholen | 4. Januar | 5 | nichts |
+| Lieferant auswählen | 11. Januar | 2 | Angebote |
+| Material kommt | 13. Januar | 10 | Lieferant |
+| Aufbau | 27. Januar | 4 | Material |
+| Puffer | 2. Februar | 3 | |
+| Eröffnung | 5. Februar | 1 | alles |
+
+Die Kette vom ersten Angebot bis zur Eröffnung heißt kritischer Pfad. Verschiebt sich ein Glied um zwei Tage, verschiebt sich auch die Eröffnung. Alles andere hat etwas Luft.
+
+## Woche für Woche
+
+Aktualisiere den Fortschritt an einem festen Tag. Such nach Balken, die schon dunkler sein müssten. Ändere den Plan dann offen: Termin verschieben, etwas weglassen oder Hilfe holen. Ein Plan, der nie geändert wurde, wird von niemandem angesehen.
+
+## Wann etwas anderes besser passt
+
+Ändert sich die Arbeit jede Woche, nimm eine Tafel mit „offen, in Arbeit, fertig“. Zuständigkeiten klärt die {raci|RACI-Matrix}, Ziele und Budget der {project-plan|Projektplan}. Zum Vorzeigen eignet sich der {timeline|Zeitstrahl} für PowerPoint.
+=== calendar-2027
+--- en
+## US federal holidays in 2027
+
+| Holiday | Date | Weekday |
+|=|5|3|3|
+| New Year's Day | 1 January | Friday |
+| Martin Luther King Jr. Day | 18 January | Monday |
+| Washington's Birthday | 15 February | Monday |
+| Memorial Day | 31 May | Monday |
+| Juneteenth | 19 June | Saturday, observed Friday 18 June |
+| Independence Day | 4 July | Sunday, observed Monday 5 July |
+| Labor Day | 6 September | Monday |
+| Columbus Day | 11 October | Monday |
+| Veterans Day | 11 November | Thursday |
+| Thanksgiving | 25 November | Thursday |
+| Christmas Day | 25 December | Saturday, observed Friday 24 December |
+
+Easter Sunday is on 28 March 2027.
+
+## Three ways to use the pages
+
+- **Year on one sheet:** mark school holidays, birthdays and trips in different colours and hang it by the front door.
+- **Month by month:** give every family member a colour. Four people on one wall is easier than four phones.
+- **Backwards from a date:** circle the exam, the move or the wedding, then number the weeks before it.
+
+## Printing it larger
+
+The PDF is made of lines, not pixels, so a copy shop can print it at 11 × 17 or 24 × 36 inches without blur. For a wall calendar, punch the top edge and hang all twelve months on two hooks.
+
+For more detail, add the {weekly-planner|weekly planner}. For routines, take the {habit-tracker|habit tracker}.
+
+src: US Office of Personnel Management: Federal holidays | https://www.opm.gov/policy-data-oversight/pay-leave/federal-holidays/
+--- de
+## Brückentage 2027
+
+Viele Feiertage fallen 2027 aufs Wochenende: der 1. Mai auf einen Samstag, der 3. Oktober auf einen Sonntag und beide Weihnachtstage auf Samstag und Sonntag. Umso mehr lohnen sich diese Wochen:
+
+| Rund um | Urlaub nehmen | Urlaubstage | Frei am Stück |
+|=|4|5|3|3|
+| Ostern | 22. bis 25. März | 4 | 10 Tage |
+| Christi Himmelfahrt (6. Mai) | 7. Mai | 1 | 4 Tage |
+| Pfingstmontag (17. Mai) | 18. bis 21. Mai | 4 | 9 Tage |
+| Fronleichnam (27. Mai, nicht überall) | 28. Mai | 1 | 4 Tage |
+
+Gerechnet ist mit einer Fünftagewoche und den bundesweiten Feiertagen. In deinem Bundesland können weitere dazukommen, zum Beispiel Allerheiligen am Montag, 1. November.
+
+## Drei Arten, den Kalender zu nutzen
+
+- **Jahr auf einem Blatt:** Schulferien, Geburtstage und Reisen in verschiedenen Farben markieren und neben die Haustür hängen.
+- **Monat für Monat:** Jedes Familienmitglied bekommt eine Farbe. Eine Wand ist übersichtlicher als vier Handys.
+- **Rückwärts planen:** Prüfung, Umzug oder Hochzeit einkreisen und die Wochen davor nummerieren.
+
+## Größer drucken
+
+Das PDF besteht aus Linien und bleibt auch auf A3 oder A2 scharf. Im Copyshop kostet das wenig. Für die Wand lochst du die Oberkante und hängst alle Monate an zwei Haken.
+
+Für mehr Einzelheiten nimm den {weekly-planner|Wochenplaner} dazu, für Gewohnheiten den {habit-tracker|Habit Tracker}.
+=== family-tree
+--- en
+## Start with people, not with archives
+
+1. Write down yourself, your parents and grandparents from memory. Use pencil.
+2. Ring the oldest relatives first. Ask about places, jobs and nicknames, not only dates.
+3. Look through the drawers: certificates, letters, the backs of photographs, family bibles.
+4. Then search records, one person at a time, and always go from the known to the unknown.
+
+## Questions that get grandparents talking
+
+- What did your kitchen look like when you were ten?
+- Who was the black sheep, and why?
+- How did your parents meet?
+- Which name did the family use at home, and which one stood on paper?
+
+Record the answers if they agree. The voice will be worth more than the dates one day.
+
+## Conventions that help
+
+| Sign | Meaning |
+|=|2|6|
+| * or b. | born |
+| † or d. | died |
+| ⚭ or m. | married |
+| c. 1890 | about 1890 |
+| née | birth name of a married person |
+
+Write women with their birth names, places with the name they had at the time, and note next to every date where you found it.
+
+## Families come in many shapes
+
+Adoption, stepparents, two mothers or an unknown father all have a place. Write what feels right to the family, add a second line for biological parents if you wish, and leave a gap rather than guess. When sharing a tree online, leave out living people.
+--- de
+## Fang bei den Menschen an, nicht im Archiv
+
+1. Schreib dich, deine Eltern und Großeltern aus dem Gedächtnis auf, mit Bleistift.
+2. Ruf zuerst die ältesten Verwandten an. Frag nach Orten, Berufen und Spitznamen, nicht nur nach Daten.
+3. Schau in Schubladen: Stammbuch, Briefe, Rückseiten von Fotos, Ahnenpass.
+4. Danach kommen Ämter und Archive, immer vom Bekannten zum Unbekannten.
+
+## Wo du Urkunden findest
+
+Seit 1876 gibt es im gesamten Deutschen Reich Standesämter. Register bleiben dort eine Zeit lang und gehen dann an Archive: Geburten nach 110 Jahren, Ehen nach 80 und Sterbefälle nach 30. Für ältere Bücher fragst du also beim Stadtarchiv nach, für die Zeit vor 1876 bei den Kirchenarchiven.
+
+## Zeichen im Stammbaum
+
+| Zeichen | Bedeutung |
+|=|2|6|
+| * | geboren |
+| † | gestorben |
+| ⚭ | verheiratet |
+| um 1890 | ungefähres Jahr |
+| geb. | Geburtsname |
+
+Trag Frauen mit Geburtsnamen ein, Orte mit dem damaligen Namen, und notiere zu jedem Datum die Quelle.
+
+## Fragen, die Großeltern zum Erzählen bringen
+
+- Wie sah eure Küche aus, als du zehn warst?
+- Wer war das schwarze Schaf und warum?
+- Wie haben sich deine Eltern kennengelernt?
+
+Nimm die Antworten auf, wenn sie einverstanden sind. Eines Tages ist die Stimme mehr wert als jedes Datum. Adoption, Stiefeltern oder ein unbekannter Vater haben ebenfalls ihren Platz. Lass lieber eine Lücke, als zu raten.
+
+src: § 5 PStG: Fortführung der Personenstandsregister | https://www.gesetze-im-internet.de/pstg/__5.html
+=== formal-letter
+--- en
+## The parts in the right order
+
+| Part | US | UK |
+|=|3|4|4|
+| Your address | Top left | Top right |
+| Date | January 15, 2027 | 15 January 2027 |
+| Recipient | Left, below the date | Left, below your address |
+| Greeting | Dear Ms. Harper: | Dear Ms Harper, |
+| Close, name known | Sincerely, | Yours sincerely, |
+| Close, name unknown | Sincerely, | Yours faithfully, |
+
+## Writing the middle part
+
+1. **First sentence:** what you want. "I am asking for a copy of my file."
+2. **Second paragraph:** the facts, in order of time, with dates and reference numbers.
+3. **Last paragraph:** what should happen, and by when. Name a day.
+
+Keep it to one page. Put supporting papers into the envelope as copies and list them at the end under "Enclosures".
+
+## Tone
+
+Write as you would speak to someone you respect. "Please send me" is polite enough, "I would be most grateful if you could possibly" is not politer, only longer. Even when you are angry, stay with the facts. A calm letter is the one that gets passed on to someone who can decide.
+
+## Before the envelope closes
+
+Check the spelling of the name, sign by hand, copy the signed letter and note the date you posted it. For deadlines, use a service with proof of delivery.
+
+For special cases there are ready-made texts: {complaint-letter|complaint}, {cancellation-letter|cancellation} and {authorization-letter|authorization}.
+--- de
+## Der Aufbau nach DIN 5008 in Kurzform
+
+| Teil | Wohin | Hinweis |
+|=|3|4|5|
+| Absender | oben | Name, Straße, Ort |
+| Empfänger | links im Fensterbereich | Land in Großbuchstaben, nur bei Auslandspost |
+| Datum | rechts | 15.01.2027 oder 15. Januar 2027 |
+| Betreff | vor der Anrede | fett, ohne das Wort „Betreff“ |
+| Anrede | links | danach Komma und klein weiter |
+| Gruß | nach dem Text | ohne Komma |
+| Anlagen | ganz unten | Liste genügt |
+
+## Der Text dazwischen
+
+1. **Erster Satz:** was du willst. „Ich bitte um eine Kopie meiner Akte.“
+2. **Zweiter Absatz:** die Fakten in zeitlicher Folge, mit Datum und Aktenzeichen.
+3. **Letzter Absatz:** was bis wann geschehen soll. Nenne einen Tag.
+
+## Anreden
+
+- Name bekannt: „Sehr geehrte Frau Lohmann,“ oder „Guten Tag, Frau Lohmann,“
+- Name unbekannt: „Sehr geehrte Damen und Herren,“
+- Ohne Geschlechtsangabe: „Guten Tag, Kim Lohmann,“
+
+Akademische Titel gehören dazu, Berufsbezeichnungen nicht: „Sehr geehrter Herr Dr. Harms“.
+
+## Ton
+
+Schreib so, wie du mit jemandem sprichst, den du achtest. „Bitte schicken Sie mir“ ist höflich genug. „Ich wäre Ihnen zu außerordentlichem Dank verpflichtet“ ist nur länger. Auch wenn du dich ärgerst: Ruhige Briefe landen eher bei jemandem, der entscheiden darf.
+
+Fertige Texte für besondere Fälle: {complaint-letter|Reklamation}, {cancellation-letter|Kündigung von Verträgen}, {authorization-letter|Vollmacht}.
+=== authorization-letter
+--- en
+## Make sure it is accepted at the counter
+
+Before you write, ring the office or look at its website. Many have their own form, and some insist on it. Ask three things: Do you accept a letter? Which ID must the person bring? Do you need a copy of mine?
+
+## What the letter must say
+
+| Detail | Why |
+|=|3|6|
+| Full names and dates of birth of both people | So the clerk can compare them with the IDs |
+| One specific task | "Collect my passport", not "act for me" |
+| Reference or tracking number | So they find the case |
+| Valid from and until | A short period protects you |
+| Your signature and phone number | So they can check back |
+
+## What the other person takes along
+
+1. The signed original, not a photo on the phone.
+2. Their own ID.
+3. A copy of your ID. Write "copy for collecting passport, January 2027" across it, so it cannot be used for anything else.
+4. The collection notice, if there is one.
+
+## Letter or power of attorney?
+
+An authorization letter is for one errand. Bank business, property, court matters or decisions about your health need a {power-of-attorney|power of attorney}, often with a witness or notary, and banks usually want their own form.
+
+Changed your mind? Tell the person and the office in writing, and ask for the letter back.
+--- de
+## Damit sie am Schalter akzeptiert wird
+
+Ruf vorher an oder schau auf die Website. Viele Ämter haben ein eigenes Formular. Frag drei Dinge: Reicht eine formlose Vollmacht? Welchen Ausweis muss die Person mitbringen? Braucht ihr eine Kopie von meinem?
+
+## Was hineingehört
+
+| Angabe | Wozu |
+|=|3|6|
+| Name, Geburtsdatum und Anschrift von beiden | Zum Vergleich mit den Ausweisen |
+| Eine bestimmte Aufgabe | „Abholung meines Reisepasses“ statt „in allen Angelegenheiten“ |
+| Aktenzeichen oder Sendungsnummer | Damit der Vorgang gefunden wird |
+| Gültig von bis | Eine kurze Frist schützt dich |
+| Unterschrift und Telefonnummer | Für Rückfragen |
+
+## Das nimmt die andere Person mit
+
+1. Die unterschriebene Vollmacht im Original, kein Foto auf dem Handy.
+2. Den eigenen Ausweis.
+3. Eine Kopie deines Ausweises. Schwärze, was nicht gebraucht wird, und schreib den Zweck darüber.
+4. Den Abholschein.
+
+## Welche Vollmacht wofür?
+
+| Anlass | Passt |
+|=|5|5|
+| Paket, Ausweis, Unterlagen abholen | Diese Vorlage |
+| Bank | Formular der Bank, meist in der Filiale unterschrieben |
+| Haus und Grundstück | Notar |
+| Für den Fall schwerer Krankheit | Vorsorgevollmacht, am besten nach dem Muster des Bundesjustizministeriums |
+
+Eine weiter reichende {power-of-attorney|Vollmacht für mehrere Angelegenheiten} findest du ebenfalls hier. Widerrufen kannst du jederzeit: Sag der Person und der Stelle schriftlich Bescheid und fordere das Original zurück.
+=== wedding-invitation
+--- en
+## Timetable
+
+| When | What |
+|=|3|7|
+| 8 to 12 months before | {save-the-date|Save the date}, earlier if guests travel far |
+| 4 months before | Write the text, agree on the guest list |
+| 3 months before | Print and address |
+| 6 to 8 weeks before | Everything is in the post |
+| 3 to 4 weeks before | Reply deadline, one week before the caterer needs numbers |
+
+## Who is invited? Say it clearly
+
+- "Kim Harper and guest" means one more person of Kim's choice.
+- "The Harper family" includes the children.
+- Only adults? Write "We are celebrating with adults only and hope you enjoy an evening off."
+
+Unclear envelopes cause more phone calls than any other part of a wedding.
+
+## Wording for different tones
+
+*Classic:* Together with their families, Alex and Kim request the pleasure of your company.
+
+*Relaxed:* We are getting married, and we want you there.
+
+*With children:* Mia and Ben are proud to announce that their parents are finally getting married.
+
+## Check before printing
+
+1. Does the weekday match the date?
+2. Is the address the one a navigation app finds?
+3. Is there a way to reply that also works for grandparents?
+4. Has someone read it who does not know your plans?
+
+Order about ten percent more than you need. Then plan the rest with the {wedding-planner|wedding planner} and set the table with the {menu|menu card}.
+--- de
+## Zeitplan
+
+| Wann | Was |
+|=|3|7|
+| 8 bis 12 Monate vorher | {save-the-date|Save-the-Date-Karte}, früher bei weiter Anreise |
+| 4 Monate vorher | Text schreiben, Gästeliste festlegen |
+| 3 Monate vorher | Drucken und adressieren |
+| 6 bis 8 Wochen vorher | Alles ist verschickt |
+| 3 bis 4 Wochen vorher | Antwortfrist, eine Woche vor dem Caterer |
+
+## Wer ist eingeladen? Schreib es klar
+
+- „Kim Lohmann mit Begleitung“ heißt: eine weitere Person nach Wahl.
+- „Familie Lohmann“ schließt die Kinder ein.
+- Ohne Kinder? „Wir feiern an diesem Abend unter Erwachsenen und hoffen, ihr genießt die freie Zeit.“
+
+## Formulierungen für jeden Ton
+
+*Klassisch:* Wir heiraten und laden euch herzlich ein, diesen Tag mit uns zu feiern.
+
+*Locker:* Wir trauen uns, und ihr sollt dabei sein.
+
+*Mit Kindern:* Mia und Ben geben bekannt: Mama und Papa heiraten endlich!
+
+## Standesamt, Kirche, Feier
+
+Schreib zu jedem Teil Uhrzeit und Ort und wer dazu eingeladen ist. Viele Trauzimmer sind klein. Ein Satz wie „Zur standesamtlichen Trauung gehen wir im engsten Kreis, ab 15 Uhr feiern wir mit euch allen“ verhindert Enttäuschungen.
+
+## Prüfen, bevor gedruckt wird
+
+1. Passt der Wochentag zum Datum?
+2. Findet das Navi die Adresse?
+3. Können auch die Großeltern leicht antworten?
+4. Hat jemand gelesen, der eure Pläne nicht kennt?
+
+Bestellt zehn Prozent mehr, als ihr braucht. Gäste, Budget und Aufgaben verwaltet der {wedding-planner|Hochzeitsplaner}, auf den Tisch kommt die {menu|Menükarte}.
+=== apa-paper
+--- en
+## The rules in one table
+
+| Element | APA 7, student paper |
+|=|3|7|
+| Margins | 1 inch on all sides |
+| Line spacing | Double, everywhere, without extra gaps between paragraphs |
+| Font | One readable font throughout, such as Times New Roman 12 or Calibri 11 |
+| Page number | Top right on every page, starting with the title page |
+| Running head | Only for papers sent to a journal |
+| Paragraphs | First line indented by 0.5 inch |
+| References | New page, alphabetical, hanging indent of 0.5 inch |
+
+## Heading levels
+
+| Level | Looks like |
+|=|2|8|
+| 1 | **Centred, Bold, Title Case** |
+| 2 | **Left, Bold, Title Case** |
+| 3 | Left, bold and italic, title case |
+
+Most student papers need only levels 1 and 2. In this template, "Method" is level 1 and "Participants" is level 2.
+
+## In-text citations at a glance
+
+| Source | In the sentence | In brackets |
+|=|3|5|4|
+| One author | Harper (2024) found … | (Harper, 2024) |
+| Two authors | Lowe and Harper (2023) … | (Lowe & Harper, 2023) |
+| Three or more | Morgan et al. (2022) … | (Morgan et al., 2022) |
+| Direct quotation | Harper (2024) writes "…" (p. 12) | (Harper, 2024, p. 12) |
+
+## Ten-minute check before you submit
+
+1. Search for every opening bracket and compare each source with the list.
+2. Look for years that differ between text and list.
+3. Check that titles of articles and books in the list are in sentence case, and journal names in title case.
+4. Open every DOI once.
+5. Turn book titles, journal names and volume numbers in the list to italics.
+
+Reading many sources first? Collect them in the {annotated-bibliography|annotated bibliography}, and plan the argument with the {essay-outline|essay outline}.
+
+src: Purdue OWL: APA general format | https://owl.purdue.edu/owl/research_and_citation/apa_style/apa_formatting_and_style_guide/general_format.html
+=== employment-contract
+--- en
+## What has to be in writing?
+
+In the UK, employees and workers get a written statement on their first day. It must contain at least:
+
+- the employer's name, the employee's or worker's name, the job title and the start date
+- how much and how often you are paid
+- hours and days of work, and whether they can change
+- holiday entitlement
+- where the work is done
+- how long the job is expected to last, or the end date
+- probation, other benefits and compulsory training
+
+Further details, such as pensions and collective agreements, follow within two months. Compare each point with the contract before you sign it. For other countries, look for the labour ministry's own list.
+
+## Clauses that deserve a second look
+
+| Clause | Ask yourself |
+|=|3|7|
+| Overtime "included in the salary" | How many hours? Does the pay per hour stay above the minimum wage? |
+| Ban on working for competitors | Is it limited in time and place, and is it paid for? |
+| Repaying training costs | Does the amount fall with every month you stay? |
+| "The company may change …" | Which things, and with how much warning? |
+
+## Employee or freelancer?
+
+If someone works fixed hours, with your equipment and under your instructions, the law usually sees an employee, whatever the contract is called. A {freelance-contract|freelance contract} does not change that, and the back payments can be expensive.
+
+Before the contract, the {job-offer-letter|job offer letter} settles the key points. For the first weeks there is an {onboarding-plan|onboarding plan}.
+
+src: GOV.UK: Written statement of employment particulars | https://www.gov.uk/employment-contracts-and-conditions/written-statement-of-employment-particulars
+--- de
+## Was nachgewiesen werden muss und bis wann
+
+| Frist | Angaben nach § 2 NachwG |
+|=|3|7|
+| Am ersten Arbeitstag | Namen und Anschriften, Vergütung, Arbeitszeit mit Pausen |
+| Innerhalb von 7 Kalendertagen | Beginn, Befristung, Arbeitsort, Tätigkeit, Probezeit, Überstunden |
+| Innerhalb eines Monats | Urlaub, Fortbildung, Altersversorgung, Kündigungsverfahren mit Frist für die Klage, geltende Tarifverträge |
+
+Steht alles im Vertrag und liegt er am ersten Tag vor, ist die Pflicht erfüllt.
+
+## Befristet einstellen
+
+Diese Vorlage ist für unbefristete Verträge gedacht. Eine Befristung ist nur wirksam, wenn sie schriftlich vereinbart ist, bevor die Arbeit beginnt. Am sichersten unterschreiben beide auf Papier. Ohne sachlichen Grund geht sie höchstens zwei Jahre und grundsätzlich nur bei einer Neueinstellung. Wird die Form verfehlt, ist der Vertrag unbefristet.
+
+## Häufige Fehler
+
+- „Überstunden sind mit dem Gehalt abgegolten.“ Ohne klare Obergrenze ist das meist unwirksam.
+- Kündigungsfristen, die für Beschäftigte länger sind als für den Arbeitgeber, sind verboten.
+- Urlaub unter 20 Tagen bei einer Fünftagewoche verstößt gegen das Gesetz.
+- Niemand schreibt die Arbeitszeit auf. Arbeitgeber müssen sie erfassen, das hat das Bundesarbeitsgericht 2022 entschieden. Der {timesheet|Stundenzettel} hilft dabei.
+
+## Angestellt oder selbstständig?
+
+Wer feste Zeiten, Arbeitsmittel und Weisungen bekommt, ist in der Regel angestellt, egal was im Vertrag steht. Ein {freelance-contract|Vertrag für freie Mitarbeit} ändert daran nichts. Im Zweifel klärt die Deutsche Rentenversicherung den Status.
+
+src: § 2 NachwG: Nachweispflicht | https://www.gesetze-im-internet.de/nachwg/__2.html
+src: § 14 TzBfG: Befristung | https://www.gesetze-im-internet.de/tzbfg/__14.html
+src: § 622 BGB: Kündigungsfristen | https://www.gesetze-im-internet.de/bgb/__622.html
+src: § 3 BUrlG: Mindesturlaub | https://www.gesetze-im-internet.de/burlg/__3.html
+=== arbeitszeugnis
+--- de
+## Zeugnis prüfen in fünf Minuten
+
+1. **Vollständig?** Einleitung, Aufgaben, Leistung, Verhalten, Grund für das Ende, Schlussformel, Datum, Unterschrift.
+2. **Zeitwörter:** Fehlt „stets“ oder „jederzeit“, ist die Note schlechter, als sie klingt.
+3. **Reihenfolge beim Verhalten:** Vorgesetzte, Kollegen, Kunden. Stehen die Vorgesetzten hinten oder fehlen sie, deuten Fachleute das als Kritik.
+4. **Wichtiges fehlt:** Bei einer Kassiererin gehört Ehrlichkeit hinein, bei einer Führungskraft der Umgang mit dem Team.
+5. **Form:** Firmenpapier, keine Tippfehler, Unterschrift einer ranghöheren Person.
+
+## Formulierungen, die harmlos klingen
+
+| Im Zeugnis | So wird es oft verstanden |
+|=|5|5|
+| „hat sich bemüht“ | Es hat nicht gereicht |
+| „im Großen und Ganzen zufrieden“ | Mangelhaft |
+| „war gesellig“ | Hat viel geredet und wenig gearbeitet |
+| „im gegenseitigen Einvernehmen“ | Häufig eine Trennung auf Wunsch der Firma |
+
+Das Gesetz verbietet verdeckte Botschaften. Solche Sätze darfst du ändern lassen.
+
+## Wenn die Note nicht stimmt
+
+Schreib zuerst freundlich und schick die gewünschte Fassung gleich mit, dann muss niemand formulieren. Hilft das nicht, entscheidet das Arbeitsgericht. Für eine bessere Note als „befriedigend“ musst du die Leistung in der Regel selbst belegen, für eine schlechtere der Arbeitgeber. Warte nicht lange, denn der Anspruch kann verfallen, und viele Verträge enthalten kurze Ausschlussfristen.
+
+## Selbst schreiben?
+
+Viele Betriebe bitten darum. Nimm das Angebot an, bleib bei der Wahrheit und nenne bei jeder Aufgabe ein Ergebnis. Die Stichpunkte findest du in deinem {resume|Lebenslauf}.
+
+src: § 109 GewO: Zeugnis | https://www.gesetze-im-internet.de/gewo/__109.html
+=== hausarbeit
+--- de
+## Zeitplan für vier Wochen
+
+| Woche | Was | Ergebnis |
+|=|2|6|4|
+| 1 | Thema eingrenzen, Literatur suchen, Frage formulieren | Frage in einem Satz |
+| 2 | Lesen und Notizen machen, Gliederung bauen | Gliederung, mit Lehrperson besprochen |
+| 3 | Hauptteil schreiben, täglich eine Seite | Rohfassung |
+| 4 | Einleitung und Fazit, überarbeiten, formatieren | Abgabe zwei Tage vor der Frist |
+
+## Aus einem Thema eine Frage machen
+
+„Social Media und Jugendliche“ ist ein Thema, aber keine Frage. Enger wird es mit wer, wo und wann: „Wie verändert Instagram die Mediennutzung von 14-Jährigen in Deutschland seit 2020?“ Wenn du die Antwort schon kennst oder zehn Bücher dafür brauchst, ist die Frage noch nicht richtig.
+
+## Zitieren ohne Angst
+
+- Fremde Gedanken brauchen einen Beleg, auch wenn du sie umformulierst.
+- Allgemeinwissen nicht: Dass Berlin die Hauptstadt ist, musst du nicht belegen.
+- Lies im Original nach. Wer nur ein Zitat aus zweiter Hand hat, schreibt „zitiert nach“.
+- Bleib bei einer Zitierweise. Welche, sagt der Leitfaden deines Instituts.
+
+## Letzte Kontrolle
+
+1. Beantwortet das Fazit genau die Frage aus der Einleitung?
+2. Steht jede Quelle aus dem Text im Verzeichnis und umgekehrt?
+3. Stimmen die Seitenzahlen im Inhaltsverzeichnis nach der letzten Änderung?
+4. Ist die Eigenständigkeitserklärung unterschrieben und die KI-Angabe wahr?
+
+Beim Lesen helfen {cornell-notes|Cornell-Notizen}, beim Planen der Argumente die {essay-outline|Gliederung}.
+=== business-card
+--- en
+## Sizes around the world
+
+| Region | Size |
+|=|5|5|
+| US, Canada | 3.5 × 2 in (89 × 51 mm) |
+| UK, Germany, most of Europe | 85 × 55 mm |
+| Japan | 91 × 55 mm |
+
+This page prints the US size. Sheets in the Avery 5371 layout have ten cards of 2 × 3½ inches, and many other brands use the same one.
+
+## What to put on it
+
+1. **Name**, large enough to read at arm's length.
+2. **What you do**, in words your customers use. "I repair bicycles" beats "Mobility solutions".
+3. **One way to reach you** that you really check, plus a website.
+
+A QR code is useful if it leads straight to your contact details. Make it at least 0.8 inch wide and try it with two phones. The back is good for opening hours, a small map or space for notes.
+
+## Print at home or order?
+
+Printing yourself pays off for up to about fifty cards, for a test run or when details change often. For more, or for special paper, a print shop is cheaper and the edges are cleaner. Ask for a PDF with a bleed of 1/8 inch in that case.
+
+You can match the {letterhead|letterhead} and the {email-signature|email signature} to the card, so everything looks like it comes from one hand.
+
+src: Avery: Template 5371 | https://www.avery.com/templates/5371
+--- de
+## Was auf die Karte gehört
+
+1. **Name**, auf Armlänge lesbar.
+2. **Was du machst**, in den Worten deiner Kundschaft. „Ich repariere Fahrräder“ ist besser als „Mobilitätslösungen“.
+3. **Ein Weg, dich zu erreichen,** den du wirklich nutzt, dazu deine Website.
+
+| Platz ist knapp, deshalb | Eher weglassen |
+|=|5|5|
+| Mobilnummer oder Festnetz | Faxnummer |
+| Eine E-Mail-Adresse | Drei Abteilungsadressen |
+| Kurze Webadresse | „www.“ und „https://“ |
+
+Eine private Visitenkarte braucht keine Pflichtangaben. Für Firmen gelten die Vorschriften über Geschäftsbriefe nur, wenn die Karte wie ein solcher genutzt wird.
+
+## Selbst drucken oder bestellen?
+
+Selbst drucken lohnt sich bis etwa fünfzig Karten, zum Ausprobieren oder wenn sich Angaben oft ändern. Darüber ist eine Druckerei günstiger, und die Kanten werden sauberer. Sie braucht meist ein PDF mit 3 mm Beschnitt.
+
+## Gut schneiden
+
+- Cutter, Metalllineal und Schneidematte ergeben gerade Kanten, eine Schere nicht.
+- Schneide erst die langen Linien über das ganze Blatt, dann die kurzen.
+- Lass Tinte zehn Minuten trocknen, bevor du das Blatt anfasst.
+
+Passend dazu gibt es {letterhead|Briefkopf} und {email-signature|E-Mail-Signatur}.
+=== heart
+--- en
+## Five things to make with it
+
+| Idea | Size | Material |
+|=|5|3|4|
+| Window garland | 2 in, page 3 | Coloured paper and thread |
+| Card that opens like a heart | 3 in, page 2 | Folded card, keep the fold uncut |
+| Felt pendant with stuffing | 3 in, two pieces | Felt, needle, wool |
+| Stencil for a tote bag | 7 in, page 1 | Card, fabric paint, sponge |
+| Note under a pillow | 2 in | Any scrap of paper |
+
+## Cutting a neat heart
+
+Fold the paper in the middle and cut from the tip upwards, turning the paper rather than the scissors. For many hearts, staple four sheets together outside the outline. Small children find the large heart easier, because its curves are wide.
+
+It goes well with an {envelope|envelope} made from the same paper or a {gift-tags|gift tag}.
+--- de
+## Fünf Ideen dafür
+
+| Idee | Größe | Material |
+|=|5|3|4|
+| Girlande fürs Fenster | 5 cm, Seite 3 | Tonpapier und Faden |
+| Karte in Herzform | 7 cm, Seite 2 | Gefalteter Karton, Falz nicht durchschneiden |
+| Anhänger aus Filz | 7 cm, zwei Teile | Filz, Nadel, Füllwatte |
+| Schablone für einen Stoffbeutel | 17 cm, Seite 1 | Karton, Stofffarbe, Schwamm |
+| Zettel unterm Kopfkissen | 5 cm | Papierrest |
+
+## So wird der Rand sauber
+
+Falte das Papier in der Mitte und schneide von der Spitze nach oben. Dreh dabei das Papier und nicht die Schere. Für viele Herzen heftest du vier Blätter außerhalb der Linie zusammen. Kleinen Kindern fällt das große Herz leichter, weil die Bögen weiter sind.
+
+Dazu passen ein {envelope|Briefumschlag} aus demselben Papier und ein {gift-tags|Geschenkanhänger}.
+=== gift-tags
+--- en
+## Which side up?
+
+Write "To" and "From" before you tie the tag on. Under a bow there is never enough room. For a pile of presents, give each person their own shape or colour. Then even children who cannot read yet can sort them.
+
+## Making them last
+
+- Glue the printed page to an old cereal box before cutting. That gives you sturdy tags for free.
+- Punch the hole first and cut the outline afterwards, so nothing tears.
+- Kitchen string, wool or a strip of fabric all work as a ribbon.
+- Leave the date on the back. Tags found years later in a box are small letters.
+
+More for the parcel: a {box|box}, a {bookmark|bookmark} or a {gift-certificate|gift certificate}.
+--- de
+## Erst schreiben, dann binden
+
+Trag „Für“ und „Von“ ein, bevor du den Anhänger befestigst. Unter der Schleife ist nie genug Platz. Bei vielen Päckchen bekommt jede Person eine eigene Form oder Farbe. So können auch Kinder sortieren, die noch nicht lesen.
+
+## Damit sie halten
+
+- Klebe die bedruckte Seite vor dem Schneiden auf eine alte Müslischachtel. Das ergibt stabile Anhänger ohne Kosten.
+- Erst lochen, dann ausschneiden, so reißt nichts ein.
+- Küchengarn, Wolle oder ein Streifen Stoff ersetzen das Geschenkband.
+- Schreib das Datum auf die Rückseite. Wer den Anhänger Jahre später findet, freut sich.
+
+Zum Päckchen passen {box|Schachtel}, {bookmark|Lesezeichen} oder ein {gift-certificate|Gutschein}.
+=== bookmark
+--- en
+## Which design for whom?
+
+| Design | Good for |
+|=|4|6|
+| Patterns to colour | Rainy afternoons and waiting rooms |
+| Reading log with stars | Children who like to see progress, and book clubs |
+| Ruler | School books, geometry, finding the line in a table |
+| Blank | Pressed flowers, a drawing, a favourite sentence |
+
+## A bookmark as a present
+
+Write the name of the book and the date on the back, add one sentence why you thought of that person, and put it between the pages where you laughed. With a {book-review|book review} it becomes a small school project. For a whole class, print one page for every five children.
+--- de
+## Welches Motiv für wen?
+
+| Motiv | Passt zu |
+|=|4|6|
+| Muster zum Ausmalen | Regentagen und Wartezimmern |
+| Leseliste mit Sternen | Kindern, die gern Fortschritte sehen, und Lesekreisen |
+| Lineal | Schulbüchern und Tabellen, in denen man die Zeile verliert |
+| Leer | Gepressten Blumen, einer Zeichnung, einem Lieblingssatz |
+
+## Ein Lesezeichen verschenken
+
+Schreib auf die Rückseite Buchtitel und Datum und in einem Satz, warum du an die Person gedacht hast. Dann leg es an die Stelle, an der du lachen musstest. Zusammen mit einer {book-review|Buchvorstellung} wird daraus ein kleines Schulprojekt. Eine Druckseite reicht für fünf Kinder.
+=== todo-list
+--- en
+## A list you will actually finish
+
+1. Empty your head onto a sheet of scrap paper.
+2. Cross out what does not really matter, and what someone else can do.
+3. Move three things to the real list and mark one as the most important.
+4. Do that one before you open your messages.
+
+## Write tasks as actions
+
+| Stays undone | Gets done |
+|=|4|6|
+| Tax | Put January receipts into the folder |
+| Dentist | Ring Dr Lowe, 0117 496 0123, before noon |
+| Garden | Buy two bags of soil on the way home |
+
+If a task has moved to the next day three times, it is too big, unclear or unnecessary. Cut it up, ask a question or drop it. For fixed times use the {daily-planner|daily planner}, for a whole week the {weekly-planner|weekly planner}.
+--- de
+## Eine Liste, die auch fertig wird
+
+1. Schreib alles, was dir im Kopf herumgeht, auf ein Schmierblatt.
+2. Streich, was nicht wichtig ist und was andere erledigen können.
+3. Übertrage drei Dinge auf die richtige Liste und markiere das wichtigste.
+4. Erledige es, bevor du deine Nachrichten öffnest.
+
+## Aufgaben als Handlung schreiben
+
+| Bleibt liegen | Wird erledigt |
+|=|4|6|
+| Steuer | Belege vom Januar abheften |
+| Zahnarzt | Vor 12 Uhr in der Praxis anrufen |
+| Garten | Auf dem Heimweg zwei Säcke Erde kaufen |
+
+Ist eine Aufgabe dreimal auf den nächsten Tag gerutscht, ist sie zu groß, unklar oder überflüssig. Teile sie, frag nach oder streich sie. Für feste Uhrzeiten gibt es den {daily-planner|Tagesplaner}, für die ganze Woche den {weekly-planner|Wochenplaner}.
+=== business-presentation
+--- en
+## A structure for ten minutes
+
+| Minute | Slide | Purpose |
+|=|2|4|6|
+| 0 to 1 | Title and one sentence | Why this matters to the people in the room |
+| 1 to 2 | Agenda | Three points, no more |
+| 2 to 7 | Three content slides | One message each, with one chart or example |
+| 7 to 9 | Comparison | The options and your recommendation |
+| 9 to 10 | Next steps | Who does what by when |
+
+## Prepare without slides
+
+Write your message on a sticky note first: "We should close the old warehouse in June, because it costs more than it brings in." Every slide has to support that sentence. If it does not, it belongs in the appendix.
+
+## In the room
+
+- Speak the first and last sentence from memory. Everything in between may be free.
+- Press B during the show and the screen turns black. All eyes come back to you.
+- Practise once standing and with a clock. Almost everyone runs over.
+- Keep one slide with the numbers people will ask about after the end.
+
+For investors there is the {pitch-deck|pitch deck}, for schedules the {timeline|timeline}, and for single figures the {infographic|infographic}.
+--- de
+## Ein Aufbau für zehn Minuten
+
+| Minute | Folie | Zweck |
+|=|2|4|6|
+| 0 bis 1 | Titel und ein Satz | Warum das die Anwesenden angeht |
+| 1 bis 2 | Agenda | Drei Punkte, nicht mehr |
+| 2 bis 7 | Drei Inhaltsfolien | Je eine Aussage mit einem Diagramm oder Beispiel |
+| 7 bis 9 | Vergleich | Die Möglichkeiten und deine Empfehlung |
+| 9 bis 10 | Nächste Schritte | Wer macht was bis wann |
+
+## Erst die Botschaft, dann die Folien
+
+Schreib deine Aussage auf einen Klebezettel: „Wir sollten das alte Lager im Juni schließen, weil es mehr kostet, als es bringt.“ Jede Folie muss diesen Satz stützen. Tut sie das nicht, kommt sie in den Anhang.
+
+## Im Raum
+
+- Lerne den ersten und den letzten Satz auswendig. Dazwischen darfst du frei sprechen.
+- Drück während der Präsentation die Taste B, dann wird der Bildschirm schwarz und alle schauen zu dir.
+- Übe einmal im Stehen mit Uhr. Fast alle überziehen.
+- Halte hinter der letzten Folie eine mit den Zahlen bereit, nach denen gefragt wird.
+
+Für Investoren gibt es das {pitch-deck|Pitch Deck}, für Termine den {timeline|Zeitstrahl}, für einzelne Zahlen die {infographic|Infografik}.
+=== mind-map
+--- en
+## From blank page to order in ten minutes
+
+1. Write the topic in the middle as a question. "How do we get more members?" brings more ideas than "Members".
+2. Give yourself three minutes and fill the branches with single words. Do not judge yet.
+3. Add twigs: examples, names, numbers.
+4. Look for connections between branches and draw a line. The best ideas are often there.
+5. Circle the three that deserve a next step.
+
+## Mind map or something else?
+
+| You want to … | Take |
+|=|5|5|
+| collect ideas on one topic | Mind map |
+| find the cause of a problem | {fishbone|Fishbone diagram} |
+| show a process | {flowchart|Flowchart} |
+| compare two or three things | {venn-diagram|Venn diagram} |
+
+For studying, draw the map from memory first and add what is missing with a different colour. The second colour shows you what to learn.
+--- de
+## In zehn Minuten vom leeren Blatt zur Ordnung
+
+1. Schreib das Thema als Frage in die Mitte. „Wie gewinnen wir neue Mitglieder?“ bringt mehr Ideen als „Mitglieder“.
+2. Fülle drei Minuten lang die Äste mit einzelnen Wörtern, ohne zu bewerten.
+3. Ergänze Zweige: Beispiele, Namen, Zahlen.
+4. Such Verbindungen zwischen den Ästen und zieh eine Linie. Dort stecken oft die besten Einfälle.
+5. Kreise die drei ein, die einen nächsten Schritt verdienen.
+
+## Mindmap oder etwas anderes?
+
+| Du willst … | Nimm |
+|=|5|5|
+| Ideen zu einem Thema sammeln | Mindmap |
+| die Ursache eines Problems finden | {fishbone|Fischgrätendiagramm} |
+| einen Ablauf zeigen | {flowchart|Flussdiagramm} |
+| zwei oder drei Dinge vergleichen | {venn-diagram|Venn-Diagramm} |
+
+Zum Lernen zeichnest du die Mindmap zuerst aus dem Gedächtnis und ergänzt Fehlendes in einer anderen Farbe. Die zweite Farbe zeigt dir, was du noch üben musst.
+=== cornell-notes
+--- en
+## How the three areas work
+
+| Area | When | What goes in |
+|=|3|3|6|
+| Notes, right | During class | Main ideas in short lines, drawings, examples |
+| Cues, left | Within a day | Questions and key words that the notes answer |
+| Summary, bottom | Within a day | Two or three sentences in your own words |
+
+## Learning with it
+
+Cover the right side with a sheet of paper. Read the questions on the left and answer aloud. Then uncover and compare. That is far more effective than reading the notes again, because you practise remembering instead of recognising.
+
+Repeat it after one day, one week and one month. Ten minutes are enough each time. For subjects with many diagrams, use {graph-paper|graph paper} on the back, and for an overview of a chapter the {mind-map|mind map}.
+--- de
+## So arbeiten die drei Bereiche zusammen
+
+| Bereich | Wann | Was hineinkommt |
+|=|3|3|6|
+| Notizen, rechts | Während der Stunde | Hauptgedanken in kurzen Zeilen, Skizzen, Beispiele |
+| Fragen, links | Noch am selben Tag | Fragen und Stichwörter, auf die rechts die Antwort steht |
+| Zusammenfassung, unten | Noch am selben Tag | Zwei bis drei Sätze in eigenen Worten |
+
+## Damit lernen
+
+Deck die rechte Seite mit einem Blatt ab, lies links die Fragen und antworte laut. Dann vergleichst du. Das bringt mehr als noch einmal lesen, weil du das Erinnern übst und nicht nur das Wiedererkennen.
+
+Wiederhole das nach einem Tag, einer Woche und einem Monat, jeweils etwa zehn Minuten. Für Fächer mit vielen Zeichnungen nimmst du {graph-paper|kariertes Papier} dazu, für den Überblick über ein Kapitel die {mind-map|Mindmap}.
+=== graph-paper
+--- en
+## Which grid for what?
+
+| Grid | Typical use |
+|=|4|6|
+| Small squares | Maths, functions, technical sketches |
+| Larger squares | First sums, pixel art, knitting and cross-stitch charts |
+| Dots | Bullet journals, handwriting, layouts |
+
+## Drawing a room to scale
+
+Let one centimetre on paper stand for 50 centimetres in the room (scale 1:50). A wall of 4 metres is then 8 centimetres long. Draw the furniture on a second sheet, cut it out and push it around until it fits. Remember that doors need space to open.
+
+If only the lines matter and not the squares, use {lined-paper|lined paper}.
+--- de
+## Welches Raster wofür?
+
+| Raster | Typisch für |
+|=|4|6|
+| Kleine Karos | Mathematik, Funktionen, technische Skizzen |
+| Größere Karos | Erstes Rechnen, Pixelbilder, Strick- und Stickmuster |
+| Punkte | Bullet Journal, Handschrift, Gestaltung |
+
+## Ein Zimmer im Maßstab zeichnen
+
+Ein Zentimeter auf dem Papier steht für 50 Zentimeter im Raum, das ist der Maßstab 1:50. Eine Wand von 4 Metern wird dann 8 Zentimeter lang. Zeichne die Möbel auf ein zweites Blatt, schneide sie aus und schieb sie hin und her, bis es passt. Denk an den Platz, den Türen zum Öffnen brauchen.
+
+Kommt es nur auf Zeilen an, nimm {lined-paper|liniertes Papier}.
+=== timetable
+--- en
+## Fill it in once, use it all term
+
+1. Enter fixed lessons first, with room and teacher.
+2. Give each subject a colour and use the same one for folders and notebooks.
+3. Add clubs, training and travel time. They cost energy too.
+4. Mark two free afternoons and defend them.
+
+## For university
+
+Plan study time right after a lecture instead of "some time in the evening". One hour on the same day saves three before the exam. The empty columns show honestly how much part-time work fits in.
+
+For homework and tests take the {weekly-planner|weekly planner}, for notes in class the {cornell-notes|Cornell notes}. Hang one copy at home and keep another inside the school bag lid, so everybody in the family can look up when you will be back.
+--- de
+## Einmal ausfüllen, das ganze Halbjahr nutzen
+
+1. Trag zuerst die festen Stunden ein, mit Raum und Lehrkraft.
+2. Gib jedem Fach eine Farbe und nimm dieselbe für Hefter und Hefte.
+3. Ergänze AGs, Training und Fahrzeiten. Auch die kosten Kraft.
+4. Markiere zwei freie Nachmittage und halte sie frei.
+
+## Ranzen packen mit Plan
+
+Häng den Stundenplan dorthin, wo der Ranzen steht. Abends reicht dann ein Blick: Sport am Dienstag heißt, die Tasche liegt am Montagabend bereit. Ein Symbol neben dem Fach hilft Kindern, die noch nicht sicher lesen.
+
+## Im Studium
+
+Plane die Nachbereitung direkt nach der Vorlesung ein statt „irgendwann abends“. Eine Stunde am selben Tag erspart drei vor der Prüfung. Für Hausaufgaben und Tests gibt es den {weekly-planner|Wochenplaner}, zum Mitschreiben die {cornell-notes|Cornell-Notizen}.
+=== venn-diagram
+--- en
+## How to fill it in
+
+1. Name each circle.
+2. Start in the middle: what do all of them share?
+3. Then the outer parts: what is true of only one?
+4. Leave a field empty if nothing fits. That is a result too.
+
+## Ideas for lessons and work
+
+| Subject | Circles |
+|=|3|7|
+| Biology | Frog and toad, plant cell and animal cell |
+| History | Two revolutions: causes, course, results |
+| Language | The book and the film |
+| Maths | Multiples of 2, 3 and 5 up to 30 |
+| Work | What customers want, what we do well, what others offer |
+
+Afterwards, write one sentence from the middle field: "Both …, but only …". That sentence is often the start of an essay, for which the {essay-outline|essay outline} is the next step.
+--- de
+## So füllst du es aus
+
+1. Benenne jeden Kreis.
+2. Beginne in der Mitte: Was haben alle gemeinsam?
+3. Dann die äußeren Teile: Was gilt nur für einen?
+4. Lass ein Feld leer, wenn nichts passt. Auch das ist ein Ergebnis.
+
+## Ideen für Unterricht und Beruf
+
+| Fach | Kreise |
+|=|3|7|
+| Biologie | Frosch und Kröte, Pflanzenzelle und Tierzelle |
+| Geschichte | Zwei Revolutionen: Ursachen, Verlauf, Folgen |
+| Deutsch | Das Buch und der Film |
+| Mathematik | Vielfache von 2, 3 und 5 bis 30 |
+| Beruf | Was Kunden wollen, was wir gut können, was andere bieten |
+
+Schreib danach einen Satz aus dem mittleren Feld: „Beide …, aber nur …“. Damit beginnt oft schon eine Erörterung. Weiter geht es mit der {essay-outline|Gliederung}.

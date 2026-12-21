@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import esbuild from 'esbuild';
-import { load } from './content.mjs';
+import { load, loadGuides } from './content.mjs';
 
 const SRC = fileURLToPath(new URL('..', import.meta.url)); const ROOT = path.resolve(SRC, '..'); const args = process.argv.slice(2);
 const read = (p) => fs.readFileSync(path.join(SRC, p)); const hash = (b) => createHash('sha256').update(b).digest('hex').slice(0, 8);
@@ -40,7 +40,7 @@ const css = (await esbuild.transform(antCss + read('src/paper.css') + read('src/
 const index = {}; for (const l of ['en', 'de']) { const j = JSON.stringify(indexOf(templates, man, l)); index[l] = `/assets/search-${l}-${hash(j)}.json`; put(index[l].slice(1), j); }
 
 // Pages
-const pages = render({ templates, man, assets: { css: cssName, js, font, index } });
+const pages = render({ guides: loadGuides(), templates, man, assets: { css: cssName, js, font, index } });
 for (const [u, h] of Object.entries(pages)) put(u.endsWith('/') ? `${u.slice(1)}index.html` : u.slice(1), h);
 
 // lastmod changes only when the content of a page changes
