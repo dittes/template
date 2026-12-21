@@ -1,0 +1,740 @@
+=== project-plan
+cat: projects
+pop: 66
+style: modern
+--- en
+slug: project-plan-template
+title: Project Plan Template
+kw: project chart, planning a project, action plan, project charter, work plan
+desc: Free project plan template for Word and PDF: goal, milestones, tasks, people, budget and risks on two pages.
+intro: Enough plan for projects with up to ten people. It keeps goal, milestones and responsibilities on two pages that everybody will really read.
+tips:
+- Write the goal so that at the end you can clearly say "done" or "not done".
+- Plan backwards from the final date.
+- Give each milestone one owner.
+- Update the plan once a week or it will soon be ignored.
+faq:
+? Do I need a Gantt chart as well?
+! Only if many tasks depend on each other. For that, use our Gantt chart for Excel.
+? What is a project charter?
+! A one-page order that gives the project permission to start. Sections one to three of this plan do the same job.
+doc:
+# Project plan: [Project name]
+
+|=|2|3|2|3|
+| **Project lead** | [Project lead] | **Client** | [Client] |
+| **Start** | [Start date] | **End** | [End date] |
+
+## 1. Goal
+[Goal=By 30 June 2027 all 12 branches use the new booking system, and the old one is switched off.]
+
+## 2. Why now
+[Reason=Two sentences on the benefit.]
+
+## 3. In and out
+**Part of the project:** [In scope]
+**Not part of it:** [Out of scope]
+
+## 4. Milestones
+| Milestone | Date | Owner |
+|=|5|2|2|
+| [Milestone 1] | [Milestone date 1] | [Milestone owner 1] |
+| [Milestone 2] | [Milestone date 2] | [Milestone owner 2] |
+| [Milestone 3] | [Milestone date 3] | [Milestone owner 3] |
+
+## 5. Tasks for the next four weeks
+| Task | Who | By when | Status |
+|=|5|2|2|2|
+| [Task 1] | [Who 1] | [By 1] | [Status 1=open] |
+| [Task 2] | [Who 2] | [By 2] | [Status 2=open] |
+| [Task 3] | [Who 3] | [By 3] | [Status 3=open] |
+| [Task 4] | [Who 4] | [By 4] | [Status 4=open] |
+
+## 6. Budget
+Approved: [Budget]. Spent so far: [Spent].
+
+## 7. Risks
+| Risk | Likely? | What we do |
+|=|4|1|4|
+| [Risk 1] | [Likelihood 1=medium] | [Response 1] |
+| [Risk 2] | [Likelihood 2=low] | [Response 2] |
+
+## 8. How we keep in touch
+[Communication=Team meeting Tuesdays at 9, written update to the client every second Friday.]
+--- de
+slug: projektplan-vorlage
+title: Projektplan Vorlage
+kw: Projektplanung, Maßnahmenplan, Projektauftrag, Aktionsplan, Arbeitsplan Projekt
+desc: Kostenlose Projektplan-Vorlage für Word und PDF: Ziel, Meilensteine, Aufgaben, Budget und Risiken auf zwei Seiten.
+intro: Genug Plan für Projekte mit bis zu zehn Leuten. Ziel, Meilensteine und Zuständigkeiten stehen auf zwei Seiten, die auch wirklich gelesen werden.
+tips:
+- Formuliere das Ziel so, dass du am Ende eindeutig „erreicht“ oder „nicht erreicht“ sagen kannst.
+- Plane vom Endtermin rückwärts.
+- Jeder Meilenstein bekommt genau eine verantwortliche Person.
+- Aktualisiere den Plan wöchentlich, sonst schaut bald niemand mehr hinein.
+faq:
+? Brauche ich zusätzlich ein Gantt-Diagramm?
+! Nur, wenn viele Aufgaben voneinander abhängen. Dafür gibt es hier eine eigene Excel-Vorlage.
+? Was ist der Unterschied zum Projektauftrag?
+! Der Projektauftrag erteilt die Erlaubnis zum Start. Die Abschnitte eins bis drei dieses Plans leisten dasselbe.
+doc:
+# Projektplan: [Projektname]
+
+|=|2|3|2|3|
+| **Projektleitung** | [Projektleitung] | **Auftraggeber** | [Auftraggeber] |
+| **Beginn** | [Beginn] | **Ende** | [Ende] |
+
+## 1. Ziel
+[Ziel=Bis 30.06.2027 arbeiten alle 12 Filialen mit dem neuen Buchungssystem, das alte ist abgeschaltet.]
+
+## 2. Warum jetzt
+[Grund=Zwei Sätze zum Nutzen.]
+
+## 3. Umfang
+**Gehört dazu:** [Im Umfang]
+**Gehört nicht dazu:** [Nicht im Umfang]
+
+## 4. Meilensteine
+| Meilenstein | Termin | Verantwortlich |
+|=|5|2|2|
+| [Meilenstein 1] | [Termin Meilenstein 1] | [Verantwortlich 1] |
+| [Meilenstein 2] | [Termin Meilenstein 2] | [Verantwortlich 2] |
+| [Meilenstein 3] | [Termin Meilenstein 3] | [Verantwortlich 3] |
+
+## 5. Aufgaben der nächsten vier Wochen
+| Aufgabe | Wer | Bis wann | Stand |
+|=|5|2|2|2|
+| [Aufgabe 1] | [Wer 1] | [Bis 1] | [Stand 1=offen] |
+| [Aufgabe 2] | [Wer 2] | [Bis 2] | [Stand 2=offen] |
+| [Aufgabe 3] | [Wer 3] | [Bis 3] | [Stand 3=offen] |
+| [Aufgabe 4] | [Wer 4] | [Bis 4] | [Stand 4=offen] |
+
+## 6. Budget
+Genehmigt: [Budget]. Bisher ausgegeben: [Ausgegeben].
+
+## 7. Risiken
+| Risiko | Wahrscheinlich? | Was wir tun |
+|=|4|2|4|
+| [Risiko 1] | [Wahrscheinlichkeit 1=mittel] | [Maßnahme 1] |
+| [Risiko 2] | [Wahrscheinlichkeit 2=gering] | [Maßnahme 2] |
+
+## 8. Austausch
+[Austausch=Teamrunde dienstags um 9 Uhr, schriftlicher Stand an den Auftraggeber jeden zweiten Freitag.]
+=== status-report
+cat: projects
+pop: 51
+style: modern
+--- en
+slug: project-status-report-template
+title: Project Status Report Template
+kw: status report, weekly report, progress report, project update, report word
+desc: Free one-page project status report for Word and PDF: traffic light, progress, problems and decisions needed.
+intro: One page a busy client reads in a minute. Traffic lights for time, budget and scope come first, followed by the decisions you need.
+tips:
+- Turn the light yellow early. Red out of nowhere costs trust.
+- Write what you need from the reader at the top.
+- Report results, not activities: "Login works" instead of "worked on login".
+- Always send it on the same day of the week.
+faq:
+? How often should I send a status report?
+! Weekly in short projects, every two weeks in longer ones.
+? What do the colours mean?
+! Green: as planned. Yellow: at risk, but we can fix it. Red: we need help or a decision.
+doc:
+# Status report: [Project name]
+
+|=|2|3|2|3|
+| **Period** | [Period] | **Author** | [Author] |
+
+| | Status | Comment |
+|=|2|2|6|
+| **Time** | [Time status=Green] | [Time comment] |
+| **Budget** | [Budget status=Yellow] | [Budget comment] |
+| **Scope** | [Scope status=Green] | [Scope comment] |
+
+## Decisions we need
+- [Decision 1] by [Decision date 1]
+
+## Finished in this period
+- [Done 1]
+- [Done 2]
+- [Done 3]
+
+## Coming next
+- [Next 1]
+- [Next 2]
+
+## Problems and risks
+| What | Effect | What we are doing |
+|=|3|3|4|
+| [Problem 1] | [Effect 1] | [Response 1] |
+| [Problem 2] | [Effect 2] | [Response 2] |
+--- de
+slug: statusbericht-projekt-vorlage
+title: Projektstatusbericht Vorlage
+kw: Statusbericht, Projektbericht, Wochenbericht, Statusreport, Fortschrittsbericht
+desc: Kostenloser Projektstatusbericht für Word und PDF auf einer Seite: Ampel, Fortschritt, Probleme, nötige Entscheidungen.
+intro: Eine Seite, die Auftraggeber in einer Minute lesen. Vorne stehen die Ampeln für Termin, Budget und Umfang, danach die Entscheidungen, die du brauchst.
+tips:
+- Schalte früh auf Gelb. Ein plötzliches Rot kostet Vertrauen.
+- Was du von den Lesenden brauchst, gehört nach oben.
+- Berichte Ergebnisse statt Tätigkeiten: „Anmeldung funktioniert“ statt „an der Anmeldung gearbeitet“.
+- Verschicke den Bericht immer am selben Wochentag.
+faq:
+? Wie oft sollte ein Statusbericht kommen?
+! In kurzen Projekten wöchentlich, in längeren alle zwei Wochen.
+? Was bedeuten die Ampelfarben?
+! Grün: im Plan. Gelb: gefährdet, aber lösbar. Rot: Wir brauchen Hilfe oder eine Entscheidung.
+doc:
+# Statusbericht: [Projektname]
+
+|=|2|3|2|3|
+| **Zeitraum** | [Zeitraum] | **Verfasst von** | [Verfasser] |
+
+| | Ampel | Kommentar |
+|=|2|2|6|
+| **Termin** | [Ampel Termin=Grün] | [Kommentar Termin] |
+| **Budget** | [Ampel Budget=Gelb] | [Kommentar Budget] |
+| **Umfang** | [Ampel Umfang=Grün] | [Kommentar Umfang] |
+
+## Nötige Entscheidungen
+- [Entscheidung 1] bis [Entscheidung Datum 1]
+
+## In diesem Zeitraum erledigt
+- [Erledigt 1]
+- [Erledigt 2]
+- [Erledigt 3]
+
+## Als Nächstes
+- [Nächstes 1]
+- [Nächstes 2]
+
+## Probleme und Risiken
+| Was | Auswirkung | Was wir tun |
+|=|3|3|4|
+| [Problem 1] | [Auswirkung 1] | [Maßnahme 1] |
+| [Problem 2] | [Auswirkung 2] | [Maßnahme 2] |
+=== smart-goals
+cat: projects
+pop: 64
+style: modern
+--- en
+slug: smart-goals-template
+title: SMART Goals Template
+kw: smart objectives, smart target, goal setting worksheet, goals worksheet
+desc: Free SMART goals worksheet for Word and PDF with a filled-in example, a check question per letter and first steps.
+intro: Turn a vague wish into a goal you can check. Each letter comes with one question, and a filled-in example shows how it is meant.
+tips:
+- Start with the example and change it word by word.
+- If you cannot measure it, choose something nearby that you can measure.
+- Tell one person about your goal and agree when they will ask you about it.
+- Three goals at once are enough.
+faq:
+? What does SMART stand for?
+! Specific, measurable, achievable, relevant and time-bound.
+? What if I miss the goal?
+! Look at which letter was wrong. Usually the goal was too big or the date too close, not your will too weak.
+doc:
+# My SMART goal
+
+**First idea, as it comes to mind:** [First idea]
+
+| | Question | Example | My goal |
+|=|1|4|4|4|
+| **S** | **Specific:** What exactly do I want to reach? | Run a 10 km race | [Specific] |
+| **M** | **Measurable:** How will I know I have done it? | Finish in under 60 minutes | [Measurable] |
+| **A** | **Achievable:** Do I have the time and means? | I can run 5 km now and have three free evenings | [Achievable] |
+| **R** | **Relevant:** Why does it matter to me? | I want more energy at work | [Relevant] |
+| **T** | **Time-bound:** By when? | City race on 16 May | [Time-bound] |
+
+## My goal in one sentence
+[Goal in one sentence=By 16 May I will run 10 km in under 60 minutes, because I want more energy at work.]
+
+## First steps
+| Step | By when | Done |
+|=|6|2|1|
+| [Step 1] | [Date 1] | |
+| [Step 2] | [Date 2] | |
+| [Step 3] | [Date 3] | |
+
+**What could stop me?** [Obstacle]
+**What will I do then?** [Plan B]
+**Who asks me about it?** [Supporter] on [Check date]
+--- de
+slug: smart-ziele-vorlage
+title: SMART-Ziele Vorlage
+kw: SMART Methode, Ziele setzen, Zielvereinbarung SMART, SMART Ziele Beispiele, Arbeitsblatt Ziele
+desc: Kostenloses SMART-Ziele-Arbeitsblatt für Word und PDF mit Beispiel, Prüffragen und ersten Schritten.
+intro: Mach aus einem vagen Wunsch ein Ziel, das sich überprüfen lässt. Zu jedem Buchstaben gibt es eine Frage und ein ausgefülltes Beispiel.
+tips:
+- Beginne mit dem Beispiel und tausche es Wort für Wort aus.
+- Lässt sich etwas nicht messen, nimm eine messbare Größe in der Nähe.
+- Erzähl jemandem von deinem Ziel und macht aus, wann nachgefragt wird.
+- Mehr als drei Ziele gleichzeitig sind zu viele.
+faq:
+? Wofür steht SMART?
+! Für spezifisch, messbar, attraktiv (oder akzeptiert), realistisch und terminiert.
+? Was, wenn ich das Ziel verfehle?
+! Schau nach, welcher Buchstabe nicht gestimmt hat. Meist war das Ziel zu groß oder der Termin zu knapp.
+doc:
+# Mein SMART-Ziel
+
+**Erste Idee, so wie sie dir einfällt:** [Erste Idee]
+
+| | Frage | Beispiel | Mein Ziel |
+|=|1|4|4|4|
+| **S** | **Spezifisch:** Was genau will ich erreichen? | Einen 10-km-Lauf schaffen | [Spezifisch] |
+| **M** | **Messbar:** Woran erkenne ich es? | In unter 60 Minuten | [Messbar] |
+| **A** | **Attraktiv:** Warum ist es mir wichtig? | Ich möchte mehr Energie im Alltag | [Attraktiv] |
+| **R** | **Realistisch:** Habe ich Zeit und Mittel? | 5 km schaffe ich schon, drei Abende sind frei | [Realistisch] |
+| **T** | **Terminiert:** Bis wann? | Stadtlauf am 16. Mai | [Terminiert] |
+
+## Mein Ziel in einem Satz
+[Ziel in einem Satz=Bis zum 16. Mai laufe ich 10 km in unter 60 Minuten, weil ich mehr Energie im Alltag möchte.]
+
+## Erste Schritte
+| Schritt | Bis wann | Erledigt |
+|=|6|2|1|
+| [Schritt 1] | [Datum 1] | |
+| [Schritt 2] | [Datum 2] | |
+| [Schritt 3] | [Datum 3] | |
+
+**Was könnte mich aufhalten?** [Hindernis]
+**Was tue ich dann?** [Plan B]
+**Wer fragt nach?** [Unterstützer] am [Datum Nachfrage]
+=== user-story
+cat: projects
+pop: 42
+style: modern
+--- en
+slug: user-story-template
+title: User Story Template
+kw: agile stories, user stories, product requirement, acceptance criteria, PRD, product requirements document
+desc: Free user story template for Word and PDF with acceptance criteria, examples and a checklist before development starts.
+intro: A user story card with the parts teams forget: acceptance criteria, what is left out and how you will know it helped.
+tips:
+- Name a real kind of person. "As a user" tells nobody anything.
+- Write the reason after "so that" first. Without one, drop the story.
+- Keep each story small enough for a few days of work.
+- Leave the solution to the team and describe the need.
+faq:
+? What does a user story look like?
+! "As a [person] I want [action] so that [benefit]." The rest is detail and examples.
+? What are acceptance criteria?
+! Conditions that can be answered with yes or no and that decide whether the story is finished.
+doc:
+# [Story title=Repeat a past order]
+
+|=|2|3|2|3|
+| **ID** | [Story ID] | **Priority** | [Priority] |
+| **Requested by** | [Requested by] | **Estimate** | [Estimate] |
+
+## Story
+As a [Person=regular customer with little time]
+I want to [Action=order my last basket again with one click]
+so that [Benefit=I do not have to search for the same twelve things every week].
+
+## Acceptance criteria
+[ ] Given [Situation 1=a past order], when [Event 1=I click "Order again"], then [Result 1=all available items are in my basket]
+[ ] Given [Situation 2=an item is sold out], when [Event 2=I click "Order again"], then [Result 2=I see which item is missing]
+[ ] [Further criterion]
+
+## Not part of this story
+- [Out of scope]
+
+## How we will know it helped
+[Success measure=20% of regular customers use the button within a month]
+
+## Ready to start?
+[ ] Everybody understands the benefit
+[ ] The criteria can be tested
+[ ] Designs and texts are available
+[ ] It fits into one sprint
+--- de
+slug: user-story-vorlage
+title: User Story Vorlage
+kw: Agile User Story, Akzeptanzkriterien, Anforderung beschreiben, User Story Beispiel, Lastenheft agil
+desc: Kostenlose User-Story-Vorlage auf Deutsch für Word und PDF: Akzeptanzkriterien, Beispiel und Checkliste vor dem Start.
+intro: Eine Story-Karte mit den Teilen, die oft fehlen: Akzeptanzkriterien, was nicht dazugehört und woran man den Nutzen erkennt.
+tips:
+- Nenne eine echte Personengruppe. „Als Nutzer“ sagt niemandem etwas.
+- Schreibe zuerst den Nutzen hinter „damit“. Fehlt er, streiche die Story.
+- Halte Storys so klein, dass sie in wenigen Tagen fertig werden.
+- Beschreibe den Bedarf und überlass die Lösung dem Team.
+faq:
+? Wie ist eine User Story aufgebaut?
+! „Als [Person] möchte ich [Handlung], damit [Nutzen].“ Alles Weitere sind Einzelheiten und Beispiele.
+? Was sind Akzeptanzkriterien?
+! Bedingungen, die sich mit Ja oder Nein beantworten lassen und entscheiden, ob die Story fertig ist.
+doc:
+# [Titel der Story=Frühere Bestellung wiederholen]
+
+|=|2|3|2|3|
+| **Nr.** | [Story-Nr.] | **Priorität** | [Priorität] |
+| **Gewünscht von** | [Gewünscht von] | **Schätzung** | [Schätzung] |
+
+## Story
+Als [Person=Stammkundin mit wenig Zeit]
+möchte ich [Handlung=meinen letzten Einkauf mit einem Klick wiederholen],
+damit [Nutzen=ich nicht jede Woche dieselben zwölf Artikel suchen muss].
+
+## Akzeptanzkriterien
+[ ] Gegeben [Ausgangslage 1=eine frühere Bestellung], wenn [Ereignis 1=ich auf „Erneut bestellen“ klicke], dann [Ergebnis 1=liegen alle verfügbaren Artikel im Warenkorb]
+[ ] Gegeben [Ausgangslage 2=ein Artikel ist ausverkauft], wenn [Ereignis 2=ich auf „Erneut bestellen“ klicke], dann [Ergebnis 2=sehe ich, welcher Artikel fehlt]
+[ ] [Weiteres Kriterium]
+
+## Gehört nicht dazu
+- [Nicht enthalten]
+
+## Woran wir den Nutzen erkennen
+[Erfolgsmaß=20 % der Stammkunden nutzen den Button innerhalb eines Monats]
+
+## Bereit zum Start?
+[ ] Alle verstehen den Nutzen
+[ ] Die Kriterien lassen sich testen
+[ ] Entwürfe und Texte liegen vor
+[ ] Die Story passt in einen Sprint
+=== packing-list
+cat: planner
+pop: 54
+style: plain
+--- en
+slug: packing-list-template
+title: Packing List Template
+kw: travel checklist, vacation packing list, trip checklist, holiday packing list
+desc: Free packing list for Word and PDF with documents, clothes, bathroom, electronics and a last-minute list for the door.
+intro: One page for almost every trip, from a long weekend to two weeks at the beach. The last box is for the front door: windows, bins, stove.
+tips:
+- Pack clothes for a week at most and wash on the way.
+- Put medicine, chargers and one change of clothes into your hand luggage.
+- Photograph your passport and store the picture online.
+- Cross out what you did not use after the trip. The next list will be shorter.
+faq:
+? How many clothes do I need?
+! A useful rule for a week: five tops, two pairs of trousers, one warm layer, seven sets of underwear and two pairs of shoes.
+? What must not go into hand luggage?
+! Large liquids, sharp objects and tools. Power banks, on the other hand, must be in the cabin, not in checked luggage.
+doc:
+# Packing list: [Destination], [Travel dates]
+
+|~|1|1|
+| **Documents and money** // ☐ ID or passport, visa // ☐ Tickets and bookings // ☐ Insurance card // ☐ Bank cards and some cash // ☐ Driving licence // ☐ [Document extra] | **Electronics** // ☐ Phone and charger // ☐ Power bank // ☐ Travel adapter // ☐ Headphones // ☐ Camera // ☐ [Electronics extra] |
+| **Clothes** // ☐ Underwear and socks // ☐ T-shirts and tops // ☐ Trousers // ☐ Sweater, rain jacket // ☐ Pyjamas // ☐ Swimwear // ☐ Comfortable shoes // ☐ Sunglasses, hat // ☐ [Clothes extra] | **Bathroom** // ☐ Toothbrush and toothpaste // ☐ Shampoo and soap // ☐ Deodorant // ☐ Sun cream // ☐ Razor // ☐ Hygiene products // ☐ Glasses, contact lenses // ☐ [Bathroom extra] |
+| **Medicine** // ☐ Personal medication // ☐ Painkillers // ☐ Plasters // ☐ Something for the stomach // ☐ [Medicine extra] | **On the way** // ☐ Snacks and water bottle // ☐ Book // ☐ Neck pillow // ☐ Keys // ☐ [Travel extra] |
+
+## Before you close the door
+[ ] Windows closed, heating turned down
+[ ] Stove and iron off
+[ ] Bins and fridge emptied
+[ ] Plants and mail taken care of by [Neighbour]
+[ ] Someone has a spare key
+--- de
+slug: packliste-vorlage
+title: Packliste Vorlage
+kw: Packliste Urlaub, Packliste zum Ausdrucken, Reise Checkliste, Urlaubs-Checkliste, Koffer packen
+desc: Kostenlose Packliste für Word und PDF: Dokumente, Kleidung, Bad, Technik und eine Liste für die Haustür.
+intro: Eine Seite für fast jede Reise, vom langen Wochenende bis zu zwei Wochen am Meer. Der letzte Block ist für die Haustür: Fenster, Müll, Herd.
+tips:
+- Packe Kleidung für höchstens eine Woche und wasche unterwegs.
+- Medikamente, Ladekabel und Wechselwäsche gehören ins Handgepäck.
+- Fotografiere deinen Ausweis und speichere das Bild online.
+- Streiche nach der Reise, was du nicht gebraucht hast. Die nächste Liste wird kürzer.
+faq:
+? Wie viel Kleidung brauche ich?
+! Als Faustregel für eine Woche: fünf Oberteile, zwei Hosen, eine warme Schicht, siebenmal Unterwäsche und zwei Paar Schuhe.
+? Was darf nicht ins Handgepäck?
+! Größere Mengen Flüssigkeit, spitze Gegenstände und Werkzeug. Powerbanks müssen dagegen in die Kabine und dürfen nicht aufgegeben werden.
+doc:
+# Packliste: [Reiseziel], [Reisezeitraum]
+
+|~|1|1|
+| **Dokumente und Geld** // ☐ Ausweis oder Pass, Visum // ☐ Tickets und Buchungen // ☐ Versicherungskarte // ☐ Bankkarten, etwas Bargeld // ☐ Führerschein // ☐ [Dokumente Extra] | **Technik** // ☐ Handy und Ladekabel // ☐ Powerbank // ☐ Reiseadapter // ☐ Kopfhörer // ☐ Kamera // ☐ [Technik Extra] |
+| **Kleidung** // ☐ Unterwäsche und Socken // ☐ T-Shirts und Oberteile // ☐ Hosen // ☐ Pullover, Regenjacke // ☐ Schlafanzug // ☐ Badesachen // ☐ Bequeme Schuhe // ☐ Sonnenbrille, Mütze // ☐ [Kleidung Extra] | **Bad** // ☐ Zahnbürste und Zahnpasta // ☐ Shampoo und Seife // ☐ Deo // ☐ Sonnencreme // ☐ Rasierer // ☐ Hygieneartikel // ☐ Brille, Kontaktlinsen // ☐ [Bad Extra] |
+| **Reiseapotheke** // ☐ Eigene Medikamente // ☐ Schmerzmittel // ☐ Pflaster // ☐ Etwas für den Magen // ☐ [Apotheke Extra] | **Unterwegs** // ☐ Snacks und Trinkflasche // ☐ Buch // ☐ Nackenkissen // ☐ Schlüssel // ☐ [Unterwegs Extra] |
+
+## Bevor du die Tür schließt
+[ ] Fenster zu, Heizung heruntergedreht
+[ ] Herd und Bügeleisen aus
+[ ] Müll und Kühlschrank geleert
+[ ] Um Pflanzen und Post kümmert sich [Nachbar/in]
+[ ] Jemand hat einen Ersatzschlüssel
+=== moving-checklist
+cat: planner
+pop: 53
+style: plain
+--- en
+slug: moving-checklist-template
+title: Moving Checklist Template
+kw: moving house checklist, relocation checklist, change of address list, moving planner
+desc: Free moving checklist for Word and PDF, from three months ahead to the first week, with a change-of-address list.
+intro: Everything around a move in the order it needs to happen, plus a list of who needs your new address.
+tips:
+- Write the room and the content on the side of the box, not on top.
+- Pack one box with what you need on the first evening and take it with you.
+- Book lift, van and helpers before you pack the first box.
+- Photograph meters and rooms on the day of the handover.
+faq:
+? How many boxes do I need?
+! About one box per square metre of living space is a common estimate, less if you clear out first.
+? When should I start packing?
+! Four weeks ahead with cellar, books and winter clothes. Kitchen and bathroom come last.
+doc:
+# Moving checklist
+
+|=|2|3|2|3|
+| **Moving day** | [Moving day] | **New address** | [New address] |
+
+## Three months ahead
+[ ] Give notice on the old home
+[ ] Ask moving companies or friends, compare prices
+[ ] Clear out, sell and give away things
+[ ] Request days off
+
+## Four weeks ahead
+[ ] Get boxes, start with cellar and books
+[ ] Arrange internet and electricity for the new home
+[ ] Set up mail forwarding
+[ ] Book a van and parking space
+
+## One week ahead
+[ ] Tell neighbours
+[ ] Defrost the freezer, use up food
+[ ] Pack the first-night box: bedding, toiletries, tools, lamp, kettle
+
+## Moving day
+[ ] Read the meters in both homes: [Meter readings]
+[ ] Check stairs and floors for damage, take photos
+[ ] Hand over the keys, sign the record
+
+## First week
+[ ] Register your new address
+[ ] Put your name on the door and letterbox
+[ ] Test smoke alarms
+[ ] Claim back the old deposit
+
+## New address goes to
+|~|1|1|1|
+| ☐ Employer // ☐ Bank // ☐ Insurance // ☐ Tax office | ☐ Doctors // ☐ School, childcare // ☐ Phone company // ☐ Subscriptions | ☐ Vehicle registration // ☐ Clubs // ☐ Online shops // ☐ [Other contact] |
+--- de
+slug: umzug-checkliste-vorlage
+title: Umzug Checkliste Vorlage
+kw: Umzugscheckliste, Checkliste Umzug PDF, Umzugsplaner, Adressänderung Liste, Umzug planen
+desc: Kostenlose Umzugscheckliste für Word und PDF: von drei Monaten vorher bis zur ersten Woche, mit Adressliste.
+intro: Alles rund um den Umzug in der richtigen Reihenfolge, dazu eine Liste, wer deine neue Adresse braucht.
+tips:
+- Beschrifte Kartons seitlich mit Raum und Inhalt, nicht oben.
+- Packe eine Kiste für den ersten Abend und nimm sie selbst mit.
+- Beantrage das Halteverbot rechtzeitig. Viele Städte verlangen ein bis zwei Wochen Vorlauf.
+- Fotografiere Zählerstände und Räume bei der Übergabe.
+faq:
+? Bis wann muss ich mich ummelden?
+! In Deutschland innerhalb von zwei Wochen nach dem Einzug. Dafür brauchst du eine Wohnungsgeberbestätigung vom Vermieter.
+? Bekomme ich für den Umzug Sonderurlaub?
+! Einen allgemeinen Anspruch gibt es nicht. Viele Tarifverträge und Betriebsvereinbarungen sehen aber einen freien Tag vor, vor allem bei beruflich bedingten Umzügen.
+doc:
+# Umzugscheckliste
+
+|=|2|3|2|3|
+| **Umzugstag** | [Umzugstag] | **Neue Adresse** | [Neue Adresse] |
+
+## Drei Monate vorher
+[ ] Alte Wohnung kündigen
+[ ] Umzugsfirma oder Freunde anfragen, Preise vergleichen
+[ ] Ausmisten, verkaufen, verschenken
+[ ] Urlaub beantragen
+
+## Vier Wochen vorher
+[ ] Kartons besorgen, mit Keller und Büchern anfangen
+[ ] Internet und Strom für die neue Wohnung anmelden
+[ ] Nachsendeauftrag stellen
+[ ] Transporter buchen, Halteverbot beantragen
+
+## Eine Woche vorher
+[ ] Nachbarn informieren
+[ ] Gefrierfach abtauen, Vorräte aufbrauchen
+[ ] Kiste für den ersten Abend: Bettwäsche, Bad, Werkzeug, Lampe, Wasserkocher
+
+## Umzugstag
+[ ] Zähler in beiden Wohnungen ablesen: [Zählerstände]
+[ ] Treppenhaus und Böden auf Schäden prüfen, Fotos machen
+[ ] Schlüssel übergeben, Protokoll unterschreiben
+
+## Erste Woche
+[ ] Wohnsitz ummelden (Frist: zwei Wochen)
+[ ] Klingel und Briefkasten beschriften
+[ ] Rauchmelder testen
+[ ] Alte Kaution zurückfordern
+
+## Neue Adresse geht an
+|~|1|1|1|
+| ☐ Arbeitgeber // ☐ Bank // ☐ Versicherungen // ☐ Finanzamt | ☐ Krankenkasse, Ärzte // ☐ Schule, Kita // ☐ Telefonanbieter // ☐ Rundfunkbeitrag | ☐ Kfz-Zulassung // ☐ Vereine // ☐ Online-Shops // ☐ [Weiterer Kontakt] |
+=== birth-plan
+cat: planner
+pop: 58
+style: plain
+--- en
+slug: birth-plan-template
+title: Birth Plan Template
+kw: birthing plan, birth planning, birth preferences, hospital birth plan
+desc: Free birth plan template for Word and PDF. One page of wishes for labour, pain relief, birth and the first hours.
+intro: One page with your wishes for the birth, easy to read at a change of shift. Tick what suits you and cross out the rest.
+tips:
+- Keep it to one page. Nobody reads three during labour.
+- Discuss it with your midwife or doctor before the due date.
+- Say what matters most to you in one sentence at the top.
+- See it as a list of wishes. Births often take their own course.
+faq:
+? When should I write a birth plan?
+! Between weeks 30 and 36, after the talk at the hospital or birth centre.
+? Does the staff have to follow it?
+! They will respect it as far as your safety and your baby's allow. Medical decisions still need your consent at the time.
+doc:
+# Our wishes for the birth
+
+|=|2|3|2|3|
+| **Name** | [Your name] | **Due date** | [Due date] |
+| **With me** | [Birth partner] | **Midwife, doctor** | [Midwife or doctor] |
+
+**Most important to us:** [Most important wish]
+**Allergies, conditions:** [Medical notes]
+
+|~|1|1|
+| **During labour** // ☐ Move around freely // ☐ Bath or shower // ☐ Quiet, dim light // ☐ Own music // ☐ As few examinations as possible | **Pain relief** // ☐ Please offer it early // ☐ Only when I ask // ☐ Breathing, warmth, massage // ☐ Gas and air // ☐ Epidural |
+| **Birth** // ☐ Choose the position myself // ☐ Birth in water, if possible // ☐ Announce every step // ☐ Cut only in an emergency | **Afterwards** // ☐ Baby straight onto my chest // ☐ Cord cut late, by [Who cuts the cord] // ☐ Breastfeed as soon as possible // ☐ Bottle feeding planned |
+
+**If a caesarean is needed:** [Caesarean wishes=My partner stays with me, the baby comes to one of us at once]
+
+**If the baby needs care:** [Baby care wishes=One of us goes along]
+
+**Other wishes:** [Other wishes]
+
+Thank you for looking after us.
+--- de
+slug: geburtsplan-vorlage
+title: Geburtsplan Vorlage
+kw: Geburtsplan PDF, Geburtswünsche, Geburtsplan Klinik, Geburtsplan Muster, Geburt planen
+desc: Kostenloser Geburtsplan für Word und PDF. Eine Seite mit Wünschen für Wehen, Schmerzmittel, Geburt und danach.
+intro: Eine Seite mit euren Wünschen für die Geburt, auch beim Schichtwechsel schnell gelesen. Kreuze an, was passt, und streiche den Rest.
+tips:
+- Bleib bei einer Seite. Drei Seiten liest während der Geburt niemand.
+- Besprich den Plan vorher mit Hebamme oder Klinik.
+- Schreibe das Wichtigste in einem Satz nach oben.
+- Sieh ihn als Wunschliste. Geburten nehmen oft ihren eigenen Lauf.
+faq:
+? Wann sollte ich den Geburtsplan schreiben?
+! Zwischen der 30. und 36. Woche, am besten vor dem Anmeldegespräch in der Klinik.
+? Ist der Geburtsplan verbindlich?
+! Er zeigt dem Team deine Wünsche. Über Eingriffe entscheidest du trotzdem jedes Mal neu, denn sie brauchen deine Einwilligung.
+doc:
+# Unsere Wünsche für die Geburt
+
+|=|2|3|2|3|
+| **Name** | [Dein Name] | **Termin** | [Entbindungstermin] |
+| **Begleitung** | [Begleitperson] | **Hebamme** | [Hebamme] |
+
+**Das ist uns am wichtigsten:** [Wichtigster Wunsch]
+**Allergien, Erkrankungen:** [Medizinische Hinweise]
+
+|~|1|1|
+| **Während der Wehen** // ☐ Frei bewegen // ☐ Wanne oder Dusche // ☐ Ruhe, gedämpftes Licht // ☐ Eigene Musik // ☐ So wenige Untersuchungen wie möglich | **Schmerzlinderung** // ☐ Bitte früh anbieten // ☐ Nur auf meinen Wunsch // ☐ Atmung, Wärme, Massage // ☐ Lachgas // ☐ PDA |
+| **Geburt** // ☐ Position selbst wählen // ☐ Wassergeburt, wenn möglich // ☐ Jeden Schritt ankündigen // ☐ Dammschnitt nur im Notfall | **Danach** // ☐ Baby sofort auf meine Brust // ☐ Spät abnabeln, durch [Wer nabelt ab] // ☐ Bald stillen // ☐ Flasche geplant |
+
+**Falls ein Kaiserschnitt nötig wird:** [Wünsche Kaiserschnitt=Meine Begleitung bleibt bei mir, das Baby kommt sofort zu einem von uns]
+
+**Falls das Baby versorgt werden muss:** [Wünsche Versorgung=Einer von uns geht mit]
+
+**Weitere Wünsche:** [Weitere Wünsche]
+
+Danke, dass Sie uns begleiten.
+=== cleaning-schedule
+cat: planner
+pop: 49
+style: modern
+--- en
+slug: cleaning-schedule-template
+title: Cleaning Schedule Template
+kw: chore chart, weekly cleaning plan, house cleaning checklist, shared flat cleaning rota
+desc: Free cleaning schedule for Word and PDF for families and shared flats: daily, weekly and monthly tasks with names.
+intro: Works for a family and for a shared flat. Daily tasks stay short, weekly tasks rotate and monthly tasks do not get forgotten.
+tips:
+- Agree what "clean" means before you divide the work.
+- Rotate weekly so nobody is stuck with the bathroom.
+- Fifteen minutes a day beats a whole lost Saturday.
+- Hang the plan where everyone walks past it.
+faq:
+? How often should I clean?
+! Kitchen surfaces daily, bathroom and floors weekly, fridge and windows every one to three months.
+? How do we get everyone to join in?
+! Let everyone pick one job they mind least, then divide the rest fairly. Children can start with small tasks from about three years old.
+doc:
+# Cleaning schedule
+
+|=|2|3|2|3|
+| **Home** | [Home or flat] | **Month** | [Month] |
+
+## Every day (15 minutes)
+[ ] Wash up, wipe the kitchen surfaces
+[ ] Air the rooms
+[ ] Tidy the living room
+[ ] [Daily extra]
+
+## Every week
+| Task | Week 1 | Week 2 | Week 3 | Week 4 |
+|=|4|2|2|2|2|
+| Bathroom and toilet | [Name A] | [Name B] | [Name C] | [Name D] |
+| Vacuum and mop | [Name B] | [Name C] | [Name D] | [Name A] |
+| Kitchen incl. stove | [Name C] | [Name D] | [Name A] | [Name B] |
+| Bins and recycling | [Name D] | [Name A] | [Name B] | [Name C] |
+| Dust and bed linen | everyone | | everyone | |
+
+## Every month
+| Task | Who | Done |
+|=|5|3|1|
+| Clean the fridge | [Fridge] | |
+| Descale kettle and shower | [Descale] | |
+| Windows | [Windows] | |
+| Behind and under furniture | [Under furniture] | |
+--- de
+slug: putzplan-vorlage
+title: Putzplan Vorlage
+kw: Putzplan WG, Putzplan Familie, Haushaltsplan putzen, Reinigungsplan, Putzplan zum Ausdrucken
+desc: Kostenloser Putzplan für WG und Familie in Word und PDF: tägliche, wöchentliche und monatliche Aufgaben mit Namen.
+intro: Passt für Familie und WG. Tägliche Aufgaben bleiben kurz, wöchentliche wechseln durch und monatliche geraten nicht in Vergessenheit.
+tips:
+- Klärt zuerst, was „sauber“ heißt, und verteilt danach die Aufgaben.
+- Wechselt wöchentlich, damit niemand am Bad hängen bleibt.
+- 15 Minuten am Tag sind besser als ein verlorener Samstag.
+- Hängt den Plan dorthin, wo alle vorbeikommen.
+faq:
+? Wie oft sollte man putzen?
+! Küchenflächen täglich, Bad und Böden wöchentlich, Kühlschrank und Fenster alle ein bis drei Monate.
+? Wie bekommen wir alle dazu, mitzumachen?
+! Jede Person wählt zuerst die Aufgabe, die sie am wenigsten stört. Den Rest verteilt ihr reihum.
+doc:
+# Putzplan
+
+|=|2|3|2|3|
+| **Wohnung** | [Wohnung] | **Monat** | [Monat] |
+
+## Jeden Tag (15 Minuten)
+[ ] Abwaschen, Küchenflächen wischen
+[ ] Lüften
+[ ] Wohnzimmer aufräumen
+[ ] [Täglich Extra]
+
+## Jede Woche
+| Aufgabe | Woche 1 | Woche 2 | Woche 3 | Woche 4 |
+|=|4|2|2|2|2|
+| Bad und Toilette | [Name A] | [Name B] | [Name C] | [Name D] |
+| Saugen und wischen | [Name B] | [Name C] | [Name D] | [Name A] |
+| Küche mit Herd | [Name C] | [Name D] | [Name A] | [Name B] |
+| Müll und Altglas | [Name D] | [Name A] | [Name B] | [Name C] |
+| Staub, Bettwäsche | alle | | alle | |
+
+## Jeden Monat
+| Aufgabe | Wer | Erledigt |
+|=|5|3|1|
+| Kühlschrank reinigen | [Kühlschrank] | |
+| Wasserkocher und Dusche entkalken | [Entkalken] | |
+| Fenster | [Fenster] | |
+| Hinter und unter Möbeln | [Unter Möbeln] | |

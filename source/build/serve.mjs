@@ -1,0 +1,5 @@
+// Local preview that behaves like GitHub Pages: node build/serve.mjs [port]
+import http from 'node:http'; import fs from 'node:fs'; import path from 'node:path'; import { fileURLToPath } from 'node:url';
+const ROOT = fileURLToPath(new URL('../..', import.meta.url)); const T = { html: 'text/html; charset=utf-8', css: 'text/css', js: 'text/javascript', json: 'application/json', svg: 'image/svg+xml', webp: 'image/webp', jpg: 'image/jpeg', png: 'image/png', woff2: 'font/woff2', pdf: 'application/pdf', xml: 'application/xml', txt: 'text/plain' };
+const port = +process.argv[2] || 4173;
+http.createServer((q, r) => { let f = path.join(ROOT, path.normalize(decodeURIComponent(new URL(q.url, 'http://x').pathname))); if (!f.startsWith(ROOT)) { r.writeHead(403).end(); return; } if (fs.existsSync(f) && fs.statSync(f).isDirectory()) f = path.join(f, 'index.html'); let s = 200; if (!fs.existsSync(f)) { f = path.join(ROOT, '404.html'); s = 404; } r.writeHead(s, { 'content-type': T[f.split('.').pop()] || 'application/octet-stream' }); fs.createReadStream(f).pipe(r); }).listen(port, '127.0.0.1', () => console.log(`http://localhost:${port}`));

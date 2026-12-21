@@ -1,0 +1,812 @@
+=== formal-letter
+cat: letters
+pop: 88
+style: plain
+--- en
+slug: formal-letter-template
+title: Formal Letter Template
+kw: business letter, official letter, letter format, letterhead, writing formal letter, letter template word
+desc: Free formal letter template for Word and PDF with address block, date, subject line and the right greeting and closing.
+intro: The standard layout for letters to companies, schools and authorities: sender, date, recipient, subject, text and signature in the right places.
+tips:
+- Say what you want in the first sentence, not the last.
+- Use a subject line with any reference number. It gets your letter to the right desk.
+- "Dear Ms Lee" goes with "Yours sincerely", "Dear Sir or Madam" with "Yours faithfully". In the US, "Sincerely" always works.
+- One idea per paragraph, and ideally one page.
+faq:
+? Where does the date go?
+! Below your address and above the recipient's address. Write the month as a word to avoid confusion between US and European dates.
+? Does a formal letter need a signature?
+! On paper, yes. In an email or a PDF, your typed name is normally enough unless a signature is legally required.
+doc:
+[Your name]
+[Your street]
+[Your city and postcode]
+[Your phone or email]
+
+[Date=14 January 2027]
+
+[Recipient name]
+[Company or office]
+[Recipient street]
+[Recipient city and postcode]
+
+**[Subject=Request for a copy of my contract, customer no. 20417]**
+
+Dear [Recipient name],
+
+[First paragraph=Say why you are writing and what you would like to happen.]
+
+[Second paragraph=Give the details the reader needs: dates, numbers, what has happened so far.]
+
+[Third paragraph=Say what you expect next and by when. Add how you can be reached.]
+
+Thank you for your help.
+
+Yours sincerely,
+
+sign: [Your name]
+
+^ Enclosed: [Enclosures]
+--- de
+slug: brief-vorlage
+title: Brief Vorlage (Geschäftsbrief)
+kw: Briefvorlage, DIN 5008, Geschäftsbrief, Privatbrief, formeller Brief, Briefkopf, Brief Word
+desc: Kostenlose Briefvorlage für Word und PDF, angelehnt an DIN 5008: Absender, Anschrift, Betreff, Text und Gruß.
+intro: Der übliche Aufbau für Briefe an Unternehmen, Schulen und Behörden, angelehnt an die DIN 5008. Alles steht an der gewohnten Stelle, du ersetzt nur den Text.
+tips:
+- Sag im ersten Satz, was du möchtest, nicht erst im letzten.
+- Schreib Aktenzeichen, Kunden- oder Vertragsnummer in den Betreff.
+- Das Wort „Betreff“ selbst lässt man heute weg.
+- Nach der Anrede folgt ein Komma, danach geht es klein weiter.
+- Ein Gedanke pro Absatz, möglichst nur eine Seite.
+faq:
+? Muss ein Brief der DIN 5008 entsprechen?
+! Nein, die Norm ist eine Empfehlung. Sie sorgt aber dafür, dass die Anschrift ins Fenster eines Umschlags passt und der Brief vertraut aussieht.
+? Welche Grußformel passt?
+! „Mit freundlichen Grüßen“ passt immer. „Freundliche Grüße“ klingt etwas moderner, „Hochachtungsvoll“ wirkt veraltet.
+doc:
+[Dein Name]
+[Deine Straße]
+[Dein Ort mit PLZ]
+[Telefon oder E-Mail]
+
+[Empfänger]
+[Abteilung oder Ansprechperson]
+[Straße Empfänger]
+[Ort Empfänger mit PLZ]
+
+> [Ort=Berlin], [Datum=14.01.2027]
+
+**[Betreff=Bitte um eine Vertragskopie, Kundennummer 20417]**
+
+[Anrede=Sehr geehrte Damen und Herren],
+
+[Erster Absatz=warum schreibst du, und was soll passieren?]
+
+[Zweiter Absatz=Welche Einzelheiten braucht die andere Seite? Daten, Nummern, bisheriger Ablauf.]
+
+[Dritter Absatz=Was erwartest du bis wann, und wie bist du erreichbar?]
+
+Vielen Dank für Ihre Hilfe.
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name]
+
+^ Anlagen: [Anlagen]
+=== authorization-letter
+cat: letters
+pop: 89
+style: plain
+--- en
+slug: authorization-letter-template
+title: Authorization Letter Template
+kw: authorisation letter, letter of authorization, authorized letter, authorization letter sample, letter to act on behalf, collect documents
+desc: Free authorization letter template for Word and PDF. Let someone collect a parcel, documents or sign for you.
+intro: Use this letter when someone else should do one specific thing for you, such as collecting a passport, a parcel or a certificate.
+tips:
+- Name one task as precisely as you can. "Everything" is an invitation for trouble.
+- Add an end date, even for a single errand.
+- Give the person a copy of your ID and ask them to bring their own.
+- Call the office first. Some only accept their own form.
+faq:
+? What is the difference between this and a power of attorney?
+! An authorization letter covers one small task. A power of attorney gives wider rights and may need a notary.
+? Does the letter have to be handwritten?
+! No. It can be typed, but the signature should be by hand.
+doc:
+[Your name]
+[Your address]
+[Your phone]
+
+[Date]
+
+**Authorization**
+
+To [Office or company],
+
+I, [Your name], born on [Your date of birth], ID number [Your ID number], authorize
+
+|=|2|4|
+| **Name** | [Authorized person] |
+| **Date of birth** | [Date of birth of authorized person] |
+| **ID number** | [ID number of authorized person] |
+
+to do the following on my behalf:
+
+[Task=Collect my residence certificate, reference number 88-1204, and sign for its receipt.]
+
+This authorization is valid from [Valid from] until [Valid until] and only for the task above.
+
+A copy of my ID is attached. For questions you can reach me on [Your phone].
+
+Yours faithfully,
+
+sign: Place, date | [Your name]
+--- de
+slug: vollmacht-vorlage
+title: Vollmacht Vorlage
+kw: Vollmacht Muster, Vollmacht abholen, Vollmacht Behörde, einfache Vollmacht, Vollmacht Post, Einzelvollmacht
+desc: Kostenlose Vollmacht-Vorlage für Word und PDF: Paket, Ausweis oder Unterlagen von einer anderen Person abholen lassen.
+intro: Mit dieser einfachen Vollmacht darf eine andere Person eine bestimmte Sache für dich erledigen, zum Beispiel ein Paket, einen Ausweis oder Unterlagen abholen.
+tips:
+- Beschreibe eine Aufgabe so genau wie möglich. „In allen Angelegenheiten“ geht weiter, als du meist möchtest.
+- Setze ein Enddatum, auch bei einer einmaligen Sache.
+- Gib eine Ausweiskopie mit. Die bevollmächtigte Person braucht ihren eigenen Ausweis im Original.
+- Frag vorher bei der Behörde nach. Manche akzeptieren nur ihr eigenes Formular.
+faq:
+? Muss eine Vollmacht notariell beglaubigt sein?
+! Für Alltagsgeschäfte nicht. Bei Grundstücken und einigen Registersachen ist eine Beglaubigung oder Beurkundung nötig.
+? Kann ich eine Vollmacht widerrufen?
+! Ja, in der Regel jederzeit. Lass dir das Original zurückgeben und informiere die Stelle, bei der sie vorliegt.
+? Ist das eine Vorsorgevollmacht?
+! Nein. Für Krankheit und Alter brauchst du eine Vorsorgevollmacht, die deutlich mehr regelt.
+doc:
+# Vollmacht
+
+Ich, 
+
+|=|2|4|
+| **Name** | [Dein Name] |
+| **Geburtsdatum** | [Dein Geburtsdatum] |
+| **Adresse** | [Deine Adresse] |
+| **Ausweisnummer** | [Deine Ausweisnummer] |
+
+bevollmächtige
+
+|=|2|4|
+| **Name** | [Bevollmächtigte Person] |
+| **Geburtsdatum** | [Geburtsdatum bevollmächtigte Person] |
+| **Adresse** | [Adresse bevollmächtigte Person] |
+
+mich gegenüber [Behörde oder Unternehmen] in folgender Sache zu vertreten:
+
+[Aufgabe=Abholung meines Führungszeugnisses, Aktenzeichen 88-1204, einschließlich Unterschrift für den Empfang.]
+
+Die Vollmacht gilt vom [Gültig ab] bis zum [Gültig bis] und nur für diese Angelegenheit. Eine Untervollmacht darf nicht erteilt werden.
+
+Für Rückfragen bin ich unter [Telefon] erreichbar.
+
+sign: Ort, Datum | Unterschrift [Dein Name]
+
+^ Anlage: Kopie meines Ausweises
+=== complaint-letter
+cat: letters
+pop: 61
+style: plain
+--- en
+slug: complaint-letter-template
+title: Complaint Letter Template
+kw: letter of complaint, faulty product letter, complaint email, refund request letter
+desc: Free complaint letter template for Word and PDF. State the problem, what you want and by when, without getting angry.
+intro: A factual complaint gets further than an angry one. This letter covers what you bought, what is wrong, what you want and by which date.
+tips:
+- Decide first what you want: repair, replacement, refund or an apology.
+- Stick to dates and facts. Leave out everything that is only anger.
+- Attach copies of receipts and photos, never originals.
+- Set a deadline of 14 days and note it in your calendar.
+faq:
+? Email or letter?
+! Email is fine for a first complaint. If nothing happens or a deadline matters, use a letter with proof of delivery.
+? What if the company does not answer?
+! Send one reminder with a final date. After that, a consumer advice centre or the industry's ombudsman can help.
+doc:
+[Your name]
+[Your address]
+[Phone or email]
+
+[Date]
+
+[Company]
+[Company address]
+
+**Complaint: [Product or service], order no. [Order number]**
+
+Dear [Contact person=customer service team],
+
+on [Purchase date] I bought [Product or service] for [Price] from you. Unfortunately there is a problem:
+
+[Problem=The dishwasher stops after ten minutes and shows error E15. This has happened with every programme since 3 January.]
+
+I have already [Steps so far=cleaned the filter and called your hotline on 5 January, without result].
+
+I ask you to [Request=repair or replace the appliance free of charge] by [Deadline]. Please confirm in writing how you will proceed.
+
+Copies of the receipt and photos are attached.
+
+Yours sincerely,
+
+sign: [Your name]
+--- de
+slug: reklamation-vorlage
+title: Reklamation und Mängelanzeige Vorlage
+kw: Reklamationsschreiben, Mängelanzeige, Beschwerdebrief, Mangel melden, Gewährleistung Schreiben, Nacherfüllung
+desc: Kostenlose Vorlage für Reklamation und Mängelanzeige in Word und PDF. Mangel nennen, Nacherfüllung fordern, Frist setzen.
+intro: Sachliche Reklamationen kommen schneller ans Ziel. Dieser Brief nennt Kauf, Mangel, deine Forderung und eine Frist, also alles, was für die Gewährleistung wichtig ist.
+tips:
+- Wende dich an den Verkäufer, nicht an den Hersteller. Die Gewährleistung richtet sich gegen den Händler.
+- Entscheide, ob du Reparatur oder Ersatzlieferung möchtest. Dieses Wahlrecht liegt grundsätzlich bei dir.
+- Lege Kopien von Kaufbeleg und Fotos bei, nie Originale.
+- Setze eine Frist mit Datum. 14 Tage sind meist angemessen.
+faq:
+? Wie lange habe ich Gewährleistung?
+! Bei Neuware zwei Jahre ab Übergabe. Bei gebrauchten Sachen kann ein Händler die Frist auf ein Jahr verkürzen. Zeigt sich der Mangel im ersten Jahr, wird bei Käufen von Unternehmern vermutet, dass er von Anfang an da war.
+? Was ist der Unterschied zur Garantie?
+! Die Gewährleistung steht im Gesetz und trifft den Verkäufer. Eine Garantie ist eine freiwillige Zusage, oft vom Hersteller.
+doc:
+[Dein Name]
+[Deine Adresse]
+[Telefon oder E-Mail]
+
+[Verkäufer]
+[Adresse Verkäufer]
+
+> [Ort], [Datum]
+
+**Mängelanzeige: [Produkt], Bestellnummer [Bestellnummer]**
+
+[Anrede=Sehr geehrte Damen und Herren],
+
+am [Kaufdatum] habe ich bei Ihnen [Produkt] zum Preis von [Kaufpreis] gekauft. Die Ware hat folgenden Mangel:
+
+[Mangel=Die Spülmaschine bricht nach zehn Minuten ab und zeigt den Fehler E15. Das geschieht seit dem 3. Januar bei jedem Programm.]
+
+Ich fordere Sie auf, den Mangel bis zum [Frist] durch [Forderung=Reparatur] zu beheben. Kosten für Transport und Arbeit tragen Sie.
+
+Sollte die Frist ohne Ergebnis verstreichen, behalte ich mir weitere Rechte vor, insbesondere Minderung oder Rücktritt vom Kaufvertrag.
+
+Bitte bestätigen Sie mir den Eingang dieses Schreibens. Kopien von Kaufbeleg und Fotos liegen bei.
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name]
+=== cancellation-letter
+cat: letters
+pop: 84
+style: plain
+--- en
+slug: cancellation-letter-template
+title: Cancellation Letter Template
+kw: cancel subscription letter, cancel membership, gym cancellation letter, contract cancellation, cancel insurance letter
+desc: Free cancellation letter template for gym, phone, insurance and subscriptions. Word and PDF, ready in two minutes.
+intro: One letter for every contract you want to end: gym, mobile phone, insurance, streaming or club. Replace four details and send it.
+tips:
+- Find the notice period and the contract end date first.
+- Ask for written confirmation with the end date.
+- Withdraw your direct debit permission only after the last regular payment.
+- Keep proof that and when you cancelled.
+faq:
+? What if I do not know the exact end date?
+! Write "at the earliest possible date". The provider has to work it out and confirm it.
+? Can I cancel early if I move or if the price goes up?
+! Often yes, but it depends on the contract and local law. Name the reason in the letter and attach proof.
+doc:
+[Your name]
+[Your address]
+
+[Date]
+
+[Provider]
+[Provider address]
+
+**Cancellation of my contract, customer no. [Customer number]**
+
+Dear [Contact person=Sir or Madam],
+
+I hereby cancel my contract for [Contract=gym membership], contract number [Contract number], with effect from [End date], or otherwise at the earliest possible date.
+
+My permission for direct debit ends with the last payment due.
+
+Please confirm the cancellation and the end date in writing within 14 days. I do not wish to receive any offers to win me back.
+
+Yours faithfully,
+
+sign: [Your name]
+--- de
+slug: kuendigungsschreiben-vertrag-vorlage
+title: Kündigung Vertrag Vorlage (Handy, Fitnessstudio, Versicherung)
+kw: Kündigungsschreiben Vorlage, Kündigung Fitnessstudio, Kündigung Handyvertrag, Kündigung Versicherung, Abo kündigen, Kündigung Mitgliedschaft
+desc: Kostenlose Kündigungsvorlage für Handyvertrag, Fitnessstudio, Versicherung, Abo und Verein. Word und PDF, in zwei Minuten fertig.
+intro: Ein Schreiben für alle laufenden Verträge: Handy, Internet, Fitnessstudio, Versicherung, Abo oder Verein. Du ersetzt vier Angaben und schickst es ab.
+tips:
+- Schau zuerst nach Kündigungsfrist und Vertragsende.
+- Schreibe „hilfsweise zum nächstmöglichen Zeitpunkt“ dazu. Dann ist ein falsches Datum kein Problem.
+- Bei online geschlossenen Verbraucherverträgen muss es einen Kündigungsbutton auf der Website geben. Speichere die Bestätigung.
+- Widerrufe das SEPA-Mandat erst zum Vertragsende.
+- Hebe den Nachweis auf, dass und wann du gekündigt hast.
+faq:
+? Reicht eine Kündigung per E-Mail?
+! Bei Verbraucherverträgen, die nach dem 30. September 2016 geschlossen wurden, dürfen die AGB keine strengere Form als die Textform verlangen. Eine E-Mail genügt dann. Für Arbeits- und Mietverträge gilt das nicht.
+? Welche Frist gilt nach der Mindestlaufzeit?
+! Für viele Verbraucherverträge, die seit März 2022 geschlossen wurden, gilt: Nach der ersten Laufzeit verlängern sie sich nur auf unbestimmte Zeit und sind mit höchstens einem Monat Frist kündbar. Versicherungen haben eigene Regeln.
+? Wann habe ich ein Sonderkündigungsrecht?
+! Häufig bei Preiserhöhungen, bei Versicherungen auch nach einem Schadensfall. Schau in Vertrag und Anschreiben des Anbieters.
+doc:
+[Dein Name]
+[Deine Adresse]
+
+[Anbieter]
+[Adresse Anbieter]
+
+> [Ort], [Datum]
+
+**Kündigung meines Vertrags, Kundennummer [Kundennummer]**
+
+[Anrede=Sehr geehrte Damen und Herren],
+
+hiermit kündige ich meinen Vertrag über [Vertrag=meine Mitgliedschaft im Fitnessstudio], Vertragsnummer [Vertragsnummer], fristgerecht zum [Kündigungsdatum], hilfsweise zum nächstmöglichen Zeitpunkt.
+
+Ein erteiltes SEPA-Lastschriftmandat widerrufe ich zum Vertragsende.
+
+Bitte bestätigen Sie mir die Kündigung und das Datum des Vertragsendes innerhalb von 14 Tagen schriftlich. Von Angeboten zur Rückgewinnung bitte ich abzusehen.
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name]
+=== withdrawal-letter
+cat: letters
+pop: 44
+style: plain
+--- de
+slug: widerruf-vorlage
+title: Widerruf Vorlage (Online-Kauf)
+kw: Widerrufsschreiben, Widerruf Kaufvertrag, Widerrufsformular, 14 Tage Widerrufsrecht, Online Kauf widerrufen
+desc: Kostenlose Widerruf-Vorlage für Online-Käufe und Verträge in Word und PDF. Kurz, vollständig und ohne Begründung.
+intro: Online oder am Telefon gekauft und es dir anders überlegt? Mit diesem Schreiben widerrufst du den Vertrag. Eine Begründung brauchst du nicht.
+tips:
+- Widerrufe ausdrücklich. Die Ware einfach zurückzuschicken reicht rechtlich nicht aus.
+- Entscheidend ist, dass du den Widerruf innerhalb der Frist absendest.
+- Schicke ihn per E-Mail und bitte um eine Bestätigung.
+- Sende die Ware danach innerhalb von 14 Tagen zurück.
+faq:
+? Wie lang ist die Widerrufsfrist?
+! 14 Tage. Bei Warenkäufen beginnt sie, wenn du die Ware erhalten hast und ordnungsgemäß über das Widerrufsrecht belehrt wurdest. Ohne Belehrung verlängert sie sich um bis zu zwölf Monate.
+? Wer zahlt die Rücksendung?
+! In der Regel du, sofern der Händler darüber informiert hat. Viele Händler übernehmen die Kosten freiwillig.
+? Was ist vom Widerruf ausgeschlossen?
+! Unter anderem Maßanfertigungen, schnell verderbliche Ware, entsiegelte Hygieneartikel sowie Reisen und Tickets mit festem Termin.
+doc:
+[Dein Name]
+[Deine Adresse]
+[E-Mail]
+
+[Händler]
+[Adresse Händler]
+[E-Mail Händler]
+
+> [Ort], [Datum]
+
+**Widerruf meiner Bestellung [Bestellnummer]**
+
+[Anrede=Sehr geehrte Damen und Herren],
+
+hiermit widerrufe ich den von mir abgeschlossenen Vertrag über den Kauf der folgenden Waren oder die Erbringung der folgenden Dienstleistung:
+
+[Ware oder Dienstleistung=Winterjacke, Modell Nordkap, Größe M]
+
+|=|2|4|
+| **Bestellt am** | [Bestelldatum] |
+| **Erhalten am** | [Lieferdatum] |
+| **Kaufpreis** | [Kaufpreis] |
+
+Bitte bestätigen Sie mir den Eingang des Widerrufs und erstatten Sie den Betrag innerhalb von 14 Tagen auf dem Zahlungsweg, den ich bei der Bestellung genutzt habe.
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name]
+=== school-absence
+cat: letters
+pop: 72
+style: plain
+--- en
+slug: school-absence-note-template
+title: School Absence Note Template
+kw: excuse letter for school, absence letter, sick note for school from parents, leave of absence request school
+desc: Free school absence note for parents, in Word and PDF: one version for illness and one to request a day off.
+intro: Two notes in one file: one to excuse a child who was ill, and one to ask for a day off in advance.
+tips:
+- Call or message the school on the first morning. The note follows afterwards.
+- You do not have to name the illness. "Unwell" is enough.
+- Ask for planned days off as early as you can.
+- Mention tests that were missed and ask how to make up for them.
+faq:
+? When does the school need a doctor's certificate?
+! Many schools ask for one after several days or when an exam was missed. Check your school's rules.
+? Can older students sign for themselves?
+! Usually from the age of 18, if the school agrees.
+doc:
+[Parent name]
+[Address]
+[Phone]
+
+[Date]
+
+**Absence note for [Child's name], class [Class]**
+
+Dear [Teacher],
+
+please excuse [Child's name] from school from [First day absent] to [Last day absent]. [Reason=My child was ill and could not attend.]
+
+Please let us know which work needs to be made up.
+
+Kind regards,
+
+sign: [Parent name]
+
+----
+
+[Date]
+
+**Request for leave: [Child's name], class [Class]**
+
+Dear [Teacher],
+
+I would like to ask for leave for [Child's name] on [Requested date]. The reason is [Reason for leave=a family wedding in another city].
+
+We will make sure that missed work is made up. Thank you for your understanding.
+
+Kind regards,
+
+sign: [Parent name]
+--- de
+slug: entschuldigung-schule-vorlage
+title: Entschuldigung Schule Vorlage
+kw: Entschuldigungsschreiben Schule, Entschuldigung Krankheit, Krankmeldung Schule, Beurlaubung Schule, Entschuldigung Sportunterricht
+desc: Kostenlose Entschuldigung für die Schule in Word und PDF: bei Krankheit, für den Sportunterricht und als Antrag auf Beurlaubung.
+intro: Drei kurze Schreiben in einer Datei: Entschuldigung bei Krankheit, Befreiung vom Sportunterricht und Antrag auf einen freien Tag.
+tips:
+- Melde dein Kind schon am ersten Morgen telefonisch oder per App ab. Der Zettel folgt danach.
+- Die Krankheit musst du nicht nennen. „Krank“ genügt. Bei ansteckenden Krankheiten wie Masern besteht aber eine Mitteilungspflicht.
+- Stelle Anträge auf Beurlaubung so früh wie möglich.
+- Frag nach verpassten Klassenarbeiten.
+faq:
+? Bis wann muss die Entschuldigung vorliegen?
+! Das regelt jedes Bundesland selbst, häufig innerhalb von drei Tagen. Genaues steht in der Schulordnung.
+? Bekommt mein Kind vor den Ferien frei?
+! Direkt vor oder nach den Ferien beurlauben Schulen nur aus wichtigem Grund. Günstigere Flüge zählen nicht dazu.
+? Dürfen sich volljährige Schüler selbst entschuldigen?
+! Ja, ab 18 Jahren ist das in der Regel möglich.
+doc:
+[Name Elternteil]
+[Adresse]
+[Telefon]
+
+> [Ort], [Datum]
+
+**Entschuldigung für [Name des Kindes], Klasse [Klasse]**
+
+[Anrede=Sehr geehrte Frau Albers],
+
+bitte entschuldigen Sie das Fehlen von [Name des Kindes] vom [Erster Fehltag] bis zum [Letzter Fehltag]. [Grund=Mein Kind war krank und konnte den Unterricht nicht besuchen.]
+
+Mit freundlichen Grüßen
+
+sign: [Name Elternteil]
+
+----
+
+**Sportunterricht**
+
+[Anrede],
+
+bitte befreien Sie [Name des Kindes] am [Datum Sportunterricht] vom Sportunterricht. [Grund Sport=Der verstauchte Fuß darf noch nicht belastet werden.]
+
+sign: [Name Elternteil]
+
+----
+
+**Antrag auf Beurlaubung**
+
+[Anrede],
+
+ich bitte darum, [Name des Kindes] am [Datum Beurlaubung] vom Unterricht zu beurlauben. Der Grund ist [Grund Beurlaubung=die Hochzeit der Tante in einer anderen Stadt]. Den versäumten Stoff holen wir nach.
+
+sign: [Name Elternteil]
+=== thank-you-letter
+cat: letters
+pop: 43
+style: plain
+--- en
+slug: thank-you-letter-template
+title: Thank-You Letter Template
+kw: letter of appreciation, thank you note, appreciation letter, thank you letter to team, donation thank you
+desc: Free thank-you letter templates for Word and PDF: for helpers, customers and donors. Personal, short and specific.
+intro: Three short thank-you letters: for someone who helped you, for a customer and for a donor. Each has a gap for the one detail that makes it personal.
+tips:
+- Say thank you for one specific thing, not for "everything".
+- Tell the person what their help changed.
+- Write within a week. Late is still better than never.
+- Do not ask for something in the same letter.
+faq:
+? Handwritten or typed?
+! Handwritten for private occasions and very important customers, typed for everything else. The detail matters more than the pen.
+? How long should it be?
+! Three to six sentences are enough.
+doc:
+## For someone who helped you
+
+Dear [Helper name],
+
+thank you for [What they did=staying until midnight to finish the stage with us]. Without you, [What would have happened=the curtain would have opened on an empty wall]. I especially remember [Personal detail=how you painted the last tree with a kitchen sponge].
+
+I hope I can return the favour some day.
+
+Yours,
+[Your name]
+
+----
+
+## For a customer
+
+Dear [Customer name],
+
+you have trusted us for [Time as customer=five years]. We know that is not a given. Working on [Project or order] with you was a pleasure because [Reason=you always tell us honestly what does not work].
+
+Thank you, from the whole team.
+
+[Your name], [Company]
+
+----
+
+## For a donor
+
+Dear [Donor name],
+
+your donation of [Donation] arrived on [Donation date]. It has already become something real: [Effect of donation=14 children now have life jackets that fit].
+
+Thank you for making this possible.
+
+[Your name], [Organisation]
+--- de
+slug: dankschreiben-vorlage
+title: Dankschreiben Vorlage
+kw: Danksagung, Dankesbrief, Dankeschön Text, Danke Kunde, Danke Mitarbeiter, Spenden Dankschreiben
+desc: Kostenlose Dankschreiben für Word und PDF: für Helfende, Kundschaft und Spender. Persönlich, kurz und konkret.
+intro: Drei kurze Dankesbriefe: für jemanden, der geholfen hat, für Kundinnen und Kunden und für Spender. Jeder hat Platz für das eine Detail, das ihn persönlich macht.
+tips:
+- Bedanke dich für eine bestimmte Sache, nicht für „alles“.
+- Erzähle, was die Hilfe bewirkt hat.
+- Schreibe innerhalb einer Woche. Spät ist trotzdem besser als nie.
+- Verbinde den Dank nicht mit einer neuen Bitte.
+faq:
+? Handschriftlich oder am Computer?
+! Bei privaten Anlässen und sehr wichtigen Menschen von Hand, sonst am Computer. Das konkrete Detail zählt mehr als der Stift.
+? Ist der Spendenbrief auch eine Zuwendungsbestätigung?
+! Nein. Für das Finanzamt gibt es amtliche Muster. Bei Spenden bis 300 Euro genügt meist der Kontoauszug zusammen mit einem Beleg der Organisation.
+doc:
+## Für jemanden, der geholfen hat
+
+Liebe/r [Name Helfer/in],
+
+danke, dass du [Was getan wurde=bis Mitternacht mit uns das Bühnenbild fertig gebaut hast]. Ohne dich [Was sonst passiert wäre=hätte sich der Vorhang vor einer leeren Wand geöffnet]. Besonders in Erinnerung bleibt mir, [Persönliches Detail=wie du den letzten Baum mit dem Küchenschwamm gemalt hast].
+
+Ich hoffe, ich kann mich bald revanchieren.
+
+Dein/e [Dein Name]
+
+----
+
+## Für Kundinnen und Kunden
+
+Guten Tag [Name Kunde],
+
+seit [Dauer=fünf Jahren] vertrauen Sie uns. Das ist nicht selbstverständlich. Die Arbeit an [Projekt oder Auftrag] hat uns Freude gemacht, weil [Grund=Sie uns immer offen sagen, was noch nicht passt].
+
+Herzlichen Dank vom ganzen Team.
+
+[Dein Name], [Unternehmen]
+
+----
+
+## Für eine Spende
+
+Guten Tag [Name Spender],
+
+am [Spendendatum] ist Ihre Spende über [Spendenbetrag] angekommen. Daraus ist schon etwas geworden: [Wirkung=14 Kinder haben jetzt passende Schwimmwesten].
+
+Danke, dass Sie das möglich machen.
+
+[Dein Name], [Organisation]
+=== out-of-office
+cat: letters
+pop: 57
+style: plain
+--- en
+slug: out-of-office-message-template
+title: Out-of-Office Message Template
+kw: out of office email, automatic reply, vacation message, auto reply, email signature, OOO message
+desc: Free out-of-office message templates to copy: short, formal, parental leave, public holidays and last day at work.
+intro: Five automatic replies you can copy straight into Outlook or Gmail. Fill in the date and the name of your cover once and all five are ready.
+tips:
+- Give the date you are back, not the last day you are away.
+- Name a colleague only after asking them.
+- Say whether emails will be forwarded. Most people assume they are.
+- Do not mention where you are going. Strangers read this message too.
+faq:
+? Where do I set it up?
+! In Outlook under Settings, Automatic replies. In Gmail under Settings, General, at the very bottom under Vacation responder.
+? Do I need a second language?
+! If you often write to people abroad, put a one-line English version below.
+doc:
+## Short
+
+Thank you for your email. I am out of the office and will be back on [Back on=11 January 2027]. For anything urgent, please contact [Cover person] at [Cover email].
+
+[Your name]
+
+----
+
+## Formal
+
+Thank you for your message. I am currently out of the office and will return on [Back on]. Your email will not be forwarded. If your request cannot wait, my colleague [Cover person] will be happy to help: [Cover email], [Cover phone].
+
+Kind regards,
+[Your name]
+
+----
+
+## Parental or long leave
+
+Hello, I am on leave until [Back on] and do not read emails during this time. [Cover person] has taken over my projects and looks forward to hearing from you: [Cover email].
+
+[Your name]
+
+----
+
+## Public holidays
+
+Our office is closed from [Closed from=24 December] and opens again on [Back on]. We will answer your message then. We wish you happy holidays.
+
+[Company]
+
+----
+
+## Last day at work
+
+Thank you for your email. I no longer work for [Company]. Please contact [Cover person] at [Cover email]. Thank you for the good time together.
+--- de
+slug: abwesenheitsnotiz-vorlage
+title: Abwesenheitsnotiz Vorlage
+kw: Abwesenheitsnotiz Urlaub, automatische Antwort, Abwesenheitsassistent Outlook, Out of Office deutsch, Abwesenheitsnotiz Weihnachten, Elternzeit
+desc: Kostenlose Abwesenheitsnotizen zum Kopieren: kurz, förmlich, Elternzeit, Feiertage und letzter Arbeitstag.
+intro: Fünf automatische Antworten, die du direkt in Outlook oder Gmail kopieren kannst. Datum und Vertretung einmal eintragen, dann sind alle fünf fertig.
+tips:
+- Nenne den Tag, an dem du wieder da bist, nicht den letzten Urlaubstag.
+- Gib eine Vertretung nur an, wenn sie Bescheid weiß.
+- Schreib dazu, ob Mails weitergeleitet werden. Viele gehen davon aus.
+- Verrate nicht, wohin du reist. Die Notiz lesen auch Fremde.
+faq:
+? Wo stelle ich die Abwesenheitsnotiz ein?
+! In Outlook unter Einstellungen, Automatische Antworten. In Gmail unter Einstellungen, Allgemein, ganz unten bei Abwesenheitsnotiz.
+? Muss ich den Grund nennen?
+! Nein. „Nicht im Büro“ genügt, gerade bei Krankheit.
+doc:
+## Kurz
+
+Vielen Dank für Ihre E-Mail. Ich bin ab dem [Wieder da am=11.01.2027] wieder erreichbar. In dringenden Fällen hilft Ihnen [Vertretung] unter [E-Mail Vertretung] weiter.
+
+[Dein Name]
+
+----
+
+## Förmlich
+
+Vielen Dank für Ihre Nachricht. Ich bin derzeit nicht im Büro und kehre am [Wieder da am] zurück. Ihre E-Mail wird nicht weitergeleitet. Wenn Ihr Anliegen nicht warten kann, wenden Sie sich bitte an [Vertretung]: [E-Mail Vertretung], [Telefon Vertretung].
+
+Mit freundlichen Grüßen
+[Dein Name]
+
+----
+
+## Elternzeit oder längere Auszeit
+
+Guten Tag, ich bin bis zum [Wieder da am] nicht im Dienst und lese in dieser Zeit keine E-Mails. Meine Themen betreut [Vertretung]: [E-Mail Vertretung].
+
+[Dein Name]
+
+----
+
+## Feiertage
+
+Unser Büro bleibt vom [Geschlossen ab=24.12.] an geschlossen und öffnet wieder am [Wieder da am]. Dann beantworten wir Ihre Nachricht. Wir wünschen Ihnen schöne Feiertage.
+
+[Unternehmen]
+
+----
+
+## Letzter Arbeitstag
+
+Vielen Dank für Ihre E-Mail. Ich arbeite nicht mehr bei [Unternehmen]. Bitte wenden Sie sich an [Vertretung] unter [E-Mail Vertretung]. Danke für die gute Zusammenarbeit.
+=== santa-letter
+cat: letters
+pop: 73
+style: elegant
+--- en
+slug: letter-from-santa-template
+title: Letter from Santa Template
+kw: santa letter, father christmas letter, note from santa, letter to santa, xmas letter
+desc: Free letter from Santa template for Word and PDF. Add the child's name, one good deed and one wish, then print it.
+intro: A letter from the North Pole that sounds as if Santa really knows the child. Three small details are all it takes.
+tips:
+- Mention something only the family knows. That is what makes the letter magic.
+- Print it on slightly thicker paper and roll it up with a ribbon.
+- Promise nothing that will not be under the tree.
+- Hide it somewhere surprising, such as in a boot or between the branches.
+faq:
+? How do I make it look real?
+! Dab the edges of the paper with a cold tea bag, let it dry and close the letter with a sticker or sealing wax.
+? What do I write if a wish cannot come true?
+! Let Santa be honest and kind: "The pony has to stay with its mother, but I thought of something else."
+doc:
+= North Pole, [Date=24 December]
+
+# Dear [Child's name],
+
+ho ho ho! My elves have told me a lot about you this year. They were especially impressed when you [Good deed=helped your little brother learn to ride his bike].
+
+I read your wish list twice, once with my glasses and once without. The [Wish=telescope] made me smile. We will see what fits into the sleigh.
+
+Could you do me a favour? Please [Small task=leave a carrot for the reindeer]. They have a long way to go tonight.
+
+Stay as [Quality=curious and kind] as you are.
+
+Merry Christmas!
+
+# Santa Claus
+
+^ PS: Rudolph says hello.
+--- de
+slug: brief-vom-weihnachtsmann-vorlage
+title: Brief vom Weihnachtsmann Vorlage
+kw: Weihnachtsmann Brief, Brief vom Christkind, Nikolausbrief, Wunschzettel Antwort, Weihnachtsbrief Kinder
+desc: Kostenloser Brief vom Weihnachtsmann für Word und PDF. Name, gute Tat und Wunsch eintragen, ausdrucken, fertig.
+intro: Ein Brief vom Nordpol, der klingt, als würde der Weihnachtsmann das Kind wirklich kennen. Drei kleine Einzelheiten genügen dafür.
+tips:
+- Erwähne etwas, das nur die Familie weiß. Das macht den Zauber aus.
+- Drucke auf etwas dickeres Papier und rolle den Brief mit einem Band zusammen.
+- Versprich nichts, was nicht unter dem Baum liegt.
+- Bei euch kommt das Christkind? Tausche Unterschrift und Rentiere aus.
+faq:
+? Wie wirkt der Brief echt?
+! Tupfe die Ränder mit einem kalten Teebeutel ab, lass das Papier trocknen und verschließe es mit Siegelwachs oder einem Aufkleber.
+? Was schreibe ich bei unerfüllbaren Wünschen?
+! Ehrlich und liebevoll: „Das Pony muss bei seiner Mama bleiben, aber mir ist etwas anderes eingefallen.“
+doc:
+= Nordpol, [Datum=24. Dezember]
+
+# Liebe/r [Name des Kindes],
+
+ho ho ho! Meine Wichtel haben mir viel von dir erzählt. Am meisten hat sie beeindruckt, dass du [Gute Tat=deinem kleinen Bruder das Radfahren beigebracht hast].
+
+Deinen Wunschzettel habe ich zweimal gelesen, einmal mit Brille und einmal ohne. Beim Wunsch [Wunsch=Teleskop] musste ich schmunzeln. Mal sehen, was in den Schlitten passt.
+
+Tust du mir einen Gefallen? Bitte [Kleine Aufgabe=leg eine Möhre für die Rentiere bereit]. Sie haben heute Nacht einen weiten Weg.
+
+Bleib so [Eigenschaft=neugierig und lieb], wie du bist.
+
+Frohe Weihnachten!
+
+# Dein Weihnachtsmann
+
+^ PS: Rudolf lässt dich grüßen.

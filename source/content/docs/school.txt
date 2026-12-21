@@ -1,0 +1,351 @@
+=== lesson-plan
+cat: school
+pop: 79
+style: modern
+--- en
+slug: lesson-plan-template
+title: Lesson Plan Template
+kw: lesson planning, teacher lesson plan, daily lesson plan, weekly lesson plan, class plan
+desc: Free lesson plan template for Word and PDF: learning goal, timed phases, materials, differentiation and reflection.
+intro: A one-page plan for a single lesson. It starts with the question that decides everything: what can the pupils do afterwards that they could not do before?
+tips:
+- Write one learning goal with a verb you can observe, such as explain, compare or calculate.
+- Plan the last five minutes first. They are the ones that usually go missing.
+- Prepare one task for pupils who finish early and one for those who get stuck.
+- Note right after the lesson what you would change.
+faq:
+? How detailed should a lesson plan be?
+! For everyday teaching one page is enough. For observed lessons, add a reason for each phase.
+? How many phases should a lesson have?
+! Three to five. With more, the changes between them eat up your time.
+doc:
+# Lesson plan
+
+|=|2|3|2|3|
+| **Subject** | [Subject] | **Class** | [Class] |
+| **Topic** | [Topic] | **Date, length** | [Date and length=45 minutes] |
+
+**Learning goal:** By the end, pupils can [Learning goal=explain why days are longer in summer than in winter, using a globe and a lamp].
+
+**Prior knowledge:** [Prior knowledge]
+**Materials:** [Materials=Globe, lamp, worksheet]
+
+| Time | Phase | What pupils do | What I do | Setting |
+|=|1|2|4|3|2|
+| [Time 1=5] | Opening | [Pupils 1] | [Teacher 1] | [Setting 1=Class] |
+| [Time 2=10] | Explore | [Pupils 2] | [Teacher 2] | [Setting 2=Pairs] |
+| [Time 3=15] | Practise | [Pupils 3] | [Teacher 3] | [Setting 3=Alone] |
+| [Time 4=10] | Share | [Pupils 4] | [Teacher 4] | [Setting 4=Groups] |
+| [Time 5=5] | Check | [Pupils 5] | [Teacher 5] | [Setting 5=Class] |
+
+**For fast learners:** [Extension task]
+**For those who need support:** [Support]
+**How I check the goal:** [Check=Exit ticket with one question]
+**Homework:** [Homework]
+
+## Afterwards
+What worked? [What worked]
+What will I change? [What to change]
+--- de
+slug: unterrichtsentwurf-vorlage
+title: Unterrichtsentwurf und Verlaufsplan Vorlage
+kw: Unterrichtsplanung, Verlaufsplan, Stundenentwurf, Unterrichtsentwurf Referendariat, Stundenplanung Lehrer
+desc: Kostenlose Vorlage für Unterrichtsentwurf und Verlaufsplan in Word und PDF: Lernziel, Phasen, Sozialform, Material.
+intro: Ein Verlaufsplan auf einer Seite. Er beginnt mit der entscheidenden Frage: Was können die Schülerinnen und Schüler nach der Stunde, was sie vorher nicht konnten?
+tips:
+- Formuliere ein Lernziel mit einem beobachtbaren Verb wie erklären, vergleichen oder berechnen.
+- Plane die letzten fünf Minuten zuerst. Sie fallen sonst am häufigsten weg.
+- Bereite eine Aufgabe für Schnelle und eine Hilfe für Unsichere vor.
+- Notiere direkt nach der Stunde, was du ändern würdest.
+faq:
+? Reicht der Verlaufsplan für einen Unterrichtsbesuch?
+! Meist nicht allein. Seminare erwarten zusätzlich Bedingungsanalyse, Sachanalyse und didaktische Begründung. Halte dich an die Vorgaben deines Seminars.
+? Wie viele Phasen sollte eine Stunde haben?
+! Drei bis fünf. Bei mehr Phasen kosten die Übergänge zu viel Zeit.
+doc:
+# Verlaufsplan
+
+|=|2|3|2|3|
+| **Fach** | [Fach] | **Klasse** | [Klasse] |
+| **Thema** | [Thema] | **Datum, Dauer** | [Datum und Dauer=45 Minuten] |
+
+**Lernziel:** Am Ende können die Lernenden [Lernziel=mit Globus und Lampe erklären, warum die Tage im Sommer länger sind als im Winter].
+
+**Vorwissen:** [Vorwissen]
+**Material:** [Material=Globus, Lampe, Arbeitsblatt]
+
+| Zeit | Phase | Lernende | Lehrkraft | Sozialform |
+|=|1|2|4|3|2|
+| [Zeit 1=5] | Einstieg | [Lernende 1] | [Lehrkraft 1] | [Sozialform 1=Plenum] |
+| [Zeit 2=10] | Erarbeitung | [Lernende 2] | [Lehrkraft 2] | [Sozialform 2=Partner] |
+| [Zeit 3=15] | Übung | [Lernende 3] | [Lehrkraft 3] | [Sozialform 3=Einzeln] |
+| [Zeit 4=10] | Präsentation | [Lernende 4] | [Lehrkraft 4] | [Sozialform 4=Gruppe] |
+| [Zeit 5=5] | Sicherung | [Lernende 5] | [Lehrkraft 5] | [Sozialform 5=Plenum] |
+
+**Für Schnelle:** [Zusatzaufgabe]
+**Zur Unterstützung:** [Hilfen]
+**So überprüfe ich das Lernziel:** [Überprüfung=Zettel mit einer Frage am Ausgang]
+**Hausaufgabe:** [Hausaufgabe]
+
+## Danach
+Was hat funktioniert? [Gelungen]
+Was ändere ich? [Ändern]
+=== book-review
+cat: school
+pop: 52
+style: plain
+--- en
+slug: book-review-template
+title: Book Review Template
+kw: book report, book review for students, reading journal, book summary
+desc: Free book review template for Word and PDF with guiding questions, a star rating and space for a favourite quote.
+intro: For school, a blog or your own reading journal. The questions help you get beyond "I liked it" without giving away the ending.
+tips:
+- Note page numbers while reading. You will be glad later.
+- Tell the plot up to the turning point, then stop.
+- Every opinion needs a "because".
+- Say who the book is right for, even if that is not you.
+faq:
+? What is the difference between a book report and a review?
+! A report mainly retells the content. A review judges it and gives reasons.
+? How long should a review be?
+! For school 300 to 500 words, for a shop or blog 100 to 200 are enough.
+doc:
+# Book review
+
+|=|2|5|
+| **Title** | [Book title] |
+| **Author** | [Author] |
+| **Genre, pages** | [Genre and pages] |
+| **Read in** | [Month read] |
+| **My rating** | ☆ ☆ ☆ ☆ ☆ |
+
+## What it is about
+[Plot=Who is the main character, what do they want and what gets in the way? Stop before the ending.]
+
+## The people
+[Characters=Which character stayed with you, and why?]
+
+## How it is written
+[Style=Fast or slow, funny or serious? Whose eyes do we see through?]
+
+## A sentence to remember
+"[Quote]" (page [Page])
+
+## What I think
+**I liked** [Liked] because [Reason liked].
+**I did not like** [Disliked] because [Reason disliked].
+
+## Who should read it?
+[Recommendation=Anyone who enjoys ... and does not mind ...]
+
+[Your name], [Date]
+--- de
+slug: buchvorstellung-vorlage
+title: Buchvorstellung und Buchrezension Vorlage
+kw: Buchbesprechung, Rezension schreiben, Lesetagebuch, Buchvorstellung Schule, Buchvorstellung Grundschule
+desc: Kostenlose Vorlage für Buchvorstellung und Rezension in Word und PDF: Leitfragen, Sterne und Lieblingszitat.
+intro: Für Schule, Blog oder dein Lesetagebuch. Die Leitfragen helfen dir über „Es war gut“ hinaus, ohne das Ende zu verraten.
+tips:
+- Notiere beim Lesen Seitenzahlen. Später bist du froh darüber.
+- Erzähle die Handlung bis zum Wendepunkt und höre dann auf.
+- Zu jeder Meinung gehört ein „weil“.
+- Lies bei einer Vorstellung in der Klasse eine spannende Stelle von höchstens zwei Minuten vor.
+faq:
+? Was unterscheidet Inhaltsangabe und Rezension?
+! Die Inhaltsangabe fasst sachlich zusammen. Die Rezension bewertet und begründet.
+? Wie lange dauert eine Buchvorstellung in der Schule?
+! Meist fünf bis zehn Minuten einschließlich Vorlesen. Frag nach, was deine Lehrkraft erwartet.
+doc:
+# Buchvorstellung
+
+|=|2|5|
+| **Titel** | [Buchtitel] |
+| **Autor/in** | [Autor/in] |
+| **Genre, Seiten** | [Genre und Seiten] |
+| **Gelesen im** | [Lesemonat] |
+| **Meine Bewertung** | ☆ ☆ ☆ ☆ ☆ |
+
+## Worum geht es?
+[Handlung=Wer ist die Hauptfigur, was will sie, und was steht im Weg? Hör vor dem Ende auf.]
+
+## Die Figuren
+[Figuren=Welche Figur ist dir im Gedächtnis geblieben, und warum?]
+
+## Wie ist es geschrieben?
+[Sprache=Schnell oder ruhig, lustig oder ernst? Aus wessen Sicht?]
+
+## Ein Satz zum Merken
+„[Zitat]“ (Seite [Seite])
+
+## Meine Meinung
+**Gut fand ich** [Positiv], weil [Grund positiv].
+**Nicht gefallen hat mir** [Negativ], weil [Grund negativ].
+
+## Für wen passt das Buch?
+[Empfehlung=Für alle, die ... mögen und denen ... nichts ausmacht]
+
+[Dein Name], [Datum]
+=== certificate
+cat: school
+pop: 83
+style: elegant
+land: 1
+--- en
+slug: certificate-template
+title: Certificate Template
+kw: certificate of appreciation, certificate of completion, award certificate, intern certificate, sample certificate, certificate word
+desc: Free certificate template for Word and PDF in landscape: achievement, completion, appreciation. Fill in and print.
+intro: A quiet, elegant certificate for sports days, courses, volunteers or the best cake of the summer party. Change one line and it fits any occasion.
+tips:
+- Write what exactly the person did. "For great work" is quickly forgotten.
+- Print on paper of 160 to 200 g/m².
+- Sign with a real pen. It looks better than any stamp.
+- Check the spelling of the name twice.
+faq:
+? What is the difference between completion and appreciation?
+! A certificate of completion proves someone took part in a course. A certificate of appreciation says thank you.
+? Which paper size does it use?
+! Landscape US Letter. The German version is set up for A4.
+doc:
+= [Organisation=Riverside Sports Club]
+
+# [Certificate title=Certificate of Appreciation]
+
+= awarded to
+
+# [Recipient name=Hannah Whitfield]
+
+= [Reason=for ten years of coaching our youngest swimmers with patience, humour and a dry towel for everyone]
+
+= [Place], [Date]
+
+sign: [Signatory 1], [Position 1] | [Signatory 2], [Position 2]
+--- de
+slug: urkunde-vorlage
+title: Urkunde Vorlage
+kw: Urkunde Word, Urkunde kostenlos, Zertifikat Vorlage, Teilnahmebescheinigung, Ehrenurkunde, Siegerurkunde
+desc: Kostenlose Urkunde und Zertifikat für Word und PDF im Querformat: Ehrung, Teilnahme oder Sieg. Ausfüllen und drucken.
+intro: Eine schlichte, elegante Urkunde für Sportfest, Kurs, Ehrenamt oder den besten Kuchen beim Sommerfest. Du änderst eine Zeile, und sie passt zu jedem Anlass.
+tips:
+- Schreibe, wofür genau die Person geehrt wird. „Für besondere Leistungen“ ist schnell vergessen.
+- Drucke auf Papier mit 160 bis 200 g/m².
+- Unterschreibe mit einem richtigen Stift.
+- Prüfe die Schreibweise des Namens zweimal.
+faq:
+? Was unterscheidet Urkunde, Zertifikat und Teilnahmebescheinigung?
+! Eine Urkunde ehrt. Ein Zertifikat bestätigt eine geprüfte Leistung. Eine Teilnahmebescheinigung belegt nur, dass jemand dabei war.
+? Welches Papierformat hat die Vorlage?
+! DIN A4 quer.
+doc:
+= [Verein oder Schule=Schwimmverein Seeufer e. V.]
+
+# [Titel=Ehrenurkunde]
+
+= verliehen an
+
+# [Name=Hannah Weber]
+
+= [Anlass=für zehn Jahre Training unserer Jüngsten mit Geduld, Humor und einem trockenen Handtuch für alle]
+
+= [Ort], [Datum]
+
+sign: [Unterschrift 1], [Funktion 1] | [Unterschrift 2], [Funktion 2]
+=== attendance-sheet
+cat: school
+pop: 60
+style: modern
+--- en
+slug: attendance-sheet-template
+title: Attendance Sheet and Sign-In Template
+kw: attendance sheets, sign in sheet, class list, check in list, attendance record, participant list
+desc: Free attendance and sign-in sheet for Word and PDF with 20 rows, for classes, training and events.
+intro: A simple list with 20 rows for signatures. It suits courses, meetings, safety briefings and events with registration.
+tips:
+- Type the names beforehand. It keeps the queue short.
+- Put two pens next to the list.
+- Only ask for data you need. An open list with phone numbers is a privacy problem.
+- Keep lists from safety briefings, as they serve as proof.
+faq:
+? Can I collect email addresses on it?
+! Only if people agree and know what you will use them for. A separate slip per person is better than a public list.
+? How do I get more rows?
+! In Word, click into the last row and press Tab.
+doc:
+# Attendance sheet
+
+|=|2|3|2|3|
+| **Event** | [Event name] | **Date** | [Date] |
+| **Led by** | [Led by] | **Time** | [Time] |
+
+| No. | Name | Organisation or class | Signature |
+|=|1|4|3|4|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
+| 10 | | | |
+| 11 | | | |
+| 12 | | | |
+| 13 | | | |
+| 14 | | | |
+| 15 | | | |
+| 16 | | | |
+| 17 | | | |
+| 18 | | | |
+| 19 | | | |
+| 20 | | | |
+
+^ This list is used only to document attendance.
+--- de
+slug: anwesenheitsliste-vorlage
+title: Anwesenheitsliste und Teilnehmerliste Vorlage
+kw: Teilnehmerliste, Unterschriftenliste, Anwesenheitsliste Word, Klassenliste, Unterweisung Liste
+desc: Kostenlose Anwesenheitsliste für Word und PDF mit 20 Zeilen, für Kurse, Unterweisungen und Veranstaltungen.
+intro: Eine einfache Liste mit 20 Zeilen für Unterschriften. Sie passt für Kurse, Besprechungen, Unterweisungen und Veranstaltungen mit Anmeldung.
+tips:
+- Trage die Namen vorher ein. Das verkürzt die Schlange.
+- Lege zwei Stifte dazu.
+- Frage nur ab, was du brauchst. Eine offene Liste mit Telefonnummern ist ein Datenschutzproblem.
+- Bewahre Listen von Unterweisungen auf, sie dienen als Nachweis.
+faq:
+? Darf ich damit E-Mail-Adressen sammeln?
+! Nur mit Einwilligung und klarem Zweck. Besser als eine offene Liste ist ein eigener Zettel pro Person.
+? Wie bekomme ich mehr Zeilen?
+! Klicke in Word in die letzte Zelle und drücke die Tabulatortaste.
+doc:
+# Anwesenheitsliste
+
+|=|2|3|2|3|
+| **Veranstaltung** | [Veranstaltung] | **Datum** | [Datum] |
+| **Leitung** | [Leitung] | **Uhrzeit** | [Uhrzeit] |
+
+| Nr. | Name | Organisation oder Klasse | Unterschrift |
+|=|1|4|3|4|
+| 1 | | | |
+| 2 | | | |
+| 3 | | | |
+| 4 | | | |
+| 5 | | | |
+| 6 | | | |
+| 7 | | | |
+| 8 | | | |
+| 9 | | | |
+| 10 | | | |
+| 11 | | | |
+| 12 | | | |
+| 13 | | | |
+| 14 | | | |
+| 15 | | | |
+| 16 | | | |
+| 17 | | | |
+| 18 | | | |
+| 19 | | | |
+| 20 | | | |
+
+^ Diese Liste dient nur zum Nachweis der Teilnahme.

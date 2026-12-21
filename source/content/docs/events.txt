@@ -1,0 +1,543 @@
+=== wedding-invitation
+cat: events
+pop: 94
+style: elegant
+--- en
+slug: wedding-invitation-template
+title: Wedding Invitation Template
+kw: wedding invite, wedding card, wedding invitations, invitation wording, marriage invitation
+desc: Free wedding invitation template for Word and PDF with place, time, RSVP and an info section for your guests.
+intro: Elegant wording for your invitation, plus a second page with everything guests ask about: getting there, sleeping, dress code, presents.
+tips:
+- Send invitations three months ahead, earlier for guests who travel far.
+- Put a date on the RSVP, about five weeks before the wedding.
+- Say clearly whether children and plus-ones are invited.
+- Print one sample and look at it in daylight before you print all of them.
+faq:
+? What belongs in a wedding invitation?
+! Names, date, time, place, how and by when to reply. Everything else fits on a second page or a website.
+? How do we ask for money politely?
+! Briefly and with a purpose: "We already have everything for our home. If you would like to give us something, we are saving for our trip to Norway."
+doc:
+= Together with our families
+
+# [Partner 1=Clara] & [Partner 2=Jonas]
+
+= invite you to celebrate our wedding
+
+= **[Date=Saturday, 12 June 2027]**
+= **[Time=2 pm]**
+
+= [Ceremony place=Old Mill, 4 River Lane, Ludlow]
+
+= followed by dinner and dancing until the last guest gives up
+
+= Please reply by [RSVP date=8 May 2027]
+= [RSVP contact=clara.jonas@example.com or 07700 900456]
+
+~~~
+
+# Good to know
+
+**Getting there**
+[Directions=Train to Ludlow, then ten minutes on foot. Parking is behind the mill.]
+
+**Where to stay**
+[Hotels=We have reserved rooms at the Bull Inn until 1 April, keyword "Clara and Jonas".]
+
+**Children**
+[Children=Children are very welcome. There is a play corner and an early dinner.]
+
+**What to wear**
+[Dress code=Festive, with shoes that can cope with grass]
+
+**Presents**
+[Presents=Your company is our present. If you would like to give something, we are saving for our trip to Norway.]
+
+**Food**
+Please tell us about allergies and special diets when you reply.
+--- de
+slug: hochzeitseinladung-vorlage
+title: Hochzeitseinladung Vorlage
+kw: Einladung Hochzeit, Hochzeitskarte, Einladungskarte Hochzeit, Hochzeitseinladung Text, Einladung Trauung
+desc: Kostenlose Hochzeitseinladung für Word und PDF mit Ort, Uhrzeit, Rückmeldung und einer Infoseite für die Gäste.
+intro: Ein stilvoller Einladungstext und eine zweite Seite mit allem, was Gäste fragen: Anfahrt, Übernachtung, Kleidung, Geschenke.
+tips:
+- Verschickt die Einladungen drei Monate vorher, bei weiter Anreise früher.
+- Nennt ein Datum für die Rückmeldung, etwa fünf Wochen vor der Feier.
+- Schreibt klar dazu, ob Kinder und Begleitung eingeladen sind.
+- Druckt eine Probe und schaut sie bei Tageslicht an.
+faq:
+? Was gehört in eine Hochzeitseinladung?
+! Namen, Datum, Uhrzeit, Ort und bis wann ihr eine Rückmeldung braucht. Alles andere passt auf eine zweite Seite oder eine Website.
+? Wie bitten wir höflich um Geld?
+! Kurz und mit einem Zweck: „Unser Haushalt ist komplett. Wenn ihr uns etwas schenken möchtet, sparen wir auf unsere Reise nach Norwegen.“
+doc:
+= Wir trauen uns
+
+# [Partner 1=Clara] & [Partner 2=Jonas]
+
+= und möchten diesen Tag mit euch feiern
+
+= **[Datum=Samstag, 12. Juni 2027]**
+= **[Uhrzeit=14 Uhr]**
+
+= [Ort der Trauung=Alte Mühle, Am Fluss 4, 37073 Göttingen]
+
+= danach Essen und Tanz, bis der letzte Gast aufgibt
+
+= Bitte sagt uns bis zum [Rückmeldung bis=8. Mai 2027] Bescheid
+= [Kontakt=clara.jonas@example.com oder 0170 1234567]
+
+~~~
+
+# Gut zu wissen
+
+**Anfahrt**
+[Anfahrt=Vom Bahnhof sind es zehn Minuten zu Fuß. Parkplätze gibt es hinter der Mühle.]
+
+**Übernachtung**
+[Übernachtung=Im Gasthof Linde sind bis 1. April Zimmer reserviert, Stichwort „Clara und Jonas“.]
+
+**Kinder**
+[Kinder=Kinder sind herzlich willkommen. Es gibt eine Spielecke und früheres Essen.]
+
+**Kleidung**
+[Kleidung=Festlich, mit Schuhen, die auch Wiese mitmachen]
+
+**Geschenke**
+[Geschenke=Das schönste Geschenk seid ihr. Wer uns etwas schenken möchte, hilft uns bei der Reise nach Norwegen.]
+
+**Essen**
+Bitte nennt uns bei der Rückmeldung Unverträglichkeiten und Ernährungswünsche.
+=== birthday-invitation
+cat: events
+pop: 87
+style: elegant
+--- en
+slug: birthday-invitation-template
+title: Birthday Invitation Template
+kw: birthday party invite, birthday card, kids birthday invitation, party invitation, free birthday invite, 70th birthday invitation
+desc: Free birthday invitation templates for Word and PDF: one for a children's party and one for a big round birthday.
+intro: Two invitations in one file: a cheerful one for children's parties and a warm one for a 40th, 60th or 70th birthday.
+tips:
+- For children's parties, write the pick-up time as well. Parents will thank you.
+- As a rule of thumb, invite as many children as the birthday child is old.
+- For round birthdays, write whether there will be food or just cake.
+- Give a phone number, because not every guest uses the same app.
+faq:
+? When should invitations go out?
+! Two to three weeks ahead for children, two to three months for a large party.
+? How do I say that I do not want presents?
+! "Please bring good stories instead of presents" is friendly and clear.
+doc:
+# [Child's name=Leo] is turning [Age=7]!
+
+= and you are invited
+
+= **[Children's party date=Saturday, 20 March]**
+= **[Children's party time=2 pm to 5.30 pm]**
+= [Children's party place=14 Maple Street, second bell from the top]
+
+= We are planning [Party theme=a pirate treasure hunt with real maps].
+= Please bring [What to bring=rubber boots and a warm jacket].
+
+= Can you come? Please tell us by [Children's RSVP date]: [Parent's phone]
+
+= Allergies? Just let us know when you reply.
+
+~~~
+
+= Another year, and what a number
+
+# [Name=Margaret] turns [Round age=70]
+
+= Come and celebrate with me
+
+= **[Date=Sunday, 16 May 2027, from 3 pm]**
+= [Place=Garden Café, 2 Park Road]
+
+= There will be [Food=coffee, cake and a warm supper].
+
+= Please bring good stories instead of presents.
+
+= Let me know by [RSVP date] if you can come: [Phone]
+--- de
+slug: einladung-geburtstag-vorlage
+title: Einladung Geburtstag Vorlage
+kw: Geburtstagseinladung, Einladung Kindergeburtstag, Einladungskarte Geburtstag, Einladung 60. Geburtstag, Einladung runder Geburtstag
+desc: Kostenlose Geburtstagseinladungen für Word und PDF: eine für den Kindergeburtstag, eine für den runden Geburtstag.
+intro: Zwei Einladungen in einer Datei: eine fröhliche für den Kindergeburtstag und eine herzliche für den 40., 60. oder 70. Geburtstag.
+tips:
+- Schreibe beim Kindergeburtstag auch die Abholzeit dazu. Die Eltern danken es dir.
+- Faustregel: so viele Kinder einladen, wie das Geburtstagskind alt wird.
+- Gib bei runden Geburtstagen an, ob es Essen oder nur Kuchen gibt.
+- Nenne eine Telefonnummer, denn nicht alle nutzen dieselbe App.
+faq:
+? Wann verschickt man die Einladungen?
+! Zwei bis drei Wochen vorher für Kinder, zwei bis drei Monate vorher für große Feiern.
+? Wie sage ich, dass ich keine Geschenke möchte?
+! „Bringt lieber gute Geschichten mit als Geschenke“ ist freundlich und eindeutig.
+doc:
+# [Name des Kindes=Leo] wird [Alter=7]!
+
+= Und du bist eingeladen
+
+= **[Datum Kinderfest=Samstag, 20. März]**
+= **[Uhrzeit Kinderfest=14 bis 17.30 Uhr]**
+= [Ort Kinderfest=Ahornweg 14, zweite Klingel von oben]
+
+= Wir planen [Motto=eine Piraten-Schatzsuche mit echten Karten].
+= Bring bitte [Mitbringen=Gummistiefel und eine warme Jacke] mit.
+
+= Kannst du kommen? Sag uns bis zum [Rückmeldung Kinderfest] Bescheid: [Telefon Eltern]
+
+= Allergien? Schreib sie einfach dazu.
+
+~~~
+
+= Wieder ein Jahr, und was für eine Zahl
+
+# [Name=Margarete] wird [Runder Geburtstag=70]
+
+= Feiert mit mir
+
+= **[Datum=Sonntag, 16. Mai 2027, ab 15 Uhr]**
+= [Ort=Gartencafé, Parkstraße 2]
+
+= Es gibt [Essen=Kaffee, Kuchen und ein warmes Abendessen].
+
+= Bringt lieber gute Geschichten mit als Geschenke.
+
+= Sagt mir bitte bis zum [Rückmeldung bis] Bescheid: [Telefon]
+=== save-the-date
+cat: events
+pop: 75
+style: elegant
+--- en
+slug: save-the-date-template
+title: Save the Date Template
+kw: save the dates, save this date, wedding announcement, event announcement
+desc: Free save-the-date template for Word and PDF, for weddings, company events and big birthdays.
+intro: Short on purpose: names, date, town and the promise that details will follow. Send it six to nine months ahead so guests can plan.
+tips:
+- Only send it to people you will definitely invite.
+- Name at least the town so guests can plan the journey.
+- Leave out times and the programme. They change anyway.
+faq:
+? Do we need a save the date?
+! It helps if the date is in the holiday season, on a long weekend or if many guests travel. For a small party the invitation is enough.
+? When should it go out?
+! For weddings six to nine months ahead, for company events three to four.
+doc:
+= Save the date
+
+# [Names or event=Clara & Jonas]
+
+= [Occasion=are getting married]
+
+# [Date=12 June 2027]
+
+= [Town=Ludlow, Shropshire]
+
+= Invitation to follow
+
+= Questions? [Contact=clara.jonas@example.com]
+--- de
+slug: save-the-date-vorlage
+title: Save the Date Vorlage
+kw: Save the Date Karte, Terminankündigung Hochzeit, Save the Date Text, Ankündigung Veranstaltung
+desc: Kostenlose Save-the-Date-Vorlage auf Deutsch für Word und PDF: Hochzeit, Firmenfeier und runder Geburtstag.
+intro: Bewusst kurz: Namen, Datum, Ort und der Hinweis, dass die Einladung folgt. Sechs bis neun Monate vorher verschickt, können alle planen.
+tips:
+- Schickt die Karte nur an Menschen, die ihr sicher einladet.
+- Nennt mindestens die Stadt, damit Gäste die Anreise planen können.
+- Lasst Uhrzeit und Programm weg. Das ändert sich ohnehin noch.
+faq:
+? Brauchen wir eine Save-the-Date-Karte?
+! Sie hilft in der Ferienzeit, an Brückentagen und bei weiter Anreise. Bei einer kleinen Feier genügt die Einladung.
+? Wann verschickt man sie?
+! Bei Hochzeiten sechs bis neun Monate vorher, bei Firmenfeiern drei bis vier.
+doc:
+= Haltet euch den Tag frei
+
+# [Namen oder Anlass=Clara & Jonas]
+
+= [Ereignis=heiraten]
+
+# [Datum=12. Juni 2027]
+
+= [Ort=Göttingen]
+
+= Die Einladung folgt
+
+= Fragen? [Kontakt=clara.jonas@example.com]
+=== gift-certificate
+cat: events
+pop: 81
+style: elegant
+land: 1
+--- en
+slug: gift-certificate-template
+title: Gift Certificate Template
+kw: gift voucher, gift card, gift certificate word, voucher template, coupon, gift check
+desc: Free gift certificate template for Word and PDF. For shops and for personal gifts such as a dinner or a day out.
+intro: A last-minute present that does not look like one. It works for a personal promise as well as for shops, with value, number and expiry date.
+tips:
+- Give something concrete: "breakfast at the lake" beats "a trip".
+- Propose two dates right away, or the voucher ends up in a drawer.
+- As a shop, number each voucher and keep a list.
+faq:
+? How long is a gift certificate valid?
+! That depends on local law. Many countries set a minimum period for vouchers that shops sell. Personal ones last as long as you like.
+? What can I give that costs nothing?
+! Time: an evening of babysitting, help with the garden, a home-cooked dinner or a photo walk.
+doc:
+# Gift Certificate
+
+= for
+
+# [Recipient=Mum]
+
+= [Gift=Breakfast at the lake, including pick-up, coffee and as much time as you like]
+
+= from [Giver=Anna and Paul]
+
+= Suggested dates: [Date suggestions=Sunday 9 May or Sunday 23 May]
+
+^ No. [Voucher number] · Valid until [Valid until]
+--- de
+slug: gutschein-vorlage
+title: Gutschein Vorlage
+kw: Geschenkgutschein, Gutschein zum Ausdrucken, Gutschein selbst gestalten, Gutschein Word, Gutschein Weihnachten, Gutschein Geburtstag
+desc: Kostenlose Gutschein-Vorlage für Word und PDF, zum Verschenken und für Geschäfte. Ausfüllen und ausdrucken.
+intro: Ein Geschenk in letzter Minute, dem man es nicht ansieht. Passt für ein persönliches Versprechen genauso wie für Geschäfte, mit Wert, Nummer und Ablaufdatum.
+tips:
+- Verschenke etwas Konkretes: „Frühstück am See“ ist schöner als „ein Ausflug“.
+- Schlage gleich zwei Termine vor, sonst landet der Gutschein in der Schublade.
+- Als Geschäft: Nummeriere jeden Gutschein und führe eine Liste.
+faq:
+? Wie lange ist ein Gutschein gültig?
+! Gekaufte Gutscheine gelten in Deutschland in der Regel drei Jahre, gerechnet ab dem Ende des Jahres, in dem sie gekauft wurden. Kürzere Fristen sind nur in engen Grenzen zulässig.
+? Was kann ich verschenken, das nichts kostet?
+! Zeit: einen Abend Babysitten, Hilfe im Garten, ein selbst gekochtes Essen oder einen Fotospaziergang.
+doc:
+# Gutschein
+
+= für
+
+# [Beschenkte Person=Mama]
+
+= [Geschenk=Frühstück am See mit Abholung, Kaffee und so viel Zeit, wie du magst]
+
+= von [Schenkende=Anna und Paul]
+
+= Terminvorschläge: [Terminvorschläge=Sonntag, 9. Mai oder Sonntag, 23. Mai]
+
+^ Nr. [Gutscheinnummer] · Gültig bis [Gültig bis]
+=== funeral-program
+cat: events
+pop: 63
+style: elegant
+--- en
+slug: funeral-program-template
+title: Funeral Program Template
+kw: funeral programme, order of service, obituary template, in loving memory, memorial service program
+desc: Free funeral program and obituary template for Word and PDF: order of service, life story and words of thanks.
+intro: A calm layout for the order of service and a short life story. The guiding questions help you find words when that is hard.
+tips:
+- Ask relatives for one memory each. The best sentences often come from there.
+- Have someone outside the closest family proofread names and dates.
+- Print ten more copies than you expect guests. Many people like to keep one.
+- Small habits say more than a list of achievements.
+faq:
+? What goes into a funeral program?
+! Name and dates, the order of the service, a short life story, thanks to those who helped and where people meet afterwards.
+? How long should an obituary be?
+! In a newspaper 50 to 150 words, in the program up to 300.
+doc:
+= In loving memory of
+
+# [Name of the deceased]
+
+= [Date of birth] – [Date of death]
+
+= Service on [Service date] at [Service time]
+= [Service place]
+
+----
+
+## Order of service
+
+= Opening music: [Opening music]
+= Welcome: [Welcome by]
+= Reading: [Reading]
+= Life story: [Eulogy by]
+= Song: [Song]
+= Words from family and friends: [Speakers]
+= Farewell
+= Closing music: [Closing music]
+
+~~~
+
+## A life
+
+[Life story=Where did they grow up? What did they love doing? What did they laugh about? Which sentence did everybody hear them say?]
+
+= Survived by [Family members]
+
+## Thank you
+
+= [Thanks=Thank you for coming, for your letters, calls and casseroles.]
+
+= Afterwards we will meet at [Reception place].
+= Instead of flowers, please consider a donation to [Charity].
+--- de
+slug: trauerfeier-ablauf-vorlage
+title: Trauerfeier Ablauf und Traueranzeige Vorlage
+kw: Traueranzeige Vorlage, Trauerkarte, Ablauf Beerdigung, Sterbeanzeige, Trauerheft, Danksagung Trauer
+desc: Kostenlose Vorlage für Trauerheft und Traueranzeige in Word und PDF: Ablauf, Lebensweg und Danksagung.
+intro: Ein ruhiges Layout für den Ablauf der Trauerfeier, einen kurzen Lebensweg und die Anzeige. Die Leitfragen helfen, wenn die Worte fehlen.
+tips:
+- Bitte Angehörige um je eine Erinnerung. Oft entstehen daraus die besten Sätze.
+- Lass Namen und Daten von jemandem außerhalb der engsten Familie prüfen.
+- Drucke etwa zehn Hefte mehr, als du Gäste erwartest.
+- Kleine Gewohnheiten erzählen mehr als eine Liste von Erfolgen.
+faq:
+? Was gehört in eine Traueranzeige?
+! Name, Lebensdaten, ein Satz des Abschieds, die Namen der Angehörigen sowie Ort und Zeit der Trauerfeier, falls sie öffentlich ist.
+? Sollte die Adresse in der Anzeige stehen?
+! Besser nicht die Privatadresse. Viele Bestattungshäuser nehmen Post entgegen.
+doc:
+= Wir nehmen Abschied von
+
+# [Name der verstorbenen Person]
+
+= * [Geburtsdatum]   † [Sterbedatum]
+
+= [Abschiedssatz=Du hast jeden Raum ein bisschen heller gemacht.]
+
+= [Angehörige]
+
+= Trauerfeier am [Datum der Trauerfeier] um [Uhrzeit]
+= [Ort der Trauerfeier]
+
+~~~
+
+## Ablauf
+
+= Musik zum Eingang: [Musik Eingang]
+= Begrüßung: [Begrüßung durch]
+= Lesung: [Lesung]
+= Lebensweg: [Trauerrede durch]
+= Lied: [Lied]
+= Worte von Familie und Freunden: [Rednerinnen und Redner]
+= Abschied
+= Musik zum Ausgang: [Musik Ausgang]
+
+## Ein Leben
+
+[Lebensweg=Wo ist sie oder er aufgewachsen? Was hat Freude gemacht? Worüber wurde gelacht? Welchen Satz haben alle oft gehört?]
+
+## Danke
+
+= [Dank=Danke für euer Kommen, für Briefe, Anrufe und jede Umarmung.]
+
+= Im Anschluss treffen wir uns im [Ort des Beisammenseins].
+= Statt Blumen freuen wir uns über eine Spende an [Spendenzweck].
+=== menu
+cat: events
+pop: 56
+style: elegant
+--- en
+slug: menu-template
+title: Menu Template
+kw: menu card, restaurant menu, dinner party menu, wedding menu, price list
+desc: Free menu template for Word and PDF: a set menu for weddings and dinners, and a simple menu with prices for cafés.
+intro: Two menus in one file: a set menu for weddings and dinner parties, and a short menu with prices for cafés and food stands.
+tips:
+- Describe dishes with two or three ingredients, not five adjectives.
+- Mark vegetarian and vegan dishes with a letter.
+- Offer fewer dishes than you think. Guests decide faster and the kitchen throws less away.
+- Read the menu in the light your guests will have.
+faq:
+? Do I have to list allergens?
+! Businesses in the EU and the UK must inform guests about 14 allergens. Private hosts do not have to, but guests will be grateful.
+? Which paper works for table menus?
+! 200 g/m² stands up when folded and does not curl.
+doc:
+# [Menu title=Midsummer Dinner]
+
+= [Occasion=for Clara and Jonas, 12 June 2027]
+
+= **[Starter=Cold cucumber soup]**
+= [Starter details=yoghurt, dill, toasted rye]
+
+= **[Main course=Roast trout]**
+= [Main details=new potatoes, brown butter, garden salad]
+
+= **[Vegetarian main=Baked celeriac]** (v)
+= [Vegetarian details=hazelnuts, apple, parsley oil]
+
+= **[Dessert=Strawberries with elderflower cream]**
+= [Dessert details=and a biscuit that breaks loudly]
+
+~~~
+
+# [Café name=Café Corner]
+
+|~|5|1|
+| **[Dish 1=Soup of the day]** // [Dish details 1=with sourdough bread] (v) | [Price 1=6.50] |
+| **[Dish 2=Grilled cheese sandwich]** // [Dish details 2=cheddar, pickles] | [Price 2=7.90] |
+| **[Dish 3=Lentil salad]** // [Dish details 3=beetroot, orange, walnuts] (vg) | [Price 3=8.90] |
+| **[Dish 4=Cake of the day]** // [Dish details 4=ask us, it changes] | [Price 4=3.80] |
+| **[Drink 1=Filter coffee]** | [Price 5=2.90] |
+| **[Drink 2=Homemade lemonade]** | [Price 6=3.90] |
+
+^ (v) vegetarian · (vg) vegan · Please ask us about allergens.
+--- de
+slug: speisekarte-menuekarte-vorlage
+title: Speisekarte und Menükarte Vorlage
+kw: Menükarte Hochzeit, Speisekarte Word, Speisekarte Gastronomie, Getränkekarte, Preisliste, Menükarte selbst drucken
+desc: Kostenlose Vorlage für Menükarte und Speisekarte in Word und PDF: festliches Menü und einfache Karte mit Preisen.
+intro: Zwei Karten in einer Datei: eine Menükarte für Hochzeit und Festessen und eine kurze Speisekarte mit Preisen für Café oder Imbiss.
+tips:
+- Beschreibe Gerichte mit zwei bis drei Zutaten statt mit fünf Adjektiven.
+- Kennzeichne vegetarische und vegane Gerichte.
+- Biete weniger Gerichte an, als du denkst. Gäste entscheiden schneller, und die Küche wirft weniger weg.
+- Lies die Karte in dem Licht, das deine Gäste haben werden.
+faq:
+? Muss ich Allergene angeben?
+! Gewerbliche Anbieter müssen über 14 Hauptallergene informieren, auch bei loser Ware. Private Gastgeber müssen das nicht.
+? Welches Papier passt?
+! 200 g/m² steht auch gefaltet und wellt sich nicht.
+doc:
+# [Titel=Mittsommer-Menü]
+
+= [Anlass=für Clara und Jonas, 12. Juni 2027]
+
+= **[Vorspeise=Kalte Gurkensuppe]**
+= [Details Vorspeise=Joghurt, Dill, geröstetes Roggenbrot]
+
+= **[Hauptgang=Gebratene Forelle]**
+= [Details Hauptgang=neue Kartoffeln, braune Butter, Gartensalat]
+
+= **[Vegetarischer Hauptgang=Sellerie aus dem Ofen]** (v)
+= [Details vegetarisch=Haselnuss, Apfel, Petersilienöl]
+
+= **[Dessert=Erdbeeren mit Holunderblütencreme]**
+= [Details Dessert=und ein Keks, der laut knackt]
+
+~~~
+
+# [Name des Cafés=Café an der Ecke]
+
+|~|5|1|
+| **[Gericht 1=Tagessuppe]** // [Details 1=mit Sauerteigbrot] (v) | [Preis 1=6,50 €] |
+| **[Gericht 2=Überbackenes Käsebrot]** // [Details 2=Bergkäse, Gewürzgurke] | [Preis 2=7,90 €] |
+| **[Gericht 3=Linsensalat]** // [Details 3=Rote Bete, Orange, Walnuss] (vg) | [Preis 3=8,90 €] |
+| **[Gericht 4=Kuchen des Tages]** // [Details 4=frag uns, er wechselt] | [Preis 4=3,80 €] |
+| **[Getränk 1=Filterkaffee]** | [Preis 5=2,90 €] |
+| **[Getränk 2=Hausgemachte Limonade]** | [Preis 6=3,90 €] |
+
+^ (v) vegetarisch · (vg) vegan · Zu Allergenen geben wir gern Auskunft.

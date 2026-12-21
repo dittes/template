@@ -1,0 +1,6082 @@
+{
+ "application-email.de": {
+  "files": [
+   {
+    "name": "bewerbung-email-vorlage.docx",
+    "kind": "docx",
+    "size": 10649
+   },
+   {
+    "name": "bewerbung-email-vorlage.pdf",
+    "kind": "pdf",
+    "size": 64073
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "bewerbung-email-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "application-email.en": {
+  "files": [
+   {
+    "name": "job-application-email-template.docx",
+    "kind": "docx",
+    "size": 10593
+   },
+   {
+    "name": "job-application-email-template.pdf",
+    "kind": "pdf",
+    "size": 62003
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "job-application-email-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "attendance-sheet.de": {
+  "files": [
+   {
+    "name": "anwesenheitsliste-vorlage.docx",
+    "kind": "docx",
+    "size": 10916
+   },
+   {
+    "name": "anwesenheitsliste-vorlage.pdf",
+    "kind": "pdf",
+    "size": 94055
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "anwesenheitsliste-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "attendance-sheet.en": {
+  "files": [
+   {
+    "name": "attendance-sheet-template.docx",
+    "kind": "docx",
+    "size": 10886
+   },
+   {
+    "name": "attendance-sheet-template.pdf",
+    "kind": "pdf",
+    "size": 91936
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "attendance-sheet-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "authorization-letter.de": {
+  "files": [
+   {
+    "name": "vollmacht-vorlage.docx",
+    "kind": "docx",
+    "size": 10828
+   },
+   {
+    "name": "vollmacht-vorlage.pdf",
+    "kind": "pdf",
+    "size": 88021
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "vollmacht-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "authorization-letter.en": {
+  "files": [
+   {
+    "name": "authorization-letter-template.docx",
+    "kind": "docx",
+    "size": 10657
+   },
+   {
+    "name": "authorization-letter-template.pdf",
+    "kind": "pdf",
+    "size": 57654
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "authorization-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "bingo.de": {
+  "files": [
+   {
+    "name": "bingo-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 167130
+   }
+  ],
+  "pics": [
+   {
+    "name": "bingo-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "bingo-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "bingo-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "bingo-vorlage-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "bingo-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "bingo.en": {
+  "files": [
+   {
+    "name": "bingo-card-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 166538
+   },
+   {
+    "name": "bingo-card-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 166327
+   }
+  ],
+  "pics": [
+   {
+    "name": "bingo-card-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "bingo-card-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "bingo-card-template-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "bingo-card-template-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "bingo-card-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "birth-plan.de": {
+  "files": [
+   {
+    "name": "geburtsplan-vorlage.docx",
+    "kind": "docx",
+    "size": 10973
+   },
+   {
+    "name": "geburtsplan-vorlage.pdf",
+    "kind": "pdf",
+    "size": 70325
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "geburtsplan-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "birth-plan.en": {
+  "files": [
+   {
+    "name": "birth-plan-template.docx",
+    "kind": "docx",
+    "size": 10916
+   },
+   {
+    "name": "birth-plan-template.pdf",
+    "kind": "pdf",
+    "size": 66951
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "birth-plan-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "birthday-invitation.de": {
+  "files": [
+   {
+    "name": "einladung-geburtstag-vorlage.docx",
+    "kind": "docx",
+    "size": 10521
+   },
+   {
+    "name": "einladung-geburtstag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 48840
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "einladung-geburtstag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "birthday-invitation.en": {
+  "files": [
+   {
+    "name": "birthday-invitation-template.docx",
+    "kind": "docx",
+    "size": 10499
+   },
+   {
+    "name": "birthday-invitation-template.pdf",
+    "kind": "pdf",
+    "size": 47408
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "birthday-invitation-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "book-review.de": {
+  "files": [
+   {
+    "name": "buchvorstellung-vorlage.docx",
+    "kind": "docx",
+    "size": 10790
+   },
+   {
+    "name": "buchvorstellung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 83588
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "buchvorstellung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "book-review.en": {
+  "files": [
+   {
+    "name": "book-review-template.docx",
+    "kind": "docx",
+    "size": 10728
+   },
+   {
+    "name": "book-review-template.pdf",
+    "kind": "pdf",
+    "size": 79252
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "book-review-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "bookmark.de": {
+  "files": [
+   {
+    "name": "lesezeichen-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 161457
+   },
+   {
+    "name": "lesezeichen-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 61354
+   }
+  ],
+  "pics": [
+   {
+    "name": "lesezeichen-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "lesezeichen-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "bookmark.en": {
+  "files": [
+   {
+    "name": "bookmark-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 165200
+   },
+   {
+    "name": "bookmark-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 63030
+   },
+   {
+    "name": "bookmark-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 161804
+   }
+  ],
+  "pics": [
+   {
+    "name": "bookmark-template-1.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "bookmark-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "box.de": {
+  "files": [
+   {
+    "name": "schachtel-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 46279
+   },
+   {
+    "name": "schachtel-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 1157
+   },
+   {
+    "name": "schachtel-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1338
+   }
+  ],
+  "pics": [
+   {
+    "name": "schachtel-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "schachtel-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "schachtel-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "box.en": {
+  "files": [
+   {
+    "name": "box-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 44279
+   },
+   {
+    "name": "box-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 1377
+   },
+   {
+    "name": "box-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1569
+   },
+   {
+    "name": "box-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 44201
+   }
+  ],
+  "pics": [
+   {
+    "name": "box-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "box-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "box-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "business-model-canvas.de": {
+  "files": [
+   {
+    "name": "business-model-canvas-vorlage.pptx",
+    "kind": "pptx",
+    "note": 1,
+    "size": 66363
+   },
+   {
+    "name": "business-model-canvas-vorlage.pdf",
+    "kind": "pdf",
+    "note": 1,
+    "size": 89721
+   }
+  ],
+  "pics": [
+   {
+    "name": "business-model-canvas-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "business-model-canvas-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "business-model-canvas.en": {
+  "files": [
+   {
+    "name": "business-model-canvas-template.pptx",
+    "kind": "pptx",
+    "note": 1,
+    "size": 66362
+   },
+   {
+    "name": "business-model-canvas-template.pdf",
+    "kind": "pdf",
+    "note": 1,
+    "size": 85293
+   }
+  ],
+  "pics": [
+   {
+    "name": "business-model-canvas-template-1.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "business-model-canvas-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "business-plan.de": {
+  "files": [
+   {
+    "name": "businessplan-vorlage.docx",
+    "kind": "docx",
+    "size": 12363
+   },
+   {
+    "name": "businessplan-vorlage.pdf",
+    "kind": "pdf",
+    "size": 125541
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "businessplan-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "business-plan.en": {
+  "files": [
+   {
+    "name": "business-plan-template.docx",
+    "kind": "docx",
+    "size": 12235
+   },
+   {
+    "name": "business-plan-template.pdf",
+    "kind": "pdf",
+    "size": 119587
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "business-plan-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "business-presentation.de": {
+  "files": [
+   {
+    "name": "praesentation-vorlage.pptx",
+    "kind": "pptx",
+    "note": 8,
+    "size": 154729
+   },
+   {
+    "name": "praesentation-vorlage.pdf",
+    "kind": "pdf",
+    "note": 8,
+    "size": 217863
+   }
+  ],
+  "pics": [
+   {
+    "name": "praesentation-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "praesentation-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "praesentation-vorlage-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "praesentation-vorlage-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "praesentation-vorlage-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "praesentation-vorlage-6.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "praesentation-vorlage-7.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "praesentation-vorlage-8.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "praesentation-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "business-presentation.en": {
+  "files": [
+   {
+    "name": "business-presentation-template.pptx",
+    "kind": "pptx",
+    "note": 8,
+    "size": 154657
+   },
+   {
+    "name": "business-presentation-template.pdf",
+    "kind": "pdf",
+    "note": 8,
+    "size": 205772
+   }
+  ],
+  "pics": [
+   {
+    "name": "business-presentation-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "business-presentation-template-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "business-presentation-template-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "business-presentation-template-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "business-presentation-template-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "business-presentation-template-6.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "business-presentation-template-7.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "business-presentation-template-8.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "business-presentation-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "butterfly.de": {
+  "files": [
+   {
+    "name": "schmetterling-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 6788
+   },
+   {
+    "name": "schmetterling-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 3562
+   },
+   {
+    "name": "schmetterling-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 8082
+   }
+  ],
+  "pics": [
+   {
+    "name": "schmetterling-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "schmetterling-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "schmetterling-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "butterfly.en": {
+  "files": [
+   {
+    "name": "butterfly-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 6755
+   },
+   {
+    "name": "butterfly-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 3627
+   },
+   {
+    "name": "butterfly-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 8216
+   },
+   {
+    "name": "butterfly-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 6788
+   }
+  ],
+  "pics": [
+   {
+    "name": "butterfly-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "butterfly-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "butterfly-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "calendar-2027.de": {
+  "files": [
+   {
+    "name": "kalender-2027-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 432415
+   },
+   {
+    "name": "kalender-2027-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 12,
+    "size": 23120
+   }
+  ],
+  "pics": [
+   {
+    "name": "kalender-2027-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "kalender-2027-vorlage-2.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-3.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-4.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-5.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-6.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-7.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-8.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-9.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-10.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-11.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-12.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "kalender-2027-vorlage-13.webp",
+    "w": 960,
+    "h": 679
+   }
+  ],
+  "thumb": {
+   "name": "kalender-2027-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "calendar-2027.en": {
+  "files": [
+   {
+    "name": "calendar-2027-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 408871
+   },
+   {
+    "name": "calendar-2027-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 408892
+   },
+   {
+    "name": "calendar-2027-template.xlsx",
+    "kind": "xlsx",
+    "note": 12,
+    "size": 22972
+   }
+  ],
+  "pics": [
+   {
+    "name": "calendar-2027-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "calendar-2027-template-2.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-3.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-4.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-5.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-6.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-7.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-8.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-9.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-10.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-11.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-12.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "calendar-2027-template-13.webp",
+    "w": 960,
+    "h": 742
+   }
+  ],
+  "thumb": {
+   "name": "calendar-2027-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "cancellation-letter.de": {
+  "files": [
+   {
+    "name": "kuendigungsschreiben-vertrag-vorlage.docx",
+    "kind": "docx",
+    "size": 10577
+   },
+   {
+    "name": "kuendigungsschreiben-vertrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 54341
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "kuendigungsschreiben-vertrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "cancellation-letter.en": {
+  "files": [
+   {
+    "name": "cancellation-letter-template.docx",
+    "kind": "docx",
+    "size": 10455
+   },
+   {
+    "name": "cancellation-letter-template.pdf",
+    "kind": "pdf",
+    "size": 51107
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "cancellation-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "car-bill-of-sale.de": {
+  "files": [
+   {
+    "name": "kaufvertrag-auto-vorlage.docx",
+    "kind": "docx",
+    "size": 11438
+   },
+   {
+    "name": "kaufvertrag-auto-vorlage.pdf",
+    "kind": "pdf",
+    "size": 101397
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "kaufvertrag-auto-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "car-bill-of-sale.en": {
+  "files": [
+   {
+    "name": "car-bill-of-sale-template.docx",
+    "kind": "docx",
+    "size": 11101
+   },
+   {
+    "name": "car-bill-of-sale-template.pdf",
+    "kind": "pdf",
+    "size": 91948
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "car-bill-of-sale-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "cash-flow.de": {
+  "files": [
+   {
+    "name": "liquiditaetsplan-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8672
+   }
+  ],
+  "pics": [
+   {
+    "name": "liquiditaetsplan-vorlage-1.webp",
+    "w": 1258,
+    "h": 618,
+    "title": "Liquidität"
+   }
+  ],
+  "thumb": {
+   "name": "liquiditaetsplan-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "cash-flow.en": {
+  "files": [
+   {
+    "name": "cash-flow-forecast-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8630
+   }
+  ],
+  "pics": [
+   {
+    "name": "cash-flow-forecast-template-1.webp",
+    "w": 1258,
+    "h": 618,
+    "title": "Cash flow"
+   }
+  ],
+  "thumb": {
+   "name": "cash-flow-forecast-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "certificate.de": {
+  "files": [
+   {
+    "name": "urkunde-vorlage.docx",
+    "kind": "docx",
+    "size": 10426
+   },
+   {
+    "name": "urkunde-vorlage.pdf",
+    "kind": "pdf",
+    "size": 38981
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "urkunde-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "certificate.en": {
+  "files": [
+   {
+    "name": "certificate-template.docx",
+    "kind": "docx",
+    "size": 10414
+   },
+   {
+    "name": "certificate-template.pdf",
+    "kind": "pdf",
+    "size": 38164
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "certificate-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "christmas-tree.de": {
+  "files": [
+   {
+    "name": "tannenbaum-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 45231
+   },
+   {
+    "name": "tannenbaum-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 2878
+   },
+   {
+    "name": "tannenbaum-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1026
+   },
+   {
+    "name": "tannenbaum-vorlage-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 2363
+   }
+  ],
+  "pics": [
+   {
+    "name": "tannenbaum-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "tannenbaum-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "tannenbaum-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "tannenbaum-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "christmas-tree.en": {
+  "files": [
+   {
+    "name": "christmas-tree-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 46230
+   },
+   {
+    "name": "christmas-tree-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 2974
+   },
+   {
+    "name": "christmas-tree-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1079
+   },
+   {
+    "name": "christmas-tree-template-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 2509
+   },
+   {
+    "name": "christmas-tree-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 45325
+   }
+  ],
+  "pics": [
+   {
+    "name": "christmas-tree-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "christmas-tree-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "christmas-tree-template-3.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "christmas-tree-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "christmas-wish-list.de": {
+  "files": [
+   {
+    "name": "wunschzettel-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 93694
+   }
+  ],
+  "pics": [
+   {
+    "name": "wunschzettel-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "wunschzettel-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "wunschzettel-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "christmas-wish-list.en": {
+  "files": [
+   {
+    "name": "christmas-list-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 90671
+   },
+   {
+    "name": "christmas-list-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 89886
+   }
+  ],
+  "pics": [
+   {
+    "name": "christmas-list-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "christmas-list-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "christmas-list-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "cleaning-schedule.de": {
+  "files": [
+   {
+    "name": "putzplan-vorlage.docx",
+    "kind": "docx",
+    "size": 10966
+   },
+   {
+    "name": "putzplan-vorlage.pdf",
+    "kind": "pdf",
+    "size": 85457
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "putzplan-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "cleaning-schedule.en": {
+  "files": [
+   {
+    "name": "cleaning-schedule-template.docx",
+    "kind": "docx",
+    "size": 10954
+   },
+   {
+    "name": "cleaning-schedule-template.pdf",
+    "kind": "pdf",
+    "size": 87346
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "cleaning-schedule-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "complaint-letter.de": {
+  "files": [
+   {
+    "name": "reklamation-vorlage.docx",
+    "kind": "docx",
+    "size": 10753
+   },
+   {
+    "name": "reklamation-vorlage.pdf",
+    "kind": "pdf",
+    "size": 58520
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "reklamation-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "complaint-letter.en": {
+  "files": [
+   {
+    "name": "complaint-letter-template.docx",
+    "kind": "docx",
+    "size": 10600
+   },
+   {
+    "name": "complaint-letter-template.pdf",
+    "kind": "pdf",
+    "size": 53651
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "complaint-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "content-calendar.de": {
+  "files": [
+   {
+    "name": "redaktionsplan-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 9958
+   }
+  ],
+  "pics": [
+   {
+    "name": "redaktionsplan-vorlage-1.webp",
+    "w": 1267,
+    "h": 668,
+    "title": "Plan"
+   }
+  ],
+  "thumb": {
+   "name": "redaktionsplan-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "content-calendar.en": {
+  "files": [
+   {
+    "name": "content-calendar-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 9934
+   }
+  ],
+  "pics": [
+   {
+    "name": "content-calendar-template-1.webp",
+    "w": 1267,
+    "h": 668,
+    "title": "Plan"
+   }
+  ],
+  "thumb": {
+   "name": "content-calendar-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "cornell-notes.de": {
+  "files": [
+   {
+    "name": "cornell-methode-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 30209
+   }
+  ],
+  "pics": [
+   {
+    "name": "cornell-methode-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "cornell-methode-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "cornell-notes.en": {
+  "files": [
+   {
+    "name": "cornell-notes-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 29552
+   },
+   {
+    "name": "cornell-notes-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 29551
+   }
+  ],
+  "pics": [
+   {
+    "name": "cornell-notes-template-1.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "cornell-notes-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "cover-letter.de": {
+  "files": [
+   {
+    "name": "bewerbungsschreiben-vorlage.docx",
+    "kind": "docx",
+    "size": 10670
+   },
+   {
+    "name": "bewerbungsschreiben-vorlage.pdf",
+    "kind": "pdf",
+    "size": 60590
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "bewerbungsschreiben-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "cover-letter.en": {
+  "files": [
+   {
+    "name": "cover-letter-template.docx",
+    "kind": "docx",
+    "size": 10565
+   },
+   {
+    "name": "cover-letter-template.pdf",
+    "kind": "pdf",
+    "size": 58947
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "cover-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "cv.de": {
+  "files": [
+   {
+    "name": "moderner-lebenslauf-vorlage.docx",
+    "kind": "docx",
+    "size": 11063
+   },
+   {
+    "name": "moderner-lebenslauf-vorlage.pdf",
+    "kind": "pdf",
+    "size": 88359
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "moderner-lebenslauf-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "cv.en": {
+  "files": [
+   {
+    "name": "cv-template.docx",
+    "kind": "docx",
+    "size": 11129
+   },
+   {
+    "name": "cv-template.pdf",
+    "kind": "pdf",
+    "size": 88400
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "cv-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "daily-planner.de": {
+  "files": [
+   {
+    "name": "tagesplaner-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 88360
+   }
+  ],
+  "pics": [
+   {
+    "name": "tagesplaner-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "tagesplaner-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "daily-planner.en": {
+  "files": [
+   {
+    "name": "daily-planner-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 84238
+   },
+   {
+    "name": "daily-planner-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 84503
+   }
+  ],
+  "pics": [
+   {
+    "name": "daily-planner-template-1.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "daily-planner-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "employment-certificate.de": {
+  "files": [
+   {
+    "name": "arbeitsbescheinigung-vorlage.docx",
+    "kind": "docx",
+    "size": 10726
+   },
+   {
+    "name": "arbeitsbescheinigung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 61265
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "arbeitsbescheinigung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "employment-certificate.en": {
+  "files": [
+   {
+    "name": "employment-verification-letter-template.docx",
+    "kind": "docx",
+    "size": 10715
+   },
+   {
+    "name": "employment-verification-letter-template.pdf",
+    "kind": "pdf",
+    "size": 60798
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "employment-verification-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "envelope.de": {
+  "files": [
+   {
+    "name": "briefumschlag-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 20883
+   },
+   {
+    "name": "briefumschlag-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 811
+   },
+   {
+    "name": "briefumschlag-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1393
+   }
+  ],
+  "pics": [
+   {
+    "name": "briefumschlag-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "briefumschlag-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "briefumschlag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "envelope.en": {
+  "files": [
+   {
+    "name": "envelope-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 20504
+   },
+   {
+    "name": "envelope-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 837
+   },
+   {
+    "name": "envelope-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1527
+   },
+   {
+    "name": "envelope-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 20344
+   }
+  ],
+  "pics": [
+   {
+    "name": "envelope-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "envelope-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "envelope-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "expense-report.de": {
+  "files": [
+   {
+    "name": "reisekostenabrechnung-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8550
+   }
+  ],
+  "pics": [
+   {
+    "name": "reisekostenabrechnung-vorlage-1.webp",
+    "w": 939,
+    "h": 669,
+    "title": "Reisekosten"
+   }
+  ],
+  "thumb": {
+   "name": "reisekostenabrechnung-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "expense-report.en": {
+  "files": [
+   {
+    "name": "expense-report-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8468
+   }
+  ],
+  "pics": [
+   {
+    "name": "expense-report-template-1.webp",
+    "w": 939,
+    "h": 669,
+    "title": "Expenses"
+   }
+  ],
+  "thumb": {
+   "name": "expense-report-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "family-tree.de": {
+  "files": [
+   {
+    "name": "stammbaum-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 110867
+   },
+   {
+    "name": "stammbaum-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 10122
+   },
+   {
+    "name": "stammbaum-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 3158
+   }
+  ],
+  "pics": [
+   {
+    "name": "stammbaum-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "stammbaum-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "stammbaum-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "family-tree.en": {
+  "files": [
+   {
+    "name": "family-tree-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 112307
+   },
+   {
+    "name": "family-tree-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 10106
+   },
+   {
+    "name": "family-tree-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 3366
+   },
+   {
+    "name": "family-tree-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 110393
+   }
+  ],
+  "pics": [
+   {
+    "name": "family-tree-template-1.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "family-tree-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "family-tree-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "fishbone.de": {
+  "files": [
+   {
+    "name": "ishikawa-diagramm-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 74836
+   }
+  ],
+  "pics": [
+   {
+    "name": "ishikawa-diagramm-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "ishikawa-diagramm-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "ishikawa-diagramm-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "fishbone.en": {
+  "files": [
+   {
+    "name": "fishbone-diagram-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 75096
+   },
+   {
+    "name": "fishbone-diagram-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 74882
+   }
+  ],
+  "pics": [
+   {
+    "name": "fishbone-diagram-template-1.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "fishbone-diagram-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "fishbone-diagram-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "flowchart.de": {
+  "files": [
+   {
+    "name": "flussdiagramm-vorlage.pptx",
+    "kind": "pptx",
+    "note": 2,
+    "size": 72814
+   },
+   {
+    "name": "flussdiagramm-vorlage.pdf",
+    "kind": "pdf",
+    "note": 2,
+    "size": 66891
+   }
+  ],
+  "pics": [
+   {
+    "name": "flussdiagramm-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "flussdiagramm-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "flussdiagramm-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "flowchart.en": {
+  "files": [
+   {
+    "name": "flowchart-template.pptx",
+    "kind": "pptx",
+    "note": 2,
+    "size": 72786
+   },
+   {
+    "name": "flowchart-template.pdf",
+    "kind": "pdf",
+    "note": 2,
+    "size": 68354
+   }
+  ],
+  "pics": [
+   {
+    "name": "flowchart-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "flowchart-template-2.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "flowchart-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "formal-letter.de": {
+  "files": [
+   {
+    "name": "brief-vorlage.docx",
+    "kind": "docx",
+    "size": 10543
+   },
+   {
+    "name": "brief-vorlage.pdf",
+    "kind": "pdf",
+    "size": 66887
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "brief-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "formal-letter.en": {
+  "files": [
+   {
+    "name": "formal-letter-template.docx",
+    "kind": "docx",
+    "size": 10462
+   },
+   {
+    "name": "formal-letter-template.pdf",
+    "kind": "pdf",
+    "size": 65584
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "formal-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "freelance-contract.de": {
+  "files": [
+   {
+    "name": "freelancer-vertrag-vorlage.docx",
+    "kind": "docx",
+    "size": 11628
+   },
+   {
+    "name": "freelancer-vertrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 103050
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "freelancer-vertrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "freelance-contract.en": {
+  "files": [
+   {
+    "name": "freelance-contract-template.docx",
+    "kind": "docx",
+    "size": 11389
+   },
+   {
+    "name": "freelance-contract-template.pdf",
+    "kind": "pdf",
+    "size": 95038
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "freelance-contract-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "funeral-program.de": {
+  "files": [
+   {
+    "name": "trauerfeier-ablauf-vorlage.docx",
+    "kind": "docx",
+    "size": 10598
+   },
+   {
+    "name": "trauerfeier-ablauf-vorlage.pdf",
+    "kind": "pdf",
+    "size": 46656
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "trauerfeier-ablauf-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "funeral-program.en": {
+  "files": [
+   {
+    "name": "funeral-program-template.docx",
+    "kind": "docx",
+    "size": 10526
+   },
+   {
+    "name": "funeral-program-template.pdf",
+    "kind": "pdf",
+    "size": 44801
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "funeral-program-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "gantt-chart.de": {
+  "files": [
+   {
+    "name": "gantt-diagramm-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 11264
+   }
+  ],
+  "pics": [
+   {
+    "name": "gantt-diagramm-vorlage-1.webp",
+    "w": 1400,
+    "h": 255,
+    "title": "Gantt"
+   }
+  ],
+  "thumb": {
+   "name": "gantt-diagramm-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "gantt-chart.en": {
+  "files": [
+   {
+    "name": "gantt-chart-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 11241
+   }
+  ],
+  "pics": [
+   {
+    "name": "gantt-chart-template-1.webp",
+    "w": 1400,
+    "h": 255,
+    "title": "Gantt"
+   }
+  ],
+  "thumb": {
+   "name": "gantt-chart-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "gift-certificate.de": {
+  "files": [
+   {
+    "name": "gutschein-vorlage.docx",
+    "kind": "docx",
+    "size": 10151
+   },
+   {
+    "name": "gutschein-vorlage.pdf",
+    "kind": "pdf",
+    "size": 39890
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "gutschein-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "gift-certificate.en": {
+  "files": [
+   {
+    "name": "gift-certificate-template.docx",
+    "kind": "docx",
+    "size": 10149
+   },
+   {
+    "name": "gift-certificate-template.pdf",
+    "kind": "pdf",
+    "size": 38264
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "gift-certificate-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "gift-tags.de": {
+  "files": [
+   {
+    "name": "geschenkanhaenger-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 31526
+   },
+   {
+    "name": "geschenkanhaenger-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 13968
+   },
+   {
+    "name": "geschenkanhaenger-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 2423
+   }
+  ],
+  "pics": [
+   {
+    "name": "geschenkanhaenger-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "geschenkanhaenger-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "geschenkanhaenger-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "gift-tags.en": {
+  "files": [
+   {
+    "name": "gift-tag-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 31059
+   },
+   {
+    "name": "gift-tag-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 14485
+   },
+   {
+    "name": "gift-tag-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 2537
+   },
+   {
+    "name": "gift-tag-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 30551
+   }
+  ],
+  "pics": [
+   {
+    "name": "gift-tag-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "gift-tag-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "gift-tag-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "gradebook.de": {
+  "files": [
+   {
+    "name": "notentabelle-lehrer-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 9915
+   }
+  ],
+  "pics": [
+   {
+    "name": "notentabelle-lehrer-vorlage-1.webp",
+    "w": 1209,
+    "h": 359,
+    "title": "Noten"
+   }
+  ],
+  "thumb": {
+   "name": "notentabelle-lehrer-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "gradebook.en": {
+  "files": [
+   {
+    "name": "gradebook-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 10414
+   }
+  ],
+  "pics": [
+   {
+    "name": "gradebook-template-1.webp",
+    "w": 1394,
+    "h": 360,
+    "title": "Grades"
+   }
+  ],
+  "thumb": {
+   "name": "gradebook-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "graph-paper.de": {
+  "files": [
+   {
+    "name": "kariertes-papier-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 15943
+   }
+  ],
+  "pics": [
+   {
+    "name": "kariertes-papier-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "kariertes-papier-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "kariertes-papier-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "kariertes-papier-vorlage-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "kariertes-papier-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "graph-paper.en": {
+  "files": [
+   {
+    "name": "graph-paper-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 17356
+   },
+   {
+    "name": "graph-paper-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 15943
+   }
+  ],
+  "pics": [
+   {
+    "name": "graph-paper-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "graph-paper-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "graph-paper-template-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "graph-paper-template-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "graph-paper-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "habit-tracker.de": {
+  "files": [
+   {
+    "name": "habit-tracker-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 168034
+   }
+  ],
+  "pics": [
+   {
+    "name": "habit-tracker-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   }
+  ],
+  "thumb": {
+   "name": "habit-tracker-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "habit-tracker.en": {
+  "files": [
+   {
+    "name": "habit-tracker-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 167763
+   },
+   {
+    "name": "habit-tracker-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 167385
+   }
+  ],
+  "pics": [
+   {
+    "name": "habit-tracker-template-1.webp",
+    "w": 960,
+    "h": 742
+   }
+  ],
+  "thumb": {
+   "name": "habit-tracker-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "heart.de": {
+  "files": [
+   {
+    "name": "herz-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 3053
+   },
+   {
+    "name": "herz-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 372
+   },
+   {
+    "name": "herz-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1547
+   },
+   {
+    "name": "herz-vorlage-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 5726
+   }
+  ],
+  "pics": [
+   {
+    "name": "herz-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "herz-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "herz-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "herz-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "heart.en": {
+  "files": [
+   {
+    "name": "heart-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 3000
+   },
+   {
+    "name": "heart-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 385
+   },
+   {
+    "name": "heart-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1557
+   },
+   {
+    "name": "heart-template-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 5806
+   },
+   {
+    "name": "heart-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 3053
+   }
+  ],
+  "pics": [
+   {
+    "name": "heart-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "heart-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "heart-template-3.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "heart-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "incident-report.de": {
+  "files": [
+   {
+    "name": "unfallbericht-vorfallbericht-vorlage.docx",
+    "kind": "docx",
+    "size": 11320
+   },
+   {
+    "name": "unfallbericht-vorfallbericht-vorlage.pdf",
+    "kind": "pdf",
+    "size": 112719
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "unfallbericht-vorfallbericht-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "incident-report.en": {
+  "files": [
+   {
+    "name": "incident-report-template.docx",
+    "kind": "docx",
+    "size": 11219
+   },
+   {
+    "name": "incident-report-template.pdf",
+    "kind": "pdf",
+    "size": 101990
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "incident-report-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "inventory.de": {
+  "files": [
+   {
+    "name": "inventarliste-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 12493
+   }
+  ],
+  "pics": [
+   {
+    "name": "inventarliste-vorlage-1.webp",
+    "w": 1196,
+    "h": 667,
+    "title": "Inventar"
+   }
+  ],
+  "thumb": {
+   "name": "inventarliste-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "inventory.en": {
+  "files": [
+   {
+    "name": "inventory-list-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 12409
+   }
+  ],
+  "pics": [
+   {
+    "name": "inventory-list-template-1.webp",
+    "w": 1196,
+    "h": 667,
+    "title": "Inventory"
+   }
+  ],
+  "thumb": {
+   "name": "inventory-list-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "invoice.de": {
+  "files": [
+   {
+    "name": "rechnung-vorlage.docx",
+    "kind": "docx",
+    "size": 11032
+   },
+   {
+    "name": "rechnung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 77793
+   },
+   {
+    "name": "rechnung-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8095
+   }
+  ],
+  "pics": [
+   {
+    "name": "rechnung-vorlage-1.webp",
+    "w": 816,
+    "h": 678,
+    "title": "Rechnung"
+   }
+  ],
+  "thumb": {
+   "name": "rechnung-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "invoice.en": {
+  "files": [
+   {
+    "name": "invoice-template.docx",
+    "kind": "docx",
+    "size": 10964
+   },
+   {
+    "name": "invoice-template.pdf",
+    "kind": "pdf",
+    "size": 74008
+   },
+   {
+    "name": "invoice-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 7917
+   }
+  ],
+  "pics": [
+   {
+    "name": "invoice-template-1.webp",
+    "w": 816,
+    "h": 678,
+    "title": "Invoice"
+   }
+  ],
+  "thumb": {
+   "name": "invoice-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "job-description.de": {
+  "files": [
+   {
+    "name": "stellenbeschreibung-vorlage.docx",
+    "kind": "docx",
+    "size": 10944
+   },
+   {
+    "name": "stellenbeschreibung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 89811
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "stellenbeschreibung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "job-description.en": {
+  "files": [
+   {
+    "name": "job-description-template.docx",
+    "kind": "docx",
+    "size": 10881
+   },
+   {
+    "name": "job-description-template.pdf",
+    "kind": "pdf",
+    "size": 87060
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "job-description-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "job-offer-letter.de": {
+  "files": [
+   {
+    "name": "jobangebot-zusage-vorlage.docx",
+    "kind": "docx",
+    "size": 10851
+   },
+   {
+    "name": "jobangebot-zusage-vorlage.pdf",
+    "kind": "pdf",
+    "size": 53327
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "jobangebot-zusage-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "job-offer-letter.en": {
+  "files": [
+   {
+    "name": "job-offer-letter-template.docx",
+    "kind": "docx",
+    "size": 10883
+   },
+   {
+    "name": "job-offer-letter-template.pdf",
+    "kind": "pdf",
+    "size": 64781
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "job-offer-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "last-will.de": {
+  "files": [
+   {
+    "name": "testament-vorlage.docx",
+    "kind": "docx",
+    "size": 10793
+   },
+   {
+    "name": "testament-vorlage.pdf",
+    "kind": "pdf",
+    "size": 87827
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "testament-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "last-will.en": {
+  "files": [
+   {
+    "name": "last-will-template.docx",
+    "kind": "docx",
+    "size": 11093
+   },
+   {
+    "name": "last-will-template.pdf",
+    "kind": "pdf",
+    "size": 95028
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "last-will-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "lease-agreement.de": {
+  "files": [
+   {
+    "name": "untermietvertrag-vorlage.docx",
+    "kind": "docx",
+    "size": 11679
+   },
+   {
+    "name": "untermietvertrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 102809
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "untermietvertrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "lease-agreement.en": {
+  "files": [
+   {
+    "name": "room-rental-agreement-template.docx",
+    "kind": "docx",
+    "size": 11509
+   },
+   {
+    "name": "room-rental-agreement-template.pdf",
+    "kind": "pdf",
+    "size": 97319
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "room-rental-agreement-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "lease-termination.de": {
+  "files": [
+   {
+    "name": "kuendigung-mietvertrag-vorlage.docx",
+    "kind": "docx",
+    "size": 10741
+   },
+   {
+    "name": "kuendigung-mietvertrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 60118
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "kuendigung-mietvertrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "lease-termination.en": {
+  "files": [
+   {
+    "name": "lease-termination-letter-template.docx",
+    "kind": "docx",
+    "size": 10590
+   },
+   {
+    "name": "lease-termination-letter-template.pdf",
+    "kind": "pdf",
+    "size": 53814
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "lease-termination-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "lesson-plan.de": {
+  "files": [
+   {
+    "name": "unterrichtsentwurf-vorlage.docx",
+    "kind": "docx",
+    "size": 11123
+   },
+   {
+    "name": "unterrichtsentwurf-vorlage.pdf",
+    "kind": "pdf",
+    "size": 86255
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "unterrichtsentwurf-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "lesson-plan.en": {
+  "files": [
+   {
+    "name": "lesson-plan-template.docx",
+    "kind": "docx",
+    "size": 11047
+   },
+   {
+    "name": "lesson-plan-template.pdf",
+    "kind": "pdf",
+    "size": 85931
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "lesson-plan-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "lined-paper.de": {
+  "files": [
+   {
+    "name": "liniertes-papier-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 11280
+   }
+  ],
+  "pics": [
+   {
+    "name": "liniertes-papier-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "liniertes-papier-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "liniertes-papier-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "liniertes-papier-vorlage-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "liniertes-papier-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "lined-paper.en": {
+  "files": [
+   {
+    "name": "lined-paper-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 11854
+   },
+   {
+    "name": "lined-paper-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 11593
+   }
+  ],
+  "pics": [
+   {
+    "name": "lined-paper-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "lined-paper-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "lined-paper-template-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "lined-paper-template-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "lined-paper-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "loan-agreement.de": {
+  "files": [
+   {
+    "name": "darlehensvertrag-privat-vorlage.docx",
+    "kind": "docx",
+    "size": 11003
+   },
+   {
+    "name": "darlehensvertrag-privat-vorlage.pdf",
+    "kind": "pdf",
+    "size": 94097
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "darlehensvertrag-privat-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "loan-agreement.en": {
+  "files": [
+   {
+    "name": "loan-agreement-template.docx",
+    "kind": "docx",
+    "size": 10914
+   },
+   {
+    "name": "loan-agreement-template.pdf",
+    "kind": "pdf",
+    "size": 87393
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "loan-agreement-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "loan-calculator.de": {
+  "files": [
+   {
+    "name": "tilgungsplan-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 34964
+   }
+  ],
+  "pics": [
+   {
+    "name": "tilgungsplan-vorlage-1.webp",
+    "w": 969,
+    "h": 689,
+    "title": "Tilgungsplan"
+   }
+  ],
+  "thumb": {
+   "name": "tilgungsplan-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "loan-calculator.en": {
+  "files": [
+   {
+    "name": "loan-amortization-schedule-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 34925
+   }
+  ],
+  "pics": [
+   {
+    "name": "loan-amortization-schedule-template-1.webp",
+    "w": 969,
+    "h": 689,
+    "title": "Loan"
+   }
+  ],
+  "thumb": {
+   "name": "loan-amortization-schedule-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "meal-planner.de": {
+  "files": [
+   {
+    "name": "essensplan-einkaufsliste-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 67036
+   }
+  ],
+  "pics": [
+   {
+    "name": "essensplan-einkaufsliste-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "essensplan-einkaufsliste-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "essensplan-einkaufsliste-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "meal-planner.en": {
+  "files": [
+   {
+    "name": "meal-planner-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 66497
+   },
+   {
+    "name": "meal-planner-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 66188
+   }
+  ],
+  "pics": [
+   {
+    "name": "meal-planner-template-1.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "meal-planner-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "meal-planner-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "meeting-agenda.de": {
+  "files": [
+   {
+    "name": "tagesordnung-vorlage.docx",
+    "kind": "docx",
+    "size": 10778
+   },
+   {
+    "name": "tagesordnung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 79616
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "tagesordnung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "meeting-agenda.en": {
+  "files": [
+   {
+    "name": "meeting-agenda-template.docx",
+    "kind": "docx",
+    "size": 10742
+   },
+   {
+    "name": "meeting-agenda-template.pdf",
+    "kind": "pdf",
+    "size": 75993
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "meeting-agenda-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "meeting-minutes.de": {
+  "files": [
+   {
+    "name": "protokoll-vorlage.docx",
+    "kind": "docx",
+    "size": 10857
+   },
+   {
+    "name": "protokoll-vorlage.pdf",
+    "kind": "pdf",
+    "size": 84923
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "protokoll-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "meeting-minutes.en": {
+  "files": [
+   {
+    "name": "meeting-minutes-template.docx",
+    "kind": "docx",
+    "size": 10795
+   },
+   {
+    "name": "meeting-minutes-template.pdf",
+    "kind": "pdf",
+    "size": 84001
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "meeting-minutes-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "memo.de": {
+  "files": [
+   {
+    "name": "aktennotiz-memo-vorlage.docx",
+    "kind": "docx",
+    "size": 10719
+   },
+   {
+    "name": "aktennotiz-memo-vorlage.pdf",
+    "kind": "pdf",
+    "size": 76880
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "aktennotiz-memo-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "memo.en": {
+  "files": [
+   {
+    "name": "memo-template.docx",
+    "kind": "docx",
+    "size": 10541
+   },
+   {
+    "name": "memo-template.pdf",
+    "kind": "pdf",
+    "size": 68709
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "memo-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "menu.de": {
+  "files": [
+   {
+    "name": "speisekarte-menuekarte-vorlage.docx",
+    "kind": "docx",
+    "size": 10873
+   },
+   {
+    "name": "speisekarte-menuekarte-vorlage.pdf",
+    "kind": "pdf",
+    "size": 67736
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "speisekarte-menuekarte-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "menu.en": {
+  "files": [
+   {
+    "name": "menu-template.docx",
+    "kind": "docx",
+    "size": 10787
+   },
+   {
+    "name": "menu-template.pdf",
+    "kind": "pdf",
+    "size": 59730
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "menu-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "mind-map.de": {
+  "files": [
+   {
+    "name": "mindmap-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 15481
+   },
+   {
+    "name": "mindmap-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 3901
+   }
+  ],
+  "pics": [
+   {
+    "name": "mindmap-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   }
+  ],
+  "thumb": {
+   "name": "mindmap-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "mind-map.en": {
+  "files": [
+   {
+    "name": "mind-map-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 15260
+   },
+   {
+    "name": "mind-map-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 4465
+   },
+   {
+    "name": "mind-map-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 15096
+   }
+  ],
+  "pics": [
+   {
+    "name": "mind-map-template-1.webp",
+    "w": 960,
+    "h": 742
+   }
+  ],
+  "thumb": {
+   "name": "mind-map-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "monthly-budget.de": {
+  "files": [
+   {
+    "name": "haushaltsbuch-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 2,
+    "size": 12364
+   }
+  ],
+  "pics": [
+   {
+    "name": "haushaltsbuch-vorlage-1.webp",
+    "w": 742,
+    "h": 780,
+    "title": "Budget"
+   },
+   {
+    "name": "haushaltsbuch-vorlage-2.webp",
+    "w": 724,
+    "h": 670,
+    "title": "Ausgaben"
+   }
+  ],
+  "thumb": {
+   "name": "haushaltsbuch-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "monthly-budget.en": {
+  "files": [
+   {
+    "name": "monthly-budget-template.xlsx",
+    "kind": "xlsx",
+    "note": 2,
+    "size": 12279
+   }
+  ],
+  "pics": [
+   {
+    "name": "monthly-budget-template-1.webp",
+    "w": 742,
+    "h": 780,
+    "title": "Budget"
+   },
+   {
+    "name": "monthly-budget-template-2.webp",
+    "w": 724,
+    "h": 670,
+    "title": "Expenses"
+   }
+  ],
+  "thumb": {
+   "name": "monthly-budget-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "motivation-letter.de": {
+  "files": [
+   {
+    "name": "motivationsschreiben-vorlage.docx",
+    "kind": "docx",
+    "size": 10483
+   },
+   {
+    "name": "motivationsschreiben-vorlage.pdf",
+    "kind": "pdf",
+    "size": 46553
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "motivationsschreiben-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "motivation-letter.en": {
+  "files": [
+   {
+    "name": "motivation-letter-template.docx",
+    "kind": "docx",
+    "size": 10415
+   },
+   {
+    "name": "motivation-letter-template.pdf",
+    "kind": "pdf",
+    "size": 42382
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "motivation-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "moving-checklist.de": {
+  "files": [
+   {
+    "name": "umzug-checkliste-vorlage.docx",
+    "kind": "docx",
+    "size": 11131
+   },
+   {
+    "name": "umzug-checkliste-vorlage.pdf",
+    "kind": "pdf",
+    "size": 85033
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "umzug-checkliste-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "moving-checklist.en": {
+  "files": [
+   {
+    "name": "moving-checklist-template.docx",
+    "kind": "docx",
+    "size": 11029
+   },
+   {
+    "name": "moving-checklist-template.pdf",
+    "kind": "pdf",
+    "size": 84663
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "moving-checklist-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "nda.de": {
+  "files": [
+   {
+    "name": "geheimhaltungsvereinbarung-nda-vorlage.docx",
+    "kind": "docx",
+    "size": 11490
+   },
+   {
+    "name": "geheimhaltungsvereinbarung-nda-vorlage.pdf",
+    "kind": "pdf",
+    "size": 97734
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "geheimhaltungsvereinbarung-nda-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "nda.en": {
+  "files": [
+   {
+    "name": "nda-template.docx",
+    "kind": "docx",
+    "size": 11336
+   },
+   {
+    "name": "nda-template.pdf",
+    "kind": "pdf",
+    "size": 91166
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "nda-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "onboarding-plan.de": {
+  "files": [
+   {
+    "name": "einarbeitungsplan-vorlage.docx",
+    "kind": "docx",
+    "size": 11172
+   },
+   {
+    "name": "einarbeitungsplan-vorlage.pdf",
+    "kind": "pdf",
+    "size": 97298
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "einarbeitungsplan-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "onboarding-plan.en": {
+  "files": [
+   {
+    "name": "onboarding-plan-template.docx",
+    "kind": "docx",
+    "size": 11099
+   },
+   {
+    "name": "onboarding-plan-template.pdf",
+    "kind": "pdf",
+    "size": 94431
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "onboarding-plan-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "org-chart.de": {
+  "files": [
+   {
+    "name": "organigramm-vorlage.pptx",
+    "kind": "pptx",
+    "note": 2,
+    "size": 94931
+   },
+   {
+    "name": "organigramm-vorlage.pdf",
+    "kind": "pdf",
+    "note": 2,
+    "size": 94343
+   }
+  ],
+  "pics": [
+   {
+    "name": "organigramm-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "organigramm-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "organigramm-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "org-chart.en": {
+  "files": [
+   {
+    "name": "org-chart-template.pptx",
+    "kind": "pptx",
+    "note": 2,
+    "size": 94879
+   },
+   {
+    "name": "org-chart-template.pdf",
+    "kind": "pdf",
+    "note": 2,
+    "size": 95060
+   }
+  ],
+  "pics": [
+   {
+    "name": "org-chart-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "org-chart-template-2.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "org-chart-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "out-of-office.de": {
+  "files": [
+   {
+    "name": "abwesenheitsnotiz-vorlage.docx",
+    "kind": "docx",
+    "size": 10571
+   },
+   {
+    "name": "abwesenheitsnotiz-vorlage.pdf",
+    "kind": "pdf",
+    "size": 49066
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "abwesenheitsnotiz-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "out-of-office.en": {
+  "files": [
+   {
+    "name": "out-of-office-message-template.docx",
+    "kind": "docx",
+    "size": 10509
+   },
+   {
+    "name": "out-of-office-message-template.pdf",
+    "kind": "pdf",
+    "size": 48136
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "out-of-office-message-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "packing-list.de": {
+  "files": [
+   {
+    "name": "packliste-vorlage.docx",
+    "kind": "docx",
+    "size": 10994
+   },
+   {
+    "name": "packliste-vorlage.pdf",
+    "kind": "pdf",
+    "size": 84230
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "packliste-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "packing-list.en": {
+  "files": [
+   {
+    "name": "packing-list-template.docx",
+    "kind": "docx",
+    "size": 10935
+   },
+   {
+    "name": "packing-list-template.pdf",
+    "kind": "pdf",
+    "size": 82173
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "packing-list-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "payment-reminder.de": {
+  "files": [
+   {
+    "name": "zahlungserinnerung-mahnung-vorlage.docx",
+    "kind": "docx",
+    "size": 10594
+   },
+   {
+    "name": "zahlungserinnerung-mahnung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 49815
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "zahlungserinnerung-mahnung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "payment-reminder.en": {
+  "files": [
+   {
+    "name": "payment-reminder-letter-template.docx",
+    "kind": "docx",
+    "size": 10510
+   },
+   {
+    "name": "payment-reminder-letter-template.pdf",
+    "kind": "pdf",
+    "size": 46081
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "payment-reminder-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "performance-review.de": {
+  "files": [
+   {
+    "name": "mitarbeitergespraech-vorlage.docx",
+    "kind": "docx",
+    "size": 11275
+   },
+   {
+    "name": "mitarbeitergespraech-vorlage.pdf",
+    "kind": "pdf",
+    "size": 109205
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "mitarbeitergespraech-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "performance-review.en": {
+  "files": [
+   {
+    "name": "performance-review-template.docx",
+    "kind": "docx",
+    "size": 11225
+   },
+   {
+    "name": "performance-review-template.pdf",
+    "kind": "pdf",
+    "size": 107187
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "performance-review-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "pitch-deck.de": {
+  "files": [
+   {
+    "name": "pitch-deck-vorlage.pptx",
+    "kind": "pptx",
+    "note": 10,
+    "size": 193004
+   },
+   {
+    "name": "pitch-deck-vorlage.pdf",
+    "kind": "pdf",
+    "note": 10,
+    "size": 275440
+   }
+  ],
+  "pics": [
+   {
+    "name": "pitch-deck-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-6.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-7.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-8.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-9.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-vorlage-10.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "pitch-deck-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "pitch-deck.en": {
+  "files": [
+   {
+    "name": "pitch-deck-template.pptx",
+    "kind": "pptx",
+    "note": 10,
+    "size": 193051
+   },
+   {
+    "name": "pitch-deck-template.pdf",
+    "kind": "pdf",
+    "note": 10,
+    "size": 268371
+   }
+  ],
+  "pics": [
+   {
+    "name": "pitch-deck-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-6.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-7.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-8.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-9.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "pitch-deck-template-10.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "pitch-deck-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "power-of-attorney.de": {
+  "files": [
+   {
+    "name": "generalvollmacht-vorlage.docx",
+    "kind": "docx",
+    "size": 10854
+   },
+   {
+    "name": "generalvollmacht-vorlage.pdf",
+    "kind": "pdf",
+    "size": 73830
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "generalvollmacht-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "power-of-attorney.en": {
+  "files": [
+   {
+    "name": "general-power-of-attorney-template.docx",
+    "kind": "docx",
+    "size": 10851
+   },
+   {
+    "name": "general-power-of-attorney-template.pdf",
+    "kind": "pdf",
+    "size": 72606
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "general-power-of-attorney-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "press-release.de": {
+  "files": [
+   {
+    "name": "pressemitteilung-vorlage.docx",
+    "kind": "docx",
+    "size": 10412
+   },
+   {
+    "name": "pressemitteilung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 63323
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "pressemitteilung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "press-release.en": {
+  "files": [
+   {
+    "name": "press-release-template.docx",
+    "kind": "docx",
+    "size": 10376
+   },
+   {
+    "name": "press-release-template.pdf",
+    "kind": "pdf",
+    "size": 59494
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "press-release-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "profit-loss.de": {
+  "files": [
+   {
+    "name": "gewinn-und-verlustrechnung-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 9420
+   }
+  ],
+  "pics": [
+   {
+    "name": "gewinn-und-verlustrechnung-vorlage-1.webp",
+    "w": 1342,
+    "h": 644,
+    "title": "GuV"
+   }
+  ],
+  "thumb": {
+   "name": "gewinn-und-verlustrechnung-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "profit-loss.en": {
+  "files": [
+   {
+    "name": "profit-and-loss-statement-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 9385
+   }
+  ],
+  "pics": [
+   {
+    "name": "profit-and-loss-statement-template-1.webp",
+    "w": 1342,
+    "h": 644,
+    "title": "P&L"
+   }
+  ],
+  "thumb": {
+   "name": "profit-and-loss-statement-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "project-plan.de": {
+  "files": [
+   {
+    "name": "projektplan-vorlage.docx",
+    "kind": "docx",
+    "size": 11297
+   },
+   {
+    "name": "projektplan-vorlage.pdf",
+    "kind": "pdf",
+    "size": 104337
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "projektplan-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "project-plan.en": {
+  "files": [
+   {
+    "name": "project-plan-template.docx",
+    "kind": "docx",
+    "size": 11238
+   },
+   {
+    "name": "project-plan-template.pdf",
+    "kind": "pdf",
+    "size": 101289
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "project-plan-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "project-proposal.de": {
+  "files": [
+   {
+    "name": "projektantrag-vorlage.docx",
+    "kind": "docx",
+    "size": 11334
+   },
+   {
+    "name": "projektantrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 110734
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "projektantrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "project-proposal.en": {
+  "files": [
+   {
+    "name": "project-proposal-template.docx",
+    "kind": "docx",
+    "size": 11287
+   },
+   {
+    "name": "project-proposal-template.pdf",
+    "kind": "pdf",
+    "size": 105967
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "project-proposal-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "pumpkin.de": {
+  "files": [
+   {
+    "name": "kuerbis-schnitzen-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 70152
+   },
+   {
+    "name": "kuerbis-schnitzen-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 1336
+   },
+   {
+    "name": "kuerbis-schnitzen-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1747
+   },
+   {
+    "name": "kuerbis-schnitzen-vorlage-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 1426
+   },
+   {
+    "name": "kuerbis-schnitzen-vorlage-4.svg",
+    "kind": "svg",
+    "note": 4,
+    "size": 1691
+   }
+  ],
+  "pics": [
+   {
+    "name": "kuerbis-schnitzen-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "kuerbis-schnitzen-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "kuerbis-schnitzen-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "kuerbis-schnitzen-vorlage-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "kuerbis-schnitzen-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "pumpkin.en": {
+  "files": [
+   {
+    "name": "pumpkin-carving-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 69586
+   },
+   {
+    "name": "pumpkin-carving-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 1362
+   },
+   {
+    "name": "pumpkin-carving-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 1779
+   },
+   {
+    "name": "pumpkin-carving-template-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 1452
+   },
+   {
+    "name": "pumpkin-carving-template-4.svg",
+    "kind": "svg",
+    "note": 4,
+    "size": 1720
+   },
+   {
+    "name": "pumpkin-carving-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 69665
+   }
+  ],
+  "pics": [
+   {
+    "name": "pumpkin-carving-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "pumpkin-carving-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "pumpkin-carving-template-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "pumpkin-carving-template-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "pumpkin-carving-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "purchase-order.de": {
+  "files": [
+   {
+    "name": "bestellung-vorlage.docx",
+    "kind": "docx",
+    "size": 11014
+   },
+   {
+    "name": "bestellung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 82992
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "bestellung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "purchase-order.en": {
+  "files": [
+   {
+    "name": "purchase-order-template.docx",
+    "kind": "docx",
+    "size": 10975
+   },
+   {
+    "name": "purchase-order-template.pdf",
+    "kind": "pdf",
+    "size": 82173
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "purchase-order-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "quote.de": {
+  "files": [
+   {
+    "name": "angebot-vorlage.docx",
+    "kind": "docx",
+    "size": 11272
+   },
+   {
+    "name": "angebot-vorlage.pdf",
+    "kind": "pdf",
+    "size": 105473
+   },
+   {
+    "name": "angebot-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8042
+   }
+  ],
+  "pics": [
+   {
+    "name": "angebot-vorlage-1.webp",
+    "w": 816,
+    "h": 677,
+    "title": "Angebot"
+   }
+  ],
+  "thumb": {
+   "name": "angebot-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "quote.en": {
+  "files": [
+   {
+    "name": "quote-template.docx",
+    "kind": "docx",
+    "size": 11183
+   },
+   {
+    "name": "quote-template.pdf",
+    "kind": "pdf",
+    "size": 99981
+   },
+   {
+    "name": "quote-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 7859
+   }
+  ],
+  "pics": [
+   {
+    "name": "quote-template-1.webp",
+    "w": 816,
+    "h": 677,
+    "title": "Quote"
+   }
+  ],
+  "thumb": {
+   "name": "quote-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "raci.de": {
+  "files": [
+   {
+    "name": "raci-matrix-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8187
+   }
+  ],
+  "pics": [
+   {
+    "name": "raci-matrix-vorlage-1.webp",
+    "w": 1068,
+    "h": 580,
+    "title": "RACI"
+   }
+  ],
+  "thumb": {
+   "name": "raci-matrix-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "raci.en": {
+  "files": [
+   {
+    "name": "raci-matrix-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8154
+   }
+  ],
+  "pics": [
+   {
+    "name": "raci-matrix-template-1.webp",
+    "w": 1068,
+    "h": 580,
+    "title": "RACI"
+   }
+  ],
+  "thumb": {
+   "name": "raci-matrix-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "receipt.de": {
+  "files": [
+   {
+    "name": "quittung-vorlage.docx",
+    "kind": "docx",
+    "size": 10750
+   },
+   {
+    "name": "quittung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 81111
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "quittung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "receipt.en": {
+  "files": [
+   {
+    "name": "receipt-template.docx",
+    "kind": "docx",
+    "size": 10711
+   },
+   {
+    "name": "receipt-template.pdf",
+    "kind": "pdf",
+    "size": 78039
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "receipt-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "recommendation-letter.de": {
+  "files": [
+   {
+    "name": "empfehlungsschreiben-vorlage.docx",
+    "kind": "docx",
+    "size": 10733
+   },
+   {
+    "name": "empfehlungsschreiben-vorlage.pdf",
+    "kind": "pdf",
+    "size": 58786
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "empfehlungsschreiben-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "recommendation-letter.en": {
+  "files": [
+   {
+    "name": "letter-of-recommendation-template.docx",
+    "kind": "docx",
+    "size": 10652
+   },
+   {
+    "name": "letter-of-recommendation-template.pdf",
+    "kind": "pdf",
+    "size": 53918
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "letter-of-recommendation-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "resignation-letter.de": {
+  "files": [
+   {
+    "name": "kuendigung-arbeitsvertrag-vorlage.docx",
+    "kind": "docx",
+    "size": 10664
+   },
+   {
+    "name": "kuendigung-arbeitsvertrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 59914
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "kuendigung-arbeitsvertrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "resignation-letter.en": {
+  "files": [
+   {
+    "name": "resignation-letter-template.docx",
+    "kind": "docx",
+    "size": 10461
+   },
+   {
+    "name": "resignation-letter-template.pdf",
+    "kind": "pdf",
+    "size": 49374
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "resignation-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "resume.de": {
+  "files": [
+   {
+    "name": "lebenslauf-vorlage.docx",
+    "kind": "docx",
+    "size": 11169
+   },
+   {
+    "name": "lebenslauf-vorlage.pdf",
+    "kind": "pdf",
+    "size": 76517
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "lebenslauf-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "resume.en": {
+  "files": [
+   {
+    "name": "resume-template.docx",
+    "kind": "docx",
+    "size": 10999
+   },
+   {
+    "name": "resume-template.pdf",
+    "kind": "pdf",
+    "size": 67079
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "resume-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "risk-register.de": {
+  "files": [
+   {
+    "name": "risikobewertung-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 2,
+    "size": 10107
+   }
+  ],
+  "pics": [
+   {
+    "name": "risikobewertung-vorlage-1.webp",
+    "w": 1332,
+    "h": 598,
+    "title": "Risiken"
+   },
+   {
+    "name": "risikobewertung-vorlage-2.webp",
+    "w": 640,
+    "h": 250,
+    "title": "Matrix"
+   }
+  ],
+  "thumb": {
+   "name": "risikobewertung-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "risk-register.en": {
+  "files": [
+   {
+    "name": "risk-assessment-template.xlsx",
+    "kind": "xlsx",
+    "note": 2,
+    "size": 10037
+   }
+  ],
+  "pics": [
+   {
+    "name": "risk-assessment-template-1.webp",
+    "w": 1332,
+    "h": 598,
+    "title": "Risks"
+   },
+   {
+    "name": "risk-assessment-template-2.webp",
+    "w": 640,
+    "h": 250,
+    "title": "Matrix"
+   }
+  ],
+  "thumb": {
+   "name": "risk-assessment-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "sales-contract.de": {
+  "files": [
+   {
+    "name": "kaufvertrag-vorlage.docx",
+    "kind": "docx",
+    "size": 11005
+   },
+   {
+    "name": "kaufvertrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 93632
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "kaufvertrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "sales-contract.en": {
+  "files": [
+   {
+    "name": "bill-of-sale-template.docx",
+    "kind": "docx",
+    "size": 10810
+   },
+   {
+    "name": "bill-of-sale-template.pdf",
+    "kind": "pdf",
+    "size": 87154
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "bill-of-sale-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "santa-letter.de": {
+  "files": [
+   {
+    "name": "brief-vom-weihnachtsmann-vorlage.docx",
+    "kind": "docx",
+    "size": 10430
+   },
+   {
+    "name": "brief-vom-weihnachtsmann-vorlage.pdf",
+    "kind": "pdf",
+    "size": 45719
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "brief-vom-weihnachtsmann-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "santa-letter.en": {
+  "files": [
+   {
+    "name": "letter-from-santa-template.docx",
+    "kind": "docx",
+    "size": 10374
+   },
+   {
+    "name": "letter-from-santa-template.pdf",
+    "kind": "pdf",
+    "size": 41963
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "letter-from-santa-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "save-the-date.de": {
+  "files": [
+   {
+    "name": "save-the-date-vorlage.docx",
+    "kind": "docx",
+    "size": 10040
+   },
+   {
+    "name": "save-the-date-vorlage.pdf",
+    "kind": "pdf",
+    "size": 27188
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "save-the-date-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "save-the-date.en": {
+  "files": [
+   {
+    "name": "save-the-date-template.docx",
+    "kind": "docx",
+    "size": 10043
+   },
+   {
+    "name": "save-the-date-template.pdf",
+    "kind": "pdf",
+    "size": 27151
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "save-the-date-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "school-absence.de": {
+  "files": [
+   {
+    "name": "entschuldigung-schule-vorlage.docx",
+    "kind": "docx",
+    "size": 10698
+   },
+   {
+    "name": "entschuldigung-schule-vorlage.pdf",
+    "kind": "pdf",
+    "size": 59940
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "entschuldigung-schule-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "school-absence.en": {
+  "files": [
+   {
+    "name": "school-absence-note-template.docx",
+    "kind": "docx",
+    "size": 10574
+   },
+   {
+    "name": "school-absence-note-template.pdf",
+    "kind": "pdf",
+    "size": 56785
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "school-absence-note-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "school-presentation.de": {
+  "files": [
+   {
+    "name": "referat-praesentation-vorlage.pptx",
+    "kind": "pptx",
+    "note": 6,
+    "size": 92013
+   },
+   {
+    "name": "referat-praesentation-vorlage.pdf",
+    "kind": "pdf",
+    "note": 6,
+    "size": 176382
+   }
+  ],
+  "pics": [
+   {
+    "name": "referat-praesentation-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "referat-praesentation-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "referat-praesentation-vorlage-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "referat-praesentation-vorlage-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "referat-praesentation-vorlage-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "referat-praesentation-vorlage-6.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "referat-praesentation-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "school-presentation.en": {
+  "files": [
+   {
+    "name": "school-presentation-template.pptx",
+    "kind": "pptx",
+    "note": 6,
+    "size": 91995
+   },
+   {
+    "name": "school-presentation-template.pdf",
+    "kind": "pdf",
+    "note": 6,
+    "size": 174503
+   }
+  ],
+  "pics": [
+   {
+    "name": "school-presentation-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "school-presentation-template-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "school-presentation-template-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "school-presentation-template-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "school-presentation-template-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "school-presentation-template-6.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "school-presentation-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "smart-goals.de": {
+  "files": [
+   {
+    "name": "smart-ziele-vorlage.docx",
+    "kind": "docx",
+    "size": 11058
+   },
+   {
+    "name": "smart-ziele-vorlage.pdf",
+    "kind": "pdf",
+    "size": 91725
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "smart-ziele-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "smart-goals.en": {
+  "files": [
+   {
+    "name": "smart-goals-template.docx",
+    "kind": "docx",
+    "size": 11046
+   },
+   {
+    "name": "smart-goals-template.pdf",
+    "kind": "pdf",
+    "size": 91184
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "smart-goals-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "snowflake.de": {
+  "files": [
+   {
+    "name": "schneeflocke-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 94378
+   },
+   {
+    "name": "schneeflocke-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 11790
+   },
+   {
+    "name": "schneeflocke-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 4402
+   },
+   {
+    "name": "schneeflocke-vorlage-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 16171
+   }
+  ],
+  "pics": [
+   {
+    "name": "schneeflocke-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "schneeflocke-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "schneeflocke-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "schneeflocke-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "snowflake.en": {
+  "files": [
+   {
+    "name": "paper-snowflake-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 90648
+   },
+   {
+    "name": "paper-snowflake-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 11950
+   },
+   {
+    "name": "paper-snowflake-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 4509
+   },
+   {
+    "name": "paper-snowflake-template-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 16509
+   },
+   {
+    "name": "paper-snowflake-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 90349
+   }
+  ],
+  "pics": [
+   {
+    "name": "paper-snowflake-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "paper-snowflake-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "paper-snowflake-template-3.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "paper-snowflake-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "sop.de": {
+  "files": [
+   {
+    "name": "arbeitsanweisung-sop-vorlage.docx",
+    "kind": "docx",
+    "size": 11147
+   },
+   {
+    "name": "arbeitsanweisung-sop-vorlage.pdf",
+    "kind": "pdf",
+    "size": 92519
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "arbeitsanweisung-sop-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "sop.en": {
+  "files": [
+   {
+    "name": "standard-operating-procedure-template.docx",
+    "kind": "docx",
+    "size": 11086
+   },
+   {
+    "name": "standard-operating-procedure-template.pdf",
+    "kind": "pdf",
+    "size": 91393
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "standard-operating-procedure-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "star.de": {
+  "files": [
+   {
+    "name": "stern-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 17471
+   },
+   {
+    "name": "stern-vorlage-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 1424
+   },
+   {
+    "name": "stern-vorlage-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 4583
+   },
+   {
+    "name": "stern-vorlage-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 2118
+   }
+  ],
+  "pics": [
+   {
+    "name": "stern-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "stern-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "stern-vorlage-3.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "stern-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "star.en": {
+  "files": [
+   {
+    "name": "star-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 17652
+   },
+   {
+    "name": "star-template-1.svg",
+    "kind": "svg",
+    "note": 1,
+    "size": 1458
+   },
+   {
+    "name": "star-template-2.svg",
+    "kind": "svg",
+    "note": 2,
+    "size": 4653
+   },
+   {
+    "name": "star-template-3.svg",
+    "kind": "svg",
+    "note": 3,
+    "size": 2190
+   },
+   {
+    "name": "star-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 17471
+   }
+  ],
+  "pics": [
+   {
+    "name": "star-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "star-template-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "star-template-3.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "star-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "status-report.de": {
+  "files": [
+   {
+    "name": "statusbericht-projekt-vorlage.docx",
+    "kind": "docx",
+    "size": 10768
+   },
+   {
+    "name": "statusbericht-projekt-vorlage.pdf",
+    "kind": "pdf",
+    "size": 86974
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "statusbericht-projekt-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "status-report.en": {
+  "files": [
+   {
+    "name": "project-status-report-template.docx",
+    "kind": "docx",
+    "size": 10725
+   },
+   {
+    "name": "project-status-report-template.pdf",
+    "kind": "pdf",
+    "size": 84656
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "project-status-report-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "storyboard.de": {
+  "files": [
+   {
+    "name": "storyboard-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 43041
+   }
+  ],
+  "pics": [
+   {
+    "name": "storyboard-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "storyboard-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "storyboard-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "storyboard.en": {
+  "files": [
+   {
+    "name": "storyboard-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 42893
+   },
+   {
+    "name": "storyboard-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 42867
+   }
+  ],
+  "pics": [
+   {
+    "name": "storyboard-template-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "storyboard-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "storyboard-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "student-resume.de": {
+  "files": [
+   {
+    "name": "lebenslauf-schueler-vorlage.docx",
+    "kind": "docx",
+    "size": 11078
+   },
+   {
+    "name": "lebenslauf-schueler-vorlage.pdf",
+    "kind": "pdf",
+    "size": 65006
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "lebenslauf-schueler-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "student-resume.en": {
+  "files": [
+   {
+    "name": "student-resume-template.docx",
+    "kind": "docx",
+    "size": 10986
+   },
+   {
+    "name": "student-resume-template.pdf",
+    "kind": "pdf",
+    "size": 69047
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "student-resume-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "swot.de": {
+  "files": [
+   {
+    "name": "swot-analyse-vorlage.pptx",
+    "kind": "pptx",
+    "note": 2,
+    "size": 74782
+   },
+   {
+    "name": "swot-analyse-vorlage.pdf",
+    "kind": "pdf",
+    "note": 2,
+    "size": 109927
+   }
+  ],
+  "pics": [
+   {
+    "name": "swot-analyse-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "swot-analyse-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "swot-analyse-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "swot.en": {
+  "files": [
+   {
+    "name": "swot-analysis-template.pptx",
+    "kind": "pptx",
+    "note": 2,
+    "size": 74772
+   },
+   {
+    "name": "swot-analysis-template.pdf",
+    "kind": "pdf",
+    "note": 2,
+    "size": 106982
+   }
+  ],
+  "pics": [
+   {
+    "name": "swot-analysis-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "swot-analysis-template-2.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "swot-analysis-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "thank-you-letter.de": {
+  "files": [
+   {
+    "name": "dankschreiben-vorlage.docx",
+    "kind": "docx",
+    "size": 10607
+   },
+   {
+    "name": "dankschreiben-vorlage.pdf",
+    "kind": "pdf",
+    "size": 47884
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "dankschreiben-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "thank-you-letter.en": {
+  "files": [
+   {
+    "name": "thank-you-letter-template.docx",
+    "kind": "docx",
+    "size": 10515
+   },
+   {
+    "name": "thank-you-letter-template.pdf",
+    "kind": "pdf",
+    "size": 43695
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "thank-you-letter-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "timeline.de": {
+  "files": [
+   {
+    "name": "zeitstrahl-vorlage.pptx",
+    "kind": "pptx",
+    "note": 3,
+    "size": 98538
+   },
+   {
+    "name": "zeitstrahl-vorlage.pdf",
+    "kind": "pdf",
+    "note": 3,
+    "size": 120819
+   }
+  ],
+  "pics": [
+   {
+    "name": "zeitstrahl-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "zeitstrahl-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "zeitstrahl-vorlage-3.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "zeitstrahl-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "timeline.en": {
+  "files": [
+   {
+    "name": "timeline-template.pptx",
+    "kind": "pptx",
+    "note": 3,
+    "size": 98475
+   },
+   {
+    "name": "timeline-template.pdf",
+    "kind": "pdf",
+    "note": 3,
+    "size": 115521
+   }
+  ],
+  "pics": [
+   {
+    "name": "timeline-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "timeline-template-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "timeline-template-3.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "timeline-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "timesheet.de": {
+  "files": [
+   {
+    "name": "stundenzettel-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 9926
+   }
+  ],
+  "pics": [
+   {
+    "name": "stundenzettel-vorlage-1.webp",
+    "w": 1008,
+    "h": 690,
+    "title": "Stundenzettel"
+   }
+  ],
+  "thumb": {
+   "name": "stundenzettel-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "timesheet.en": {
+  "files": [
+   {
+    "name": "timesheet-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 9905
+   }
+  ],
+  "pics": [
+   {
+    "name": "timesheet-template-1.webp",
+    "w": 1008,
+    "h": 690,
+    "title": "Timesheet"
+   }
+  ],
+  "thumb": {
+   "name": "timesheet-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "timetable.de": {
+  "files": [
+   {
+    "name": "stundenplan-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 71127
+   }
+  ],
+  "pics": [
+   {
+    "name": "stundenplan-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "stundenplan-vorlage-2.webp",
+    "w": 960,
+    "h": 679
+   }
+  ],
+  "thumb": {
+   "name": "stundenplan-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "timetable.en": {
+  "files": [
+   {
+    "name": "class-schedule-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 70826
+   },
+   {
+    "name": "class-schedule-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 70851
+   }
+  ],
+  "pics": [
+   {
+    "name": "class-schedule-template-1.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "class-schedule-template-2.webp",
+    "w": 960,
+    "h": 742
+   }
+  ],
+  "thumb": {
+   "name": "class-schedule-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "todo-list.de": {
+  "files": [
+   {
+    "name": "to-do-liste-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 84240
+   }
+  ],
+  "pics": [
+   {
+    "name": "to-do-liste-vorlage-1.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "to-do-liste-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "todo-list.en": {
+  "files": [
+   {
+    "name": "to-do-list-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 84337
+   },
+   {
+    "name": "to-do-list-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 84343
+   }
+  ],
+  "pics": [
+   {
+    "name": "to-do-list-template-1.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "to-do-list-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "user-story.de": {
+  "files": [
+   {
+    "name": "user-story-vorlage.docx",
+    "kind": "docx",
+    "size": 10906
+   },
+   {
+    "name": "user-story-vorlage.pdf",
+    "kind": "pdf",
+    "size": 85810
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "user-story-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "user-story.en": {
+  "files": [
+   {
+    "name": "user-story-template.docx",
+    "kind": "docx",
+    "size": 10832
+   },
+   {
+    "name": "user-story-template.pdf",
+    "kind": "pdf",
+    "size": 78579
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "user-story-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "vacation-request.de": {
+  "files": [
+   {
+    "name": "urlaubsantrag-vorlage.docx",
+    "kind": "docx",
+    "size": 10711
+   },
+   {
+    "name": "urlaubsantrag-vorlage.pdf",
+    "kind": "pdf",
+    "size": 72987
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "urlaubsantrag-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "vacation-request.en": {
+  "files": [
+   {
+    "name": "leave-request-form-template.docx",
+    "kind": "docx",
+    "size": 10712
+   },
+   {
+    "name": "leave-request-form-template.pdf",
+    "kind": "pdf",
+    "size": 75626
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "leave-request-form-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "venn-diagram.de": {
+  "files": [
+   {
+    "name": "venn-diagramm-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 41699
+   }
+  ],
+  "pics": [
+   {
+    "name": "venn-diagramm-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   },
+   {
+    "name": "venn-diagramm-vorlage-2.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "venn-diagramm-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "venn-diagram.en": {
+  "files": [
+   {
+    "name": "venn-diagram-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 40999
+   },
+   {
+    "name": "venn-diagram-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 40713
+   }
+  ],
+  "pics": [
+   {
+    "name": "venn-diagram-template-1.webp",
+    "w": 960,
+    "h": 742
+   },
+   {
+    "name": "venn-diagram-template-2.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "venn-diagram-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "wedding-invitation.de": {
+  "files": [
+   {
+    "name": "hochzeitseinladung-vorlage.docx",
+    "kind": "docx",
+    "size": 10636
+   },
+   {
+    "name": "hochzeitseinladung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 55264
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "hochzeitseinladung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "wedding-invitation.en": {
+  "files": [
+   {
+    "name": "wedding-invitation-template.docx",
+    "kind": "docx",
+    "size": 10564
+   },
+   {
+    "name": "wedding-invitation-template.pdf",
+    "kind": "pdf",
+    "size": 51165
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "wedding-invitation-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "wedding-planner.de": {
+  "files": [
+   {
+    "name": "hochzeitsplaner-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 3,
+    "size": 13336
+   }
+  ],
+  "pics": [
+   {
+    "name": "hochzeitsplaner-vorlage-1.webp",
+    "w": 811,
+    "h": 481,
+    "title": "Budget"
+   },
+   {
+    "name": "hochzeitsplaner-vorlage-2.webp",
+    "w": 826,
+    "h": 667,
+    "title": "Gäste"
+   },
+   {
+    "name": "hochzeitsplaner-vorlage-3.webp",
+    "w": 709,
+    "h": 458,
+    "title": "Checkliste"
+   }
+  ],
+  "thumb": {
+   "name": "hochzeitsplaner-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "wedding-planner.en": {
+  "files": [
+   {
+    "name": "wedding-planner-template.xlsx",
+    "kind": "xlsx",
+    "note": 3,
+    "size": 13215
+   }
+  ],
+  "pics": [
+   {
+    "name": "wedding-planner-template-1.webp",
+    "w": 811,
+    "h": 481,
+    "title": "Budget"
+   },
+   {
+    "name": "wedding-planner-template-2.webp",
+    "w": 826,
+    "h": 667,
+    "title": "Guests"
+   },
+   {
+    "name": "wedding-planner-template-3.webp",
+    "w": 709,
+    "h": 458,
+    "title": "Checklist"
+   }
+  ],
+  "thumb": {
+   "name": "wedding-planner-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "weekly-planner.de": {
+  "files": [
+   {
+    "name": "wochenplaner-vorlage.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 59982
+   }
+  ],
+  "pics": [
+   {
+    "name": "wochenplaner-vorlage-1.webp",
+    "w": 960,
+    "h": 679
+   }
+  ],
+  "thumb": {
+   "name": "wochenplaner-vorlage.webp",
+   "w": 640,
+   "h": 453
+  }
+ },
+ "weekly-planner.en": {
+  "files": [
+   {
+    "name": "weekly-planner-template.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 58454
+   },
+   {
+    "name": "weekly-planner-template-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 58482
+   }
+  ],
+  "pics": [
+   {
+    "name": "weekly-planner-template-1.webp",
+    "w": 960,
+    "h": 742
+   }
+  ],
+  "thumb": {
+   "name": "weekly-planner-template.webp",
+   "w": 640,
+   "h": 495
+  }
+ },
+ "withdrawal-letter.de": {
+  "files": [
+   {
+    "name": "widerruf-vorlage.docx",
+    "kind": "docx",
+    "size": 10686
+   },
+   {
+    "name": "widerruf-vorlage.pdf",
+    "kind": "pdf",
+    "size": 57356
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "widerruf-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "work-schedule.de": {
+  "files": [
+   {
+    "name": "dienstplan-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8467
+   }
+  ],
+  "pics": [
+   {
+    "name": "dienstplan-vorlage-1.webp",
+    "w": 930,
+    "h": 690,
+    "title": "Dienstplan"
+   }
+  ],
+  "thumb": {
+   "name": "dienstplan-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "work-schedule.en": {
+  "files": [
+   {
+    "name": "weekly-work-schedule-template.xlsx",
+    "kind": "xlsx",
+    "note": 1,
+    "size": 8455
+   }
+  ],
+  "pics": [
+   {
+    "name": "weekly-work-schedule-template-1.webp",
+    "w": 930,
+    "h": 690,
+    "title": "Schedule"
+   }
+  ],
+  "thumb": {
+   "name": "weekly-work-schedule-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ }
+}

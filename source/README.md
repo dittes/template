@@ -1,0 +1,61 @@
+# template.cool
+
+The website in the folder above is built from this folder. GitHub Pages serves the `main` branch as it is, so the finished pages are committed too. Never edit them by hand, they are overwritten.
+
+```bash
+npm install          # once
+npm run files        # downloads, previews, then the pages (macOS with Google Chrome, or set CHROME)
+npm run build        # only pages, scripts and styles
+npm test             # links, language pairs, titles, sitemap
+npm run serve        # http://localhost:4173
+```
+
+`node build/build.mjs --files heart star` makes the files of single templates. Commit and push afterwards; GitHub publishes within a few minutes.
+
+## Where things are
+
+| Folder | Content |
+| --- | --- |
+| `content/docs/*.txt` | All templates: texts in English and German, and the body of letters and forms |
+| `content/sheets.mjs` | Spreadsheets with formulas |
+| `content/slides.mjs` | Presentations |
+| `content/prints.mjs` | Printables, drawn in millimetres |
+| `src/i18n.mjs` | Topics, menu, home page, guide, imprint, privacy |
+| `src/` | Ant Design shell (left menu, search), form next to the sheet, page markup, styles |
+| `build/` | Build scripts. `manifest.json`, `dates.json` and `output.json` are written by the build |
+
+## Add a template
+
+Add an entry to a file in `content/docs`:
+
+```
+=== my-id
+cat: letters            topic, see CATS in src/i18n.mjs
+pop: 70                 order, 100 comes first
+style: plain            plain, modern, resume or elegant
+--- en
+slug: my-template
+title: My Template
+kw: other words, people search for
+desc: Text for the search result, up to 160 characters.
+intro: What it is and what is special about it.
+tips:
+- A tip
+faq:
+? A question
+! The answer
+doc:
+# Heading
+Dear [Name],
+**bold**, [Field=Example text]
+--- de
+...
+```
+
+Instead of `doc:`, `sheet: name`, `slides: name` or `print: name` at the top uses a model from the matching file. `land: 1` turns the page. An entry may exist in one language only.
+
+Body markup: `#`, `##`, `###` headings, `- ` list, `1. ` numbered, `[ ] ` tick box, `> ` right, `= ` centred, `^ ` small note, `----` line, `~~~` new page, `sign: A | B` signature lines. Tables: `| a | b |`; the row `|=|2|1|` sets column widths and turns the row above into the header, `|~|1|3|` makes a table without borders, ` // ` breaks a line in a cell.
+
+## Add a language
+
+Add it to `LANGS` and give `CATS`, `FORMATS`, `PAGES`, `T` and `TEXTS` in `src/i18n.mjs` a block for it, add `--- xx` sections in `content/docs`, and extend the language lists in `src/server.jsx`, `build/build.mjs`, `build/files.mjs` and the switch in `src/Shell.jsx`. New calendars need a new year in `content/prints.mjs` and `content/sheets.mjs`.

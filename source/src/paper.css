@@ -1,0 +1,37 @@
+/* The sheet itself. Used for the on-page preview, the PDF files and the thumbnails. */
+.paper{--ink:#1c2321;--hd:#1c2321;--fill:#eef1ef;--hdi:#1c2321;font:10.5pt/1.42 Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;overflow-wrap:break-word}
+.paper.modern{--hd:#0b5a49;--fill:#0b5a49;--hdi:#fff;font-size:10pt}
+.paper.resume{font-family:Georgia,"Times New Roman",serif;font-size:10pt}
+.paper.elegant{--hd:#0b5a49;font-family:Georgia,"Times New Roman",serif;font-size:15pt;text-align:center}
+.paper .frame{display:flex;flex-direction:column;justify-content:center;min-height:var(--fh,60vh);border:5px double #0b5a49;padding:14mm 12mm}.paper .frame+.frame{margin-top:8mm;break-before:page}
+.paper .frame p:last-child{margin-bottom:0}
+.paper p{margin:0 0 .85em}
+.paper .h1,.paper .h2,.paper .h3{font-weight:700;color:var(--hd);line-height:1.2;break-after:avoid}
+.paper .h1{font-size:20pt;margin:0 0 .5em}.paper .h2{font-size:12.5pt;margin:1.25em 0 .4em}.paper .h3{font-size:11pt;margin:1em 0 .3em}
+.paper.elegant .h1{font-size:36pt}.paper.elegant .h2{font-size:17pt}
+.paper.resume .h2{border-bottom:1px solid #b9c4bf;padding-bottom:.15em}
+.paper .r{text-align:right}.paper .c{text-align:center}
+.paper.elegant .note{font-size:10pt!important}.paper .note{font-size:8pt;color:#5f6b66;margin:.8em 0 .5em}
+.paper hr{border:0;border-top:1px solid #b9c4bf;margin:.4em 0 1em}
+.paper ul,.paper ol{margin:0 0 1em;padding-left:1.6em}.paper li{margin:0 0 .25em}.paper ul{list-style:disc}.paper ol{list-style:decimal}
+.paper .chk{list-style:none;padding-left:0}.paper .chk li{padding-left:1.7em;position:relative}
+.paper .chk li::before{content:"";position:absolute;left:0;top:.2em;width:.8em;height:.8em;border:1.2px solid #55625d;border-radius:2px}
+.paper table{width:100%;border-collapse:collapse;table-layout:fixed;margin:0 0 1.1em}
+.paper td,.paper th{text-align:left;vertical-align:top;padding:.36em .5em}
+.paper .grid td,.paper .grid th{border:1px solid #b9c4bf}
+.paper th{background:var(--fill);color:var(--hdi);font-weight:700}
+.paper .bare td,.paper .bare th{padding-left:0}.paper .bare th{background:none;color:var(--hd)}
+.paper tr{break-inside:avoid}
+.paper .sign{display:flex;gap:2.2em;margin:3.6em 0 1em;break-inside:avoid}.paper .sign div{flex:1;border-top:1px solid #6c7873;padding-top:.35em;font-size:8.5pt;text-align:left}
+.paper .f{background:#fdf3c4;color:#1c2321;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}.paper .f.on{background:#d9f0e6}
+.paper .pb{break-after:page;border-top:1px dashed #b9c4bf;margin:1.6em 0}
+/* spreadsheets */
+.sheet{font:12px/1.35 Arial,Helvetica,sans-serif;color:#1c2321;background:#fff;border-collapse:collapse;table-layout:fixed}
+.sheet td{border:1px solid #dfe5e2;padding:3px 6px;height:22px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.sheet .n{text-align:right;font-variant-numeric:tabular-nums}.sheet .w{white-space:normal}
+.sheet .title{font-size:19px;font-weight:700;color:#0b5a49;border-color:transparent;overflow:visible}
+.sheet .sub{color:#5f6b66;border-color:transparent;overflow:visible}
+.sheet .head{background:#0b5a49;color:#fff;font-weight:700;white-space:normal}.sheet .total{background:#e3efea;font-weight:700}.sheet .in{background:#fffbe6}
+/* slides */
+.slide{position:relative;overflow:hidden;font-family:Arial,Helvetica,sans-serif;background:#fff}
+.slide div{position:absolute;display:flex;flex-direction:column;white-space:pre-wrap;line-height:1.2;box-sizing:border-box}

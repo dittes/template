@@ -1,0 +1,286 @@
+=== pitch-deck
+cat: slides
+pop: 80
+slides: pitch
+--- en
+slug: pitch-deck-template
+title: Pitch Deck Template
+kw: pitch decks, investor presentation, startup presentation, powerpoint pitch, business pitch
+desc: Free pitch deck template for PowerPoint, Google Slides and Keynote. Ten slides in the order investors expect.
+intro: Ten slides from the problem to the ask. Each one contains the question it has to answer, so you do not end up filling slides for their own sake.
+tips:
+- One message per slide, written as a full sentence in the title.
+- Show the product as early as slide three.
+- Know your numbers without looking at the slide.
+- Send a PDF beforehand and present from the editable version.
+faq:
+? How many slides should a pitch deck have?
+! Ten to twelve. Put everything else into an appendix for questions.
+? Can I open it in Google Slides?
+! Yes. Upload the file to Google Drive and open it with Google Slides.
+--- de
+slug: pitch-deck-vorlage
+title: Pitch Deck Vorlage
+kw: Investorenpräsentation, Startup Präsentation, Pitch Präsentation, PowerPoint Pitch, Gründer Pitch
+desc: Kostenlose Pitch-Deck-Vorlage auf Deutsch für PowerPoint, Google Slides und Keynote mit zehn Folien.
+intro: Zehn Folien vom Problem bis zur Finanzierungsfrage. Auf jeder steht, welche Frage sie beantworten muss. So füllst du keine Folie um ihrer selbst willen.
+tips:
+- Eine Aussage pro Folie, als ganzer Satz im Titel.
+- Zeig dein Produkt spätestens auf Folie drei.
+- Kenne deine Zahlen auswendig.
+- Schick vorab ein PDF und präsentiere aus der bearbeitbaren Datei.
+faq:
+? Wie viele Folien braucht ein Pitch Deck?
+! Zehn bis zwölf. Alles andere kommt für Rückfragen in den Anhang.
+? Kann ich die Datei in Google Slides öffnen?
+! Ja. Lade sie in Google Drive hoch und öffne sie mit Google Präsentationen.
+=== business-presentation
+cat: slides
+pop: 93
+slides: business
+--- en
+slug: business-presentation-template
+title: Business Presentation Template for PowerPoint
+kw: powerpoint template, ppt template, google slides template, presentation template, free ppt, slideshow template, professional powerpoint
+desc: Free business presentation template for PowerPoint and Google Slides: title, agenda, chapter, chart, comparison, closing.
+intro: Eight layouts that cover almost every business presentation. Text boxes are real and the chart is editable, so nothing has to be rebuilt.
+tips:
+- Write the conclusion first and build the slides that lead there.
+- Use at most 30 words per slide. People cannot read and listen at once.
+- Duplicate a layout rather than starting from an empty slide.
+- Change the colours once under Design, Variants.
+faq:
+? Does the template work in Google Slides and Keynote?
+! Yes. Both import the PowerPoint file. Check line breaks afterwards.
+? May I use it at work?
+! Yes, privately and commercially, without naming us.
+--- de
+slug: praesentation-vorlage
+title: PowerPoint Vorlage für Präsentationen
+kw: Präsentationsvorlage, PowerPoint Vorlagen kostenlos, PPT Vorlage, Google Slides Vorlage, Folien Vorlage, Business Präsentation
+desc: Kostenlose PowerPoint-Vorlage für Präsentationen: Titel, Agenda, Kapitel, Diagramm, Vergleich und Schluss.
+intro: Acht Layouts, die für fast jede geschäftliche Präsentation reichen. Texte und Diagramm sind bearbeitbar, du musst nichts nachbauen.
+tips:
+- Schreibe zuerst das Fazit und baue die Folien, die dorthin führen.
+- Höchstens 30 Wörter pro Folie. Lesen und zuhören gleichzeitig geht nicht.
+- Dupliziere ein Layout, statt mit einer leeren Folie zu beginnen.
+- Farben änderst du zentral unter Entwurf, Varianten.
+faq:
+? Funktioniert die Vorlage in Google Slides und Keynote?
+! Ja, beide importieren die PowerPoint-Datei. Prüfe danach die Zeilenumbrüche.
+? Darf ich sie beruflich nutzen?
+! Ja, privat und gewerblich, ohne Namensnennung.
+=== timeline
+cat: slides
+pop: 84
+slides: timeline
+--- en
+slug: timeline-template
+title: Timeline and Roadmap Template
+kw: powerpoint timeline, roadmap, project timeline, road map, product roadmap, ppt timeline
+desc: Free timeline and roadmap template for PowerPoint and Google Slides: milestones, quarters and a vertical history.
+intro: Three slides to show time: a horizontal line with milestones, a roadmap by quarter with three lanes, and a vertical history for company stories.
+tips:
+- Show five to seven events. Everything else belongs in the talk.
+- Label the lanes by topic or team, not by priority.
+- On a roadmap, write goals rather than features. They survive longer.
+faq:
+? What is the difference between a timeline and a roadmap?
+! A timeline shows what happens when, often looking back. A roadmap shows what you intend to do and in which order.
+? How do I add a milestone?
+! Select a dot with its text, copy it and distribute the elements evenly under Arrange, Align.
+--- de
+slug: zeitstrahl-vorlage
+title: Zeitstrahl und Roadmap Vorlage
+kw: Zeitstrahl PowerPoint, Zeitleiste, Timeline Vorlage, Roadmap Vorlage, Projektzeitstrahl, Meilensteinplan
+desc: Kostenlose Zeitstrahl- und Roadmap-Vorlage für PowerPoint und Google Slides: Meilensteine, Quartale, Chronik.
+intro: Drei Folien, um Zeit zu zeigen: ein waagerechter Zeitstrahl mit Meilensteinen, eine Roadmap nach Quartalen mit drei Spuren und eine senkrechte Chronik.
+tips:
+- Zeig fünf bis sieben Ereignisse. Alles andere erzählst du dazu.
+- Benenne die Spuren nach Themen oder Teams, nicht nach Priorität.
+- Schreibe auf die Roadmap Ziele statt Funktionen. Sie halten länger.
+faq:
+? Was unterscheidet Zeitstrahl und Roadmap?
+! Der Zeitstrahl zeigt, wann etwas passiert, oft im Rückblick. Die Roadmap zeigt, was du in welcher Reihenfolge vorhast.
+? Wie füge ich einen Meilenstein hinzu?
+! Markiere einen Punkt samt Text, kopiere ihn und verteile alle Elemente über Anordnen, Ausrichten gleichmäßig.
+=== school-presentation
+cat: slides
+pop: 65
+slides: school
+--- en
+slug: school-presentation-template
+title: School Presentation Template
+kw: powerpoint for students, class presentation, school report slides, history presentation, google slides school
+desc: Free school presentation template for PowerPoint and Google Slides with six slides, a quiz and a source list.
+intro: Six slides for a talk in class: a title with a question, an overview, two content slides, a quiz for the audience and your sources.
+tips:
+- Begin with a question or a picture, not with "My topic is".
+- Learn the first two sentences by heart. After that it gets easier.
+- Speak to the back row.
+- Note your sources while you research, not the evening before.
+faq:
+? How many slides for ten minutes?
+! Five to seven. One to two minutes per slide feels calm.
+? Which font size?
+! At least 24 points. If you need less, there is too much text.
+--- de
+slug: referat-praesentation-vorlage
+title: Referat Präsentation Vorlage
+kw: Referat PowerPoint, Referat Vorlage Schule, Präsentation Schule, Referat halten, PowerPoint Schüler
+desc: Kostenlose Vorlage fürs Referat in PowerPoint und Google Slides: sechs Folien mit Quizfrage und Quellen.
+intro: Sechs Folien für dein Referat: ein Titel mit einer Frage, ein Überblick, zwei Inhaltsfolien, ein Quiz für die Klasse und deine Quellen.
+tips:
+- Beginne mit einer Frage oder einem Bild statt mit „Mein Thema ist“.
+- Lerne die ersten zwei Sätze auswendig. Danach wird es leichter.
+- Sprich zur letzten Reihe.
+- Notiere Quellen schon beim Recherchieren, nicht am Abend vorher.
+faq:
+? Wie viele Folien brauche ich für zehn Minuten?
+! Fünf bis sieben. Ein bis zwei Minuten pro Folie wirken ruhig.
+? Wie groß sollte die Schrift sein?
+! Mindestens 24 Punkt. Brauchst du weniger, steht zu viel Text auf der Folie.
+=== swot
+cat: projects
+pop: 82
+slides: swot
+--- en
+slug: swot-analysis-template
+title: SWOT Analysis Template
+kw: swot, swot matrix, swot evaluation, strengths weaknesses opportunities threats, swot powerpoint
+desc: Free SWOT analysis template for PowerPoint, Google Slides and PDF with guiding questions and a slide for conclusions.
+intro: One slide with the four fields and guiding questions, and a second one that most SWOT templates lack: what follows from it.
+tips:
+- Strengths and weaknesses are inside, opportunities and threats are outside. Sort strictly.
+- Stop at five points per field and put them in order.
+- Ask customers too. They see weaknesses you have got used to.
+- Without the second slide the analysis stays a list.
+faq:
+? What does SWOT stand for?
+! Strengths, weaknesses, opportunities and threats.
+? What do I do with the result?
+! Combine the fields: which strength helps you use an opportunity, and which weakness makes a threat dangerous?
+--- de
+slug: swot-analyse-vorlage
+title: SWOT-Analyse Vorlage
+kw: SWOT Matrix, Stärken Schwächen Analyse, SWOT Analyse PowerPoint, SWOT Beispiel, Chancen Risiken
+desc: Kostenlose SWOT-Analyse-Vorlage für PowerPoint, Google Slides und PDF mit Leitfragen und Folie für Folgerungen.
+intro: Eine Folie mit den vier Feldern und Leitfragen und eine zweite, die in den meisten Vorlagen fehlt: Was folgt daraus?
+tips:
+- Stärken und Schwächen liegen innen, Chancen und Risiken außen. Sortiere streng.
+- Höchstens fünf Punkte pro Feld, nach Wichtigkeit geordnet.
+- Frag auch Kunden. Sie sehen Schwächen, an die du dich gewöhnt hast.
+- Ohne die zweite Folie bleibt die Analyse eine Liste.
+faq:
+? Wofür steht SWOT?
+! Strengths (Stärken), Weaknesses (Schwächen), Opportunities (Chancen) und Threats (Risiken).
+? Was mache ich mit dem Ergebnis?
+! Kombiniere die Felder: Welche Stärke hilft bei welcher Chance, und welche Schwäche macht ein Risiko gefährlich?
+=== org-chart
+cat: business
+pop: 70
+slides: org
+--- en
+slug: org-chart-template
+title: Org Chart Template
+kw: organization chart, organizational chart, orgchart, company structure, team chart
+desc: Free org chart template for PowerPoint and Google Slides: three levels for a company and one slide for a team.
+intro: Two editable slides: a classic three-level chart for a company and a flat one for a team with roles and tasks.
+tips:
+- Write role and name. Names change faster than roles.
+- Show no more than three levels per slide.
+- Put a date on it, because nobody trusts an undated chart.
+- Mark vacant positions instead of leaving them out.
+faq:
+? How do I add a box?
+! Copy an existing box with its line and move it into place. All shapes are normal PowerPoint shapes.
+? Is there a version for Word?
+! Copy the finished slide and paste it into Word as a picture.
+--- de
+slug: organigramm-vorlage
+title: Organigramm Vorlage
+kw: Organigramm PowerPoint, Organigramm erstellen, Unternehmensstruktur, Organigramm Word, Teamstruktur
+desc: Kostenlose Organigramm-Vorlage für PowerPoint und Google Slides: drei Ebenen fürs Unternehmen, eine Folie fürs Team.
+intro: Zwei bearbeitbare Folien: ein klassisches Organigramm mit drei Ebenen und ein flaches für Teams mit Rollen und Aufgaben.
+tips:
+- Schreibe Funktion und Namen. Namen ändern sich schneller als Funktionen.
+- Zeig höchstens drei Ebenen pro Folie.
+- Setze ein Datum darauf. Einem Organigramm ohne Stand vertraut niemand.
+- Markiere offene Stellen, statt sie wegzulassen.
+faq:
+? Wie füge ich ein Kästchen hinzu?
+! Kopiere ein vorhandenes mit seiner Linie und schiebe es an die richtige Stelle. Alles sind normale PowerPoint-Formen.
+? Gibt es das auch für Word?
+! Kopiere die fertige Folie und füge sie in Word als Bild ein.
+=== business-model-canvas
+cat: business
+pop: 74
+slides: canvas
+--- en
+slug: business-model-canvas-template
+title: Business Model Canvas Template
+kw: business canvas, business model, lean canvas, startup canvas, canvas powerpoint
+desc: Free Business Model Canvas for PowerPoint, Google Slides and PDF. Nine fields with questions, ready to print.
+intro: Your whole business on one page. Every field contains a question, so you can start straight away on screen or as a poster on the wall.
+tips:
+- Start on the right with the customers, then the value, and only then the left side.
+- Use sticky notes. A canvas changes ten times.
+- Make one canvas per customer group if they differ a lot.
+- Mark guesses in another colour and test those first.
+faq:
+? Does the canvas replace a business plan?
+! For sorting ideas yes, for the bank no. It is a good preparation for one.
+? Where does the canvas come from?
+! From Alexander Osterwalder and Yves Pigneur of Strategyzer. The original canvas is licensed under CC BY-SA 3.0.
+--- de
+slug: business-model-canvas-vorlage
+title: Business Model Canvas Vorlage (Deutsch)
+kw: Geschäftsmodell Canvas, Business Canvas deutsch, Geschäftsmodell Vorlage, Lean Canvas deutsch
+desc: Kostenloses Business Model Canvas auf Deutsch für PowerPoint, Google Slides und PDF. Neun Felder mit Leitfragen.
+intro: Dein ganzes Geschäft auf einer Seite. In jedem Feld steht eine Frage, damit du sofort loslegen kannst, am Bildschirm oder als Plakat an der Wand.
+tips:
+- Beginne rechts bei den Kunden, dann das Angebot und erst danach die linke Seite.
+- Arbeite mit Haftnotizen. Ein Canvas ändert sich zehnmal.
+- Erstelle für sehr unterschiedliche Kundengruppen je ein eigenes Canvas.
+- Markiere Vermutungen farbig und prüfe diese zuerst.
+faq:
+? Ersetzt das Canvas einen Businessplan?
+! Zum Sortieren der Idee ja, für die Bank nein. Es ist aber eine gute Vorbereitung.
+? Von wem stammt das Canvas?
+! Von Alexander Osterwalder und Yves Pigneur (Strategyzer). Das Original steht unter der Lizenz CC BY-SA 3.0.
+=== flowchart
+cat: projects
+pop: 76
+slides: flow
+--- en
+slug: flowchart-template
+title: Flowchart Template
+kw: workflow chart, process flow chart, workflow template, flow diagram, decision tree
+desc: Free flowchart template for PowerPoint and Google Slides: a simple flow with decision and a swimlane version.
+intro: Two editable slides: a simple flow with a decision and a way back, and a swimlane version that shows who does which step.
+tips:
+- Walk through the process once in real life before you draw it.
+- Every decision needs exactly two exits, labelled yes and no.
+- Start at the top left and draw in reading direction.
+- More than 12 steps? Make a part of it its own chart.
+faq:
+? What do the symbols mean?
+! Rounded box: start or end. Rectangle: step. Diamond: decision. Arrow: direction.
+? When do I need swimlanes?
+! When several people or departments are involved and work gets stuck at the handover.
+--- de
+slug: flussdiagramm-vorlage
+title: Flussdiagramm und Ablaufdiagramm Vorlage
+kw: Ablaufdiagramm, Prozessdiagramm, Flowchart deutsch, Flussdiagramm PowerPoint, Programmablaufplan, Swimlane
+desc: Kostenlose Flussdiagramm-Vorlage für PowerPoint und Google Slides: einfacher Ablauf und Version mit Swimlanes.
+intro: Zwei bearbeitbare Folien: ein einfacher Ablauf mit Entscheidung und Rückweg und eine Version mit Bahnen, die zeigt, wer welchen Schritt übernimmt.
+tips:
+- Geh den Ablauf einmal in echt durch, bevor du ihn zeichnest.
+- Jede Entscheidung hat genau zwei Ausgänge, beschriftet mit Ja und Nein.
+- Beginne oben links und zeichne in Leserichtung.
+- Mehr als 12 Schritte? Mach aus einem Teil ein eigenes Diagramm.
+faq:
+? Was bedeuten die Symbole?
+! Abgerundetes Kästchen: Start oder Ende. Rechteck: Schritt. Raute: Entscheidung. Pfeil: Richtung.
+? Wann brauche ich Swimlanes?
+! Wenn mehrere Personen oder Abteilungen beteiligt sind und es bei der Übergabe hakt.

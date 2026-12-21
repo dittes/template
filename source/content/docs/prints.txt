@@ -1,0 +1,931 @@
+=== calendar-2027
+cat: planner
+pop: 100
+print: calendar
+sheet: calendar
+--- en
+slug: calendar-2027-template
+title: Calendar 2027 Template (Printable)
+kw: printable calendar, 2027 calendar, monthly calendar, blank calendar, calendar excel, calendar pdf, plain calendar, yearly planner
+desc: Free printable 2027 calendar: year at a glance plus twelve monthly pages with week numbers. PDF and Excel.
+intro: Thirteen pages: the whole of 2027 on one sheet, then a page for every month with room to write. Weeks start on Monday and carry their ISO week number.
+tips:
+- Print only the pages you need: page 1 is the year, pages 2 to 13 are the months.
+- For the wall, print A4 enlarged to A3 (141%).
+- Need to type events? Use the Excel version, which has one sheet per month.
+- Mark holidays and school breaks first, everything else fits around them.
+faq:
+? Why does the week start on Monday?
+! It follows the international ISO 8601 standard. In the Excel file you can add your own notes to any day.
+? Which weekday is 1 January 2027?
+! A Friday. 2027 is not a leap year, so it has 365 days.
+--- de
+slug: kalender-2027-vorlage
+title: Kalender 2027 Vorlage zum Ausdrucken
+kw: Kalender 2027, Jahreskalender 2027, Monatskalender 2027, Kalender 2027 Excel, Kalender 2027 PDF, Kalender mit Feiertagen, Kalenderwochen 2027
+desc: Kostenloser Kalender 2027 zum Ausdrucken: Jahresübersicht und zwölf Monatsblätter mit Feiertagen und KW. PDF und Excel.
+intro: 13 Seiten: das ganze Jahr 2027 auf einem Blatt, danach jeder Monat mit Platz zum Schreiben. Kalenderwochen und die bundesweiten Feiertage sind eingetragen.
+tips:
+- Drucke nur, was du brauchst: Seite 1 ist das Jahr, Seite 2 bis 13 sind die Monate.
+- Für die Wand vergrößerst du DIN A4 auf A3 (141 %).
+- Möchtest du Termine tippen? Nimm die Excel-Datei mit einem Blatt pro Monat.
+- Trage zuerst Schulferien und die Feiertage deines Bundeslandes ein.
+faq:
+? Welche Feiertage sind enthalten?
+! Die neun bundesweiten: Neujahr, Karfreitag (26.03.), Ostermontag (29.03.), Tag der Arbeit, Christi Himmelfahrt (06.05.), Pfingstmontag (17.05.), Tag der Deutschen Einheit sowie beide Weihnachtstage. Fronleichnam, Allerheiligen und andere gelten nur in einzelnen Ländern.
+? Wie liegen die Feiertage 2027?
+! Eher ungünstig: 1. Mai und 25. Dezember fallen auf einen Samstag, der 3. Oktober und der 26. Dezember auf einen Sonntag. Der beste Brückentag ist Freitag, der 7. Mai, nach Christi Himmelfahrt.
+=== weekly-planner
+cat: planner
+pop: 92
+print: weekly
+--- en
+slug: weekly-planner-template
+title: Weekly Planner Template
+kw: week planning, weekly schedule, schedule template, week planner printable, weekly agenda, weekend planner
+desc: Free printable weekly planner in landscape: seven days, top three goals, to-dos and notes. PDF, undated.
+intro: One landscape page per week. Seven columns, three goals for the week and a list for everything that has no day yet. Undated, so you can start any time.
+tips:
+- Write the three goals before you fill in a single day.
+- Plan 60% of your time at most. The rest fills itself.
+- Take ten minutes on Sunday evening or Monday morning.
+faq:
+? Can I use it digitally?
+! Yes. Open the PDF in a note-taking app on a tablet and write on it.
+? Is there a version with dates?
+! Use our 2027 calendar for dates and this page for the details.
+--- de
+slug: wochenplaner-vorlage
+title: Wochenplaner Vorlage
+kw: Wochenplan zum Ausdrucken, Wochenplan Vorlage, Wochenkalender, Wochenübersicht, Terminplaner
+desc: Kostenloser Wochenplaner zum Ausdrucken im Querformat: sieben Tage, drei Wochenziele, Aufgaben und Notizen. PDF.
+intro: Eine Querformat-Seite pro Woche. Sieben Spalten, drei Ziele und eine Liste für alles, was noch keinen Tag hat. Ohne Datum, also jederzeit nutzbar.
+tips:
+- Schreibe die drei Ziele auf, bevor du einen Tag füllst.
+- Verplane höchstens 60 % deiner Zeit. Der Rest füllt sich von selbst.
+- Nimm dir sonntags oder montags zehn Minuten für den Plan.
+faq:
+? Kann ich den Planer digital nutzen?
+! Ja. Öffne das PDF auf dem Tablet in einer Notiz-App und schreibe direkt darauf.
+? Gibt es ihn mit Datum?
+! Nimm unseren Kalender 2027 für die Termine und dieses Blatt für die Einzelheiten.
+=== daily-planner
+cat: planner
+pop: 77
+print: daily
+--- en
+slug: daily-planner-template
+title: Daily Planner Template
+kw: day planner, daily schedule template, daily planning, day schedule, hourly planner, day plan
+desc: Free printable daily planner from 6 am to 10 pm with top three tasks, meals, water and notes. PDF, undated.
+intro: Hours on the left, everything else on the right: three main tasks, small tasks, meals, water and a line for what went well.
+tips:
+- Block the most important task before noon.
+- Group small tasks into one half-hour slot.
+- Leave gaps between appointments, at least ten minutes.
+faq:
+? How do I create a daily schedule?
+! Enter fixed appointments first, then sleep and meals, then your three main tasks. Small things go into what is left.
+? What if the plan falls apart by ten o'clock?
+! That is normal. Cross it out, draw a line and plan the rest of the day anew in two minutes.
+--- de
+slug: tagesplaner-vorlage
+title: Tagesplaner Vorlage
+kw: Tagesplan zum Ausdrucken, Tagesplan Vorlage, Tagesablauf, Zeitplan Tag, Stundenplan Tag
+desc: Kostenloser Tagesplaner zum Ausdrucken von 6 bis 22 Uhr mit drei Hauptaufgaben, Mahlzeiten und Notizen. PDF.
+intro: Links die Stunden, rechts alles andere: drei Hauptaufgaben, Kleinkram, Mahlzeiten, Trinken und eine Zeile für das, was gut war.
+tips:
+- Lege die wichtigste Aufgabe in den Vormittag.
+- Bündle Kleinkram in einer halben Stunde.
+- Lass zwischen Terminen mindestens zehn Minuten Luft.
+faq:
+? Wie erstelle ich einen Tagesplan?
+! Trage zuerst feste Termine ein, dann Schlaf und Mahlzeiten, danach die drei Hauptaufgaben. Kleinigkeiten kommen in die Lücken.
+? Was tun, wenn der Plan um zehn Uhr hinfällig ist?
+! Das ist normal. Zieh einen Strich und plane den Rest des Tages in zwei Minuten neu.
+=== todo-list
+cat: planner
+pop: 86
+print: todo
+--- en
+slug: to-do-list-template
+title: To-Do List Template
+kw: checklist template, task list, tick list, to do list printable, check list
+desc: Free printable to-do list with priorities, due dates and 24 lines. PDF for A4 and Letter.
+intro: A list that makes you choose: three lines at the top for what must happen today, and 21 below for everything else.
+tips:
+- Start every line with a verb: "call the plumber" instead of "bathroom".
+- If something has been on the list for two weeks, do it, date it or delete it.
+- Do one of the top three before you open your email.
+faq:
+? How many tasks belong on a list?
+! As many as you like, but only three per day at the top.
+? Paper or app?
+! Paper is better for today, an app for things in the future with reminders.
+--- de
+slug: to-do-liste-vorlage
+title: To-do-Liste Vorlage
+kw: Aufgabenliste, Checkliste Vorlage, To Do Liste zum Ausdrucken, Erledigungsliste, Abhakliste
+desc: Kostenlose To-do-Liste zum Ausdrucken mit Priorität, Termin und 24 Zeilen. PDF in DIN A4.
+intro: Eine Liste, die dich zur Auswahl zwingt: oben drei Zeilen für das, was heute sein muss, darunter 21 für alles andere.
+tips:
+- Beginne jede Zeile mit einem Verb: „Klempner anrufen“ statt „Bad“.
+- Steht etwas zwei Wochen auf der Liste, dann erledige, terminiere oder streiche es.
+- Mach eine der drei wichtigen Aufgaben, bevor du deine Mails öffnest.
+faq:
+? Wie viele Aufgaben gehören auf die Liste?
+! So viele du willst, aber oben nur drei pro Tag.
+? Papier oder App?
+! Papier ist besser für heute, eine App für Zukünftiges mit Erinnerung.
+=== habit-tracker
+cat: planner
+pop: 73
+print: habit
+--- en
+slug: habit-tracker-template
+title: Habit Tracker Template
+kw: habits tracker, monthly habit tracker, 75 hard tracker, routine tracker, habit chart
+desc: Free printable habit tracker for one month: 12 habits, 31 days and a line for your reward. PDF, undated.
+intro: One page, one month, up to twelve habits. Fill in a box for every day and watch the chain grow.
+tips:
+- Begin with three habits, not twelve.
+- Tie a new habit to an old one: "after brushing my teeth I stretch".
+- Missing one day is fine. Try not to miss two in a row.
+faq:
+? How long until something becomes a habit?
+! In a well-known London study it took 66 days on average, with a range from 18 to 254. So be patient with yourself.
+? Where should I hang it?
+! Where the habit happens: at the bathroom mirror, on the fridge, next to the bed.
+--- de
+slug: habit-tracker-vorlage
+title: Habit Tracker Vorlage (Gewohnheiten)
+kw: Gewohnheitstracker, Habit Tracker deutsch, Gewohnheiten Tabelle, Habit Tracker zum Ausdrucken, Routine Plan
+desc: Kostenloser Habit Tracker auf Deutsch zum Ausdrucken: 12 Gewohnheiten, 31 Tage und Platz für eine Belohnung. PDF.
+intro: Eine Seite, ein Monat, bis zu zwölf Gewohnheiten. Male für jeden Tag ein Kästchen aus und sieh zu, wie die Kette wächst.
+tips:
+- Beginne mit drei Gewohnheiten, nicht mit zwölf.
+- Verknüpfe Neues mit Altem: „Nach dem Zähneputzen dehne ich mich.“
+- Ein ausgelassener Tag ist kein Problem. Lass nur keine zwei daraus werden.
+faq:
+? Wie lange dauert es, bis etwas zur Gewohnheit wird?
+! In einer bekannten Londoner Studie im Schnitt 66 Tage, mit einer Spanne von 18 bis 254. Hab also Geduld mit dir.
+? Wo hänge ich den Tracker auf?
+! Dort, wo die Gewohnheit stattfindet: am Badspiegel, am Kühlschrank, neben dem Bett.
+=== meal-planner
+cat: planner
+pop: 81
+print: meal
+--- en
+slug: meal-planner-template
+title: Weekly Meal Planner and Shopping List Template
+kw: meal plan, grocery list, shopping list, meal planning, diet plan, eating schedule, grocery shopping list
+desc: Free printable meal planner with a shopping list sorted by supermarket section. Two pages, PDF.
+intro: Page one plans breakfast, lunch and dinner for seven days. Page two is a shopping list in the order you walk through the shop.
+tips:
+- Look into fridge and freezer first and plan those things for Monday and Tuesday.
+- Cook double twice a week and you have two free evenings.
+- Plan one evening for leftovers.
+- Cut the shopping list out and leave the plan on the fridge.
+faq:
+? How much time does meal planning take?
+! About 15 minutes per week. You save at least one extra trip to the shop.
+? Is there space for special diets?
+! Yes, the notes column is meant for that, for example for allergies or for who is not eating at home.
+--- de
+slug: essensplan-einkaufsliste-vorlage
+title: Essensplan und Einkaufsliste Vorlage
+kw: Wochenplan Essen, Speiseplan, Einkaufszettel, Einkaufsliste zum Ausdrucken, Essensplaner, Ernährungsplan
+desc: Kostenloser Essensplan mit Einkaufsliste, sortiert nach Abteilungen im Supermarkt. Zwei Seiten, PDF.
+intro: Seite eins plant Frühstück, Mittag- und Abendessen für sieben Tage. Seite zwei ist eine Einkaufsliste in der Reihenfolge, in der du durch den Laden gehst.
+tips:
+- Schau zuerst in Kühl- und Gefrierschrank und plane diese Sachen für Montag und Dienstag ein.
+- Koche zweimal pro Woche die doppelte Menge, dann hast du zwei freie Abende.
+- Plane einen Abend für Reste.
+- Trenne die Einkaufsliste ab und lass den Plan am Kühlschrank.
+faq:
+? Wie lange dauert die Planung?
+! Etwa 15 Minuten pro Woche. Dafür sparst du mindestens einen Einkauf.
+? Ist Platz für besondere Ernährung?
+! Ja, dafür ist die Spalte Notizen gedacht, etwa für Allergien oder wer nicht mitisst.
+=== lined-paper
+cat: school
+pop: 74
+print: lined
+--- en
+slug: lined-paper-template
+title: Lined Paper Template (Printable)
+kw: line page, lined page, paper with lines, ruled paper, handwriting paper, writing paper
+desc: Free printable lined paper as PDF: wide, medium and narrow ruling plus handwriting lines for beginners. A4 and Letter.
+intro: Four pages in one file: wide, medium and narrow lines and a page with helper lines for children who are learning to write.
+tips:
+- Print at 100%, not "fit to page", so the line spacing is right.
+- Print double-sided and punch holes for a cheap writing pad.
+- Narrow ruling suits fineliners, wide ruling suits fountain pens.
+faq:
+? What is the line spacing?
+! Wide 8.7 mm, medium 7.1 mm, narrow 6.4 mm. These are the common US rulings.
+? Is there a page with a margin?
+! Yes, the first three pages have a margin line on the left.
+--- de
+slug: liniertes-papier-vorlage
+title: Liniertes Papier Vorlage zum Ausdrucken
+kw: Linienpapier, Linienblatt, Lineatur 1, Schreiblinien Grundschule, Blockblatt liniert, Schreibpapier
+desc: Kostenloses liniertes Papier zum Ausdrucken als PDF: weite, normale und enge Linien sowie Schreiblineatur. DIN A4.
+intro: Vier Seiten in einer Datei: weite, normale und enge Linien und eine Seite mit Hilfslinien für Kinder, die schreiben lernen.
+tips:
+- Drucke mit 100 % und nicht mit „An Seite anpassen“, sonst stimmt der Abstand nicht.
+- Beidseitig gedruckt und gelocht wird daraus ein günstiger Schreibblock.
+- Lege ein stark gedrucktes Linienblatt unter weißes Papier, wenn du Briefe schreibst.
+faq:
+? Welchen Abstand haben die Linien?
+! Weit 10 mm, normal 9 mm, eng 7 mm. 9 mm entsprechen etwa einem üblichen linierten Block.
+? Gibt es einen Korrekturrand?
+! Ja, die ersten drei Seiten haben eine Randlinie.
+=== graph-paper
+cat: school
+pop: 72
+print: graph
+--- en
+slug: graph-paper-template
+title: Graph Paper and Dot Grid Template
+kw: grid paper, squared paper, dot grid paper, isometric paper, millimeter paper, bullet journal paper
+desc: Free printable graph paper: 5 mm grid, millimetre paper, dot grid and isometric grid in one PDF. A4 and Letter.
+intro: Four grids in one file: 5 mm squares, millimetre paper, dots for bullet journals and an isometric grid for three-dimensional drawings.
+tips:
+- Print at 100%, then one square really measures 5 mm.
+- The lines are light grey on purpose so your drawing stands out.
+- The isometric grid is great for floor plans, knitting ideas and game maps.
+faq:
+? What is dot grid paper for?
+! Dots guide your hand like squares but almost disappear once the page is full. That is why bullet journals use them.
+? How do I check the scale?
+! Measure ten squares with a ruler. They must be 50 mm long.
+--- de
+slug: kariertes-papier-vorlage
+title: Kariertes Papier und Punktraster Vorlage
+kw: Karopapier, Rechenpapier, Millimeterpapier, Dot Grid Papier, Isometriepapier, Kästchenpapier
+desc: Kostenloses kariertes Papier zum Ausdrucken: 5-mm-Karos, Millimeterpapier, Punktraster und Isometrie. PDF, DIN A4.
+intro: Vier Raster in einer Datei: 5-mm-Karos, Millimeterpapier, Punkte fürs Bullet Journal und ein Isometrie-Raster für räumliche Zeichnungen.
+tips:
+- Drucke mit 100 %, dann misst ein Kästchen wirklich 5 mm.
+- Die Linien sind bewusst hellgrau, damit deine Zeichnung im Vordergrund steht.
+- Das Isometrie-Raster eignet sich auch für Grundrisse und Spielkarten.
+faq:
+? Wofür ist Punktraster gut?
+! Die Punkte führen die Hand wie Kästchen, verschwinden aber fast, sobald die Seite voll ist.
+? Wie prüfe ich den Maßstab?
+! Miss zehn Kästchen mit dem Lineal. Sie müssen 50 mm lang sein.
+=== cornell-notes
+cat: school
+pop: 71
+print: cornell
+--- en
+slug: cornell-notes-template
+title: Cornell Notes Template
+kw: cornell note taking, cornell style notes, note taking template, study notes
+desc: Free printable Cornell notes template with cue column, lined notes area and summary. PDF for A4 and Letter.
+intro: The note-taking method from Cornell University: notes on the right, questions on the left, a summary at the bottom. It turns notes into something you can study with.
+tips:
+- During class, write only in the large field on the right.
+- Within a day, write questions on the left that your notes answer.
+- To revise, cover the right side and answer the questions.
+faq:
+? Who invented the method?
+! Walter Pauk, an education professor at Cornell University, in the 1950s.
+? Does it work for videos and books?
+! Yes, very well. Write the page number or the minute next to the note.
+--- de
+slug: cornell-methode-vorlage
+title: Cornell-Methode Vorlage für Notizen
+kw: Cornell Notizen, Mitschrift Vorlage, Notizblatt, Lernzettel Vorlage, Notizen Methode
+desc: Kostenlose Cornell-Vorlage zum Ausdrucken: Fragenspalte, linierter Notizbereich und Zusammenfassung. PDF.
+intro: Die Notizmethode der Cornell University: rechts Notizen, links Fragen, unten eine Zusammenfassung. So wird aus der Mitschrift Material zum Lernen.
+tips:
+- Schreibe während des Unterrichts nur ins große Feld rechts.
+- Ergänze links innerhalb eines Tages Fragen, die deine Notizen beantworten.
+- Decke beim Wiederholen die rechte Seite ab und beantworte die Fragen.
+faq:
+? Wer hat die Methode erfunden?
+! Walter Pauk, Pädagoge an der Cornell University, in den 1950er-Jahren.
+? Eignet sie sich auch für Videos und Bücher?
+! Ja, sehr gut. Notiere Seite oder Minute gleich dazu.
+=== timetable
+cat: school
+pop: 75
+print: timetable
+--- en
+slug: class-schedule-template
+title: Class Schedule and Timetable Template
+kw: school timetable, class timetable, schedule for students, school schedule printable, college schedule
+desc: Free printable class schedule: one plain and one colourful page with ten periods, Monday to Friday. PDF.
+intro: Two landscape pages, one plain and one in five friendly colours. Ten periods from Monday to Friday, with room for times and rooms.
+tips:
+- Use one colour per subject and the same colour for the folder.
+- Write the room under the subject for the first few weeks.
+- Take a photo of it for your phone's lock screen.
+faq:
+? Is it only for schools?
+! No. It also works for university, courses and training plans.
+? Can I add Saturday?
+! Use the weekly planner instead, which has all seven days.
+--- de
+slug: stundenplan-vorlage
+title: Stundenplan Vorlage zum Ausdrucken
+kw: Stundenplan Schule, Stundenplan ausdrucken, Stundenplan leer, Stundenplan Grundschule, Stundenplan PDF
+desc: Kostenloser Stundenplan zum Ausdrucken: eine schlichte und eine bunte Seite mit zehn Stunden. PDF in DIN A4.
+intro: Zwei Seiten im Querformat, eine schlicht und eine in fünf freundlichen Farben. Zehn Stunden von Montag bis Freitag mit Platz für Uhrzeit und Raum.
+tips:
+- Nimm pro Fach eine Farbe und dieselbe für den Hefter.
+- Schreibe in den ersten Wochen den Raum dazu.
+- Fotografiere den Plan für den Sperrbildschirm.
+faq:
+? Passt der Plan auch für die Uni?
+! Ja, ebenso für Kurse und Trainingspläne. Trage links einfach deine Uhrzeiten ein.
+? Gibt es ihn mit Samstag?
+! Nimm dafür den Wochenplaner, der alle sieben Tage hat.
+=== storyboard
+cat: school
+pop: 76
+print: storyboard
+--- en
+slug: storyboard-template
+title: Storyboard Template
+kw: story board, storyboarding, comic strip template, film storyboard, animation storyboard, movie script
+desc: Free printable storyboard and comic strip template: six 16:9 frames with notes and a comic page. PDF.
+intro: One page for film with six frames in 16:9 and lines for picture, sound and duration, and one for comics with panels of different sizes.
+tips:
+- Draw stick figures. Only position and size matter.
+- Write the shot size next to each frame: wide, medium, close.
+- Check that you know what every scene adds. If not, cut it.
+faq:
+? What is a storyboard good for?
+! It shows before filming whether the story works. Mistakes cost a pencil line instead of a day of shooting.
+? How many frames do I need?
+! For a 30-second clip usually 8 to 15.
+--- de
+slug: storyboard-vorlage
+title: Storyboard und Comic Vorlage
+kw: Comic Vorlage leer, Storyboard zum Ausdrucken, Comicstrip, Storyboard Film, Drehbuch Planung
+desc: Kostenlose Storyboard- und Comic-Vorlage zum Ausdrucken: sechs Bilder in 16:9 mit Notizen und eine Comicseite. PDF.
+intro: Eine Seite für Film mit sechs Bildern in 16:9 und Zeilen für Bild, Ton und Dauer, dazu eine für Comics mit unterschiedlich großen Feldern.
+tips:
+- Strichmännchen reichen. Wichtig sind nur Position und Größe.
+- Schreibe die Einstellung dazu: Totale, Halbnah, Nah.
+- Frag dich bei jeder Szene, was sie beiträgt. Fällt dir nichts ein, streiche sie.
+faq:
+? Wozu brauche ich ein Storyboard?
+! Es zeigt vor dem Dreh, ob die Geschichte funktioniert. Fehler kosten dann einen Bleistiftstrich statt einen Drehtag.
+? Wie viele Bilder brauche ich?
+! Für einen 30-Sekunden-Clip meist 8 bis 15.
+=== venn-diagram
+cat: school
+pop: 63
+print: venn
+--- en
+slug: venn-diagram-template
+title: Venn Diagram Template
+kw: venn diagram printable, two circle venn diagram, three circle venn diagram, compare and contrast
+desc: Free printable Venn diagram with two and three circles and lines for writing. PDF for A4 and Letter.
+intro: Two pages for comparing things: one with two circles and one with three. The overlapping areas are large enough to write in.
+tips:
+- Fill the overlap first. The differences come by themselves.
+- Use at most three circles. Four become unreadable.
+- Good for texts, animals, historical figures and holiday destinations.
+faq:
+? Who invented Venn diagrams?
+! They are named after the English logician John Venn, who described them in 1880.
+? What belongs in the middle?
+! Everything that is true for all of the things you compare.
+--- de
+slug: venn-diagramm-vorlage
+title: Venn-Diagramm Vorlage
+kw: Mengendiagramm, Venn Diagramm leer, Venn Diagramm drei Kreise, Vergleich Diagramm, Schnittmenge
+desc: Kostenloses Venn-Diagramm zum Ausdrucken mit zwei und drei Kreisen und Platz zum Schreiben. PDF in DIN A4.
+intro: Zwei Seiten zum Vergleichen: eine mit zwei Kreisen, eine mit drei. Die Schnittmengen sind groß genug zum Hineinschreiben.
+tips:
+- Fülle zuerst die Schnittmenge. Die Unterschiede ergeben sich dann von selbst.
+- Nimm höchstens drei Kreise. Mit vier wird es unleserlich.
+- Gut geeignet für Texte, Tiere, historische Personen und Reiseziele.
+faq:
+? Woher kommt der Name?
+! Vom englischen Logiker John Venn, der die Diagramme 1880 beschrieb.
+? Was gehört in die Mitte?
+! Alles, was auf sämtliche verglichenen Dinge zutrifft.
+=== bingo
+cat: school
+pop: 70
+print: bingo
+--- en
+slug: bingo-card-template
+title: Bingo Card Template
+kw: bingo cards, bingo board, bingo game, blank bingo, printable bingo, baby shower bingo
+desc: Free printable bingo cards: eight different number cards, a blank card for your own words and a caller's sheet. PDF.
+intro: Eight different number cards, a blank one for your own words and a sheet for the caller to tick off numbers. Cut, shuffle and play.
+tips:
+- Print twice for up to 16 players; two people may then win together.
+- Blank cards are fun for car trips, meetings, weddings and vocabulary.
+- Use dried beans or coins as markers and you can reuse the cards.
+faq:
+? How does bingo work?
+! The caller draws numbers from 1 to 75. Whoever has five in a row, a column or a diagonal first shouts "Bingo!". The middle square is free.
+? Are the cards really different?
+! Yes, all eight are different. Column B holds 1 to 15, I 16 to 30, N 31 to 45, G 46 to 60 and O 61 to 75.
+--- de
+slug: bingo-vorlage
+title: Bingo Vorlage zum Ausdrucken
+kw: Bingokarten, Bingo Karten drucken, Bingo leer, Bingo selbst erstellen, Hochzeitsbingo, Bingo Kinder
+desc: Kostenlose Bingokarten zum Ausdrucken: acht Zahlenkarten, eine leere Karte für eigene Wörter und eine Spielleiterliste.
+intro: Acht verschiedene Zahlenkarten, eine leere für eigene Wörter und eine Liste für die Spielleitung. Ausschneiden, mischen, losspielen.
+tips:
+- Bei bis zu 16 Leuten druckst du alles zweimal. Dann können zwei gemeinsam gewinnen.
+- Leere Karten machen Spaß auf Autofahrten, bei Hochzeiten und zum Vokabellernen.
+- Mit getrockneten Bohnen oder Münzen als Marker kannst du die Karten wiederverwenden.
+faq:
+? Wie funktioniert Bingo?
+! Die Spielleitung zieht Zahlen von 1 bis 75. Wer zuerst fünf in einer Reihe, Spalte oder Diagonale hat, ruft „Bingo!“. Das mittlere Feld ist frei.
+? Sind alle Karten unterschiedlich?
+! Ja, alle acht. Spalte B enthält 1 bis 15, I 16 bis 30, N 31 bis 45, G 46 bis 60 und O 61 bis 75.
+=== fishbone
+cat: projects
+pop: 60
+print: fishbone
+--- en
+slug: fishbone-diagram-template
+title: Fishbone Diagram and Root Cause Analysis Template
+kw: ishikawa chart, cause and effect diagram, root cause analysis, RCA analysis, 5 whys
+desc: Free printable fishbone (Ishikawa) diagram with six cause groups and a 5 Whys sheet. PDF for A4 and Letter.
+intro: Find the cause instead of treating symptoms. Page one collects possible causes in six groups, page two digs deeper with five times "why".
+tips:
+- Write the problem as an observation with a number: "12% of parcels arrive late".
+- Collect first, judge later.
+- Take the two most likely causes to page two.
+- Check the result with data before you change anything.
+faq:
+? What do the six bones stand for?
+! People, method, machine, material, environment and measurement. For services you can rename them.
+? Is it always exactly five whys?
+! No. Stop when you reach a cause you can change.
+--- de
+slug: ishikawa-diagramm-vorlage
+title: Ishikawa-Diagramm (Fischgräte) und 5-Why Vorlage
+kw: Fischgrätendiagramm, Ursache Wirkungs Diagramm, Ursachenanalyse, 5 Why Methode, Fehleranalyse
+desc: Kostenloses Ishikawa-Diagramm zum Ausdrucken mit sechs Ursachengruppen und 5-Why-Blatt. PDF in DIN A4.
+intro: Finde die Ursache, statt Symptome zu behandeln. Seite eins sammelt mögliche Ursachen in sechs Gruppen, Seite zwei fragt fünfmal nach dem Warum.
+tips:
+- Beschreibe das Problem als Beobachtung mit Zahl: „12 % der Pakete kommen zu spät“.
+- Erst sammeln, dann bewerten.
+- Nimm die zwei wahrscheinlichsten Ursachen mit auf Seite zwei.
+- Prüfe das Ergebnis mit Daten, bevor du etwas änderst.
+faq:
+? Wofür stehen die sechs Gräten?
+! Mensch, Methode, Maschine, Material, Mitwelt und Messung, die sogenannten 6 M.
+? Müssen es genau fünf Warum-Fragen sein?
+! Nein. Hör auf, sobald du bei einer Ursache bist, die du ändern kannst.
+=== mind-map
+cat: projects
+pop: 67
+print: mindmap
+--- en
+slug: mind-map-template
+title: Mind Map Template
+kw: idea map, mind mapping, brainstorming template, concept map, bubble map
+desc: Free printable mind map template in landscape with six main branches and 18 sub-branches. PDF and SVG.
+intro: For sorting thoughts before a talk, an essay or a trip. Six coloured branches with three twigs each give you a start.
+tips:
+- One word per branch. Sentences slow you down.
+- Write quickly and tidy up later.
+- Connect related twigs with a dashed line.
+faq:
+? When is a mind map better than a list?
+! When you do not know the order yet. If the order matters, a list is better.
+? Can I edit it on a computer?
+! The SVG file opens in Inkscape, Illustrator, Figma and Canva.
+--- de
+slug: mindmap-vorlage
+title: Mindmap Vorlage
+kw: Mind Map zum Ausdrucken, Mindmap leer, Brainstorming Vorlage, Gedankenkarte, Ideensammlung
+desc: Kostenlose Mindmap-Vorlage zum Ausdrucken im Querformat mit sechs Hauptästen und 18 Zweigen. PDF und SVG.
+intro: Zum Sortieren der Gedanken vor Referat, Aufsatz oder Reise. Sechs farbige Äste mit je drei Zweigen geben dir einen Anfang.
+tips:
+- Ein Wort pro Ast. Sätze bremsen.
+- Schreibe schnell und räume später auf.
+- Verbinde verwandte Zweige mit einer gestrichelten Linie.
+faq:
+? Wann ist eine Mindmap besser als eine Liste?
+! Wenn du die Reihenfolge noch nicht kennst. Kommt es auf die Reihenfolge an, nimm eine Liste.
+? Kann ich sie am Computer bearbeiten?
+! Die SVG-Datei lässt sich in Inkscape, Illustrator, Figma und Canva öffnen.
+=== family-tree
+cat: events
+pop: 90
+print: familytree
+--- en
+slug: family-tree-template
+title: Family Tree Template
+kw: genealogy chart, family tree printable, ancestry chart, blank family tree, pedigree chart
+desc: Free printable family tree: four generations of ancestors, plus a simple tree for children. PDF and SVG.
+intro: Page one holds four generations with name, birth and death. Page two is a simple tree for children with circles for photos or drawings.
+tips:
+- Start with yourself on the left and move back one generation at a time.
+- Use maiden names. They are the key to old records.
+- Ask the oldest relatives first and record the conversation.
+- Mark uncertain dates with a question mark.
+faq:
+? How many ancestors fit on it?
+! Fifteen people: you, two parents, four grandparents and eight great-grandparents.
+? How do I go further back?
+! Print a second sheet for a great-grandparent and start with that person on the left.
+--- de
+slug: stammbaum-vorlage
+title: Stammbaum Vorlage
+kw: Familienstammbaum, Ahnentafel, Stammbaum zum Ausdrucken, Stammbaum leer, Stammbaum Kinder, Ahnenforschung
+desc: Kostenloser Stammbaum zum Ausdrucken: Ahnentafel mit vier Generationen und ein einfacher Baum für Kinder. PDF, SVG.
+intro: Seite eins fasst vier Generationen mit Name, Geburt und Tod. Seite zwei ist ein einfacher Baum für Kinder mit Kreisen für Fotos oder Zeichnungen.
+tips:
+- Beginne links mit dir und gehe Generation für Generation zurück.
+- Trage Geburtsnamen ein. Sie sind der Schlüssel zu alten Akten.
+- Frag zuerst die ältesten Verwandten und nimm das Gespräch auf.
+- Kennzeichne unsichere Daten mit einem Fragezeichen.
+faq:
+? Wie viele Vorfahren passen darauf?
+! 15 Personen: du, zwei Eltern, vier Großeltern und acht Urgroßeltern.
+? Wie komme ich weiter zurück?
+! Drucke für einen Urgroßelternteil ein weiteres Blatt und beginne links mit dieser Person.
+=== christmas-wish-list
+cat: events
+pop: 71
+print: wishlist
+--- en
+slug: christmas-list-template
+title: Christmas Wish List and Gift Planner Template
+kw: christmas list, letter to santa kids, gift list, christmas gift planner, secret santa list
+desc: Free printable Christmas wish list for children and a gift planner with budget for parents. PDF.
+intro: A wish list for children to write or draw on, and a gift planner for adults with idea, budget and tick boxes.
+tips:
+- Let small children draw their wishes or stick on pictures.
+- Set the total budget before you write down ideas.
+- Take notes all year. The best ideas come in July.
+faq:
+? How many wishes fit on the list?
+! Five lines and one large box for the biggest wish. That helps children choose.
+? Can I use it for birthdays?
+! The gift planner works all year round. Just write the occasion at the top.
+--- de
+slug: wunschzettel-vorlage
+title: Wunschzettel und Geschenkeliste Vorlage
+kw: Wunschzettel Weihnachten, Wunschzettel zum Ausdrucken, Geschenkeplaner, Geschenkeliste, Brief ans Christkind
+desc: Kostenloser Wunschzettel zum Ausdrucken für Kinder und Geschenkeplaner mit Budget für Erwachsene. PDF.
+intro: Ein Wunschzettel, auf dem Kinder schreiben oder malen können, und ein Geschenkeplaner für Erwachsene mit Idee, Budget und Kästchen zum Abhaken.
+tips:
+- Kleine Kinder können ihre Wünsche malen oder Bilder aufkleben.
+- Lege zuerst das Gesamtbudget fest, dann die Ideen.
+- Sammle das ganze Jahr über. Die besten Ideen kommen im Juli.
+faq:
+? Wohin schicke ich den Wunschzettel?
+! In Deutschland beantwortet die Deutsche Post in der Adventszeit Briefe, zum Beispiel aus Himmelpfort (16798). Schreibe deinen Absender gut lesbar dazu und achte auf den Einsendeschluss.
+? Passt die Liste auch für Geburtstage?
+! Der Geschenkeplaner funktioniert das ganze Jahr. Schreibe oben einfach den Anlass hin.
+=== gift-tags
+cat: crafts
+pop: 66
+print: tags
+--- en
+slug: gift-tag-template
+title: Gift Tag and Name Tag Template
+kw: gift tags printable, name tag, name badge, place cards, label template, christmas gift tags
+desc: Free printable gift tags and folding place cards: 12 tags and 6 cards per page, with cutting marks. PDF and SVG.
+intro: Page one has twelve gift tags in three designs, page two has six place cards to fold for the table.
+tips:
+- Print on card of at least 160 g/m².
+- Punch the hole before you cut out the tag.
+- Score the fold on the place cards with an empty ballpoint pen.
+faq:
+? How large are the tags?
+! About 5 by 8 cm. The place cards are 8.5 by 4 cm once folded.
+? Can I type names?
+! Open the SVG in Inkscape, Figma or Canva and add text.
+--- de
+slug: geschenkanhaenger-vorlage
+title: Geschenkanhänger und Tischkarten Vorlage
+kw: Geschenkanhänger zum Ausdrucken, Tischkarten Vorlage, Namensschilder, Platzkarten, Etiketten Weihnachten
+desc: Kostenlose Geschenkanhänger und Tischkarten zum Ausdrucken: 12 Anhänger und 6 Karten pro Seite. PDF und SVG.
+intro: Seite eins enthält zwölf Geschenkanhänger in drei Mustern, Seite zwei sechs Tischkarten zum Falten.
+tips:
+- Drucke auf Karton ab 160 g/m².
+- Loche den Anhänger, bevor du ihn ausschneidest.
+- Ritze den Falz der Tischkarten mit einem leeren Kugelschreiber an.
+faq:
+? Wie groß sind die Anhänger?
+! Etwa 5 mal 8 cm. Die Tischkarten sind gefaltet 8,5 mal 4 cm groß.
+? Kann ich Namen am Computer eintragen?
+! Öffne die SVG-Datei in Inkscape, Figma oder Canva und füge Text hinzu.
+=== heart
+cat: crafts
+pop: 85
+print: heart
+--- en
+slug: heart-template
+title: Heart Template (Printable)
+kw: hearts, heart shape, heart outline, printable heart, heart stencil, heart cut out
+desc: Free printable heart template in five sizes from 3 to 17 cm. Cut out, trace or colour in. PDF and SVG.
+intro: One large heart, one page with medium hearts and one with small ones, for cards, garlands, cookies and sewing.
+tips:
+- For a stencil, print on card and cut out the inside.
+- Fold paper in half and trace half a heart to get both sides the same.
+- For felt and fabric, add 5 mm seam allowance.
+faq:
+? How do I change the size?
+! Set a percentage in the print dialogue. 50% halves the width.
+? Does the file work with a cutting machine?
+! Yes. Use the SVG version for Cricut, Silhouette and similar machines.
+--- de
+slug: herz-vorlage
+title: Herz Vorlage zum Ausdrucken
+kw: Herz Schablone, Herz ausschneiden, Herz Umriss, Herz zum Ausmalen, Herz Schnittmuster, Herzen basteln
+desc: Kostenlose Herz-Vorlage zum Ausdrucken in fünf Größen von 3 bis 17 cm. Zum Basteln, Nähen, Ausmalen. PDF, SVG.
+intro: Ein großes Herz, eine Seite mit mittleren und eine mit kleinen Herzen, für Karten, Girlanden, Plätzchen und zum Nähen.
+tips:
+- Für eine Schablone druckst du auf Karton und schneidest das Innere aus.
+- Falte Papier in der Mitte und übertrage ein halbes Herz, dann werden beide Seiten gleich.
+- Gib bei Filz und Stoff 5 mm Nahtzugabe dazu.
+faq:
+? Wie ändere ich die Größe?
+! Stelle im Druckdialog einen Prozentwert ein. 50 % halbiert die Breite.
+? Funktioniert die Datei mit einem Schneideplotter?
+! Ja. Nimm die SVG-Datei, zum Beispiel für Cricut oder Silhouette.
+=== star
+cat: crafts
+pop: 83
+print: star
+--- en
+slug: star-template
+title: Star Template (Printable)
+kw: stars, star shape, star outline, printable star, five point star, star stencil, christmas star
+desc: Free printable star templates with five, six and eight points in several sizes. PDF and SVG for cutting and crafts.
+intro: Three pages: a large five-pointed star, a mix of sizes for garlands, and stars with six and eight points for winter.
+tips:
+- Score along the lines from the tips to the centre and fold them to get a 3D star.
+- Thread small stars on a string with a needle for a garland.
+- For cookies, print on card, cover with clear film and cut around it.
+faq:
+? How do I fold a 3D star?
+! Fold the long lines (tip to centre) outwards and the short ones (inner corner to centre) inwards.
+? Can I use the stars commercially?
+! Yes, also for things you sell.
+--- de
+slug: stern-vorlage
+title: Stern Vorlage zum Ausdrucken
+kw: Stern Schablone, Stern ausschneiden, Sterne basteln, Weihnachtsstern Vorlage, Stern Umriss, Fensterbild Stern
+desc: Kostenlose Stern-Vorlagen zum Ausdrucken mit fünf, sechs und acht Zacken in mehreren Größen. PDF und SVG.
+intro: Drei Seiten: ein großer fünfzackiger Stern, viele Größen für Girlanden und Sterne mit sechs und acht Zacken für den Winter.
+tips:
+- Ritze die Linien von den Spitzen zur Mitte an und falte sie, dann wird der Stern plastisch.
+- Fädle kleine Sterne mit einer Nadel zur Girlande auf.
+- Für Plätzchen auf Karton drucken, mit Folie bekleben und darum herum schneiden.
+faq:
+? Wie falte ich einen 3D-Stern?
+! Die langen Linien (Spitze zur Mitte) nach außen, die kurzen (innere Ecke zur Mitte) nach innen falten.
+? Darf ich die Sterne gewerblich nutzen?
+! Ja, auch für Dinge, die du verkaufst.
+=== snowflake
+cat: crafts
+pop: 88
+print: snowflake
+--- en
+slug: paper-snowflake-template
+title: Paper Snowflake Template
+kw: snowflake design, paper snowflakes, snowflake cut out, snowflake pattern, snowflake outline
+desc: Free printable paper snowflake patterns: fold, cut along the line, unfold. Three designs with folding steps. PDF, SVG.
+intro: Fold a square, lay the wedge pattern on top and cut. Three designs from easy to delicate, plus finished snowflakes to colour or cut out.
+tips:
+- Use thin paper. With normal printer paper, twelve layers become hard to cut.
+- Cut the small inner pieces first and the outer edge last.
+- Iron the finished flake between two sheets of paper to flatten it.
+faq:
+? How do I fold a six-pointed snowflake?
+! Fold the square into a triangle, then in half again. Now fold this triangle into thirds so both sides overlap. Cut off the ends at an angle.
+? Why six points?
+! Because water molecules freeze in a hexagonal lattice. Real snowflakes have six arms.
+--- de
+slug: schneeflocke-vorlage
+title: Schneeflocke Vorlage zum Ausschneiden
+kw: Schneeflocken basteln, Schneeflocken Vorlage, Schneestern Papier, Schneeflocke falten, Fensterbild Winter
+desc: Kostenlose Schneeflocken-Vorlagen: falten, an der Linie schneiden, aufklappen. Drei Muster mit Faltanleitung. PDF, SVG.
+intro: Quadrat falten, Keilmuster auflegen, schneiden. Drei Muster von einfach bis filigran, dazu fertige Schneeflocken zum Ausmalen oder Ausschneiden.
+tips:
+- Nimm dünnes Papier. Bei normalem Druckerpapier lassen sich zwölf Lagen schwer schneiden.
+- Schneide zuerst die kleinen inneren Teile, den Rand zuletzt.
+- Bügle die fertige Flocke zwischen zwei Blättern glatt.
+faq:
+? Wie falte ich eine sechszackige Schneeflocke?
+! Falte das Quadrat zum Dreieck und noch einmal zur Hälfte. Dann faltest du dieses Dreieck so in Drittel, dass beide Seiten übereinanderliegen. Schneide die überstehenden Enden schräg ab.
+? Warum sechs Zacken?
+! Weil Wassermoleküle beim Gefrieren ein sechseckiges Gitter bilden. Echte Schneeflocken haben sechs Arme.
+=== box
+cat: crafts
+pop: 79
+print: box
+--- en
+slug: box-template
+title: Paper Box Template
+kw: gift box template, cube net, box net, folding box, small box printable, 3d box template
+desc: Free printable paper box templates: a cube and a flat gift box with glue tabs and fold lines. PDF and SVG.
+intro: Two boxes to cut and fold: a cube of 5.5 cm and a flat box of 9 by 6 by 2.5 cm, each on one sheet of card.
+tips:
+- Use card of 200 to 300 g/m².
+- Score all dashed lines with a ruler and an empty ballpoint pen before folding.
+- Double-sided tape is cleaner and faster than glue.
+- Paint or stamp it while it is still flat.
+faq:
+? How do I make a larger box?
+! Print enlarged onto A3 or have a copy shop do it. At 141% the cube gets a side of 7.8 cm.
+? Which lines do I cut?
+! Cut the solid lines and fold the dashed ones.
+--- de
+slug: schachtel-vorlage
+title: Schachtel Vorlage zum Basteln
+kw: Geschenkbox basteln, Schachtel falten, Würfel Vorlage, Würfelnetz, Faltschachtel, Box Vorlage
+desc: Kostenlose Schachtel-Vorlagen zum Basteln: Würfel und flache Geschenkbox mit Klebelaschen. PDF und SVG.
+intro: Zwei Schachteln zum Ausschneiden und Falten: ein Würfel mit 5,5 cm und eine flache Box mit 9 mal 6 mal 2,5 cm, je auf einem Bogen Karton.
+tips:
+- Nimm Karton mit 200 bis 300 g/m².
+- Ritze alle gestrichelten Linien vor dem Falten mit Lineal und leerem Kugelschreiber an.
+- Doppelseitiges Klebeband ist sauberer und schneller als Kleber.
+- Bemale oder bestemple die Schachtel, solange sie flach ist.
+faq:
+? Wie wird die Schachtel größer?
+! Vergrößere beim Druck auf A3. Bei 141 % hat der Würfel 7,8 cm Kantenlänge.
+? Welche Linien schneide ich?
+! Durchgezogene Linien schneiden, gestrichelte falten.
+=== envelope
+cat: crafts
+pop: 68
+print: envelope
+--- en
+slug: envelope-template
+title: Envelope Template
+kw: diy envelope, envelope printable, paper envelope, small envelope, money envelope
+desc: Free printable envelope template for cards and notes, one large and two small, with fold lines. PDF and SVG.
+intro: One envelope for folded cards and two small ones for money, seeds or notes. Cut out, fold in the sides, glue, done.
+tips:
+- Old maps, calendar pages and wrapping paper make the nicest envelopes.
+- Fold the side flaps first, then the bottom, the top last.
+- Use a glue stick. Liquid glue makes thin paper wavy.
+faq:
+? What size is the envelope?
+! The large one takes cards up to about 13 by 9 cm, the small ones up to about 8.5 by 5.5 cm, such as business cards.
+? Can I send them by post?
+! Check your postal service's minimum size first. The small ones are usually too small.
+--- de
+slug: briefumschlag-vorlage
+title: Briefumschlag Vorlage zum Basteln
+kw: Umschlag basteln, Briefumschlag falten, Umschlag Schablone, Geldumschlag, kleiner Umschlag Vorlage
+desc: Kostenlose Briefumschlag-Vorlage zum Basteln: ein großer und zwei kleine Umschläge mit Falzlinien. PDF und SVG.
+intro: Ein Umschlag für Karten und zwei kleine für Geld, Samen oder Notizen. Ausschneiden, Seiten einklappen, kleben, fertig.
+tips:
+- Alte Landkarten, Kalenderblätter und Geschenkpapier ergeben die schönsten Umschläge.
+- Falte zuerst die Seiten, dann unten, oben zuletzt.
+- Nimm einen Klebestift. Flüssiger Kleber wellt dünnes Papier.
+faq:
+? Wie groß ist der Umschlag?
+! In den großen passen Karten bis etwa 13 mal 9 cm, in die kleinen bis etwa 8,5 mal 5,5 cm, zum Beispiel Visitenkarten.
+? Kann ich ihn mit der Post verschicken?
+! Der große ist dafür nicht gemacht: Ein Standardbrief muss mindestens 14 mal 9 cm messen. Drucke ihn mit 110 %, dann passt es.
+=== pumpkin
+cat: crafts
+pop: 80
+print: pumpkin
+--- en
+slug: pumpkin-carving-template
+title: Pumpkin Carving Template
+kw: jack o lantern template, halloween pumpkin stencil, pumpkin face, easy pumpkin carving, pumpkin lantern
+desc: Free printable pumpkin carving templates: four faces from easy to scary, one per page. PDF and SVG.
+intro: Four faces, one per page: friendly, surprised, grumpy and scary. Tape on, prick through the outline, cut.
+tips:
+- Open the pumpkin from below. The lid cannot collapse and the light stands straight.
+- Prick along the lines with a needle, take off the paper and join the dots.
+- Cut small details first and large areas last.
+- Rub the cuts with petroleum jelly. The pumpkin lasts longer.
+faq:
+? How long does a carved pumpkin last?
+! About five to ten days outdoors when it is cool. Indoors only two or three.
+? How do I change the size?
+! Measure the pumpkin and set the right percentage in the print dialogue.
+--- de
+slug: kuerbis-schnitzen-vorlage
+title: Kürbis schnitzen Vorlage
+kw: Kürbisgesicht Vorlage, Halloween Kürbis, Kürbis Schablone, Kürbis schnitzen einfach, Kürbislaterne
+desc: Kostenlose Kürbis-Schnitzvorlagen zum Ausdrucken: vier Gesichter von einfach bis gruselig. PDF und SVG.
+intro: Vier Gesichter, je eines pro Seite: freundlich, erschrocken, grimmig und gruselig. Aufkleben, Umriss durchstechen, schneiden.
+tips:
+- Öffne den Kürbis von unten. So fällt der Deckel nicht ein, und das Licht steht gerade.
+- Stich die Linien mit einer Nadel durch, nimm das Papier ab und verbinde die Punkte.
+- Schneide zuerst kleine Details, dann große Flächen.
+- Reibe die Schnittkanten mit Vaseline ein. Der Kürbis hält länger.
+faq:
+? Wie lange hält ein geschnitzter Kürbis?
+! Draußen bei kühlem Wetter etwa fünf bis zehn Tage, drinnen nur zwei bis drei.
+? Wie passe ich die Größe an?
+! Miss den Kürbis und stelle im Druckdialog den passenden Prozentwert ein.
+=== christmas-tree
+cat: crafts
+pop: 78
+print: tree
+--- en
+slug: christmas-tree-template
+title: Christmas Tree Template (Printable)
+kw: xmas tree template, christmas tree outline, christmas tree coloring, christmas tree cut out, tree template
+desc: Free printable Christmas tree templates: one to decorate, one 3D tree to slot together and small ones. PDF and SVG.
+intro: Three pages: a large tree to colour and decorate, a 3D tree made of two parts that slot together, and nine small ones for cards.
+tips:
+- For the 3D tree use firm card and cut the slots as wide as the card is thick.
+- Glue cotton wool, buttons and paper dots onto the large tree.
+- Small trees make lovely tags and window decorations.
+faq:
+? How do I put the 3D tree together?
+! Cut one part from below to the middle and the other from above to the middle. Then slide them into each other.
+? From what age is this suitable?
+! Colouring from three, cutting from five, the 3D tree from about seven years.
+--- de
+slug: tannenbaum-vorlage
+title: Tannenbaum Vorlage zum Ausdrucken
+kw: Weihnachtsbaum Vorlage, Tannenbaum Schablone, Tannenbaum basteln, Weihnachtsbaum ausmalen, Tannenbaum ausschneiden
+desc: Kostenlose Tannenbaum-Vorlagen: zum Schmücken, als 3D-Baum zum Stecken und in Klein für Karten. PDF und SVG.
+intro: Drei Seiten: ein großer Baum zum Ausmalen und Schmücken, ein 3D-Baum aus zwei Teilen zum Stecken und neun kleine für Karten.
+tips:
+- Nimm für den 3D-Baum festen Karton und schneide die Schlitze so breit, wie der Karton dick ist.
+- Klebe Watte, Knöpfe und Papierpunkte auf den großen Baum.
+- Kleine Bäume werden zu Anhängern und Fensterbildern.
+faq:
+? Wie stecke ich den 3D-Baum zusammen?
+! Schneide ein Teil von unten bis zur Mitte ein und das andere von oben bis zur Mitte. Dann schiebst du beide ineinander.
+? Ab welchem Alter eignet sich das?
+! Ausmalen ab drei, Ausschneiden ab fünf, der 3D-Baum ab etwa sieben Jahren.
+=== butterfly
+cat: crafts
+pop: 64
+print: butterfly
+--- en
+slug: butterfly-template
+title: Butterfly Template (Printable)
+kw: butterfly outline, butterfly cut out, butterfly coloring, paper butterfly, butterfly stencil
+desc: Free printable butterfly templates in three sizes to cut out, colour in and hang up. PDF and SVG.
+intro: One large butterfly with wing patterns to colour, and a page with six smaller ones for mobiles, cards and walls.
+tips:
+- Bend the wings upwards along the body and the butterfly looks as if it were flying.
+- Paint one half with thick paint and fold it over. The pattern prints itself.
+- Attach small ones to the wall with a dot of adhesive putty.
+faq:
+? How do I make a mobile?
+! Hang five butterflies at different heights from a branch or an embroidery hoop.
+? Which paper is best?
+! Printer paper for colouring, 120 to 160 g/m² for wall and mobile.
+--- de
+slug: schmetterling-vorlage
+title: Schmetterling Vorlage zum Ausdrucken
+kw: Schmetterling Schablone, Schmetterling basteln, Schmetterling ausmalen, Schmetterling ausschneiden, Fensterbild Schmetterling
+desc: Kostenlose Schmetterling-Vorlagen in drei Größen zum Ausschneiden, Ausmalen und Aufhängen. PDF und SVG.
+intro: Ein großer Schmetterling mit Flügelmuster zum Ausmalen und eine Seite mit sechs kleineren für Mobile, Karten und Wand.
+tips:
+- Biege die Flügel am Körper nach oben, dann sieht es aus, als würde er fliegen.
+- Bemale eine Hälfte mit dicker Farbe und klappe sie um. Das Muster druckt sich von selbst.
+- Kleine Schmetterlinge halten mit einem Punkt Klebeknete an der Wand.
+faq:
+? Wie wird daraus ein Mobile?
+! Hänge fünf Schmetterlinge in unterschiedlicher Höhe an einen Ast oder Stickrahmen.
+? Welches Papier passt?
+! Druckerpapier zum Ausmalen, 120 bis 160 g/m² für Wand und Mobile.
+=== bookmark
+cat: crafts
+pop: 58
+print: bookmark
+--- en
+slug: bookmark-template
+title: Bookmark Template
+kw: printable bookmarks, blank bookmark, bookmark design, reading bookmark, bookmarks to color
+desc: Free printable bookmarks, five per page: patterns to colour, a reading log and blank ones. PDF and SVG.
+intro: Five bookmarks on a page: two with patterns to colour, one reading log, one with a ruler and one blank for your own design.
+tips:
+- Print on card or stick two sheets together.
+- Laminate it and the reading log can be wiped clean and reused.
+- Pull a ribbon through a punched hole.
+faq:
+? How large are the bookmarks?
+! 3.4 by 18 cm each.
+? Can I print on both sides?
+! Yes. Set "flip on short edge" and choose the blank design for the back.
+--- de
+slug: lesezeichen-vorlage
+title: Lesezeichen Vorlage zum Ausdrucken
+kw: Lesezeichen basteln, Lesezeichen ausmalen, Lesezeichen leer, Lesezeichen selbst gestalten, Lesezeichen Kinder
+desc: Kostenlose Lesezeichen zum Ausdrucken, fünf pro Seite: Muster zum Ausmalen, Leseliste, Lineal und leer. PDF, SVG.
+intro: Fünf Lesezeichen auf einer Seite: zwei mit Mustern zum Ausmalen, eines mit Leseliste, eines mit Lineal und ein leeres für deine Ideen.
+tips:
+- Drucke auf Karton oder klebe zwei Blätter zusammen.
+- Laminiert lässt sich die Leseliste abwischen und neu beschriften.
+- Zieh ein Band durch ein gestanztes Loch.
+faq:
+? Wie groß sind die Lesezeichen?
+! Je 3,4 mal 18 cm.
+? Kann ich beidseitig drucken?
+! Ja. Wähle „über kurze Kante spiegeln“ und nimm für die Rückseite das leere Muster.

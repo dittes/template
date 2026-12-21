@@ -1,0 +1,15 @@
+// Icons and share pictures. Run once after a change of the logo: node build/brand.mjs
+import fs from 'node:fs'; import puppeteer from 'puppeteer-core';
+const p = (f) => new URL(f, import.meta.url); for (const d of ['../static', '../static-img']) fs.mkdirSync(p(d), { recursive: true });
+const svg = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32"><rect width="32" height="32" rx="5" fill="#f2c230"/><path d="M8 7h11l5 5v13H8Z" fill="#fff" stroke="#1c2321" stroke-width="1.6" stroke-linejoin="round"/><path d="M12 14h8M16 14v7.5" stroke="#1c2321" stroke-width="2.4" fill="none"/></svg>';
+fs.writeFileSync(p('../static/favicon.svg'), svg);
+const b = await puppeteer.launch({ executablePath: process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true }); const g = await b.newPage();
+for (const [n, s] of [['favicon.png', 96], ['apple-touch-icon.png', 180]]) { await g.setViewport({ width: s, height: s }); await g.setContent(`<body style="margin:0;background:#f2c230">${svg.replace('<svg', `<svg width="${s}" height="${s}" style="display:block"`)}`); await g.screenshot({ path: p(`../static/${n}`).pathname }); }
+const f64 = (f) => fs.readFileSync(p(f)).toString('base64'); const font = f64('../node_modules/@fontsource-variable/schibsted-grotesk/files/schibsted-grotesk-latin-wght-normal.woff2');
+const man = JSON.parse(fs.readFileSync(p('./manifest.json')));
+for (const [l, h, s] of [['en', 'Free templates for Word, Excel, PowerPoint and print', 'No sign-up'], ['de', 'Kostenlose Vorlagen für Word, Excel, PowerPoint und zum Ausdrucken', 'Ohne Anmeldung']]) {
+  const im = (id, st) => `<img src="data:image/webp;base64,${f64(`../../img/${man[`${id}.${l}`].thumb.name}`)}" style="position:absolute;box-shadow:0 16px 36px #0007;${st}">`;
+  await g.setViewport({ width: 1200, height: 630 }); await g.setContent(`<style>@font-face{font-family:S;src:url(data:font/woff2;base64,${font});font-weight:400 900}</style><body style="margin:0;font-family:S;color:#fff"><div style="width:1200px;height:630px;position:relative;overflow:hidden;background:#0b5a49;background-image:linear-gradient(#ffffff14 1px,transparent 1px),linear-gradient(90deg,#ffffff14 1px,transparent 1px);background-size:42px 42px"><p style="position:absolute;left:64px;top:52px;margin:0;font-size:32px;font-weight:750">template<span style="color:#f2c230">.cool</span></p><p style="position:absolute;left:64px;top:150px;width:560px;margin:0;font-size:56px;font-weight:800;line-height:1.06;letter-spacing:-.025em">${h}</p><p style="position:absolute;left:64px;bottom:52px;margin:0;font-size:28px;color:#cfe5dd">${s}</p>${im('resume', 'width:270px;left:640px;top:40px;transform:rotate(-5deg)')}${im('calendar-2027', 'width:430px;left:810px;top:60px;transform:rotate(4deg)')}${im('monthly-budget', 'width:430px;left:760px;top:350px;transform:rotate(-2deg)')}</div>`);
+  await g.evaluate(() => document.fonts.ready); await g.screenshot({ path: p(`../static-img/og-${l}.jpg`).pathname, type: 'jpeg', quality: 84 });
+}
+await b.close();

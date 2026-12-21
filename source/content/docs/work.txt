@@ -1,0 +1,716 @@
+=== resignation-letter
+cat: work
+pop: 98
+style: plain
+--- en
+slug: resignation-letter-template
+title: Resignation Letter Template
+kw: two weeks notice, 2 week notice, letter of resignation, simple resignation letter, resign letter, notice letter, resignation email
+desc: Free resignation letter template for Word and PDF. Short, polite and complete, with your last working day and a handover offer.
+intro: A short, professional resignation letter. It says that you are leaving, when your last day is and that you will hand over your work. More is not needed.
+tips:
+- Check your contract for the notice period before you fill in the date.
+- Tell your manager in person first, then hand over the letter.
+- Leave out criticism. The letter stays in your file for years.
+- Ask for written confirmation of your last day and your remaining leave.
+faq:
+? Do I have to give a reason?
+! Normally not. A simple "I am resigning from my position" is enough.
+? How much notice do I have to give?
+! In the US two weeks are customary, though often not required by law. Elsewhere the contract or the law sets the period, often one month or more.
+? Can I resign by email?
+! In many countries yes, if your contract does not ask for paper. In Germany a resignation by email is invalid: it needs a handwritten signature on paper.
+doc:
+[Your name]
+[Your address]
+
+[Date]
+
+[Manager's name]
+[Company]
+[Company address]
+
+**Resignation**
+
+Dear [Manager's name],
+
+please accept this letter as notice of my resignation from my position as [Job title] at [Company]. My last working day will be [Last working day].
+
+I will finish my open tasks by then and am happy to help train my successor. Please let me know how you would like me to use my remaining [Remaining leave days] days of leave.
+
+Thank you for the opportunities I have had here, and for your support.
+
+Kind regards,
+
+sign: [Your name]
+--- de
+slug: kuendigung-arbeitsvertrag-vorlage
+title: Kündigung Arbeitsvertrag Vorlage (Arbeitnehmer)
+kw: Kündigungsschreiben, Kündigung Arbeitnehmer, Kündigung Muster, Eigenkündigung, Job kündigen, Kündigung schreiben
+desc: Kostenlose Vorlage, um deinen Arbeitsvertrag zu kündigen, in Word und PDF. Mit Bitte um Bestätigung, Resturlaub und Zeugnis.
+intro: Ein kurzes, vollständiges Kündigungsschreiben für Arbeitnehmerinnen und Arbeitnehmer. Es nennt den Termin und bittet um Bestätigung, Resturlaub und Arbeitszeugnis.
+tips:
+- Drucke das Schreiben aus und unterschreibe es von Hand. Eine Kündigung per E-Mail, Fax oder WhatsApp ist nach § 623 BGB unwirksam.
+- Prüfe zuerst die Frist in Vertrag und Tarifvertrag.
+- Lass dir den Empfang auf einer Kopie bestätigen oder schicke den Brief per Einwurf-Einschreiben.
+- Melde dich spätestens drei Monate vor dem Ende arbeitsuchend, bei kürzerer Frist innerhalb von drei Tagen nach Kenntnis.
+- Kündige erst, wenn der neue Vertrag unterschrieben ist.
+faq:
+? Welche Kündigungsfrist gilt für Arbeitnehmer?
+! Gesetzlich vier Wochen zum 15. oder zum Monatsende (§ 622 BGB), in einer vereinbarten Probezeit von höchstens sechs Monaten zwei Wochen. Vertrag oder Tarifvertrag können andere Fristen vorsehen.
+? Muss ich einen Grund nennen?
+! Nein. Bei einer ordentlichen Kündigung brauchst du keinen Grund anzugeben.
+? Was bedeutet „hilfsweise zum nächstmöglichen Termin“?
+! Falls du dich bei der Frist verrechnet hast, bleibt die Kündigung damit wirksam und gilt zum nächsten zulässigen Datum.
+doc:
+[Dein Name]
+[Deine Adresse]
+
+[Arbeitgeber]
+[Personalabteilung oder Ansprechperson]
+[Adresse Arbeitgeber]
+
+> [Ort], [Datum]
+
+**Kündigung meines Arbeitsvertrags vom [Datum des Arbeitsvertrags]**
+
+[Anrede=Sehr geehrte Damen und Herren],
+
+hiermit kündige ich mein Arbeitsverhältnis als [Position] ordentlich und fristgerecht zum [Letzter Arbeitstag], hilfsweise zum nächstmöglichen Termin.
+
+Bitte bestätigen Sie mir den Erhalt dieser Kündigung und das Datum, an dem das Arbeitsverhältnis endet, schriftlich.
+
+Meinen restlichen Urlaub von [Resturlaub] Tagen möchte ich vom [Urlaub von] bis [Urlaub bis] nehmen. Außerdem bitte ich um ein qualifiziertes Arbeitszeugnis.
+
+Vielen Dank für die gute Zusammenarbeit.
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name] (eigenhändige Unterschrift)
+=== job-description
+cat: work
+pop: 77
+style: modern
+--- en
+slug: job-description-template
+title: Job Description Template
+kw: position description, job profile, job specification, job posting, sample job description
+desc: Free job description template for Word and PDF. Tasks, must-haves, pay and process in a form candidates want to read.
+intro: A job description that works as a job ad and as an internal profile. It separates what someone must bring from what they can learn with you.
+tips:
+- List no more than five must-haves. Long wish lists keep good people from applying.
+- Describe a typical week instead of abstract responsibilities.
+- State the pay range. In many places this is now required by law.
+- Use a job title people search for, not an internal one.
+faq:
+? What belongs in a job description?
+! Title, purpose of the role, main tasks, requirements, pay and benefits, place and hours, and how to apply.
+? What is the difference between a job description and a job specification?
+! The description covers the work itself. The specification covers the skills and qualifications a person needs. This template contains both.
+doc:
+# [Job title=Workshop Coordinator (f/m/x)]
+
+|=|2|5|
+| **Team** | [Team] |
+| **Reports to** | [Manager] |
+| **Place** | [Place=Bristol, two days a week from home] |
+| **Hours** | [Hours=Full time, 37.5 hours] |
+| **Pay** | [Pay range=£31,000 – £36,000 a year] |
+| **Start** | [Start date] |
+
+## Why this job exists
+[Purpose=What would go wrong without this person? Two sentences.]
+
+## What you will do
+- [Task 1]
+- [Task 2]
+- [Task 3]
+- [Task 4]
+
+## A typical week
+[Typical week=Monday planning with the team, Tuesday to Thursday on site, Friday follow-up and free time for improvements.]
+
+## What you need
+- [Must-have 1]
+- [Must-have 2]
+- [Must-have 3]
+
+## Nice to have, or you can learn it here
+- [Nice-to-have 1]
+- [Nice-to-have 2]
+
+## What we offer
+- [Benefit 1]
+- [Benefit 2]
+- [Benefit 3]
+
+## How to apply
+Send your resume to [Contact email] by [Closing date]. [Process=First a 20-minute call, then a half-day visit. You will hear from us within a week.]
+--- de
+slug: stellenbeschreibung-vorlage
+title: Stellenbeschreibung Vorlage
+kw: Stellenanzeige Vorlage, Stellenprofil, Tätigkeitsbeschreibung, Aufgabenbeschreibung, Stellenausschreibung
+desc: Kostenlose Vorlage für Stellenbeschreibung und Stellenanzeige in Word und PDF: Aufgaben, Anforderungen, Gehalt, Ablauf.
+intro: Eine Stellenbeschreibung, die sich auch als Anzeige eignet. Sie trennt, was jemand mitbringen muss, von dem, was man bei euch lernen kann.
+tips:
+- Nenne höchstens fünf Muss-Kriterien. Lange Wunschlisten halten gute Leute ab.
+- Beschreibe eine typische Woche statt abstrakter Verantwortlichkeiten.
+- Gib eine Gehaltsspanne an. Das spart beiden Seiten Zeit.
+- Schreibe die Stelle geschlechtsneutral aus, zum Beispiel mit (m/w/d). Das verlangt das AGG.
+faq:
+? Was gehört in eine Stellenbeschreibung?
+! Bezeichnung, Einordnung im Unternehmen, Zweck, Aufgaben, Befugnisse, Anforderungen, Arbeitszeit und Vergütung.
+? Ist eine Stellenbeschreibung Pflicht?
+! Nein. Das Nachweisgesetz verlangt aber, dass Arbeitgeber die Tätigkeit schriftlich oder in Textform kurz beschreiben.
+doc:
+# [Stellenbezeichnung=Werkstattkoordination (m/w/d)]
+
+|=|2|5|
+| **Abteilung** | [Abteilung] |
+| **Berichtet an** | [Vorgesetzte Stelle] |
+| **Vertretung** | [Vertretung] |
+| **Ort** | [Arbeitsort=Bremen, zwei Tage pro Woche mobil] |
+| **Arbeitszeit** | [Arbeitszeit=Vollzeit, 38 Stunden] |
+| **Vergütung** | [Vergütung=38.000 – 44.000 € brutto im Jahr] |
+| **Beginn** | [Beginn] |
+
+## Wozu es diese Stelle gibt
+[Zweck=Was würde ohne diese Person schiefgehen? Zwei Sätze.]
+
+## Deine Aufgaben
+- [Aufgabe 1]
+- [Aufgabe 2]
+- [Aufgabe 3]
+- [Aufgabe 4]
+
+## Eine typische Woche
+[Typische Woche=Montags Planung im Team, dienstags bis donnerstags vor Ort, freitags Nachbereitung.]
+
+## Das bringst du mit
+- [Muss 1]
+- [Muss 2]
+- [Muss 3]
+
+## Schön, aber auch bei uns lernbar
+- [Kann 1]
+- [Kann 2]
+
+## Das bieten wir
+- [Angebot 1]
+- [Angebot 2]
+- [Angebot 3]
+
+## So bewirbst du dich
+Schick deinen Lebenslauf bis zum [Bewerbungsschluss] an [Kontakt E-Mail]. [Ablauf=Zuerst telefonieren wir 20 Minuten, dann laden wir dich zu einem halben Probetag ein.]
+=== job-offer-letter
+cat: work
+pop: 69
+style: plain
+--- en
+slug: job-offer-letter-template
+title: Job Offer Letter Template
+kw: offer letter, letter of offer, employment letter, appointment letter, offer of employment
+desc: Free job offer letter template for Word and PDF with role, pay, start date, conditions and space to accept.
+intro: Send this letter after you have agreed by phone. It sums up the offer on one page and gives the candidate a clear way to say yes.
+tips:
+- Call first, write second. Nobody should learn about an offer from an attachment.
+- State pay with period and currency, and say what is fixed and what is variable.
+- Name every condition, such as references or a work permit.
+- Give the candidate at least a few days to decide.
+faq:
+? Is an offer letter the same as an employment contract?
+! No. It summarises the offer. The contract with all terms usually follows. In some countries an accepted offer can already be binding, so choose your words with care.
+? What if the candidate wants to negotiate?
+! Agree the changes by phone and send an updated letter with a new date.
+doc:
+[Company]
+[Company address]
+
+[Date]
+
+[Candidate name]
+[Candidate address]
+
+**Job offer: [Job title]**
+
+Dear [Candidate name],
+
+we enjoyed meeting you and are delighted to offer you the position of [Job title]. These are the main points:
+
+|=|2|5|
+| **Start date** | [Start date] |
+| **Place of work** | [Place of work] |
+| **Working hours** | [Working hours] |
+| **Pay** | [Pay=gross per month] |
+| **Bonus** | [Bonus=none] |
+| **Annual leave** | [Annual leave] days |
+| **Probation** | [Probation period] |
+| **Reports to** | [Manager] |
+
+This offer depends on [Conditions=two references and proof of your right to work]. You will receive the full contract once you accept.
+
+Please let us know by [Reply date]. You can sign below or simply call [Contact person] on [Phone].
+
+We look forward to working with you.
+
+Kind regards,
+
+[Sender name]
+[Sender position]
+
+----
+
+I accept this offer.
+
+sign: Date | [Candidate name]
+--- de
+slug: jobangebot-zusage-vorlage
+title: Jobangebot und Zusage an Bewerber Vorlage
+kw: Zusage Bewerber, Stellenangebot Schreiben, Einstellungszusage, Arbeitsangebot, Bewerber Zusage Muster
+desc: Kostenlose Vorlage für das Jobangebot an Bewerber in Word und PDF: Konditionen auf einer Seite, mit Rückmeldefrist.
+intro: Dieses Schreiben geht nach dem Telefonat raus. Es fasst die Konditionen auf einer Seite zusammen und macht die Zusage leicht.
+tips:
+- Erst anrufen, dann schreiben. Ein Angebot sollte niemand aus einem Anhang erfahren.
+- Nenne das Gehalt mit Zeitraum und trenne feste von variablen Teilen.
+- Schreibe Bedingungen ausdrücklich dazu, etwa eine Arbeitserlaubnis.
+- Gib ein paar Tage Bedenkzeit.
+faq:
+? Ist ein Jobangebot schon ein Arbeitsvertrag?
+! Es kann einer werden: Arbeitsverträge sind auch ohne Schriftform wirksam, wenn sich beide über die wesentlichen Punkte einig sind. Schreib deshalb dazu, wenn erst der unterschriebene Vertrag gelten soll. Diese Vorlage tut das.
+? Kann ich das Angebot wieder zurückziehen?
+! Eine verbindliche Zusage lässt sich nicht folgenlos zurückziehen. Versende das Schreiben erst, wenn alle internen Freigaben da sind.
+doc:
+[Unternehmen]
+[Adresse Unternehmen]
+
+[Name Bewerber/in]
+[Adresse Bewerber/in]
+
+> [Ort], [Datum]
+
+**Unser Angebot für die Stelle [Stelle]**
+
+[Anrede=Liebe Frau Sander],
+
+das Gespräch mit Ihnen hat uns überzeugt, und wir möchten Sie gern als [Stelle] gewinnen. Die wichtigsten Punkte im Überblick:
+
+|=|2|5|
+| **Beginn** | [Beginn] |
+| **Arbeitsort** | [Arbeitsort] |
+| **Arbeitszeit** | [Arbeitszeit] |
+| **Gehalt** | [Gehalt=brutto pro Monat] |
+| **Bonus** | [Bonus=keiner] |
+| **Urlaub** | [Urlaubstage] Tage im Jahr |
+| **Probezeit** | [Probezeit=sechs Monate] |
+| **Berichtet an** | [Vorgesetzte Person] |
+
+[Bedingungen=Voraussetzung ist eine gültige Arbeitserlaubnis.] Verbindlich wird die Zusammenarbeit mit dem Arbeitsvertrag, den wir Ihnen nach Ihrer Rückmeldung zuschicken.
+
+Bitte geben Sie uns bis zum [Rückmeldung bis] Bescheid, gern auch telefonisch bei [Ansprechperson] unter [Telefon].
+
+Wir freuen uns auf Sie.
+
+Mit freundlichen Grüßen
+
+[Absender]
+[Position Absender]
+=== employment-certificate
+cat: work
+pop: 59
+style: plain
+--- en
+slug: employment-verification-letter-template
+title: Employment Verification Letter Template
+kw: certificate of employment, employment certification, work verification letter, proof of employment, letter of confirmation of employment, experience letter
+desc: Free employment verification letter for employers, in Word and PDF. Confirms role, dates and salary for landlords or banks.
+intro: Landlords, banks and visa offices often ask for proof of employment. As an employer you can issue it with this half-page letter.
+tips:
+- Only state what your records show. Leave out opinions about performance.
+- Include the salary only if the employee has agreed in writing.
+- Use your letterhead and name a person who can confirm the letter.
+- Date it. Most offices accept letters that are up to three months old.
+faq:
+? Who issues this letter?
+! The employer, usually the HR department or the owner. Employees cannot write it for themselves.
+? Is it the same as a reference?
+! No. It confirms facts such as role and dates. A reference also judges the work.
+doc:
+[Company]
+[Company address]
+[Company phone and email]
+
+[Date]
+
+**Employment verification**
+
+To whom it may concern,
+
+we confirm that [Employee name], born on [Date of birth], has been employed by [Company] since [Start date].
+
+|=|2|4|
+| **Position** | [Job title] |
+| **Type of contract** | [Contract type=Permanent] |
+| **Weekly hours** | [Weekly hours] |
+| **Gross salary** | [Gross salary=Only with the employee's consent] |
+| **Status** | [Status=No notice has been given] |
+
+This letter is issued at the request of the employee for [Purpose=presentation to a landlord].
+
+For questions, please contact [Contact person] on [Contact phone].
+
+Yours faithfully,
+
+sign: [Signatory name], [Signatory position]
+--- de
+slug: arbeitsbescheinigung-vorlage
+title: Arbeitsbescheinigung Vorlage
+kw: Bescheinigung Arbeitgeber, Arbeitgeberbescheinigung, Beschäftigungsnachweis, Arbeitsnachweis Vermieter, Tätigkeitsnachweis
+desc: Kostenlose Vorlage für eine Arbeitgeberbescheinigung in Word und PDF, etwa für Vermieter, Bank, Kita oder Behörde.
+intro: Vermieter, Banken, Kitas und Behörden verlangen oft einen Nachweis über die Beschäftigung. Mit dieser halben Seite stellst du ihn als Arbeitgeber aus.
+tips:
+- Bescheinige nur, was in der Personalakte steht. Bewertungen gehören ins Zeugnis.
+- Nenne das Gehalt nur mit Einverständnis der beschäftigten Person.
+- Verwende Briefpapier und nenne eine Person für Rückfragen.
+- Setze ein aktuelles Datum. Viele Stellen akzeptieren höchstens drei Monate alte Bescheinigungen.
+faq:
+? Gilt diese Vorlage auch für das Arbeitslosengeld?
+! Nein. Die Arbeitsbescheinigung nach § 312 SGB III übermittelt der Arbeitgeber elektronisch an die Agentur für Arbeit.
+? Wer darf die Bescheinigung ausstellen?
+! Der Arbeitgeber, also Personalabteilung oder Geschäftsführung. Beschäftigte können sie sich nicht selbst ausstellen.
+doc:
+[Unternehmen]
+[Adresse Unternehmen]
+[Telefon und E-Mail]
+
+> [Ort], [Datum]
+
+**Arbeitgeberbescheinigung**
+
+Hiermit bestätigen wir, dass [Name der beschäftigten Person], geboren am [Geburtsdatum], seit dem [Beschäftigt seit] bei uns beschäftigt ist.
+
+|=|2|4|
+| **Tätigkeit** | [Tätigkeit] |
+| **Vertragsart** | [Vertragsart=Unbefristet] |
+| **Wochenstunden** | [Wochenstunden] |
+| **Bruttogehalt** | [Bruttogehalt=Nur mit Einverständnis] |
+| **Status** | [Status=Ungekündigt] |
+
+Die Bescheinigung wird auf Wunsch der beschäftigten Person ausgestellt, zur Vorlage bei [Zweck=einem Vermieter].
+
+Für Rückfragen steht [Ansprechperson] unter [Telefon Ansprechperson] zur Verfügung.
+
+sign: [Name], [Position], Stempel
+=== onboarding-plan
+cat: work
+pop: 48
+style: modern
+--- en
+slug: onboarding-plan-template
+title: Employee Onboarding Plan Template
+kw: onboarding checklist, new employee checklist, 90 day plan, 30 60 90 day plan, staff onboarding
+desc: Free onboarding plan for Word and PDF: a checklist before day one, the first week and a 30-60-90 day plan.
+intro: From the signed contract to the end of probation: a checklist for the first days and a 30-60-90 day plan with goals for both sides.
+tips:
+- Order laptop, keys and accounts at least two weeks ahead.
+- Name a buddy who is not the manager.
+- Plan a small, real task for the first week. Reading documents for five days is frustrating.
+- Fix the feedback dates on day one, not "when there is time".
+faq:
+? How long does onboarding take?
+! Paperwork is done in a week. Until someone works fully on their own, three to six months are normal.
+? What is a 30-60-90 day plan?
+! It sets goals for the first three months: learn in month one, contribute in month two, take over in month three.
+doc:
+# Onboarding plan for [New employee]
+
+|=|2|3|2|3|
+| **Role** | [Job title] | **First day** | [First day] |
+| **Manager** | [Manager] | **Buddy** | [Buddy] |
+
+## Before the first day
+[ ] Contract signed and filed
+[ ] Computer, phone and keys ordered
+[ ] Email and system accounts created
+[ ] Desk or home office kit ready
+[ ] Team informed, buddy asked
+[ ] Welcome email with time, place and contact sent
+
+## Day one
+[ ] Welcome and tour
+[ ] Accounts and equipment tested
+[ ] Safety and data protection briefing
+[ ] Lunch with the team
+[ ] Plan for the first week discussed
+
+## First week
+[ ] Meet the most important contacts: [Key contacts]
+[ ] First own task: [First task]
+[ ] Short talk with the manager on Friday
+
+## 30-60-90 days
+| | Goals | Done when | Talk on |
+|=|1|4|3|2|
+| **30** | [Goals 30=Know people, products and processes] | [Check 30] | [Date 30] |
+| **60** | [Goals 60=Work on own tasks with support] | [Check 60] | [Date 60] |
+| **90** | [Goals 90=Own an area of responsibility] | [Check 90] | [Date 90] |
+
+## Questions for every feedback talk
+- What is going well?
+- What was different from what you expected?
+- What do you need from us?
+--- de
+slug: einarbeitungsplan-vorlage
+title: Einarbeitungsplan Vorlage
+kw: Onboarding Checkliste, Onboarding Plan, Einarbeitung neuer Mitarbeiter, 30-60-90-Tage-Plan, Checkliste neuer Mitarbeiter
+desc: Kostenloser Einarbeitungsplan für Word und PDF: Checkliste vor dem Start, erste Woche und 30-60-90-Tage-Plan.
+intro: Vom unterschriebenen Vertrag bis zum Ende der Probezeit: eine Checkliste für die ersten Tage und ein 30-60-90-Tage-Plan mit Zielen.
+tips:
+- Bestelle Laptop, Schlüssel und Zugänge mindestens zwei Wochen vorher.
+- Benenne eine Patin oder einen Paten außerhalb der Führungslinie.
+- Plane für die erste Woche eine kleine, echte Aufgabe ein.
+- Lege die Feedbackgespräche am ersten Tag fest, nicht erst, „wenn mal Zeit ist“.
+faq:
+? Wie lange dauert eine Einarbeitung?
+! Die Formalitäten sind in einer Woche erledigt. Bis jemand selbstständig arbeitet, vergehen meist drei bis sechs Monate.
+? Wann ist das letzte Gespräch sinnvoll?
+! Einige Wochen vor Ende der Probezeit. Dann bleibt beiden Seiten Zeit für eine Entscheidung.
+doc:
+# Einarbeitungsplan für [Neue Person]
+
+|=|2|3|2|3|
+| **Stelle** | [Stelle] | **Erster Tag** | [Erster Tag] |
+| **Führungskraft** | [Führungskraft] | **Pate/Patin** | [Pate oder Patin] |
+
+## Vor dem ersten Tag
+[ ] Vertrag unterschrieben und abgelegt
+[ ] Computer, Telefon und Schlüssel bestellt
+[ ] E-Mail und Zugänge eingerichtet
+[ ] Arbeitsplatz vorbereitet
+[ ] Team informiert, Pate oder Patin angefragt
+[ ] Willkommensmail mit Uhrzeit, Ort und Kontakt verschickt
+
+## Erster Tag
+[ ] Begrüßung und Rundgang
+[ ] Zugänge und Geräte getestet
+[ ] Unterweisung Arbeitsschutz und Datenschutz
+[ ] Gemeinsames Mittagessen
+[ ] Plan für die erste Woche besprochen
+
+## Erste Woche
+[ ] Wichtige Kontakte kennengelernt: [Wichtige Kontakte]
+[ ] Erste eigene Aufgabe: [Erste Aufgabe]
+[ ] Kurzes Gespräch mit der Führungskraft am Freitag
+
+## 30-60-90 Tage
+| | Ziele | Erreicht, wenn | Gespräch |
+|=|1|4|3|2|
+| **30** | [Ziele 30=Menschen, Produkte und Abläufe kennen] | [Prüfung 30] | [Datum 30] |
+| **60** | [Ziele 60=Eigene Aufgaben mit Unterstützung] | [Prüfung 60] | [Datum 60] |
+| **90** | [Ziele 90=Eigener Verantwortungsbereich] | [Prüfung 90] | [Datum 90] |
+
+## Fragen für jedes Gespräch
+- Was läuft gut?
+- Was ist anders als erwartet?
+- Was brauchst du von uns?
+=== performance-review
+cat: work
+pop: 50
+style: modern
+--- en
+slug: performance-review-template
+title: Performance Review Template
+kw: employee evaluation, annual review, appraisal form, staff review, feedback talk
+desc: Free performance review template for Word and PDF with preparation for both sides, goals and agreed next steps.
+intro: A two-page guide for an annual or half-year review. Both sides fill in the first part beforehand, so the talk itself can be about the differences.
+tips:
+- Send the form a week ahead and fill it in separately.
+- Talk about what happened, not about character: "The report came two days late" instead of "You are unreliable".
+- Let the employee speak first.
+- Agree on no more than three goals and check them after three months.
+faq:
+? How often should reviews take place?
+! A long one once or twice a year, plus short monthly talks. Nothing in the annual review should come as a surprise.
+? Should pay be part of the review?
+! Better plan a separate date. As soon as money is on the table, nobody talks openly about mistakes.
+doc:
+# Performance review
+
+|=|2|3|2|3|
+| **Employee** | [Employee] | **Manager** | [Manager] |
+| **Period** | [Review period] | **Date of talk** | [Date] |
+
+## 1. Looking back (both prepare)
+| Question | Employee | Manager |
+|=|2|3|3|
+| What went really well? | [Employee: went well] | [Manager: went well] |
+| What was difficult? | [Employee: difficult] | [Manager: difficult] |
+| What did we learn? | [Employee: learned] | [Manager: learned] |
+
+## 2. Goals from last time
+| Goal | Reached? | Why, or why not |
+|=|3|2|4|
+| [Old goal 1] | [Status 1] | [Reason 1] |
+| [Old goal 2] | [Status 2] | [Reason 2] |
+
+## 3. Working together
+What should the manager keep doing, start doing and stop doing? [Feedback for manager]
+
+## 4. Looking ahead
+**Interests and strengths to use more:** [Strengths]
+**Training and support:** [Training]
+
+## 5. New goals
+| Goal | How we measure it | By when |
+|=|4|3|2|
+| [New goal 1] | [Measure 1] | [Deadline 1] |
+| [New goal 2] | [Measure 2] | [Deadline 2] |
+| [New goal 3] | [Measure 3] | [Deadline 3] |
+
+**Next check-in:** [Next check-in]
+
+sign: Employee | Manager
+--- de
+slug: mitarbeitergespraech-vorlage
+title: Mitarbeitergespräch Vorlage
+kw: Jahresgespräch, Mitarbeitergespräch Leitfaden, Beurteilungsbogen, Zielvereinbarung, Feedbackgespräch
+desc: Kostenlose Vorlage fürs Mitarbeitergespräch in Word und PDF: Vorbereitung für beide Seiten, Ziele und Vereinbarungen.
+intro: Ein Leitfaden für Jahres- oder Halbjahresgespräche. Beide Seiten füllen den ersten Teil vorher aus, damit im Gespräch Zeit für die Unterschiede bleibt.
+tips:
+- Verschicke den Bogen eine Woche vorher und füllt ihn getrennt aus.
+- Sprich über Beobachtungen, nicht über Eigenschaften: „Der Bericht kam zwei Tage später“ statt „Du bist unzuverlässig“.
+- Lass die Mitarbeiterin oder den Mitarbeiter zuerst reden.
+- Vereinbart höchstens drei Ziele und schaut nach drei Monaten wieder darauf.
+faq:
+? Muss ich den Gesprächsbogen unterschreiben?
+! Eine Pflicht gibt es nicht. Die Unterschrift bestätigt nur, dass das Gespräch stattgefunden hat, nicht, dass man allem zustimmt.
+? Darf der Betriebsrat dabei sein?
+! Geht es um die Beurteilung der Leistung oder die berufliche Entwicklung, dürfen Beschäftigte nach § 82 BetrVG ein Mitglied des Betriebsrats hinzuziehen.
+doc:
+# Mitarbeitergespräch
+
+|=|2|3|2|3|
+| **Mitarbeiter/in** | [Mitarbeiter/in] | **Führungskraft** | [Führungskraft] |
+| **Zeitraum** | [Zeitraum] | **Datum** | [Datum] |
+
+## 1. Rückblick (beide bereiten vor)
+| Frage | Mitarbeiter/in | Führungskraft |
+|=|2|3|3|
+| Was lief richtig gut? | [Mitarbeiter: lief gut] | [Führungskraft: lief gut] |
+| Was war schwierig? | [Mitarbeiter: schwierig] | [Führungskraft: schwierig] |
+| Was haben wir gelernt? | [Mitarbeiter: gelernt] | [Führungskraft: gelernt] |
+
+## 2. Ziele vom letzten Mal
+| Ziel | Erreicht? | Warum, warum nicht |
+|=|3|2|4|
+| [Altes Ziel 1] | [Stand 1] | [Grund 1] |
+| [Altes Ziel 2] | [Stand 2] | [Grund 2] |
+
+## 3. Zusammenarbeit
+Was soll die Führungskraft beibehalten, anfangen und lassen? [Feedback an Führungskraft]
+
+## 4. Ausblick
+**Stärken und Interessen, die mehr Raum bekommen sollen:** [Stärken]
+**Weiterbildung und Unterstützung:** [Weiterbildung]
+
+## 5. Neue Ziele
+| Ziel | Woran wir es messen | Bis wann |
+|=|4|3|2|
+| [Neues Ziel 1] | [Messung 1] | [Termin 1] |
+| [Neues Ziel 2] | [Messung 2] | [Termin 2] |
+| [Neues Ziel 3] | [Messung 3] | [Termin 3] |
+
+**Nächster Zwischenstand:** [Zwischenstand]
+
+sign: Mitarbeiter/in | Führungskraft
+=== vacation-request
+cat: work
+pop: 47
+style: modern
+--- en
+slug: leave-request-form-template
+title: Leave Request Form Template
+kw: vacation request form, holiday request form, time off request, annual leave form
+desc: Free leave request form for Word and PDF. Dates, cover person and approval on half a page.
+intro: A simple form for annual leave, unpaid leave and special leave. Employee, cover person and manager all sign the same sheet.
+tips:
+- Count working days, not calendar days.
+- Talk to your cover person before you hand in the form.
+- Book travel only after the leave is approved.
+- Keep a signed copy.
+faq:
+? How early should I ask for leave?
+! Your company may set a rule. Without one, ask at least twice as far ahead as the leave is long, and much earlier for school holidays.
+? Can a leave request be refused?
+! Usually only for good reasons, such as clashing requests or urgent work. Details depend on your country and contract.
+doc:
+# Leave request
+
+|=|2|5|
+| **Name** | [Your name] |
+| **Department** | [Department] |
+| **From** (first day off) | [First day off] |
+| **Until** (last day off) | [Last day off] |
+| **Working days** | [Working days] |
+| **Days left afterwards** | [Days left] |
+
+**Type of leave**
+[ ] Annual leave
+[ ] Unpaid leave
+[ ] Special leave, reason: [Reason for special leave]
+[ ] Time off in lieu of overtime
+
+**Covered by** [Cover person]
+
+sign: Date, employee | Date, cover person
+
+----
+
+**Decision**
+[ ] Approved
+[ ] Not approved, reason: [Reason for refusal]
+
+sign: Date, manager
+--- de
+slug: urlaubsantrag-vorlage
+title: Urlaubsantrag Vorlage
+kw: Urlaubsantrag Formular, Urlaubsantrag Word, Urlaubsschein, Sonderurlaub Antrag, Urlaub beantragen
+desc: Kostenloser Urlaubsantrag als Word- und PDF-Formular. Zeitraum, Vertretung und Genehmigung auf einer halben Seite.
+intro: Ein einfaches Formular für Erholungsurlaub, Sonderurlaub und unbezahlten Urlaub. Antrag, Vertretung und Genehmigung stehen auf einem Blatt.
+tips:
+- Zähle Arbeitstage, nicht Kalendertage.
+- Sprich mit deiner Vertretung, bevor du den Antrag abgibst.
+- Buche erst nach der Genehmigung.
+- Bewahre eine unterschriebene Kopie auf.
+faq:
+? Wie viel Urlaub steht mir gesetzlich zu?
+! Mindestens 24 Werktage bei einer Sechstagewoche, also 20 Arbeitstage bei fünf Tagen pro Woche (§ 3 BUrlG). Viele Verträge sehen mehr vor.
+? Darf der Arbeitgeber den Antrag ablehnen?
+! Nur bei dringenden betrieblichen Belangen oder wenn Urlaubswünsche anderer Beschäftigter sozial vorgehen (§ 7 BUrlG).
+doc:
+# Urlaubsantrag
+
+|=|2|5|
+| **Name** | [Dein Name] |
+| **Abteilung** | [Abteilung] |
+| **Erster Urlaubstag** | [Erster Urlaubstag] |
+| **Letzter Urlaubstag** | [Letzter Urlaubstag] |
+| **Arbeitstage** | [Anzahl Arbeitstage] |
+| **Resturlaub danach** | [Resturlaub] |
+
+**Art des Urlaubs**
+[ ] Erholungsurlaub
+[ ] Unbezahlter Urlaub
+[ ] Sonderurlaub, Grund: [Grund Sonderurlaub]
+[ ] Freizeitausgleich für Überstunden
+
+**Vertretung** [Vertretung]
+
+sign: Datum, Antragsteller/in | Datum, Vertretung
+
+----
+
+**Entscheidung**
+[ ] Genehmigt
+[ ] Abgelehnt, Grund: [Grund der Ablehnung]
+
+sign: Datum, Vorgesetzte

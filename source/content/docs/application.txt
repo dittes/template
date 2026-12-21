@@ -1,0 +1,699 @@
+=== resume
+cat: application
+pop: 99
+style: resume
+--- en
+slug: resume-template
+title: Resume Template
+kw: resume format, simple resume, professional resume, ATS friendly resume, resume word, free resume builder, resume with experience, harvard resume
+desc: Free ATS-friendly resume template for Word and PDF. One column, no text boxes, easy to read for people and software.
+intro: A classic one-page resume in a single column. There are no text boxes, icons or graphics, so applicant tracking systems can read every word.
+tips:
+- Start each bullet with a verb and end it with a result: "Cut delivery errors by 30% in six months."
+- Move the experience that fits the job to the top of each list. You do not have to give every job the same space.
+- Use the words from the job ad where they are true for you. Software and recruiters both look for them.
+- One page is enough for up to ten years of experience.
+- Save the file as Firstname-Lastname-Resume.pdf.
+faq:
+? What makes a resume ATS friendly?
+! One column, normal headings such as "Experience" and "Education", standard fonts and real text instead of images. This template follows all four.
+? Should I add a photo?
+! Not in the US, Canada, the UK, Ireland or Australia. In parts of Europe and Asia a photo is common but rarely required.
+? Should I send Word or PDF?
+! PDF, unless the ad asks for Word. The layout stays the same on every device.
+doc:
+# [Your name=Jordan Ellis]
+[City=Denver, CO] | [Phone=(303) 555-0142] | [Email=jordan.ellis@example.com] | [LinkedIn or website=linkedin.com/in/example]
+
+## Summary
+[Summary=Operations coordinator with six years in logistics. Known for calm planning in busy seasons and for processes that other people actually use. Looking for a team lead role.]
+
+## Experience
+|~|5|2|
+| **[Job title 1=Operations Coordinator]**, [Company 1=Summit Freight] | [Dates 1=2022 – today] |
+- [Result 1=Planned daily routes for 24 drivers and cut late deliveries by 30%]
+- [Result 2=Introduced a shared fault log that halved repeat breakdowns]
+- [Result 3=Trained five new colleagues]
+
+|~|5|2|
+| **[Job title 2=Dispatch Assistant]**, [Company 2=Parcel Point] | [Dates 2=2020 – 2022] |
+- [Result 4=Handled 80 customer calls a day with a 95% first-call solution rate]
+- [Result 5=Rebuilt the shift plan in Excel and saved four hours a week]
+
+## Education
+|~|5|2|
+| **[Degree=B.A. Business Administration]**, [School=Colorado State University] | [Education dates=2016 – 2020] |
+
+## Skills
+**Tools:** [Tools=Excel, SAP TM, Google Workspace]
+**Languages:** [Languages=English (native), Spanish (fluent)]
+**Certificates:** [Certificates=Lean Six Sigma Yellow Belt]
+--- de
+slug: lebenslauf-vorlage
+title: Lebenslauf Vorlage
+kw: tabellarischer Lebenslauf, Lebenslauf Word, Lebenslauf Muster, CV Vorlage, Bewerbung Lebenslauf, Lebenslauf kostenlos, resume
+desc: Kostenlose Vorlage für den tabellarischen Lebenslauf in Word und PDF. Klar gegliedert und gut lesbar für Bewerbungssoftware.
+intro: Ein klassischer tabellarischer Lebenslauf: links die Zeiträume, rechts die Stationen, das Neueste zuerst. Ohne Textfelder und Grafiken, damit ihn auch Bewerbungssoftware sauber einlesen kann.
+tips:
+- Beginne mit der aktuellen Station und gehe rückwärts vor.
+- Nenne pro Station zwei bis vier Ergebnisse statt einer Aufgabenliste: „Lieferverzug um 30 % gesenkt“.
+- Schreibe Zeiträume mit Monat und Jahr. Reine Jahreszahlen wirken, als solle eine Lücke verdeckt werden.
+- Erkläre längere Lücken kurz und sachlich, zum Beispiel mit Elternzeit, Weiterbildung oder Pflege.
+- Speichere die Datei als Vorname-Nachname-Lebenslauf.pdf.
+faq:
+? Gehört ein Foto in den Lebenslauf?
+! Es ist freiwillig. Arbeitgeber dürfen es in Deutschland nicht verlangen. Wenn du eines verwenden möchtest, setze es in Word oben rechts ein.
+? Muss ich Geburtsdatum und Familienstand angeben?
+! Nein. Beides ist freiwillig und wird immer häufiger weggelassen.
+? Muss der Lebenslauf unterschrieben sein?
+! Vorgeschrieben ist das nicht. Ort, Datum und Unterschrift sind in Deutschland aber noch verbreitet, deshalb ist die Zeile in der Vorlage enthalten.
+doc:
+# [Dein Name=Jana Ellermann]
+[Straße und Ort=Lindenallee 8, 50667 Köln] | [Telefon=0151 23456789] | [E-Mail=jana.ellermann@example.com]
+
+## Kurzprofil
+[Kurzprofil=Disponentin mit sechs Jahren Erfahrung in der Logistik. Plant auch in der Hochsaison ruhig und zuverlässig. Sucht eine Aufgabe mit Teamverantwortung.]
+
+## Berufserfahrung
+|~|2|6|
+| [Zeitraum 1=03/2022 – heute] | **[Stelle 1=Disponentin]**, [Firma 1=Rheinfracht GmbH, Köln] // [Ergebnis 1=Tägliche Tourenplanung für 24 Fahrerinnen und Fahrer] // [Ergebnis 2=Verspätete Lieferungen um 30 % gesenkt] // [Ergebnis 3=Einarbeitung von fünf neuen Teammitgliedern] |
+| [Zeitraum 2=08/2020 – 02/2022] | **[Stelle 2=Sachbearbeiterin Versand]**, [Firma 2=Paketpunkt AG, Bonn] // [Ergebnis 4=80 Kundenanfragen pro Tag bearbeitet] // [Ergebnis 5=Schichtplanung neu aufgebaut, vier Stunden pro Woche gespart] |
+
+## Ausbildung
+|~|2|6|
+| [Zeitraum 3=08/2017 – 07/2020] | **[Abschluss 1=Kauffrau für Spedition und Logistikdienstleistung]** // [Ausbildungsort 1=Spedition Brandt, Bonn] |
+| [Zeitraum 4=2009 – 2017] | **[Abschluss 2=Abitur]** // [Ausbildungsort 2=Beethoven-Gymnasium, Bonn] |
+
+## Weiterbildung
+|~|2|6|
+| [Zeitraum 5=05/2024] | [Weiterbildung=Ausbildereignungsprüfung (AEVO), IHK Köln] |
+
+## Kenntnisse
+|~|2|6|
+| Software | [Software=Excel, SAP TM, Google Workspace] |
+| Sprachen | [Sprachen=Deutsch (Muttersprache), Englisch (C1)] |
+| Führerschein | [Führerschein=Klasse B] |
+
+[Ort=Köln], [Datum=10.01.2027]
+
+sign: [Dein Name]
+=== student-resume
+cat: application
+pop: 76
+style: resume
+--- en
+slug: student-resume-template
+title: Student Resume Template (No Experience)
+kw: resume without experience, high school resume, resume for freshers, first job resume, teenager resume, resume for students, internship resume
+desc: Free resume template for students and first jobs. Shows projects, volunteering and skills when you have no work experience yet.
+intro: No job so far? This resume leads with education, projects and volunteering, and turns them into proof that you are reliable and learn fast.
+tips:
+- Treat school projects, clubs and babysitting like jobs: say what you did and what came out of it.
+- Add your grade average only if it helps you.
+- Use an email address with your name in it.
+- Ask a teacher or coach before you name them as a reference.
+faq:
+? What do I write if I have never worked?
+! Projects, volunteering, sports teams, family responsibilities and self-taught skills. Employers hiring for a first job mainly look for reliability.
+? How long should a student resume be?
+! One page, always.
+doc:
+# [Your name=Maya Lindqvist]
+[City=Portland, OR] | [Phone] | [Email=maya.lindqvist@example.com]
+
+## Goal
+[Goal=High school senior looking for a part-time job in a bookstore. Available on weekday afternoons and Saturdays from February.]
+
+## Education
+|~|5|2|
+| **[School=Lincoln High School]** | [Graduation=Expected June 2027] |
+- [Favourite subjects=Strongest subjects: English, history, biology]
+- [Grade average=GPA 3.6]
+
+## Projects and activities
+|~|5|2|
+| **[Project 1=Editor, school magazine]** | [Project dates 1=2025 – today] |
+- [Project result 1=Led a team of six and published four issues on time]
+
+|~|5|2|
+| **[Project 2=Science fair, water quality project]** | [Project dates 2=2026] |
+- [Project result 2=Collected 40 samples and presented the results to 100 visitors]
+
+## Volunteering and jobs
+|~|5|2|
+| **[Activity 1=Volunteer, public library]** | [Activity dates 1=Summer 2026] |
+- [Activity result 1=Read to children twice a week and sorted returned books]
+
+## Skills
+**Languages:** [Languages=English (native), Swedish (basic)]
+**Computer:** [Computer skills=Google Docs, Canva, basic Excel]
+**Also good at:** [Strengths=Talking to strangers, keeping deadlines]
+
+## Reference
+[Reference=Available on request]
+--- de
+slug: lebenslauf-schueler-vorlage
+title: Lebenslauf für Schüler Vorlage
+kw: Schülerlebenslauf, Lebenslauf Praktikum, Lebenslauf Ausbildung, Lebenslauf ohne Berufserfahrung, Lebenslauf Schülerpraktikum
+desc: Kostenlose Lebenslauf-Vorlage für Schülerinnen und Schüler: für Praktikum, Ausbildung und den ersten Nebenjob.
+intro: Noch keine Berufserfahrung? Dieser Lebenslauf für Praktikum, Ausbildung oder Nebenjob stellt Schule, Projekte und Hobbys so dar, dass man deine Stärken erkennt.
+tips:
+- Zähle Schülerzeitung, Babysitten und Vereinsarbeit mit auf. Das zeigt Zuverlässigkeit.
+- Nenne Lieblingsfächer, die zum Betrieb passen.
+- Verwende eine E-Mail-Adresse mit deinem Namen.
+- Schreibe Hobbys konkret: „Handball, seit fünf Jahren im Verein“ sagt mehr als „Sport“.
+- Lass jemanden Korrektur lesen.
+faq:
+? Muss ich die Berufe meiner Eltern angeben?
+! Nein. Das war früher üblich, heute lässt man es weg.
+? Welche Unterlagen gehören noch zur Bewerbung?
+! Meist ein kurzes Anschreiben und die letzten ein bis zwei Zeugnisse, außerdem Praktikumsbescheinigungen, falls vorhanden.
+doc:
+# Lebenslauf
+
+## Persönliche Daten
+|~|2|6|
+| Name | [Dein Name=Mia Lindner] |
+| Adresse | [Adresse=Gartenweg 3, 24103 Kiel] |
+| Telefon | [Telefon] |
+| E-Mail | [E-Mail=mia.lindner@example.com] |
+| Geburtsdatum | [Geburtsdatum=freiwillig] |
+
+## Schule
+|~|2|6|
+| [Zeitraum 1=seit 08/2021] | [Schule 1=Gemeinschaftsschule am Park, Kiel] // [Abschluss=Voraussichtlicher Abschluss: Mittlerer Schulabschluss, Sommer 2027] |
+| [Zeitraum 2=2017 – 2021] | [Schule 2=Grundschule Hafenstraße, Kiel] |
+| Lieblingsfächer | [Lieblingsfächer=Biologie, Kunst, Sport] |
+
+## Praktische Erfahrung
+|~|2|6|
+| [Zeitraum 3=01/2026] | [Praktikum=Schülerpraktikum, Tierarztpraxis Dr. Voss (zwei Wochen)] // [Aufgaben=Empfang unterstützt, Behandlungsräume vorbereitet] |
+| [Zeitraum 4=seit 2025] | [Nebenjob=Babysitten für zwei Familien] |
+
+## Kenntnisse
+|~|2|6|
+| Sprachen | [Sprachen=Deutsch (Muttersprache), Englisch (gut), Dänisch (Grundkenntnisse)] |
+| Computer | [Computer=Word, PowerPoint, Canva] |
+
+## Interessen
+[Interessen=Handball, seit fünf Jahren im Verein; Zeichnen; Mitarbeit bei der Schülerzeitung]
+
+[Ort], [Datum]
+
+sign: [Dein Name]
+=== cv
+cat: application
+pop: 97
+style: modern
+--- en
+slug: cv-template
+title: CV Template
+kw: curriculum vitae, CV word, professional CV, CV format UK, europass CV, academic CV, simple CV, c v template
+desc: Free CV template for Word and PDF, two pages in the UK and European style, with profile, skills and full career history.
+intro: A two-page curriculum vitae in the style common in the UK, Ireland, Australia and much of Europe. It gives you more room than a one-page resume, including projects and references.
+tips:
+- Put your strongest argument into the profile. Many readers decide after these three lines.
+- Give the two most recent jobs most of the space. Older jobs can shrink to one line.
+- Leave out date of birth, marital status and nationality unless the ad asks for them.
+- Check that page two holds at least half a page. Otherwise cut down to one page.
+faq:
+? What is the difference between a CV and a resume?
+! In the US a resume is a short summary and a CV is a long academic record. In the UK and most of Europe, CV simply means the document you apply with, usually two pages.
+? Is this the Europass format?
+! It has the same sections in the same order but not the official Europass design. If an employer insists on Europass, use the EU's own editor.
+doc:
+# [Your name=Alex Morgan]
+[Location=Leeds, UK] | [Phone=07700 900123] | [Email=alex.morgan@example.com]
+
+## Profile
+[Profile=Primary school teacher with eight years in the classroom and a talent for hands-on science lessons. Led the maths team at a school of 420 pupils. Now looking for a deputy head role.]
+
+## Key skills
+|~|1|1|
+| [Skill 1=Curriculum planning] // [Skill 2=Coaching new teachers] // [Skill 3=Working with parents] | [Skill 4=Special educational needs] // [Skill 5=Budget planning] // [Skill 6=Digital learning tools] |
+
+## Career history
+|~|2|6|
+| [Dates 1=Sept 2021 – today] | **[Job 1=Maths Lead and Year 5 Teacher]** // [Employer 1=Hillside Primary School, Leeds] // [Achievement 1=Raised the share of pupils at the expected level from 68% to 81%] // [Achievement 2=Ran monthly training for 14 colleagues] |
+| [Dates 2=Sept 2018 – Aug 2021] | **[Job 2=Year 3 Teacher]** // [Employer 2=St Anne's School, York] // [Achievement 3=Set up a science club with 40 regular members] |
+| [Dates 3=2016 – 2018] | **[Job 3=Teaching Assistant]** // [Employer 3=Riverside School, York] |
+
+## Education
+|~|2|6|
+| [Dates 4=2017 – 2018] | **[Degree 1=PGCE Primary Education]**, [School 1=University of York] |
+| [Dates 5=2013 – 2016] | **[Degree 2=BSc Biology, 2:1]**, [School 2=University of Leeds] |
+
+## Training and certificates
+- [Certificate 1=Safeguarding Level 3, 2025]
+- [Certificate 2=First aid at work, 2026]
+
+## Languages
+[Languages=English (native), French (B2)]
+
+## Interests
+[Interests=Fell running, baking bread, local history]
+
+## References
+[References=Available on request]
+--- de
+slug: moderner-lebenslauf-vorlage
+title: Moderner Lebenslauf Vorlage
+kw: CV Vorlage, CV Word, Lebenslauf modern, Lebenslauf englisch, Lebenslauf Fachkräfte, curriculum vitae
+desc: Moderne Lebenslauf-Vorlage für Word und PDF mit Kompetenzprofil und Erfolgen. Für Fach- und Führungskräfte.
+intro: Ein moderner Lebenslauf für Berufserfahrene. Er startet mit Profil und Kernkompetenzen, danach folgen die Stationen mit messbaren Erfolgen. Zwei Seiten sind hier völlig in Ordnung.
+tips:
+- Stecke dein stärkstes Argument in das Profil. Viele Lesende entscheiden nach drei Zeilen.
+- Gib den letzten zwei Stationen den meisten Platz. Ältere dürfen auf eine Zeile schrumpfen.
+- Passe die Kernkompetenzen an jede Stellenanzeige an.
+- Belege Erfolge mit Zahlen, sofern du sie nennen darfst.
+faq:
+? Wann passt dieser Aufbau besser als der klassische Lebenslauf?
+! Wenn du mehrere Stationen hast und zeigen willst, was du kannst, nicht nur, wo du warst. Für Ausbildung und Berufseinstieg ist die klassische Vorlage die bessere Wahl.
+? Wie lang darf der Lebenslauf sein?
+! Zwei Seiten sind für Berufserfahrene üblich. Mehr lohnt sich nur bei Projektlisten oder in der Wissenschaft.
+doc:
+# [Dein Name=Alexandra Morgenroth]
+[Wohnort=Leipzig] | [Telefon=0176 12345678] | [E-Mail=a.morgenroth@example.com]
+
+## Profil
+[Profil=Grundschullehrerin mit acht Jahren Unterrichtserfahrung und Schwerpunkt Mathematik. Leitung der Fachkonferenz an einer Schule mit 420 Kindern. Sucht eine Aufgabe in der Schulleitung.]
+
+## Kernkompetenzen
+|~|1|1|
+| [Kompetenz 1=Unterrichtsentwicklung] // [Kompetenz 2=Begleitung neuer Lehrkräfte] // [Kompetenz 3=Elternarbeit] | [Kompetenz 4=Inklusion] // [Kompetenz 5=Budgetplanung] // [Kompetenz 6=Digitale Lernmittel] |
+
+## Berufserfahrung
+|~|2|6|
+| [Zeitraum 1=08/2021 – heute] | **[Stelle 1=Fachkonferenzleitung Mathematik, Klassenlehrerin]** // [Arbeitgeber 1=Grundschule am Hang, Leipzig] // [Erfolg 1=Anteil der Kinder auf Regelstandard von 68 % auf 81 % gesteigert] // [Erfolg 2=Monatliche Fortbildung für 14 Lehrkräfte aufgebaut] |
+| [Zeitraum 2=08/2018 – 07/2021] | **[Stelle 2=Klassenlehrerin]** // [Arbeitgeber 2=Lindenschule, Halle] // [Erfolg 3=Forscher-AG mit 40 Kindern gegründet] |
+
+## Ausbildung
+|~|2|6|
+| [Zeitraum 3=2017 – 2018] | **[Abschluss 1=Vorbereitungsdienst, Zweites Staatsexamen]** // [Ort 1=Halle] |
+| [Zeitraum 4=2012 – 2017] | **[Abschluss 2=Lehramt an Grundschulen]** // [Ort 2=Universität Leipzig] |
+
+## Fortbildungen
+- [Fortbildung 1=Qualifizierung für Schulleitungen, 2025]
+- [Fortbildung 2=Erste Hilfe, 2026]
+
+## Sprachen
+[Sprachen=Deutsch (Muttersprache), Englisch (C1), Französisch (B1)]
+
+## Interessen
+[Interessen=Berglauf, Brotbacken, Stadtgeschichte]
+=== cover-letter
+cat: application
+pop: 98
+style: plain
+--- en
+slug: cover-letter-template
+title: Cover Letter Template
+kw: application letter, cover note, job application letter, cover letter word, covering letter, letter of interest
+desc: Free cover letter template for Word and PDF. Three short paragraphs that explain why you, why them and what comes next.
+intro: Three paragraphs, half a page, no clichés. The first says why you are writing, the second proves you can do the job, the third asks for the conversation.
+tips:
+- Open with your strongest link to the job, not with "I am writing to apply for".
+- Pick two requirements from the ad and answer each with one example.
+- Find the name of the person who reads it. One phone call is often enough.
+- Do not repeat the resume. Tell the story behind one line of it.
+- Read it aloud. If you would not say a sentence, rewrite it.
+faq:
+? How long should a cover letter be?
+! 200 to 300 words, well under one page.
+? Do I still need a cover letter?
+! If the ad asks for one, yes. If it is optional, a short and specific letter helps, while a generic one does not.
+? What if I do not know the name?
+! Write "Dear hiring team" or address the department. Avoid "To whom it may concern".
+doc:
+[Your name]
+[Your address]
+[Phone] | [Email]
+
+[Date]
+
+[Contact person]
+[Company]
+[Company address]
+
+**Application: [Job title=Customer Service Manager]**
+
+Dear [Contact person],
+
+[Opening=When your store switched to same-day exchange last spring, I was one of the customers in the queue, and I noticed how calm your team stayed.] That is the kind of service I have been building for [Years=five] years, and why I would like to join you as [Job title].
+
+You are looking for someone who can [Requirement 1=lead a team in peak season]. At [Current company] I [Proof 1=ran a team of nine through three holiday seasons and cut waiting times from eleven to four minutes]. You also mention [Requirement 2=experience with a new ticket system]. I [Proof 2=introduced ours last year and wrote the training for it].
+
+What draws me to [Company] is [Motivation=that you solve problems in the store instead of sending people to a hotline]. I could start on [Start date] and would be glad to tell you more in person.
+
+Kind regards,
+
+[Your name]
+
+^ Enclosed: resume, certificates
+--- de
+slug: bewerbungsschreiben-vorlage
+title: Bewerbungsschreiben (Anschreiben) Vorlage
+kw: Anschreiben Vorlage, Bewerbung Vorlage, Bewerbungsanschreiben, Bewerbung Word, Motivationsschreiben, Bewerbung Muster
+desc: Kostenlose Vorlage fürs Bewerbungsschreiben in Word und PDF. Drei kurze Absätze, die zeigen, warum du passt.
+intro: Drei Absätze, eine Seite, keine Floskeln. Der erste sagt, warum du schreibst, der zweite belegt, dass du es kannst, der dritte führt zum Gespräch.
+tips:
+- Verzichte auf „Hiermit bewerbe ich mich“. Steig mit deiner stärksten Verbindung zur Stelle ein.
+- Greife zwei Anforderungen aus der Anzeige auf und beantworte jede mit einem Beispiel.
+- Finde den Namen der zuständigen Person heraus. Oft genügt ein Anruf.
+- Nenne Gehaltsvorstellung und Eintrittstermin nur, wenn danach gefragt wird.
+- Lies den Text laut vor. Sätze, die du nie sagen würdest, schreibst du um.
+faq:
+? Wie lang darf ein Bewerbungsschreiben sein?
+! Höchstens eine Seite. Besser sind drei bis vier Absätze mit viel Weißraum.
+? Muss das Anschreiben unterschrieben sein?
+! Bei Bewerbungen auf Papier gehört die Unterschrift dazu. Bei PDF-Bewerbungen sieht eine eingescannte Unterschrift gut aus, nötig ist sie nicht.
+? Was mache ich ohne Ansprechpartner?
+! „Sehr geehrte Damen und Herren“ oder „Guten Tag“ ist in Ordnung, wenn du wirklich keinen Namen findest.
+doc:
+[Dein Name]
+[Deine Adresse]
+[Telefon] | [E-Mail]
+
+[Unternehmen]
+[Ansprechperson]
+[Adresse Unternehmen]
+
+> [Ort], [Datum]
+
+**Bewerbung als [Stelle=Teamleitung Kundenservice]**
+
+Guten Tag [Anrede und Name=Frau Berger],
+
+[Einstieg=als Sie im Frühjahr den Umtausch am selben Tag eingeführt haben, stand ich selbst in der Schlange und war beeindruckt, wie ruhig Ihr Team geblieben ist.] Genau solchen Service baue ich seit [Jahre=fünf] Jahren auf, und deshalb möchte ich als [Stelle] zu Ihnen kommen.
+
+Sie suchen jemanden, der [Anforderung 1=ein Team durch die Hochsaison führt]. Bei [Aktueller Arbeitgeber] habe ich [Beleg 1=neun Kolleginnen und Kollegen durch drei Weihnachtsgeschäfte geführt und die Wartezeit von elf auf vier Minuten gesenkt]. Außerdem nennen Sie [Anforderung 2=Erfahrung mit einem neuen Ticketsystem]. [Beleg 2=Unseres habe ich im letzten Jahr eingeführt und die Schulung dazu geschrieben.]
+
+An [Unternehmen] reizt mich, [Motivation=dass Sie Probleme direkt im Geschäft lösen]. Ich kann ab dem [Eintrittstermin] anfangen und freue mich auf ein persönliches Gespräch.
+
+Mit freundlichen Grüßen
+
+[Dein Name]
+
+^ Anlagen: Lebenslauf, Zeugnisse
+=== motivation-letter
+cat: application
+pop: 70
+style: plain
+--- en
+slug: motivation-letter-template
+title: Motivation Letter Template
+kw: letter of motivation, motivational letter, statement of purpose, scholarship letter, university application letter
+desc: Free motivation letter template for university, scholarship and volunteering, in Word and PDF, with a clear structure.
+intro: For degree programmes, scholarships and exchange years, where people want to know why, not only what. The template leads you from a concrete moment to a concrete plan.
+tips:
+- Begin with a real moment, not with "Ever since I was a child".
+- Name courses, professors or projects that only this programme has.
+- Show how one step led to the next. Gaps are fine if you explain them.
+- Stay below the word limit, and change more than the name when you apply elsewhere.
+faq:
+? How is a motivation letter different from a cover letter?
+! A cover letter argues that you fit a job. A motivation letter explains why you want a place in a programme and what you will do with it.
+? How long should it be?
+! One page, about 400 to 600 words, unless the institution sets another limit.
+doc:
+[Your name]
+[Your address]
+[Email]
+
+[Date]
+
+[Institution]
+[Admissions office or contact person]
+
+**Motivation letter for [Programme=MSc Water Management]**
+
+Dear [Contact person=members of the selection committee],
+
+[Opening moment=In the summer of 2024 the river in my home town dried up for the first time. I spent August measuring wells for a local initiative and realised how little anyone knew about the water under our feet.]
+
+[What you did next=Describe the steps that followed: courses, jobs, projects. Two or three examples with results.]
+
+[Why this programme=Name the courses, research groups or partners that only this programme offers and how they fit your question.]
+
+[What you bring=What will other students or the team gain from you? Skills, languages, experience.]
+
+[Your plan=Where do you want to be three years after finishing, and why does it need this step?]
+
+Thank you for considering my application. I would be glad to answer your questions in an interview.
+
+Yours sincerely,
+
+[Your name]
+--- de
+slug: motivationsschreiben-vorlage
+title: Motivationsschreiben Vorlage
+kw: Motivationsschreiben Studium, Motivationsschreiben Stipendium, Motivationsschreiben Muster, FSJ Motivationsschreiben, dritte Seite
+desc: Kostenlose Vorlage für das Motivationsschreiben in Word und PDF: für Studium, Stipendium, FSJ und Auslandsjahr.
+intro: Für Studienplätze, Stipendien, FSJ oder Auslandsjahr, also überall dort, wo es um das Warum geht. Die Vorlage führt von einem echten Moment zu einem konkreten Plan.
+tips:
+- Beginne mit einer erlebten Situation statt mit „Schon als Kind“.
+- Nenne Module, Lehrende oder Projekte, die es nur in diesem Programm gibt.
+- Zeige, wie ein Schritt zum nächsten geführt hat. Umwege sind in Ordnung, wenn du sie erklärst.
+- Halte die Längenvorgabe ein und tausche bei weiteren Bewerbungen mehr aus als den Namen.
+faq:
+? Was unterscheidet Motivationsschreiben und Anschreiben?
+! Das Anschreiben belegt, dass du zu einer Stelle passt. Das Motivationsschreiben erklärt, warum du einen Platz möchtest und was du damit vorhast.
+? Wie lang sollte es sein?
+! Eine Seite mit etwa 400 bis 600 Wörtern, sofern die Einrichtung nichts anderes vorgibt.
+doc:
+[Dein Name]
+[Deine Adresse]
+[E-Mail]
+
+> [Ort], [Datum]
+
+[Einrichtung]
+[Ansprechperson oder Auswahlgremium]
+
+**Motivationsschreiben für [Programm=den Masterstudiengang Wasserwirtschaft]**
+
+[Anrede=Sehr geehrte Mitglieder der Auswahlkommission],
+
+[Einstieg=im Sommer 2024 ist der Fluss in meiner Heimatstadt zum ersten Mal ausgetrocknet. Den August über habe ich für eine Bürgerinitiative Brunnen vermessen und gemerkt, wie wenig wir über das Wasser unter uns wissen.]
+
+[Weg bis heute=Beschreibe die Schritte danach: Kurse, Jobs, Projekte. Zwei bis drei Beispiele mit Ergebnis.]
+
+[Warum dieses Programm=Nenne Module, Forschungsgruppen oder Partner, die es nur hier gibt, und wie sie zu deiner Frage passen.]
+
+[Was du mitbringst=Was haben andere davon, dass du dabei bist? Fähigkeiten, Sprachen, Erfahrungen.]
+
+[Dein Plan=Wo möchtest du drei Jahre nach dem Abschluss stehen, und warum brauchst du dafür diesen Schritt?]
+
+Vielen Dank für Ihre Zeit. Fragen beantworte ich gern in einem persönlichen Gespräch.
+
+Mit freundlichen Grüßen
+
+[Dein Name]
+=== application-email
+cat: application
+pop: 63
+style: plain
+--- en
+slug: job-application-email-template
+title: Job Application Email Template
+kw: job application by email, email to employer, application email, app email, follow up email after interview
+desc: Three free email templates for job seekers: application, follow-up after two weeks and thank-you after the interview.
+intro: Three short emails you can copy: one to send your application, one to ask politely after two weeks, and one to say thank you after an interview.
+tips:
+- Put the job title and your name in the subject line.
+- Keep the email to five sentences. The details belong in the attachments.
+- Attach one PDF, not five files, and check that it opens.
+- Send it during working hours and from an address with your name in it.
+faq:
+? Do I need a cover letter if I send an email?
+! If the ad asks for a cover letter, attach it. Otherwise the email itself can be a short version of it.
+? When can I follow up?
+! After about two weeks, or two or three days after a date the company named.
+doc:
+## 1. Sending your application
+
+**Subject:** Application [Job title] – [Your name]
+
+Dear [Contact person],
+
+please find attached my application for the position of [Job title] (reference [Reference number]).
+
+I have worked in [Your field] for [Years] years, most recently at [Current company], where I [Best result]. I could start on [Start date].
+
+I look forward to hearing from you.
+
+Kind regards,
+[Your name]
+[Phone]
+
+----
+
+## 2. Following up after two weeks
+
+**Subject:** My application for [Job title] – [Your name]
+
+Dear [Contact person],
+
+on [Application date] I sent you my application for [Job title]. I am still very interested and would like to ask how the process is going and whether you need anything else from me.
+
+Kind regards,
+[Your name]
+
+----
+
+## 3. Thank you after the interview
+
+**Subject:** Thank you for today
+
+Dear [Contact person],
+
+thank you for the conversation today. I especially enjoyed hearing about [Topic from the interview]. It confirmed that I would like to work with you.
+
+If any questions come up, you can reach me at [Phone].
+
+Kind regards,
+[Your name]
+--- de
+slug: bewerbung-email-vorlage
+title: Bewerbung per E-Mail Vorlage
+kw: E-Mail Bewerbung Text, Bewerbungsmail, Nachfassen Bewerbung, Dankesmail Vorstellungsgespräch, Bewerbung per Mail
+desc: Drei kostenlose E-Mail-Vorlagen für die Bewerbung: Versand, höfliche Nachfrage und Dank nach dem Gespräch.
+intro: Drei kurze E-Mails zum Kopieren: eine für den Versand der Bewerbung, eine zum Nachfragen nach zwei Wochen und eine als Dank nach dem Vorstellungsgespräch.
+tips:
+- Stellenbezeichnung und Name gehören in den Betreff.
+- Fünf Sätze genügen. Alles andere steht im Anhang.
+- Hänge eine einzige PDF-Datei an und prüfe, ob sie sich öffnen lässt.
+- Schicke dir die Mail zuerst selbst.
+faq:
+? Kommt das Anschreiben in die Mail oder in den Anhang?
+! In den Anhang, zusammen mit Lebenslauf und Zeugnissen in einer PDF. Die Mail selbst bleibt kurz.
+? Wie groß darf der Anhang sein?
+! Bleib unter 5 MB. Größere Dateien werden von manchen Postfächern abgelehnt.
+doc:
+## 1. Bewerbung versenden
+
+**Betreff:** Bewerbung als [Stelle] – [Dein Name]
+
+Guten Tag [Ansprechperson],
+
+im Anhang finden Sie meine Bewerbung als [Stelle] (Kennziffer [Kennziffer]).
+
+Seit [Jahre] Jahren arbeite ich im Bereich [Dein Fachgebiet], zuletzt bei [Aktueller Arbeitgeber]. Dort habe ich [Bestes Ergebnis]. Ich kann ab dem [Eintrittstermin] beginnen.
+
+Ich freue mich auf Ihre Rückmeldung.
+
+Mit freundlichen Grüßen
+[Dein Name]
+[Telefon]
+
+----
+
+## 2. Nach zwei Wochen nachfragen
+
+**Betreff:** Meine Bewerbung als [Stelle] – [Dein Name]
+
+Guten Tag [Ansprechperson],
+
+am [Datum der Bewerbung] habe ich Ihnen meine Bewerbung als [Stelle] geschickt. Die Aufgabe interessiert mich weiterhin sehr. Können Sie mir sagen, wie der Stand ist und ob Sie noch etwas von mir brauchen?
+
+Mit freundlichen Grüßen
+[Dein Name]
+
+----
+
+## 3. Danke nach dem Gespräch
+
+**Betreff:** Vielen Dank für das Gespräch
+
+Guten Tag [Ansprechperson],
+
+vielen Dank für das Gespräch heute. Besonders spannend fand ich [Thema aus dem Gespräch]. Ich möchte jetzt erst recht bei Ihnen anfangen.
+
+Falls noch Fragen auftauchen, erreichen Sie mich unter [Telefon].
+
+Mit freundlichen Grüßen
+[Dein Name]
+=== recommendation-letter
+cat: application
+pop: 74
+style: plain
+--- en
+slug: letter-of-recommendation-template
+title: Letter of Recommendation Template
+kw: recommendation letter, reference letter, letter of reference, reference letter for student, employer reference
+desc: Free letter of recommendation template for Word and PDF, for students, employees and tenants, with one concrete example.
+intro: A recommendation convinces when it contains one story that only you could tell. This template reserves space for exactly that.
+tips:
+- Say how you know the person and for how long.
+- Replace adjectives with an example. "Reliable" means little, "never missed a deadline in two years" means a lot.
+- Ask the person for the job ad or programme description before you write.
+- If you cannot recommend someone honestly, say no in a friendly way.
+faq:
+? Who should write a recommendation?
+! Someone who has seen the person work: a manager, teacher, trainer or client. Relatives do not count.
+? May I ask someone to write my recommendation and offer a draft?
+! Yes, many people are glad about bullet points. The final wording and the signature must be theirs.
+doc:
+[Your name]
+[Your position and organisation]
+[Your phone and email]
+
+[Date]
+
+**Letter of recommendation for [Candidate=Sofia Brandt]**
+
+Dear [Recipient=hiring team],
+
+I am happy to recommend [Candidate] for [Purpose=the position of project assistant]. I have known [Candidate] since [Known since=2023] as [Relationship=direct manager at Lakeside Events].
+
+[Main strength=What does this person do better than others? One or two sentences.]
+
+One example stays in my mind: [Example=When our caterer cancelled two days before a conference, Sofia found a replacement for 300 guests, renegotiated the menu and told nobody how close it had been until it was over.]
+
+[Working with others=How does the person treat colleagues, customers or classmates?]
+
+I recommend [Candidate] without hesitation. If you have questions, please call me on [Phone].
+
+Yours sincerely,
+
+sign: [Your name]
+--- de
+slug: empfehlungsschreiben-vorlage
+title: Empfehlungsschreiben Vorlage
+kw: Referenzschreiben, Empfehlungsschreiben Muster, Referenz Arbeitgeber, Empfehlung Student, Gutachten Stipendium
+desc: Kostenlose Vorlage für Empfehlungs- und Referenzschreiben in Word und PDF, für Beruf, Studium und Stipendium.
+intro: Eine Empfehlung überzeugt, wenn sie eine Geschichte enthält, die nur du erzählen kannst. Genau dafür ist in dieser Vorlage Platz.
+tips:
+- Schreibe, woher und wie lange du die Person kennst.
+- Ersetze Adjektive durch ein Beispiel. „Zuverlässig“ sagt wenig, „hat in zwei Jahren keine Frist versäumt“ sagt viel.
+- Lass dir vorher die Stellenanzeige oder Ausschreibung geben.
+- Wenn du nicht ehrlich empfehlen kannst, lehne freundlich ab.
+faq:
+? Was unterscheidet Empfehlungsschreiben und Arbeitszeugnis?
+! Auf ein Arbeitszeugnis besteht ein gesetzlicher Anspruch, und es folgt festen Regeln. Ein Empfehlungsschreiben ist freiwillig, persönlich und an einen Zweck gebunden.
+? Wer sollte es schreiben?
+! Jemand, der die Person bei der Arbeit erlebt hat: Vorgesetzte, Lehrende, Trainerinnen oder Kunden.
+doc:
+[Dein Name]
+[Deine Position und Organisation]
+[Telefon und E-Mail]
+
+> [Ort], [Datum]
+
+**Empfehlungsschreiben für [Name der empfohlenen Person=Sofia Brandt]**
+
+[Anrede=Sehr geehrte Damen und Herren],
+
+gern empfehle ich Ihnen [Name der empfohlenen Person] für [Zweck=die Stelle als Projektassistenz]. Ich kenne [Name der empfohlenen Person] seit [Bekannt seit=2023] als [Beziehung=direkte Vorgesetzte bei Seeblick Events].
+
+[Größte Stärke=Was kann diese Person besser als andere? Ein bis zwei Sätze.]
+
+Ein Beispiel ist mir besonders in Erinnerung: [Beispiel=Als zwei Tage vor einer Tagung der Caterer absprang, fand Sofia Ersatz für 300 Gäste, verhandelte das Menü neu und erzählte erst hinterher, wie knapp es war.]
+
+[Umgang mit anderen=Wie geht die Person mit Kollegen, Kundinnen oder Mitstudierenden um?]
+
+Ich empfehle [Name der empfohlenen Person] ohne Einschränkung. Für Rückfragen erreichen Sie mich unter [Telefon].
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name]

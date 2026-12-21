@@ -1,0 +1,1409 @@
+=== invoice
+cat: business
+pop: 100
+sheet: invoice
+style: modern
+--- en
+slug: invoice-template
+title: Invoice Template
+kw: bill template, billing invoice, invoice word, invoice excel, simple invoice, sales invoice, tax invoice, billing template
+desc: Free invoice template for Word, Excel and PDF. Fill it in online or download it. The Excel version adds up line items, discount and tax for you.
+intro: A clean one-page invoice for services or goods. The Word version is quick to edit by hand; the Excel version calculates every line, the tax and the total.
+tips:
+- Give every invoice its own number and never reuse one. A simple pattern is the year plus a counter, such as 2027-001.
+- State the due date as a calendar date. "Due 14 February 2027" gets paid sooner than "net 30", because nobody has to count days.
+- Describe each line so that someone who was not part of the job understands it. Vague lines are the most common reason an invoice gets sent back.
+- Put your bank details on the invoice itself, not only in the email.
+- Check which tax details your country requires. Many require your tax or VAT number and the tax rate per line.
+faq:
+? What is the difference between an invoice and a receipt?
+! An invoice asks for payment. A receipt confirms that payment has been made. If your customer has already paid, send a receipt or mark the invoice as paid.
+? Should I use the Word or the Excel version?
+! Use Excel if you have more than two or three line items, because it does the sums. Use Word if you mostly bill one fixed amount and care about the layout.
+? Do I have to charge VAT or sales tax?
+! That depends on your country, your turnover and what you sell. If you are not registered for tax, set the rate to 0 and remove the tax line.
+doc:
+# Invoice
+
+|~|3|2|
+| **[Your company=Northfield Studio]** // [Your street=12 Mill Lane] // [Your city=Bristol BS1 4QA] // [Your email=billing@example.com] | **Invoice no.** [Invoice number=2027-001] // **Invoice date** [Invoice date=15 January 2027] // **Due date** [Due date=14 February 2027] // **Tax no.** [Tax number] |
+
+**Bill to**
+[Customer name=Harper & Lowe Ltd]
+[Customer address=48 Station Road, Leeds LS1 5DL]
+
+| Description | Qty | Unit price | Amount |
+|=|10|3|4|4|
+| [Item 1=Website design, three pages] | [Qty 1=1] | [Price 1=900.00] | [Amount 1=900.00] |
+| [Item 2=Photo editing] | [Qty 2=6] | [Price 2=45.00] | [Amount 2=270.00] |
+| [Item 3] | [Qty 3] | [Price 3] | [Amount 3] |
+
+|~|5|2|2|
+| | Subtotal | [Subtotal=1,170.00] |
+| | Tax [Tax rate=20%] | [Tax amount=234.00] |
+| | **Total due** | **[Total=1,404.00]** |
+
+Please pay by [Due date] and quote invoice number [Invoice number].
+
+**Payment details**
+Account holder: [Account holder=Northfield Studio]
+Account / IBAN: [IBAN]
+Sort code / BIC: [BIC]
+
+Thank you for your business.
+--- de
+slug: rechnung-vorlage
+title: Rechnung Vorlage
+kw: Rechnungsvorlage, Rechnung Word, Rechnung Excel, Rechnung schreiben, Rechnungsmuster, Kleinunternehmer Rechnung, invoice
+desc: Kostenlose Rechnungsvorlage für Word, Excel und PDF mit den Pflichtangaben nach § 14 UStG. Online ausfüllen oder herunterladen.
+intro: Eine übersichtliche einseitige Rechnung mit den üblichen Pflichtangaben. Die Word-Datei ist schnell angepasst, die Excel-Datei rechnet Positionen, Umsatzsteuer und Gesamtbetrag selbst aus.
+tips:
+- Vergib jede Rechnungsnummer nur einmal. Bewährt hat sich Jahr plus laufende Nummer, zum Beispiel 2027-001.
+- Vergiss den Leistungszeitpunkt nicht. Er gehört auch dann auf die Rechnung, wenn er mit dem Rechnungsdatum übereinstimmt.
+- Nenne ein festes Zahlungsziel als Datum. „Zahlbar bis 14.02.2027“ ist eindeutiger als „14 Tage netto“.
+- Als Kleinunternehmer weist du keine Umsatzsteuer aus. Streiche die Steuerzeile und schreibe stattdessen: „Gemäß § 19 UStG wird keine Umsatzsteuer berechnet.“
+- Bewahre ausgestellte Rechnungen geordnet auf, am besten als PDF und nicht nur als bearbeitbare Datei.
+faq:
+? Welche Angaben muss eine Rechnung enthalten?
+! Name und Anschrift beider Seiten, Steuernummer oder USt-IdNr., Rechnungsdatum, fortlaufende Rechnungsnummer, Menge und Art der Leistung, Leistungszeitpunkt, Nettobetrag, Steuersatz und Steuerbetrag. Für Rechnungen bis 250 Euro brutto gelten Erleichterungen.
+? Reicht eine Word- oder PDF-Rechnung noch, oder brauche ich eine E-Rechnung?
+! An Privatkunden darfst du weiter Papier oder PDF schicken. Zwischen inländischen Unternehmen wird die E-Rechnung schrittweise Pflicht: ab 2027 für Aussteller mit mehr als 800.000 Euro Vorjahresumsatz, ab 2028 grundsätzlich für alle. Kleinunternehmer sind vom Ausstellen ausgenommen. Diese Vorlage erzeugt keine E-Rechnung.
+? Muss ich die Rechnung unterschreiben?
+! Nein. Eine Unterschrift ist auf Rechnungen nicht vorgeschrieben.
+doc:
+# Rechnung
+
+|~|3|2|
+| **[Deine Firma=Studio Nordfeld]** // [Deine Straße=Mühlenweg 12] // [Dein Ort=28195 Bremen] // [Deine E-Mail=rechnung@example.com] | **Rechnungsnr.** [Rechnungsnummer=2027-001] // **Rechnungsdatum** [Rechnungsdatum=15.01.2027] // **Leistungszeitraum** [Leistungszeitraum=04.–12.01.2027] // **Steuernr. / USt-IdNr.** [Steuernummer] |
+
+**Rechnung an**
+[Kunde=Harms & Lohe GmbH]
+[Kundenadresse=Bahnhofstraße 48, 30159 Hannover]
+
+| Leistung | Menge | Einzelpreis | Betrag |
+|=|10|3|4|4|
+| [Position 1=Gestaltung Website, drei Seiten] | [Menge 1=1] | [Preis 1=900,00 €] | [Betrag 1=900,00 €] |
+| [Position 2=Bildbearbeitung] | [Menge 2=6] | [Preis 2=45,00 €] | [Betrag 2=270,00 €] |
+| [Position 3] | [Menge 3] | [Preis 3] | [Betrag 3] |
+
+|~|5|2|2|
+| | Nettobetrag | [Netto=1.170,00 €] |
+| | zzgl. [Steuersatz=19 %] USt. | [Umsatzsteuer=222,30 €] |
+| | **Gesamtbetrag** | **[Gesamtbetrag=1.392,30 €]** |
+
+Bitte überweise den Gesamtbetrag bis zum [Zahlbar bis=14.02.2027] unter Angabe der Rechnungsnummer [Rechnungsnummer].
+
+**Bankverbindung**
+Kontoinhaber: [Kontoinhaber=Studio Nordfeld]
+IBAN: [IBAN]
+BIC: [BIC]
+
+Vielen Dank für den Auftrag.
+=== quote
+cat: business
+pop: 78
+sheet: quote
+style: modern
+--- en
+slug: quote-template
+title: Quote Template
+kw: quotation, price quote, estimate, quotation word, excel quote, commercial offer
+desc: Free quotation template for Word, Excel and PDF. Set out scope, price and validity on one page and get a clear yes.
+intro: A quote tells the customer exactly what they get, what it costs and how long the price holds. This one has room for scope, exclusions and a signature to accept.
+tips:
+- Always add a "valid until" date. It protects you from price rises and gives the customer a reason to decide.
+- List what is not included. Most arguments about quotes are about things nobody mentioned.
+- Offer at most three options. More choice usually means a slower answer.
+- Follow up two or three days before the quote runs out.
+faq:
+? Is a quote binding?
+! In many countries a quote for a fixed price becomes binding once the customer accepts it, while an estimate is only a careful guess. Write clearly which of the two you are sending.
+? What is the difference between a quote and an invoice?
+! The quote comes before the work and proposes a price. The invoice comes after the work, or after a milestone, and asks for the money.
+doc:
+# Quote
+
+|~|3|2|
+| **[Your company=Oakline Joinery]** // [Your address=7 Canal Street, Manchester M1 3HE] // [Your phone or email=hello@example.com] | **Quote no.** [Quote number=Q-2027-014] // **Date** [Date=11 January 2027] // **Valid until** [Valid until=10 February 2027] |
+
+**Prepared for** [Customer=Priya Shah], [Customer address]
+
+## What we will do
+[Scope=Build and fit two alcove cupboards with shelves above, painted in a colour of your choice. Work takes three days on site.]
+
+| Item | Qty | Unit price | Amount |
+|=|10|3|4|4|
+| [Item 1=Alcove cupboard with shelves] | [Qty 1=2] | [Price 1=780.00] | [Amount 1=1,560.00] |
+| [Item 2=Painting and finishing] | [Qty 2=1] | [Price 2=320.00] | [Amount 2=320.00] |
+| [Item 3] | [Qty 3] | [Price 3] | [Amount 3] |
+| **Total [Tax note=including tax]** | | | **[Total=1,880.00]** |
+
+## Not included
+- [Exclusion 1=Moving electrical sockets]
+- [Exclusion 2=Removing old furniture]
+
+## Terms
+[Payment terms=30% deposit on acceptance, the rest within 14 days of completion.] Work can start on [Start date].
+
+To accept this quote, please sign below and return a copy.
+
+sign: Place, date | Customer signature
+--- de
+slug: angebot-vorlage
+title: Angebot Vorlage
+kw: Angebotsvorlage, Kostenvoranschlag, Angebot schreiben, Angebot Muster, Angebot Word, Angebot Excel, quote
+desc: Kostenlose Angebotsvorlage für Word, Excel und PDF. Leistung, Preis und Bindefrist übersichtlich auf einer Seite.
+intro: Ein Angebot sagt klar, was der Kunde bekommt, was es kostet und wie lange der Preis gilt. Diese Vorlage hat Platz für Leistungsumfang, Ausschlüsse und die Auftragserteilung per Unterschrift.
+tips:
+- Setze immer eine Bindefrist. Ohne Frist ist oft unklar, wie lange du an den Preis gebunden bist.
+- Schreibe auf, was nicht enthalten ist. Darüber wird später am häufigsten gestritten.
+- Biete höchstens drei Varianten an. Mehr Auswahl führt meist zu einer späteren Entscheidung.
+- Melde dich zwei bis drei Tage vor Ablauf der Bindefrist noch einmal.
+faq:
+? Ist ein Angebot verbindlich?
+! In Deutschland bindet ein Angebot dich grundsätzlich, wenn du die Bindung nicht ausschließt, etwa mit „freibleibend“ oder „unverbindlich“. Nimmt der Kunde rechtzeitig an, kommt der Vertrag zustande.
+? Was unterscheidet Angebot und Kostenvoranschlag?
+! Beim Angebot steht der Preis fest. Der Kostenvoranschlag ist eine fachliche Schätzung, von der die Endrechnung in einem gewissen Rahmen abweichen darf.
+doc:
+# Angebot
+
+|~|3|2|
+| **[Deine Firma=Tischlerei Eichlinie]** // [Deine Adresse=Kanalstraße 7, 48143 Münster] // [Telefon oder E-Mail=hallo@example.com] | **Angebotsnr.** [Angebotsnummer=A-2027-014] // **Datum** [Datum=11.01.2027] // **Gültig bis** [Gültig bis=10.02.2027] |
+
+**Angebot für** [Kunde=Petra Sander], [Kundenadresse]
+
+## Leistungsumfang
+[Leistungsumfang=Bau und Montage von zwei Nischenschränken mit Regalböden darüber, lackiert in einem Farbton deiner Wahl. Die Montage dauert drei Tage vor Ort.]
+
+| Position | Menge | Einzelpreis | Betrag |
+|=|10|3|4|4|
+| [Position 1=Nischenschrank mit Regal] | [Menge 1=2] | [Preis 1=780,00 €] | [Betrag 1=1.560,00 €] |
+| [Position 2=Lackierung] | [Menge 2=1] | [Preis 2=320,00 €] | [Betrag 2=320,00 €] |
+| [Position 3] | [Menge 3] | [Preis 3] | [Betrag 3] |
+| **Gesamt [Steuerhinweis=inkl. 19 % USt.]** | | | **[Gesamt=1.880,00 €]** |
+
+## Nicht enthalten
+- [Ausschluss 1=Versetzen von Steckdosen]
+- [Ausschluss 2=Entsorgung alter Möbel]
+
+## Konditionen
+[Zahlungsbedingungen=30 % Anzahlung bei Auftragserteilung, der Rest innerhalb von 14 Tagen nach Fertigstellung.] Möglicher Beginn: [Beginn].
+
+Zur Annahme bitte unterschreiben und eine Ausfertigung zurücksenden.
+
+sign: Ort, Datum | Unterschrift Auftraggeber
+=== receipt
+cat: business
+pop: 80
+style: modern
+--- en
+slug: receipt-template
+title: Receipt Template
+kw: payment receipt, sales receipt, cash receipt, sample receipt, receipts of payment
+desc: Free receipt template for Word and PDF. Confirm a cash, card or bank payment in one minute, with a copy for both sides.
+intro: Use this receipt to confirm that you have received money. It fits on half a page and appears twice, so one sheet gives you a copy for the payer and one for your own records.
+tips:
+- Write the amount in figures and in words. It makes later changes obvious.
+- Note how the payment was made. For bank transfers, add the reference.
+- Number your receipts if you write more than a few per year.
+- Sign only after you have counted the cash.
+faq:
+? Can I write a receipt as a private person?
+! Yes. A receipt between private people needs the names of both sides, the amount, the reason, the date and the signature of the person who received the money.
+? Is a receipt the same as an invoice?
+! No. The invoice asks for money, the receipt proves it was paid.
+doc:
+# Receipt
+
+|~|1|1|
+| **Receipt no.** [Receipt number=R-031] | **Date** [Date=8 January 2027] |
+
+|=|2|5|
+| **Received from** | [Payer=Tom Becker] |
+| **Amount** | [Amount=250.00] |
+| **In words** | [Amount in words=two hundred and fifty] |
+| **For** | [Reason=Used bicycle, blue, frame no. 4471] |
+| **Paid by** | [Payment method=Cash] |
+
+Payment received in full.
+
+sign: Place, date | Signature of recipient: [Recipient]
+
+----
+
+# Receipt (copy)
+
+|~|1|1|
+| **Receipt no.** [Receipt number] | **Date** [Date] |
+
+|=|2|5|
+| **Received from** | [Payer] |
+| **Amount** | [Amount] |
+| **For** | [Reason] |
+| **Paid by** | [Payment method] |
+
+sign: Place, date | Signature of recipient: [Recipient]
+--- de
+slug: quittung-vorlage
+title: Quittung Vorlage
+kw: Quittungsvorlage, Barquittung, Zahlungsbeleg, Empfangsbestätigung, Quittung Muster, Beleg, receipt
+desc: Kostenlose Quittungsvorlage für Word und PDF. Zahlung in einer Minute bestätigen, mit Durchschlag für beide Seiten.
+intro: Mit dieser Quittung bestätigst du, dass du Geld erhalten hast. Sie passt auf eine halbe Seite und steht doppelt auf dem Blatt: ein Exemplar für die zahlende Person, eines für dich.
+tips:
+- Schreibe den Betrag in Ziffern und in Worten. So fallen nachträgliche Änderungen sofort auf.
+- Notiere die Zahlungsart. Bei einer Überweisung hilft zusätzlich der Verwendungszweck.
+- Nummeriere deine Quittungen, wenn du regelmäßig welche schreibst.
+- Unterschreibe erst, wenn du das Geld gezählt hast.
+faq:
+? Habe ich Anspruch auf eine Quittung?
+! Ja. Wer eine Schuld bezahlt, kann nach § 368 BGB ein schriftliches Empfangsbekenntnis verlangen.
+? Darf ich als Privatperson eine Quittung ausstellen?
+! Ja. Wichtig sind die Namen beider Seiten, Betrag, Grund, Datum und die Unterschrift der Person, die das Geld erhalten hat. Umsatzsteuer darfst du privat nicht ausweisen.
+doc:
+# Quittung
+
+|~|1|1|
+| **Nr.** [Quittungsnummer=Q-031] | **Datum** [Datum=08.01.2027] |
+
+|=|2|5|
+| **Erhalten von** | [Zahler=Tom Becker] |
+| **Betrag** | [Betrag=250,00 €] |
+| **In Worten** | [Betrag in Worten=zweihundertfünfzig Euro] |
+| **Für** | [Grund=Gebrauchtes Fahrrad, blau, Rahmennr. 4471] |
+| **Zahlungsart** | [Zahlungsart=Bar] |
+
+Betrag dankend erhalten.
+
+sign: Ort, Datum | Unterschrift Empfänger: [Empfänger]
+
+----
+
+# Quittung (Zweitschrift)
+
+|~|1|1|
+| **Nr.** [Quittungsnummer] | **Datum** [Datum] |
+
+|=|2|5|
+| **Erhalten von** | [Zahler] |
+| **Betrag** | [Betrag] |
+| **Für** | [Grund] |
+| **Zahlungsart** | [Zahlungsart] |
+
+sign: Ort, Datum | Unterschrift Empfänger: [Empfänger]
+=== payment-reminder
+cat: business
+pop: 60
+style: plain
+--- en
+slug: payment-reminder-letter-template
+title: Payment Reminder Letter Template
+kw: overdue invoice letter, late payment letter, dunning letter, invoice reminder email
+desc: Friendly payment reminder letter for an overdue invoice. Word and PDF, with a firmer second version on page two.
+intro: Two letters in one file: a friendly first reminder, and a firmer final reminder for when the first one goes unanswered.
+tips:
+- Assume the first missed payment is an oversight. A friendly tone gets most invoices paid.
+- Attach the original invoice again so the customer has no reason to wait.
+- Name one new date and what happens after it. Only announce steps you will really take.
+- Send the final reminder in a way you can prove, such as tracked mail.
+faq:
+? When should I send a payment reminder?
+! A few days after the due date is normal. Leave about 7 to 14 days between the first and the final reminder.
+? Can I charge late fees?
+! That depends on your country and on what you agreed with the customer. Check your contract and the local rules before you add a fee.
+doc:
+> [Your name or company]
+> [Your address]
+> [Date]
+
+[Customer name]
+[Customer address]
+
+**Reminder: invoice [Invoice number], due [Due date]**
+
+Dear [Customer name],
+
+We hope you were happy with our work. Looking through our accounts, we noticed that invoice [Invoice number] for [Amount] has not been paid yet. It was due on [Due date].
+
+It may simply have been overlooked. Please transfer the amount by [New date]. You will find a copy of the invoice attached.
+
+If your payment is already on its way, please ignore this letter. If something about the invoice is unclear, call us on [Phone number] and we will sort it out.
+
+Kind regards,
+
+[Your name or company]
+
+~~~
+
+> [Your name or company]
+> [Your address]
+> [Second letter date]
+
+[Customer name]
+[Customer address]
+
+**Final reminder: invoice [Invoice number]**
+
+Dear [Customer name],
+
+Despite our reminder of [Date] we have not received your payment of [Amount] for invoice [Invoice number].
+
+Please pay the full amount by [Final date] at the latest. If we have not received it by then, we will pass the claim on for collection without further notice. This may cause additional costs for you.
+
+Yours sincerely,
+
+[Your name or company]
+--- de
+slug: zahlungserinnerung-mahnung-vorlage
+title: Zahlungserinnerung und Mahnung Vorlage
+kw: Mahnung Vorlage, Mahnschreiben, Zahlungserinnerung Muster, letzte Mahnung, erste Mahnung
+desc: Zahlungserinnerung und letzte Mahnung als kostenlose Word- und PDF-Vorlage. Freundlich beginnen, klar bleiben.
+intro: Zwei Schreiben in einer Datei: eine freundliche Zahlungserinnerung und eine deutliche letzte Mahnung, falls die erste Nachricht ohne Antwort bleibt.
+tips:
+- Geh beim ersten Mal von einem Versehen aus. Ein freundlicher Ton bringt die meisten Rechnungen ans Ziel.
+- Lege die ursprüngliche Rechnung noch einmal bei.
+- Nenne ein konkretes neues Zahlungsdatum. Es sorgt dafür, dass der Verzug eindeutig feststeht.
+- Drohe nur mit Schritten, die du auch gehen willst, zum Beispiel mit einem gerichtlichen Mahnbescheid.
+faq:
+? Wie viele Mahnungen sind nötig?
+! Gesetzlich genügt eine einzige, und auch die ist oft entbehrlich, etwa wenn ein kalendermäßig bestimmter Zahlungstermin vereinbart war. Drei Mahnstufen sind eine Gewohnheit, keine Pflicht.
+? Wann kommt der Kunde automatisch in Verzug?
+! Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung (§ 286 Abs. 3 BGB). Bei Verbrauchern gilt das nur, wenn du in der Rechnung ausdrücklich darauf hingewiesen hast.
+doc:
+> [Dein Name oder Firma]
+> [Deine Adresse]
+> [Datum]
+
+[Kunde]
+[Kundenadresse]
+
+**Zahlungserinnerung zur Rechnung [Rechnungsnummer] vom [Rechnungsdatum]**
+
+Guten Tag [Kunde],
+
+bestimmt ist es Ihnen im Alltag durchgerutscht: Für unsere Rechnung [Rechnungsnummer] über [Betrag] konnten wir noch keinen Zahlungseingang feststellen. Sie war am [Fälligkeitsdatum] fällig.
+
+Bitte überweisen Sie den Betrag bis zum [Neue Frist]. Eine Kopie der Rechnung liegt bei.
+
+Falls Sie bereits gezahlt haben, betrachten Sie dieses Schreiben bitte als gegenstandslos. Bei Fragen erreichen Sie uns unter [Telefonnummer].
+
+Mit freundlichen Grüßen
+
+[Dein Name oder Firma]
+
+~~~
+
+> [Dein Name oder Firma]
+> [Deine Adresse]
+> [Datum der Mahnung]
+
+[Kunde]
+[Kundenadresse]
+
+**Letzte Mahnung zur Rechnung [Rechnungsnummer]**
+
+Guten Tag [Kunde],
+
+trotz unserer Zahlungserinnerung vom [Datum] ist der Betrag von [Betrag] aus der Rechnung [Rechnungsnummer] weiterhin offen.
+
+Wir fordern Sie auf, den vollständigen Betrag bis spätestens [Letzte Frist] zu überweisen. Geht die Zahlung bis dahin nicht ein, werden wir ohne weitere Ankündigung ein gerichtliches Mahnverfahren einleiten. Die dadurch entstehenden Kosten gehen zu Ihren Lasten.
+
+Mit freundlichen Grüßen
+
+[Dein Name oder Firma]
+=== purchase-order
+cat: business
+pop: 62
+style: modern
+--- en
+slug: purchase-order-template
+title: Purchase Order Template
+kw: PO template, purchase order form, sample purchase order, order form word
+desc: Free purchase order template for Word and PDF with PO number, delivery details, line items and approval signature.
+intro: A purchase order tells a supplier exactly what you want to buy, at which price and where it should go. It keeps your records straight when the invoice arrives.
+tips:
+- Ask the supplier to put your PO number on the invoice. Matching the two takes seconds then.
+- Copy item numbers from the supplier's quote rather than describing items freely.
+- State the delivery address and a contact person, even if both seem obvious.
+- Agree internally who may approve which amount before you send orders.
+faq:
+? Is a purchase order legally binding?
+! Usually it becomes binding once the supplier accepts it, in writing or by delivering. Until then it is an offer to buy.
+? Do small businesses need purchase orders?
+! They pay off as soon as more than one person orders things, or when deliveries arrive in parts.
+doc:
+# Purchase Order
+
+|~|3|2|
+| **[Your company]** // [Your address] // [Contact person and phone] | **PO number** [PO number=PO-2027-008] // **Order date** [Order date] // **Deliver by** [Delivery date] |
+
+|~|1|1|
+| **Supplier** // [Supplier name] // [Supplier address] | **Deliver to** // [Delivery name] // [Delivery address] |
+
+| Item no. | Description | Qty | Unit price | Amount |
+|=|4|8|3|4|4|
+| [Item no. 1] | [Description 1] | [Qty 1] | [Price 1] | [Amount 1] |
+| [Item no. 2] | [Description 2] | [Qty 2] | [Price 2] | [Amount 2] |
+| [Item no. 3] | [Description 3] | [Qty 3] | [Price 3] | [Amount 3] |
+| | Shipping | | | [Shipping] |
+| | **Total** | | | **[Total]** |
+
+**Payment terms** [Payment terms=30 days after receipt of invoice]
+**Notes** [Notes=Please quote the PO number on the delivery note and the invoice.]
+
+sign: Date | Approved by [Approver]
+--- de
+slug: bestellung-vorlage
+title: Bestellung Vorlage
+kw: Bestellformular, Bestellschein, Bestellvorlage Word, Auftragsformular, purchase order
+desc: Kostenlose Vorlage für eine Bestellung in Word und PDF mit Bestellnummer, Lieferadresse, Positionen und Freigabe.
+intro: Mit einer schriftlichen Bestellung legst du fest, was du zu welchem Preis kaufst und wohin geliefert wird. Das erspart Rückfragen, sobald Lieferschein und Rechnung eintreffen.
+tips:
+- Bitte den Lieferanten, deine Bestellnummer auf der Rechnung anzugeben. Dann ist der Abgleich in Sekunden erledigt.
+- Übernimm Artikelnummern aus dem Angebot, statt Artikel frei zu beschreiben.
+- Nenne Lieferadresse und Ansprechpartner auch dann, wenn beides selbstverständlich scheint.
+- Lege intern fest, wer bis zu welchem Betrag freigeben darf.
+faq:
+? Ist eine Bestellung verbindlich?
+! Bezieht sie sich auf ein bindendes Angebot, kommt der Vertrag mit der Bestellung zustande. Ohne vorheriges Angebot braucht es noch die Auftragsbestätigung oder die Lieferung.
+? Muss eine Bestellung schriftlich sein?
+! Meist nicht. Schriftlich lässt sich aber leichter klären, was vereinbart war.
+doc:
+# Bestellung
+
+|~|3|2|
+| **[Deine Firma]** // [Deine Adresse] // [Ansprechpartner und Telefon] | **Bestellnr.** [Bestellnummer=B-2027-008] // **Datum** [Bestelldatum] // **Lieferung bis** [Liefertermin] |
+
+|~|1|1|
+| **Lieferant** // [Lieferant] // [Adresse Lieferant] | **Lieferadresse** // [Empfänger] // [Lieferadresse] |
+
+| Art.-Nr. | Bezeichnung | Menge | Einzelpreis | Betrag |
+|=|4|8|3|4|4|
+| [Art.-Nr. 1] | [Bezeichnung 1] | [Menge 1] | [Preis 1] | [Betrag 1] |
+| [Art.-Nr. 2] | [Bezeichnung 2] | [Menge 2] | [Preis 2] | [Betrag 2] |
+| [Art.-Nr. 3] | [Bezeichnung 3] | [Menge 3] | [Preis 3] | [Betrag 3] |
+| | Versand | | | [Versandkosten] |
+| | **Gesamt** | | | **[Gesamt]** |
+
+**Zahlungsbedingungen** [Zahlungsbedingungen=30 Tage nach Rechnungseingang]
+**Hinweise** [Hinweise=Bitte Bestellnummer auf Lieferschein und Rechnung angeben.]
+
+sign: Datum | Freigegeben durch [Freigabe durch]
+=== business-plan
+cat: business
+pop: 96
+style: modern
+--- en
+slug: business-plan-template
+title: Business Plan Template
+kw: business plan word, startup plan, sba business plan, simple business plan, business proposal
+desc: Free business plan template for Word and PDF. Guiding questions in every section, plus tables for costs, funding and sales.
+intro: Instead of blank headings, every section of this plan asks the questions a bank or investor will ask you. Answer them, delete the questions and your plan is written.
+tips:
+- Write the summary last, even though it comes first.
+- Spend most of your time on the customers and the numbers. Those are the two sections that readers check.
+- Use real quotes for your costs. Round guesses are easy to spot.
+- Plan for sales starting later than you hope, and check that the money still lasts.
+- Keep it to 10 to 15 pages. Move long tables and CVs to an appendix.
+faq:
+? How long should a business plan be?
+! For a small business 10 to 15 pages are enough. If you only need clarity for yourself, start with the one-page business model canvas.
+? What does a bank look at first?
+! The summary, how much of your own money goes in, and whether the monthly cash flow stays positive after the loan repayment.
+doc:
+# Business Plan
+
+**[Company name]**
+[Founder names]
+[Date]
+
+## 1. Summary
+[Summary=What do you sell, to whom, and why will they buy from you? How much money do you need, and what will you use it for? Half a page is enough.]
+
+## 2. The idea
+**The problem.** [Problem=Which problem do your customers have today, and how do they deal with it?]
+**The solution.** [Solution=What do you offer, and what gets better for the customer?]
+**The state of play.** [Status=What exists already: first customers, a prototype, permits, a location?]
+
+## 3. The team
+| Name | Role | Relevant experience |
+|=|2|2|4|
+| [Person 1] | [Role 1] | [Experience 1] |
+| [Person 2] | [Role 2] | [Experience 2] |
+
+What is missing in the team, and how will you fill the gap? [Team gap]
+
+## 4. Customers and market
+- Who exactly buys? [Target customers]
+- How many of them can you reach? [Market size]
+- How did you check that? [Evidence=Interviews, test sales, statistics]
+
+## 5. Competition
+| Competitor | Their strength | What you do differently |
+|=|2|3|3|
+| [Competitor 1] | [Strength 1] | [Difference 1] |
+| [Competitor 2] | [Strength 2] | [Difference 2] |
+| Doing nothing | Costs nothing today | [Difference 3] |
+
+## 6. Marketing and sales
+How do customers hear about you, and what does it cost to win one? [Marketing plan]
+
+## 7. Operations
+Where do you work, who supplies you, which permits and insurance do you need? [Operations]
+
+## 8. What you need to start
+| Item | Cost |
+|=|5|2|
+| Equipment and furnishing | [Cost equipment] |
+| Opening stock | [Cost stock] |
+| Website, branding, launch | [Cost marketing] |
+| Fees, permits, advice | [Cost fees] |
+| Reserve for the first six months | [Cost reserve] |
+| **Total** | **[Total cost]** |
+
+## 9. Where the money comes from
+| Source | Amount |
+|=|5|2|
+| Own money | [Own money] |
+| Family and friends | [Private loans] |
+| Bank loan | [Bank loan] |
+| Grants | [Grants] |
+
+## 10. Sales and profit
+| | Year 1 | Year 2 | Year 3 |
+|=|3|2|2|2|
+| Sales | [Sales Y1] | [Sales Y2] | [Sales Y3] |
+| Direct costs | [Direct costs Y1] | [Direct costs Y2] | [Direct costs Y3] |
+| Fixed costs | [Fixed costs Y1] | [Fixed costs Y2] | [Fixed costs Y3] |
+| **Profit before tax** | [Profit Y1] | [Profit Y2] | [Profit Y3] |
+
+## 11. Risks
+| What could go wrong | How you would notice | What you would do |
+|=|3|3|3|
+| [Risk 1=Sales start three months late] | [Signal 1] | [Response 1] |
+| [Risk 2=Main supplier drops out] | [Signal 2] | [Response 2] |
+
+## 12. Next steps
+1. [Step 1]
+2. [Step 2]
+3. [Step 3]
+--- de
+slug: businessplan-vorlage
+title: Businessplan Vorlage
+kw: Geschäftsplan, Businessplan Word, Existenzgründung, Gründungszuschuss Businessplan, Businessplan Muster
+desc: Kostenlose Businessplan-Vorlage für Word und PDF. Mit Leitfragen in jedem Kapitel und Tabellen für Kapitalbedarf und Rentabilität.
+intro: Statt leerer Überschriften stellt dir jedes Kapitel die Fragen, die auch Bank, Agentur für Arbeit oder Förderstelle stellen werden. Beantworte sie, lösche die Fragen und dein Plan steht.
+tips:
+- Schreibe die Zusammenfassung zuletzt, auch wenn sie vorne steht.
+- Stecke die meiste Zeit in Kunden und Zahlen. Diese beiden Kapitel werden geprüft.
+- Vergiss deinen eigenen Lebensunterhalt nicht: Miete, Krankenversicherung und Altersvorsorge gehören in die Rechnung.
+- Rechne damit, dass Umsätze später kommen als erhofft, und prüfe, ob das Geld trotzdem reicht.
+- 10 bis 15 Seiten genügen. Lebenslauf, Angebote und lange Tabellen gehören in den Anhang.
+faq:
+? Brauche ich einen Businessplan für den Gründungszuschuss?
+! Ja. Die Agentur für Arbeit verlangt die Stellungnahme einer fachkundigen Stelle zur Tragfähigkeit, und die braucht dafür in der Regel Konzept, Kapitalbedarf und Umsatzvorschau.
+? Wie lang sollte ein Businessplan sein?
+! Für kleine Gründungen reichen 10 bis 15 Seiten plus Anhang. Wenn du nur für dich Klarheit suchst, fang mit dem einseitigen Business Model Canvas an.
+doc:
+# Businessplan
+
+**[Name des Unternehmens]**
+[Gründerinnen und Gründer]
+[Datum]
+
+## 1. Zusammenfassung
+[Zusammenfassung=Was verkaufst du an wen, und warum kaufen sie bei dir? Wie viel Geld brauchst du wofür? Eine halbe Seite genügt.]
+
+## 2. Geschäftsidee
+**Das Problem.** [Problem=Welches Problem haben deine Kunden, und wie lösen sie es heute?]
+**Die Lösung.** [Lösung=Was bietest du an, und was wird dadurch besser?]
+**Stand der Dinge.** [Stand=Was gibt es schon: erste Kunden, Prototyp, Genehmigungen, Standort?]
+
+## 3. Gründungsteam
+| Name | Aufgabe | Wichtige Erfahrung |
+|=|2|2|4|
+| [Person 1] | [Aufgabe 1] | [Erfahrung 1] |
+| [Person 2] | [Aufgabe 2] | [Erfahrung 2] |
+
+Was fehlt im Team, und wie schließt du die Lücke? [Lücke im Team]
+
+## 4. Kunden und Markt
+- Wer genau kauft? [Zielgruppe]
+- Wie viele davon erreichst du? [Marktgröße]
+- Woher weißt du das? [Belege=Gespräche, Testverkäufe, Statistiken]
+
+## 5. Wettbewerb
+| Wettbewerber | Seine Stärke | Was du anders machst |
+|=|2|3|3|
+| [Wettbewerber 1] | [Stärke 1] | [Unterschied 1] |
+| [Wettbewerber 2] | [Stärke 2] | [Unterschied 2] |
+| Kunde macht nichts | Kostet heute nichts | [Unterschied 3] |
+
+## 6. Marketing und Vertrieb
+Wie erfahren Kunden von dir, und was kostet es, einen zu gewinnen? [Marketing und Vertrieb]
+
+## 7. Organisation und Rechtsform
+Rechtsform, Standort, Lieferanten, Genehmigungen, Versicherungen: [Organisation]
+
+## 8. Kapitalbedarf
+| Position | Betrag |
+|=|5|2|
+| Ausstattung und Einrichtung | [Kosten Ausstattung] |
+| Erste Ware | [Kosten Ware] |
+| Website, Auftritt, Eröffnung | [Kosten Marketing] |
+| Gebühren, Beratung, Notar | [Kosten Gründung] |
+| Lebensunterhalt für sechs Monate | [Kosten Lebensunterhalt] |
+| Reserve | [Reserve] |
+| **Summe** | **[Kapitalbedarf]** |
+
+## 9. Finanzierung
+| Quelle | Betrag |
+|=|5|2|
+| Eigenkapital | [Eigenkapital] |
+| Familie und Freunde | [Privatdarlehen] |
+| Bank- oder Förderkredit | [Kredit] |
+| Zuschüsse | [Zuschüsse] |
+
+## 10. Rentabilitätsvorschau
+| | Jahr 1 | Jahr 2 | Jahr 3 |
+|=|3|2|2|2|
+| Umsatz | [Umsatz J1] | [Umsatz J2] | [Umsatz J3] |
+| Wareneinsatz | [Wareneinsatz J1] | [Wareneinsatz J2] | [Wareneinsatz J3] |
+| Fixkosten | [Fixkosten J1] | [Fixkosten J2] | [Fixkosten J3] |
+| **Gewinn vor Steuern** | [Gewinn J1] | [Gewinn J2] | [Gewinn J3] |
+
+## 11. Risiken
+| Was schiefgehen kann | Woran du es merkst | Was du dann tust |
+|=|3|3|3|
+| [Risiko 1=Umsätze starten drei Monate später] | [Signal 1] | [Reaktion 1] |
+| [Risiko 2=Wichtigster Lieferant fällt aus] | [Signal 2] | [Reaktion 2] |
+
+## 12. Nächste Schritte
+1. [Schritt 1]
+2. [Schritt 2]
+3. [Schritt 3]
+=== meeting-minutes
+cat: business
+pop: 90
+style: modern
+--- en
+slug: meeting-minutes-template
+title: Meeting Minutes Template
+kw: minutes of meeting, meeting record, meeting notes, IT meeting minutes, protocol
+desc: Free meeting minutes template for Word and PDF. Decisions and tasks up front, discussion notes below.
+intro: Most people only look for two things in minutes: what was decided and who does what. This template puts both at the top.
+tips:
+- Write during the meeting and send the minutes the same day, while everyone can still correct them.
+- Give every task exactly one name and one date. "The team" never does anything.
+- Record decisions and reasons, not who said what.
+- Read the tasks out loud before the meeting ends.
+faq:
+? Who should take the minutes?
+! Ideally someone who is not leading the discussion. In regular meetings, take turns.
+? Do minutes have to be signed?
+! For normal team meetings no. For clubs, boards and shareholder meetings, the bylaws or the law often require a signature.
+doc:
+# Meeting Minutes
+
+|=|2|5|
+| **Meeting** | [Meeting name=Weekly project meeting] |
+| **Date and time** | [Date and time] |
+| **Place** | [Place or link] |
+| **Present** | [Participants] |
+| **Absent** | [Absent] |
+| **Minutes by** | [Minutes by] |
+
+## Decisions
+1. [Decision 1]
+2. [Decision 2]
+3. [Decision 3]
+
+## Tasks
+| What | Who | By when |
+|=|5|2|2|
+| [Task 1] | [Owner 1] | [Deadline 1] |
+| [Task 2] | [Owner 2] | [Deadline 2] |
+| [Task 3] | [Owner 3] | [Deadline 3] |
+| [Task 4] | [Owner 4] | [Deadline 4] |
+
+## Discussion
+**1. [Topic 1]**
+[Notes 1]
+
+**2. [Topic 2]**
+[Notes 2]
+
+**3. [Topic 3]**
+[Notes 3]
+
+## Open questions
+- [Open question 1]
+- [Open question 2]
+
+**Next meeting:** [Next meeting]
+--- de
+slug: protokoll-vorlage
+title: Protokoll Vorlage
+kw: Besprechungsprotokoll, Ergebnisprotokoll, Sitzungsprotokoll, Protokoll Word, Meeting Protokoll, Gesprächsprotokoll
+desc: Kostenlose Protokollvorlage für Word und PDF. Beschlüsse und Aufgaben stehen oben, Notizen darunter.
+intro: In Protokollen suchen die meisten nur zwei Dinge: Was wurde beschlossen, und wer macht was? Diese Vorlage stellt beides nach oben.
+tips:
+- Schreibe direkt in der Sitzung mit und verschicke das Protokoll am selben Tag, solange sich alle erinnern.
+- Jede Aufgabe bekommt genau einen Namen und ein Datum. „Das Team“ erledigt nichts.
+- Halte Ergebnisse und Gründe fest, nicht wer was gesagt hat.
+- Lies die Aufgaben am Ende der Sitzung einmal laut vor.
+faq:
+? Was unterscheidet Ergebnis- und Verlaufsprotokoll?
+! Das Ergebnisprotokoll hält nur Beschlüsse und Aufgaben fest. Das Verlaufsprotokoll gibt zusätzlich den Gang der Diskussion wieder. Diese Vorlage ist ein Ergebnisprotokoll mit Platz für Notizen.
+? Muss ein Protokoll unterschrieben werden?
+! In normalen Teambesprechungen nicht. Bei Vereinen und Eigentümerversammlungen verlangen Satzung oder Gesetz meist Unterschriften.
+doc:
+# Protokoll
+
+|=|2|5|
+| **Sitzung** | [Sitzung=Wöchentliche Projektbesprechung] |
+| **Datum und Uhrzeit** | [Datum und Uhrzeit] |
+| **Ort** | [Ort oder Link] |
+| **Anwesend** | [Teilnehmende] |
+| **Entschuldigt** | [Entschuldigt] |
+| **Protokoll** | [Protokollführung] |
+
+## Beschlüsse
+1. [Beschluss 1]
+2. [Beschluss 2]
+3. [Beschluss 3]
+
+## Aufgaben
+| Was | Wer | Bis wann |
+|=|5|2|2|
+| [Aufgabe 1] | [Zuständig 1] | [Termin 1] |
+| [Aufgabe 2] | [Zuständig 2] | [Termin 2] |
+| [Aufgabe 3] | [Zuständig 3] | [Termin 3] |
+| [Aufgabe 4] | [Zuständig 4] | [Termin 4] |
+
+## Besprochene Punkte
+**1. [Thema 1]**
+[Notizen 1]
+
+**2. [Thema 2]**
+[Notizen 2]
+
+**3. [Thema 3]**
+[Notizen 3]
+
+## Offene Fragen
+- [Offene Frage 1]
+- [Offene Frage 2]
+
+**Nächster Termin:** [Nächster Termin]
+=== meeting-agenda
+cat: business
+pop: 68
+style: modern
+--- en
+slug: meeting-agenda-template
+title: Meeting Agenda Template
+kw: agenda, meeting agenda sample, 1:1 agenda, agenda word
+desc: Free meeting agenda template for Word and PDF with goal, time slots, owners and preparation for each item.
+intro: An agenda that says what should be decided, not only what will be talked about. Each item has a time, a person and a purpose.
+tips:
+- Write the goal as a sentence that ends the meeting: "We have chosen a supplier."
+- Mark each item as inform, discuss or decide. Items that only inform can often be an email.
+- Put the most important decision first, not last.
+- Leave ten minutes unplanned in every hour.
+faq:
+? When should I send the agenda?
+! At least one working day ahead, earlier if people need to read something first.
+? How many items fit into one hour?
+! Three to five. If you have more, split the meeting or cut items that need no decision.
+doc:
+# [Meeting title=Team meeting]
+
+|=|2|5|
+| **Date, time** | [Date and time] |
+| **Place** | [Place or link] |
+| **Invited** | [Participants] |
+| **Goal** | [Goal=By the end we have decided on the launch date.] |
+
+| Time | Item | Purpose | Led by |
+|=|2|5|2|2|
+| [Time 1=10:00] | Welcome, tasks from last time | Inform | [Lead 1] |
+| [Time 2=10:05] | [Item 2] | [Purpose 2=Decide] | [Lead 2] |
+| [Time 3=10:25] | [Item 3] | [Purpose 3=Discuss] | [Lead 3] |
+| [Time 4=10:40] | [Item 4] | [Purpose 4=Discuss] | [Lead 4] |
+| [Time 5=10:50] | Read out tasks and dates | Decide | [Lead 5] |
+
+## Please prepare
+- [Preparation 1]
+- [Preparation 2]
+
+## Notes
+[Notes]
+--- de
+slug: tagesordnung-vorlage
+title: Tagesordnung Vorlage
+kw: Agenda Vorlage, Meeting Agenda, Tagesordnungspunkte, Besprechung planen, Sitzungseinladung
+desc: Kostenlose Vorlage für Tagesordnung und Agenda in Word und PDF: Ziel, Zeiten, Zuständige und Vorbereitung.
+intro: Eine Tagesordnung, die sagt, was entschieden werden soll, und nicht nur, worüber geredet wird. Jeder Punkt hat Zeit, Zweck und eine verantwortliche Person.
+tips:
+- Formuliere das Ziel als Satz, der die Sitzung beendet: „Wir haben einen Lieferanten ausgewählt.“
+- Markiere jeden Punkt als Information, Diskussion oder Entscheidung. Reine Informationen passen oft in eine E-Mail.
+- Setze die wichtigste Entscheidung an den Anfang.
+- Lass pro Stunde zehn Minuten frei.
+faq:
+? Wann sollte die Tagesordnung verschickt werden?
+! Mindestens einen Arbeitstag vorher. Bei Vereinen und Eigentümerversammlungen gelten Fristen aus Satzung oder Gesetz.
+? Wie viele Punkte passen in eine Stunde?
+! Drei bis fünf. Bei mehr Punkten lieber teilen oder streichen.
+doc:
+# [Titel der Sitzung=Teambesprechung]
+
+|=|2|5|
+| **Datum, Uhrzeit** | [Datum und Uhrzeit] |
+| **Ort** | [Ort oder Link] |
+| **Eingeladen** | [Teilnehmende] |
+| **Ziel** | [Ziel=Am Ende steht der Starttermin fest.] |
+
+| Zeit | Punkt | Zweck | Leitung |
+|=|2|5|2|2|
+| [Zeit 1=10:00] | Begrüßung, Aufgaben vom letzten Mal | Information | [Leitung 1] |
+| [Zeit 2=10:05] | [Punkt 2] | [Zweck 2=Entscheidung] | [Leitung 2] |
+| [Zeit 3=10:25] | [Punkt 3] | [Zweck 3=Diskussion] | [Leitung 3] |
+| [Zeit 4=10:40] | [Punkt 4] | [Zweck 4=Diskussion] | [Leitung 4] |
+| [Zeit 5=10:50] | Aufgaben und Termine vorlesen | Entscheidung | [Leitung 5] |
+
+## Bitte vorbereiten
+- [Vorbereitung 1]
+- [Vorbereitung 2]
+
+## Notizen
+[Notizen]
+=== press-release
+cat: business
+pop: 52
+style: plain
+--- en
+slug: press-release-template
+title: Press Release Template
+kw: news release, media release, press release example, press release word
+desc: Free press release template for Word and PDF with headline, lead, quote, boilerplate and contact in the order editors expect.
+intro: A one-page press release in the order editors read it: news first, quote second, background last. If the text is cut from the bottom, the story still works.
+tips:
+- Ask yourself whether a stranger would care. If not, find a better angle before you write.
+- Answer who, what, when, where and why in the first paragraph.
+- Write quotes that a person would really say out loud.
+- Paste the text into the email. Attachments from unknown senders often stay unopened.
+faq:
+? How long should a press release be?
+! 300 to 400 words, one page. Link to more material instead of adding a second page.
+? What does "for immediate release" mean?
+! That media may publish the news right away. If it must wait, write "Embargoed until" with date, time and time zone.
+doc:
+**PRESS RELEASE**
+[Release note=For immediate release]
+
+# [Headline=Bristol bakery turns unsold bread into beer]
+
+**[Subheading=A new brew saves 200 loaves a week from the bin]**
+
+**[City=Bristol], [Date].** [Lead=Who did what, when, where and why? Put the whole story into two or three sentences.]
+
+[Second paragraph=Add the most important details: numbers, dates, prices, how it works.]
+
+"[Quote=One or two sentences that add an opinion or a feeling, not more facts]," says [Quoted person], [Position].
+
+[Background=Explain how it came about and what happens next.]
+
+**About [Company]**
+[Boilerplate=Three sentences about your organisation: what it does, since when, how large it is.]
+
+**Press contact**
+[Contact name]
+[Contact phone]
+[Contact email]
+Photos: [Link to photos]
+--- de
+slug: pressemitteilung-vorlage
+title: Pressemitteilung Vorlage
+kw: Presseinformation, Pressetext, Pressemitteilung schreiben, Pressemitteilung Muster
+desc: Kostenlose Vorlage für eine Pressemitteilung in Word und PDF: Überschrift, Vorspann, Zitat, Abbinder und Kontakt.
+intro: Eine Seite in der Reihenfolge, in der Redaktionen lesen: zuerst die Nachricht, dann das Zitat, zum Schluss der Hintergrund. Wird von unten gekürzt, bleibt die Geschichte vollständig.
+tips:
+- Frag dich, ob das auch Fremde interessiert. Wenn nicht, suche zuerst einen besseren Aufhänger.
+- Beantworte im ersten Absatz wer, was, wann, wo und warum.
+- Schreibe Zitate, die ein Mensch wirklich so sagen würde.
+- Kopiere den Text direkt in die E-Mail. Anhänge unbekannter Absender bleiben oft zu.
+faq:
+? Wie lang darf eine Pressemitteilung sein?
+! 300 bis 400 Wörter, also eine Seite. Weiteres Material lieber verlinken.
+? Was ist ein Abbinder?
+! Ein gleichbleibender kurzer Absatz am Ende, der dein Unternehmen oder deinen Verein vorstellt.
+doc:
+**PRESSEMITTEILUNG**
+[Freigabe=Zur sofortigen Veröffentlichung]
+
+# [Überschrift=Bremer Bäckerei braut Bier aus altem Brot]
+
+**[Unterzeile=Neues Bier rettet 200 Brote pro Woche vor der Tonne]**
+
+**[Ort=Bremen], [Datum].** [Vorspann=Wer hat was wann wo und warum getan? Die ganze Geschichte in zwei bis drei Sätzen.]
+
+[Zweiter Absatz=Die wichtigsten Einzelheiten: Zahlen, Termine, Preise, Ablauf.]
+
+„[Zitat=Ein bis zwei Sätze mit Meinung oder Gefühl statt weiterer Fakten]“, sagt [Zitierte Person], [Position].
+
+[Hintergrund=Wie kam es dazu, und wie geht es weiter?]
+
+**Über [Unternehmen]**
+[Abbinder=Drei Sätze über deine Organisation: was sie tut, seit wann, wie groß sie ist.]
+
+**Pressekontakt**
+[Name Pressekontakt]
+[Telefon Pressekontakt]
+[E-Mail Pressekontakt]
+Fotos: [Link zu Fotos]
+=== incident-report
+cat: business
+pop: 58
+style: modern
+--- en
+slug: incident-report-template
+title: Incident Report Template
+kw: accident report, workplace incident form, incident log, sample incident report
+desc: Free incident report template for Word and PDF. Record what happened, who was involved and what will prevent it next time.
+intro: Fill in this report on the day of the incident, while details are fresh. It separates facts from causes, which makes it useful for insurers and for fixing the problem.
+tips:
+- Describe only what was seen or measured. Keep opinions out of the facts section.
+- Take photos before anything is moved or cleaned up, as long as it is safe.
+- Ask witnesses separately and write down their own words.
+- Close the report only when the follow-up actions are done.
+faq:
+? Should near misses be reported?
+! Yes. They show the same weak spots as accidents, only without the damage.
+? Do I have to report an accident to the authorities?
+! Serious workplace accidents usually have to be reported to an authority or insurer within a short deadline. The rules differ by country.
+doc:
+# Incident Report
+
+|=|2|3|2|3|
+| **Date** | [Date] | **Time** | [Time] |
+| **Location** | [Location] | **Report no.** | [Report number] |
+| **Reported by** | [Reporter] | **Phone** | [Phone] |
+
+## Type of incident
+[ ] Injury
+[ ] Damage to property
+[ ] Near miss
+[ ] Security or data
+[ ] Other: [Other type]
+
+## What happened
+[Description=Facts in the order they happened. No assumptions, no blame.]
+
+## People involved
+| Name | Role | Injury or damage |
+|=|3|3|4|
+| [Person 1] | [Role 1] | [Injury 1] |
+| [Person 2] | [Role 2] | [Injury 2] |
+
+## Witnesses
+| Name | Contact |
+|=|1|1|
+| [Witness 1] | [Contact 1] |
+| [Witness 2] | [Contact 2] |
+
+## First response
+[First response=First aid, area closed off, emergency services called at ...]
+
+## Causes
+[Causes=What made it possible? Equipment, surroundings, process, training]
+
+## Actions to prevent it
+| Action | Responsible | By when | Done |
+|=|5|2|2|1|
+| [Action 1] | [Responsible 1] | [Deadline 1] | |
+| [Action 2] | [Responsible 2] | [Deadline 2] | |
+
+sign: Date, reporter | Date, supervisor
+--- de
+slug: unfallbericht-vorfallbericht-vorlage
+title: Unfallbericht und Vorfallbericht Vorlage
+kw: Vorfallmeldung, Arbeitsunfall Bericht, Unfallmeldung intern, Beinaheunfall, Schadensbericht
+desc: Kostenlose Vorlage für Unfall- und Vorfallberichte in Word und PDF: Ablauf, Beteiligte, Ursachen und Maßnahmen.
+intro: Fülle den Bericht am Tag des Vorfalls aus, solange alles frisch ist. Er trennt Fakten von Ursachen und hilft so bei der Versicherung ebenso wie beim Abstellen des Problems.
+tips:
+- Beschreibe nur, was gesehen oder gemessen wurde. Vermutungen gehören zu den Ursachen.
+- Mach Fotos, bevor aufgeräumt wird, sofern das sicher ist.
+- Befrage Zeugen einzeln und notiere ihre eigenen Worte.
+- Schließe den Bericht erst ab, wenn alle Maßnahmen umgesetzt sind.
+faq:
+? Wann muss ein Arbeitsunfall gemeldet werden?
+! In Deutschland, wenn jemand durch den Unfall mehr als drei Kalendertage arbeitsunfähig ist oder stirbt. Die Unfallanzeige geht binnen drei Tagen nach Kenntnis an den Unfallversicherungsträger. Dieses Formular ist der interne Bericht und ersetzt die Unfallanzeige nicht.
+? Sollten auch Beinaheunfälle erfasst werden?
+! Ja. Sie zeigen dieselben Schwachstellen wie Unfälle, nur ohne Schaden.
+doc:
+# Unfall- und Vorfallbericht
+
+|=|2|3|2|3|
+| **Datum** | [Datum] | **Uhrzeit** | [Uhrzeit] |
+| **Ort** | [Ort] | **Berichtsnr.** | [Berichtsnummer] |
+| **Gemeldet von** | [Meldende Person] | **Telefon** | [Telefon] |
+
+## Art des Vorfalls
+[ ] Verletzung
+[ ] Sachschaden
+[ ] Beinaheunfall
+[ ] Sicherheit oder Datenschutz
+[ ] Sonstiges: [Sonstiges]
+
+## Was ist passiert?
+[Beschreibung=Fakten in zeitlicher Reihenfolge. Keine Vermutungen, keine Schuldzuweisung.]
+
+## Beteiligte
+| Name | Funktion | Verletzung oder Schaden |
+|=|3|3|4|
+| [Person 1] | [Funktion 1] | [Schaden 1] |
+| [Person 2] | [Funktion 2] | [Schaden 2] |
+
+## Zeugen
+| Name | Kontakt |
+|=|1|1|
+| [Zeuge 1] | [Kontakt 1] |
+| [Zeuge 2] | [Kontakt 2] |
+
+## Sofortmaßnahmen
+[Sofortmaßnahmen=Erste Hilfe, Bereich gesperrt, Rettungsdienst gerufen um ...]
+
+## Ursachen
+[Ursachen=Was hat es möglich gemacht? Arbeitsmittel, Umgebung, Ablauf, Unterweisung]
+
+## Maßnahmen zur Vorbeugung
+| Maßnahme | Zuständig | Bis wann | Erledigt |
+|=|5|2|2|1|
+| [Maßnahme 1] | [Zuständig 1] | [Termin 1] | |
+| [Maßnahme 2] | [Zuständig 2] | [Termin 2] | |
+
+sign: Datum, meldende Person | Datum, Vorgesetzte
+=== sop
+cat: business
+pop: 66
+style: modern
+--- en
+slug: standard-operating-procedure-template
+title: Standard Operating Procedure (SOP) Template
+kw: SOP, standard work procedure, work instruction, process documentation, operating procedures
+desc: Free SOP template for Word and PDF. Purpose, scope, numbered steps, checks and version history on two pages.
+intro: Write down a recurring task so that someone new can do it without asking. The template forces the two things most SOPs forget: how to check the result and what to do when something fails.
+tips:
+- Do the task while you write. Steps written from memory always have gaps.
+- One step, one action. If a step contains "and then", split it.
+- Let someone who has never done the task test the text.
+- Put a review date on it. An outdated SOP is worse than none.
+faq:
+? How detailed should an SOP be?
+! Detailed enough for a trained newcomer. Leave out what every person in that role knows anyway.
+? What is the difference between an SOP and a checklist?
+! The SOP explains how to do the task. The checklist only makes sure nothing is forgotten by people who already know how.
+doc:
+# [Process name=Daily till closing]
+
+|=|2|3|2|3|
+| **SOP no.** | [SOP number] | **Version** | [Version=1.0] |
+| **Owner** | [Process owner] | **Next review** | [Review date] |
+
+## Purpose
+[Purpose=Why does this task exist, and what is the result when it is done well?]
+
+## Applies to
+[Scope=Which people, places or products? What is not covered?]
+
+## You need
+- [Material 1]
+- [Material 2]
+
+## Steps
+| No. | Step | Done right when |
+|=|1|5|4|
+| 1 | [Step 1] | [Check 1] |
+| 2 | [Step 2] | [Check 2] |
+| 3 | [Step 3] | [Check 3] |
+| 4 | [Step 4] | [Check 4] |
+| 5 | [Step 5] | [Check 5] |
+
+## If something goes wrong
+| Problem | What to do | Who to call |
+|=|3|4|2|
+| [Problem 1] | [Fix 1] | [Contact 1] |
+| [Problem 2] | [Fix 2] | [Contact 2] |
+
+## Version history
+| Version | Date | Change | Approved by |
+|=|1|2|4|2|
+| 1.0 | [Date first version] | First version | [Approver] |
+--- de
+slug: arbeitsanweisung-sop-vorlage
+title: Arbeitsanweisung (SOP) Vorlage
+kw: SOP Vorlage, Verfahrensanweisung, Prozessbeschreibung, Standardarbeitsanweisung, Arbeitsanweisung Muster
+desc: Kostenlose Vorlage für Arbeitsanweisungen und SOPs in Word und PDF: Zweck, Schritte, Kontrolle und Änderungsstand.
+intro: Halte eine wiederkehrende Aufgabe so fest, dass eine neue Person sie ohne Rückfrage erledigen kann. Die Vorlage fragt auch ab, was oft fehlt: Woran erkenne ich ein gutes Ergebnis, und was tue ich bei Problemen?
+tips:
+- Führe die Aufgabe aus, während du schreibst. Aus dem Gedächtnis entstehen immer Lücken.
+- Ein Schritt, eine Handlung. Steht „und dann“ im Satz, teile ihn auf.
+- Lass jemanden testen, der die Aufgabe noch nie gemacht hat.
+- Trage ein Prüfdatum ein. Eine veraltete Anweisung schadet mehr als keine.
+faq:
+? Wie ausführlich sollte eine Arbeitsanweisung sein?
+! So, dass eine eingearbeitete neue Kraft zurechtkommt. Was in der Rolle jeder weiß, kannst du weglassen.
+? Was unterscheidet Arbeitsanweisung und Betriebsanweisung?
+! Die Arbeitsanweisung beschreibt, wie eine Aufgabe erledigt wird. Eine Betriebsanweisung regelt den sicheren Umgang mit Maschinen oder Gefahrstoffen und ist dort gesetzlich vorgeschrieben.
+doc:
+# [Name des Ablaufs=Tägliche Kassenabrechnung]
+
+|=|2|3|2|3|
+| **Nr.** | [Nummer] | **Version** | [Version=1.0] |
+| **Verantwortlich** | [Verantwortlich] | **Nächste Prüfung** | [Prüfdatum] |
+
+## Zweck
+[Zweck=Warum gibt es diese Aufgabe, und was ist das Ergebnis, wenn sie gut erledigt ist?]
+
+## Geltungsbereich
+[Geltungsbereich=Für welche Personen, Orte oder Produkte? Was ist nicht abgedeckt?]
+
+## Das brauchst du
+- [Material 1]
+- [Material 2]
+
+## Ablauf
+| Nr. | Schritt | Richtig, wenn |
+|=|1|5|4|
+| 1 | [Schritt 1] | [Kontrolle 1] |
+| 2 | [Schritt 2] | [Kontrolle 2] |
+| 3 | [Schritt 3] | [Kontrolle 3] |
+| 4 | [Schritt 4] | [Kontrolle 4] |
+| 5 | [Schritt 5] | [Kontrolle 5] |
+
+## Wenn etwas schiefgeht
+| Problem | Was tun | Wen anrufen |
+|=|3|4|2|
+| [Problem 1] | [Lösung 1] | [Kontakt 1] |
+| [Problem 2] | [Lösung 2] | [Kontakt 2] |
+
+## Änderungsstand
+| Version | Datum | Änderung | Freigabe |
+|=|1|2|4|2|
+| 1.0 | [Datum erste Version] | Erste Fassung | [Freigabe durch] |
+=== project-proposal
+cat: business
+pop: 64
+style: modern
+--- en
+slug: project-proposal-template
+title: Project Proposal Template
+kw: proposal, business proposal, project proposal word, request for proposal, grant proposal
+desc: Free project proposal template for Word and PDF. Problem, approach, schedule, budget and the decision you need.
+intro: A proposal has one job: to get a yes. This template starts with the decision you are asking for and then gives the reasons, the plan and the price.
+tips:
+- Say on page one what you want from the reader, including the amount.
+- Describe the cost of doing nothing. It is often your strongest argument.
+- Name the risks yourself before someone else does.
+- Cut everything that does not help the decision.
+faq:
+? How long should a project proposal be?
+! Two to four pages for internal projects. Tenders and grants have their own rules, which come first.
+? What is the difference between a proposal and a project plan?
+! The proposal argues why the project should happen. The project plan, written after approval, says how it runs day by day.
+doc:
+# [Project title]
+
+**Submitted by** [Author] **to** [Decision maker], [Date]
+
+## The decision we need
+[Request=Please approve a budget of ... and a start on ...]
+
+## The problem
+[Problem=What is not working, who is affected and what does it cost today?]
+
+## The proposal
+[Solution=What will you do? What will be different afterwards?]
+
+**Included:** [In scope]
+**Not included:** [Out of scope]
+
+## How we measure success
+| Measure | Today | Goal | By when |
+|=|4|2|2|2|
+| [Measure 1] | [Today 1] | [Goal 1] | [By 1] |
+| [Measure 2] | [Today 2] | [Goal 2] | [By 2] |
+
+## Schedule
+| Phase | Result | Finished by |
+|=|3|5|2|
+| [Phase 1] | [Result 1] | [Finish 1] |
+| [Phase 2] | [Result 2] | [Finish 2] |
+| [Phase 3] | [Result 3] | [Finish 3] |
+
+## Budget
+| Item | Cost |
+|=|5|2|
+| [Budget item 1] | [Cost 1] |
+| [Budget item 2] | [Cost 2] |
+| **Total** | **[Total cost]** |
+
+## Alternatives we looked at
+- Do nothing: [Cost of doing nothing]
+- [Alternative]: [Why not]
+
+## Risks
+- [Risk 1] We reduce it by [Countermeasure 1]
+- [Risk 2] We reduce it by [Countermeasure 2]
+
+sign: Date | Approved by
+--- de
+slug: projektantrag-vorlage
+title: Projektantrag Vorlage
+kw: Projektvorschlag, Projektskizze, Projektantrag Muster, Entscheidungsvorlage, proposal
+desc: Kostenlose Vorlage für Projektantrag und Projektvorschlag in Word und PDF: Problem, Vorgehen, Zeitplan, Budget.
+intro: Ein Projektantrag soll ein Ja bringen. Deshalb beginnt diese Vorlage mit der Entscheidung, die du brauchst, und liefert danach Gründe, Plan und Preis.
+tips:
+- Sag auf der ersten Seite, was du von den Lesenden willst, samt Betrag.
+- Beschreibe, was Nichtstun kostet. Das ist oft das stärkste Argument.
+- Nenne Risiken selbst, bevor es andere tun.
+- Streiche alles, was nicht bei der Entscheidung hilft.
+faq:
+? Wie lang sollte ein Projektantrag sein?
+! Für interne Projekte zwei bis vier Seiten. Bei Fördermitteln und Ausschreibungen gelten zuerst die Vorgaben der Stelle.
+? Was unterscheidet Projektantrag und Projektplan?
+! Der Antrag begründet, warum das Projekt stattfinden soll. Der Projektplan entsteht nach der Freigabe und regelt den Ablauf.
+doc:
+# [Projekttitel]
+
+**Eingereicht von** [Verfasser] **bei** [Entscheider], [Datum]
+
+## Diese Entscheidung brauchen wir
+[Antrag=Bitte gebt ein Budget von ... und den Start am ... frei.]
+
+## Ausgangslage
+[Problem=Was funktioniert nicht, wen betrifft es, und was kostet es heute?]
+
+## Vorschlag
+[Lösung=Was wollt ihr tun? Was ist danach anders?]
+
+**Enthalten:** [Im Umfang]
+**Nicht enthalten:** [Nicht im Umfang]
+
+## Woran wir Erfolg messen
+| Messgröße | Heute | Ziel | Bis wann |
+|=|4|2|2|2|
+| [Messgröße 1] | [Heute 1] | [Ziel 1] | [Bis 1] |
+| [Messgröße 2] | [Heute 2] | [Ziel 2] | [Bis 2] |
+
+## Zeitplan
+| Phase | Ergebnis | Fertig bis |
+|=|3|5|2|
+| [Phase 1] | [Ergebnis 1] | [Fertig 1] |
+| [Phase 2] | [Ergebnis 2] | [Fertig 2] |
+| [Phase 3] | [Ergebnis 3] | [Fertig 3] |
+
+## Budget
+| Position | Kosten |
+|=|5|2|
+| [Budgetposition 1] | [Kosten 1] |
+| [Budgetposition 2] | [Kosten 2] |
+| **Summe** | **[Gesamtkosten]** |
+
+## Geprüfte Alternativen
+- Nichts tun: [Kosten des Nichtstuns]
+- [Alternative]: [Warum nicht]
+
+## Risiken
+- [Risiko 1] Gegenmaßnahme: [Gegenmaßnahme 1]
+- [Risiko 2] Gegenmaßnahme: [Gegenmaßnahme 2]
+
+sign: Datum | Freigegeben durch
+=== memo
+cat: business
+pop: 45
+style: plain
+--- en
+slug: memo-template
+title: Memo Template
+kw: memorandum, office memo, internal memo, business memo
+desc: Free memo template for Word and PDF. One page with the message first, the reasons second and a clear request.
+intro: A short internal memo for changes, decisions and announcements that need more weight than a chat message.
+tips:
+- Put the message into the subject line: "Office closed on 2 January" instead of "Office hours".
+- Say in the first sentence what changes and from when.
+- End with what the reader has to do, even if it is nothing.
+- One memo, one topic.
+faq:
+? When is a memo better than an email?
+! When people should be able to find the text again later, for example new rules, decisions or responsibilities.
+? How long should a memo be?
+! One page. Attach details instead of making the memo longer.
+doc:
+# Memo
+
+|~|1|6|
+| **To** | [Recipients=All staff] |
+| **From** | [Sender] |
+| **Date** | [Date] |
+| **Subject** | **[Subject=New holiday request process from 1 February]** |
+
+----
+
+[Main message=State the change or decision in one or two sentences, with the date it takes effect.]
+
+## Why
+[Reason=Two or three sentences are enough.]
+
+## What this means for you
+- [Consequence 1]
+- [Consequence 2]
+
+## What you need to do
+[Action=Name the step and the deadline.]
+
+Questions? Contact [Contact person].
+--- de
+slug: aktennotiz-memo-vorlage
+title: Aktennotiz und Memo Vorlage
+kw: Aktenvermerk, Gesprächsnotiz, Memo Vorlage, interne Mitteilung, Telefonnotiz
+desc: Kostenlose Vorlage für Aktennotiz und Memo in Word und PDF. Eine Seite mit Anlass, Ergebnis und nächstem Schritt.
+intro: Eine kurze Aktennotiz für Telefonate, Absprachen und interne Mitteilungen. Wer sie in einem Jahr liest, versteht sofort, worum es ging.
+tips:
+- Schreib die Notiz direkt nach dem Gespräch.
+- Trenne Gesagtes von deiner eigenen Einschätzung.
+- Nenne Namen, Datum und Uhrzeit. Ohne sie hat die Notiz später wenig Beweiswert.
+- Eine Notiz, ein Thema.
+faq:
+? Was gehört in eine Aktennotiz?
+! Datum, Beteiligte, Anlass, die wichtigsten Aussagen, das Ergebnis und die nächsten Schritte.
+? Muss eine Aktennotiz unterschrieben werden?
+! Vorgeschrieben ist es nicht. Name und Kürzel der Person, die sie verfasst hat, sollten aber draufstehen.
+doc:
+# Aktennotiz
+
+|~|1|4|
+| **Datum, Uhrzeit** | [Datum und Uhrzeit] |
+| **Beteiligte** | [Beteiligte] |
+| **Verfasst von** | [Verfasser] |
+| **Verteiler** | [Verteiler] |
+| **Betreff** | **[Betreff=Telefonat zur Lieferverzögerung Auftrag 118]** |
+
+----
+
+## Anlass
+[Anlass=Worum ging es, und wer hat sich gemeldet?]
+
+## Inhalt
+- [Inhalt 1]
+- [Inhalt 2]
+- [Inhalt 3]
+
+## Ergebnis
+[Ergebnis=Was wurde vereinbart?]
+
+## Nächste Schritte
+| Was | Wer | Bis wann |
+|=|5|2|2|
+| [Schritt 1] | [Zuständig 1] | [Termin 1] |
+| [Schritt 2] | [Zuständig 2] | [Termin 2] |
