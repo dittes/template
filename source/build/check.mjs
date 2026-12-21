@@ -7,6 +7,7 @@ const one = (h, r) => h.match(r)?.[1]; const seen = { t: {}, d: {} }; let links 
 for (const [u, h] of Object.entries(pages)) {
   const say = (m) => bad.push(`${u}: ${m}`);
   for (const m of h.matchAll(/(?:href|src)="([^"]+)"/g)) { let l = m[1].replace(/&amp;/g, '&'); if (l.startsWith(S)) l = l.slice(S.length); if (!l.startsWith('/')) { if (!/^(https:|mailto:|#)/.test(l)) say(`odd link ${l}`); continue; } links++; if (!ok(l)) say(`broken link ${l}`); if (m[0].startsWith('href')) linked.add(l); }
+  if (/\{[a-z][\w-]*(\||<|\u0001)|\u0001/.test((one(h, /<section class="guide[^"]*">([\s\S]*?)<\/section>/) || '') + (h.match(/<td>[^<]*\{[a-z][^<]*</)?.[0] || ''))) say('broken guide link');
   if (u === '/404.html') continue;
   const lang = one(h, /<html lang="(\w+)"/); if (u !== '/' && lang !== u.slice(1, 3)) say('wrong language');
   const t = one(h, /<title>([^<]*)/); const d = one(h, /name="description" content="([^"]*)/); if (t.length > 65) say(`title ${t.length} characters: ${t}`); if (d.length > 175 || d.length < 50) say(`description ${d.length} characters`);

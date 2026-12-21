@@ -2,8 +2,8 @@
 import { parse } from './blocks.mjs';
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 export function guideHtml(text, link) {
-  const src = []; const body = text.split('\n').filter((l) => { const m = l.match(/^src: (.*?) \| (https:\S+)$/); if (m) src.push([m[1], m[2]]); return !m; }).join('\n');
-  const x = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>').replace(/\{([\w-]+)\|([^}]+)\}/g, (_, id, t) => `<a href="${link(id)}">${t}</a>`);
+  const src = []; const body = text.split('\n').filter((l) => { const m = l.match(/^src: (.*?) \| (https:\S+)$/); if (m) src.push([m[1], m[2]]); return !m; }).join('\n').replace(/\{([\w-]+)\|([^}|]+)\}/g, '{$1\u0001$2}'); // the | of a link must not split table cells
+  const x = (s) => esc(s).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>').replace(/(^|[^*])\*([^*\n]+)\*(?!\*)/g, '$1<em>$2</em>').replace(/\{([\w-]+)\u0001([^}]+)\}/g, (_, id, t) => `<a href="${link(id)}">${t}</a>`);
   const html = parse(body).map((b) => {
     if (b.t === 'h') return `<h${b.l + 1}>${x(b.x)}</h${b.l + 1}>`;
     if (b.t === 'p') return `<p>${b.lines.map(x).join('<br>')}</p>`;
