@@ -1,0 +1,913 @@
+=== star
+--- en
+## One template, six results
+
+| Result | Use | Tip |
+|=|3|3|4|
+| Window star | Large star on tracing paper | Colour with wax crayons, then rub in a drop of oil |
+| Garland | Mixed sizes | Pass the thread through one point so they hang straight |
+| 3D star | Firm card, scored lines | Glue two back to back |
+| Stencil | Card with the star cut out | Works with chalk on a pavement |
+| Tree topper | Two large stars | Leave a gap at the bottom for the branch |
+| Biscuits | Small star on card, wrapped in film | Dip the knife in flour |
+
+## Drawing a star yourself
+
+A five-pointed star comes from one line without lifting the pencil: start at the bottom left, go up to the top, down to the bottom right, across to the upper left, over to the upper right and back. For a six-pointed star, lay two triangles over each other. In maths lessons, children can measure the angles: each point of the regular five-pointed star has 36 degrees.
+
+## Cutting cleanly
+
+Cut from the outside towards each inner corner and then stop. Coming from both sides gives a sharp corner, turning the scissors there tears the paper.
+
+They go well with the {christmas-tree|Christmas tree}, the {snowflake|snowflakes} and as {gift-tags|gift tags}.
+--- de
+## Eine Vorlage, sechs Ergebnisse
+
+| Ergebnis | Vorlage | Tipp |
+|=|3|3|4|
+| Fensterstern | Großer Stern auf Transparentpapier | Mit Wachsstiften anmalen und mit einem Tropfen Öl einreiben |
+| Girlande | Verschiedene Größen | Faden durch eine Zacke ziehen, dann hängen sie gerade |
+| 3D-Stern | Fester Karton, Linien angeritzt | Zwei Rücken an Rücken kleben |
+| Schablone | Karton mit ausgeschnittenem Stern | Geht auch mit Kreide auf dem Gehweg |
+| Baumspitze | Zwei große Sterne | Unten eine Öffnung für den Zweig lassen |
+| Plätzchen | Kleiner Stern in Folie | Messer in Mehl tauchen |
+
+## Selbst einen Stern zeichnen
+
+Der Fünfzack gelingt in einem Zug: unten links beginnen, hoch zur Spitze, hinunter nach rechts, schräg nach links oben, waagerecht nach rechts, zurück zum Anfang. Für einen sechszackigen Stern legst du zwei Dreiecke übereinander. In Mathe kann die Klasse Winkel messen: Jede Zacke des regelmäßigen Fünfzacks hat 36 Grad.
+
+## Zum Laternenumzug
+
+Schneide aus schwarzem Tonkarton den Stern heraus und klebe von hinten gelbes Transparentpapier dagegen. Vier solcher Seiten ergeben eine Laterne für Sankt Martin.
+
+## Sauber schneiden
+
+Schneide von außen in jede innere Ecke hinein und hör dort auf. Komm dann von der anderen Seite. Wer die Schere in der Ecke dreht, reißt das Papier ein.
+
+Dazu passen {christmas-tree|Tannenbaum}, {snowflake|Schneeflocken} und {gift-tags|Geschenkanhänger}.
+=== snowflake
+--- en
+## Which paper for which flake?
+
+| Paper | Result | Difficulty |
+|=|4|4|2|
+| Tissue paper | Delicate, lets light through | Tears easily |
+| Origami paper, 60 to 70 g/m² | Crisp edges | Easy |
+| Baking parchment | Matt and frosty, good for windows | Easy |
+| Coffee filters | Round already, no trimming | Very easy, for small children |
+| Printer paper | Sturdy, for colouring | Hard to cut when folded |
+
+## What the cuts turn into
+
+- A cut at the tip makes a hole in the middle: straight gives a hexagon, pointed gives a star.
+- Triangles in the folded edge become diamonds.
+- Half circles become circles.
+- Cuts in the outer edge decide the shape of the arms.
+- What you leave between two cuts holds the flake together. It should be at least as wide as a pencil.
+
+Unfold it slowly and start again if it falls apart. Every snowflake is unique, even the failed one.
+
+## Ideas
+
+1. Hang ten flakes at different heights on white thread from a branch.
+2. Lay one on dark paper, dab white paint around it and lift it off.
+3. Stick them to the window with a little milk on a brush. It washes off with water.
+4. Glue three equal flakes along the middle fold and you have a 3D ornament.
+
+For the same window, print the {star|stars}, and for the wall a {christmas-tree|Christmas tree}.
+--- de
+## Welches Papier für welche Flocke?
+
+| Papier | Ergebnis | Schwierigkeit |
+|=|4|4|2|
+| Seidenpapier | Zart, lässt Licht durch | Reißt leicht |
+| Origamipapier, 60 bis 70 g/m² | Klare Kanten | Leicht |
+| Butterbrotpapier | Matt und frostig, schön fürs Fenster | Leicht |
+| Kaffeefilter | Schon rund, kein Zuschneiden | Sehr leicht, für Kleine |
+| Druckerpapier | Stabil, zum Ausmalen | Gefaltet schwer zu schneiden |
+
+## Was aus welchem Schnitt wird
+
+- Ein Schnitt an der Spitze ergibt das Loch in der Mitte: gerade wird es ein Sechseck, spitz ein Stern.
+- Dreiecke an der Falzkante werden zu Rauten.
+- Halbkreise werden zu Kreisen.
+- Schnitte am äußeren Rand bestimmen die Form der Arme.
+- Was zwischen zwei Schnitten stehen bleibt, hält alles zusammen. Lass mindestens eine Bleistiftbreite.
+
+Falte langsam auf, und wenn die Flocke zerfällt, fang neu an. Auch die missglückte ist ein Einzelstück.
+
+## Ideen
+
+1. Zehn Flocken an weißem Faden in verschiedenen Höhen an einen Ast hängen.
+2. Eine Flocke auf dunkles Papier legen, ringsum weiße Farbe tupfen und abheben.
+3. Mit etwas Milch und einem Pinsel ans Fenster kleben. Das geht mit Wasser wieder ab.
+4. Drei gleiche an der Mittelfalte zusammenkleben, fertig ist ein 3D-Anhänger.
+
+Für dasselbe Fenster gibt es {star|Sterne}, für die Wand den {christmas-tree|Tannenbaum}.
+=== box
+--- en
+## What fits into which box?
+
+| Box | Fits |
+|=|3|7|
+| Cube, 5.5 cm | Truffles, earrings, a candle in a glass, a rolled {gift-certificate|gift certificate} |
+| Flat box, 9 × 6 × 2.5 cm | Bank card, biscuits, a pack of cards, a USB stick |
+
+For food, line it with baking parchment. Printed card is not made to touch food.
+
+## Folding without cracks
+
+1. Score every dashed line before you cut. The sheet is easier to hold while it is whole.
+2. Fold each line once in both directions.
+3. Put double-sided tape on the flaps, but leave the protective film on.
+4. Assemble it dry to check the shape.
+5. Peel off the film, press from inside with a pencil.
+6. Leave the lid for last.
+
+## Decorating while it is flat
+
+Stamp with a cork, a rubber on a pencil or half a potato. Glue on old maps or sheet music. Spray through a {snowflake|paper snowflake}. Draw a window on one side, cut it out and stick clear film behind it. For a set of 24, number the cubes and you have an advent calendar.
+
+## In maths lessons
+
+The cube shows a net. Let the class find how many different nets a cube has: there are eleven. Then work out surface and volume, and test the result with rice.
+
+It is finished with ribbon and a {gift-tags|gift tag}. For flat presents, use the {envelope|envelope}.
+--- de
+## Was passt in welche Schachtel?
+
+| Schachtel | Passt |
+|=|3|7|
+| Würfel, 5,5 cm | Pralinen, Ohrringe, Teelicht im Glas, gerollter {gift-certificate|Gutschein} |
+| Flache Schachtel, 9 × 6 × 2,5 cm | Karte im Scheckkartenformat, Plätzchen, Kartenspiel, USB-Stick |
+
+Für Lebensmittel legst du sie mit Backpapier aus. Bedruckter Karton ist nicht für direkten Kontakt gemacht.
+
+## Falten ohne Risse
+
+1. Ritz alle gestrichelten Linien an, bevor du schneidest. Das ganze Blatt lässt sich besser halten.
+2. Falte jede Linie einmal in beide Richtungen.
+3. Kleb doppelseitiges Band auf die Laschen, lass die Schutzfolie aber noch dran.
+4. Setz alles trocken zusammen und prüf die Form.
+5. Folie abziehen, von innen mit einem Bleistift andrücken.
+6. Der Deckel kommt zuletzt.
+
+## Verzieren, solange sie flach ist
+
+Stempeln mit Korken oder Kartoffel, alte Landkarten oder Noten aufkleben, Farbe durch eine {snowflake|Papierflocke} tupfen. Oder du schneidest ein Fenster hinein und klebst Folie dahinter. 24 nummerierte Würfel ergeben einen Adventskalender.
+
+## In der Mathestunde
+
+Der Würfel zeigt ein Netz. Lass die Klasse herausfinden, wie viele verschiedene Würfelnetze es gibt: Es sind elf. Danach werden Oberfläche und Volumen berechnet und mit Reis nachgemessen.
+
+Fertig wird sie mit Schleife und {gift-tags|Geschenkanhänger}. Für Flaches nimmst du den {envelope|Umschlag}.
+=== envelope
+--- en
+## The right paper
+
+| Paper | Looks | Mind this |
+|=|3|3|4|
+| Old map | Adventurous | Stick on a white label for the address |
+| Wrapping paper | Festive | Thin, so use two layers |
+| Baking parchment | Translucent | Only as an outer cover, glue shows |
+| Sheet of a calendar | Large picture on the front | Fold so that the motif ends up in the middle |
+| Kraft paper | Natural | White pen looks beautiful on it |
+
+## Making one to fit any card
+
+1. Lay the card diagonally in the middle of a square sheet.
+2. The square should be about one and a half times as long as the card's longer side.
+3. Fold the left and right corners over the card.
+4. Fold the bottom up and glue it to the sides.
+5. Fold the top down. Done, without any template.
+
+## Closing it
+
+A dab of glue is enough. A sticker, a strip of patterned tape or a wax seal is prettier. For the post, press wax seals flat and add an extra layer of paper, or put it all into a second envelope, because machines tear them off.
+
+## What goes inside
+
+Seeds from your own garden with name and date, a tooth for the tooth fairy, pocket money, a {bookmark|bookmark}, a hidden clue for a treasure hunt, or the {christmas-wish-list|wish list}. If you want to send a card without an envelope, print the {postcard|postcard}. For something thicker there is the {box|box}.
+--- de
+## Das richtige Papier
+
+| Papier | Wirkung | Beachten |
+|=|3|3|4|
+| Alte Landkarte | Abenteuerlich | Weißes Etikett für die Anschrift aufkleben |
+| Geschenkpapier | Festlich | Dünn, also doppelt nehmen |
+| Kalenderblatt | Großes Bild vorn | So falten, dass das Motiv in der Mitte liegt |
+| Packpapier | Natürlich | Weißer Stift sieht darauf schön aus |
+| Transparentpapier | Durchscheinend | Nur als Hülle, Kleber sieht man |
+
+## Passend für jede Karte, ganz ohne Vorlage
+
+1. Leg die Karte schräg in die Mitte eines quadratischen Blatts.
+2. Das Quadrat sollte etwa anderthalbmal so lang sein wie die lange Seite der Karte.
+3. Falte linke und rechte Ecke über die Karte.
+4. Falte die untere Ecke hoch und kleb sie an den Seiten fest.
+5. Die obere Ecke kommt darüber.
+
+## Verschicken
+
+Die Anschrift muss gut lesbar auf hellem Grund stehen, unten rechts, Marke oben rechts. Quadratische Umschläge kosten bei der Post mehr als längliche. Siegel aus Wachs drückst du flach oder steckst das Ganze in einen zweiten Umschlag, weil Sortiermaschinen sie abreißen.
+
+## Was hineinpasst
+
+Samen aus dem Garten mit Namen und Datum, ein Milchzahn, Taschengeld, ein {bookmark|Lesezeichen}, ein Hinweis für die Schatzsuche oder der {christmas-wish-list|Wunschzettel}. Ohne Umschlag reist die {postcard|Postkarte}, für Dickeres gibt es die {box|Schachtel}.
+=== pumpkin
+--- en
+## Which pumpkin and which face?
+
+| Face | Suits | Time |
+|=|3|5|2|
+| Friendly | Round, medium size, good for children | 30 min |
+| Surprised | Tall and narrow | 30 min |
+| Grumpy | Wide and flat | 45 min |
+| Scary | Large, with a smooth front | 60 min |
+
+When buying, knock on it. It should sound hollow and stand firmly. A green, hard stem is a sign that it is fresh.
+
+## Safely to the finished lantern
+
+1. Cover the table with newspaper and put a bowl beside it.
+2. Open it from below and scrape out the inside until the front wall is about 1 inch thick.
+3. Tape on the template. Cut into the edges of the paper so it lies flat on the curve.
+4. Prick the outline, take off the paper, dust with flour. The dots show up white.
+5. Use a small saw from a carving set rather than a kitchen knife. Adults saw, children scoop and draw.
+6. Push the pieces out from inside.
+
+## Light and what to do with the rest
+
+An LED light is safer than a candle, above all near costumes and dry leaves. If you use a candle, cut a chimney hole in the back.
+
+Rinse the seeds, dry them and roast them with salt at 325 °F for about 20 minutes. The flesh of carving pumpkins is edible but watery, while small cooking pumpkins taste better. After Halloween, put it on the compost rather than leaving it in the woods.
+
+For the party there are {wanted-poster|wanted posters} and the {birthday-invitation|invitation}.
+--- de
+## Welcher Kürbis für welches Gesicht?
+
+| Gesicht | Passt zu | Zeit |
+|=|3|5|2|
+| Freundlich | Rund, mittelgroß, gut für Kinder | 30 min |
+| Überrascht | Hoch und schmal | 30 min |
+| Mürrisch | Breit und flach | 45 min |
+| Gruselig | Groß, mit glatter Vorderseite | 60 min |
+
+Klopf beim Kauf dagegen. Er soll hohl klingen und fest stehen. Ein harter, unverletzter Stiel ist ein gutes Zeichen.
+
+## Sicher zur fertigen Laterne
+
+1. Zeitung auslegen, Schüssel daneben.
+2. Von unten öffnen und auskratzen, bis die Vorderwand etwa 2 bis 3 cm dick ist.
+3. Vorlage aufkleben. Schneide den Papierrand ein, dann liegt er glatt an.
+4. Umriss durchstechen, Papier abnehmen, mit Mehl bestäuben. Die Punkte werden weiß.
+5. Mit einer kleinen Kürbissäge arbeiten statt mit dem Küchenmesser. Erwachsene sägen, Kinder löffeln und malen.
+6. Teile von innen herausdrücken.
+
+## Essbar oder nicht?
+
+Hokkaido, Butternut und Muskat schmecken gut, Halloween-Kürbisse eher wässrig. Zierkürbisse sind giftig. Probier vor dem Kochen ein kleines Stück roh: Schmeckt es bitter, wirf alles weg, denn Bitterstoffe überstehen das Kochen und können krank machen. Das gilt besonders für Kürbisse aus dem eigenen Garten.
+
+Kerne waschen, trocknen und mit Salz bei 160 °C etwa 20 Minuten rösten.
+
+## Licht
+
+Ein LED-Licht ist sicherer als eine Kerze, vor allem neben Kostümen und trockenem Laub. Für die Party gibt es {wanted-poster|Wanted-Plakate} und die {birthday-invitation|Einladung}.
+=== christmas-tree
+--- en
+## Ideas by age
+
+| Age | Idea |
+|=|2|8|
+| 3 to 4 | Large tree, glue on buttons, wool and torn paper |
+| 5 to 6 | Cut out the tree, thread wool through holes at the edge |
+| 7 to 9 | 3D tree from two parts, decorated with tiny paper balls |
+| 10 and over | A whole forest in three heights with a light behind it |
+| Adults | Small trees from old book pages as place cards |
+
+## A calendar that grows
+
+Hang the large tree on the wall in November. Write 24 numbers on it. Each day a small ornament is glued on, with something nice that happened on the back. By Christmas the tree is full, and you have a list of good moments.
+
+## So that the 3D tree stands straight
+
+1. Choose card of at least 250 g/m².
+2. Measure the slot: as wide as the card is thick, about a third of a millimetre. It is better to cut it too narrow and widen it.
+3. Cut both slots exactly to the middle, not beyond.
+4. Slide the parts together and turn them to a right angle.
+5. If it wobbles, trim the base a little or glue it onto a round of card from the {circles|circle template}.
+
+## No waste
+
+Felt trees survive many years. Cut from fir green, moss and white and sew on beads. Paper trees with glitter do not belong in the recycling, those without it do.
+
+It goes with {star|stars} for the top, {snowflake|snowflakes} around it and {gift-tags|tags} on the presents.
+--- de
+## Ideen nach Alter
+
+| Alter | Idee |
+|=|2|8|
+| 3 bis 4 | Großer Baum, Knöpfe, Wolle und gerissenes Papier aufkleben |
+| 5 bis 6 | Baum ausschneiden, Wolle durch Löcher am Rand fädeln |
+| 7 bis 9 | 3D-Baum aus zwei Teilen mit kleinen Papierkugeln |
+| Ab 10 | Ein ganzer Wald in drei Höhen mit Licht dahinter |
+| Erwachsene | Kleine Bäume aus alten Buchseiten als Tischkarten |
+
+## Ein Adventskalender, der wächst
+
+Häng den großen Baum Ende November an die Wand und schreib 24 Zahlen darauf. Jeden Tag kommt ein kleiner Schmuck dazu, auf der Rückseite steht etwas Schönes vom Tag. An Heiligabend ist der Baum voll, und ihr habt eine Liste guter Momente.
+
+## Damit der 3D-Baum gerade steht
+
+1. Nimm Karton ab 250 g/m².
+2. Der Schlitz ist so breit wie der Karton dick, etwa ein drittel Millimeter. Schneid ihn lieber zu schmal und weite ihn.
+3. Beide Schlitze gehen genau bis zur Mitte.
+4. Steck die Teile zusammen und dreh sie in den rechten Winkel.
+5. Wackelt er, kürz den Fuß etwas oder kleb ihn auf eine Scheibe aus der {circles|Kreisvorlage}.
+
+## Aus Filz statt Papier
+
+Filzbäume halten viele Jahre. Schneid sie in Tannengrün, Moos und Weiß zu und näh Perlen an. Papier mit Glitzer gehört in den Restmüll, ohne Glitzer ins Altpapier.
+
+Dazu gibt es {star|Sterne} für die Spitze, {snowflake|Schneeflocken} ringsum und {gift-tags|Anhänger} für die Päckchen.
+=== butterfly
+--- en
+## Colours from nature
+
+| Butterfly | Colours | Pattern |
+|=|3|3|4|
+| Monarch | Orange, black, white | Thick black veins, white dots at the edge |
+| Peacock | Rust red, blue, yellow | One large eye on each wing |
+| Brimstone | Lemon yellow | A small orange dot in the middle |
+| Common blue | Sky blue | Fine white edge |
+| Red admiral | Black, red, white | A red band across the wing |
+
+Both sides are alike, right down to the last dot. That makes the butterfly the best picture for learning about symmetry.
+
+## Symmetry in three experiments
+
+1. Hold a mirror to the middle of the body. What can you see?
+2. Draw only the left wing, fold the paper, press it against the window and trace it.
+3. Drip paint on one half, fold, rub, open.
+
+## From egg to butterfly
+
+A four-step craft: rice grains as eggs on a leaf, a caterpillar of paper circles, a chrysalis of rolled brown paper and at last the butterfly slipping out. Tell the story as you go along. In summer, look for real caterpillars on nettles.
+
+## For grown-ups
+
+Cut twenty butterflies from old book pages, fold them once and pin them to the wall in a curve, small ones at the edge. Or set one on a wine glass with the guest's name: cut a slot half way into the body.
+
+It goes with the {flower|flower}, and leaves for the caterpillar come from the {leaf|leaf template}.
+--- de
+## Farben aus der Natur
+
+| Falter | Farben | Muster |
+|=|3|3|4|
+| Tagpfauenauge | Rostrot, Blau, Gelb | Auf jedem Flügel ein großes Auge |
+| Zitronenfalter | Zitronengelb | Ein kleiner orangefarbener Punkt in der Mitte |
+| Kleiner Fuchs | Orange, Schwarz | Blaue Flecken am Rand |
+| Admiral | Schwarz, Rot, Weiß | Ein rotes Band quer über den Flügel |
+| Hauhechel-Bläuling | Himmelblau | Feiner weißer Rand |
+
+Beide Seiten gleichen sich bis zum letzten Punkt. Deshalb ist der Schmetterling das beste Bild, um Symmetrie zu verstehen.
+
+## Symmetrie in drei Versuchen
+
+1. Halte einen Spiegel an die Mitte des Körpers. Was siehst du?
+2. Zeichne nur den linken Flügel, falte das Blatt, halte es ans Fenster und pause durch.
+3. Tropf Farbe auf eine Hälfte, falte, reib und öffne.
+
+## Vom Ei zum Falter
+
+Basteln in vier Schritten: Reiskörner als Eier auf einem Blatt, eine Raupe aus Papierkreisen, eine Puppe aus gerolltem braunem Papier und zuletzt der Schmetterling, der herausschlüpft. Im Sommer findet ihr echte Raupen an Brennnesseln. Schaut nur zu, viele Arten sind geschützt.
+
+## Für Erwachsene
+
+Schneid zwanzig Falter aus alten Buchseiten, falte sie einmal und steck sie in einem Bogen an die Wand, die kleinen an den Rand. Oder steck einen mit Namen ans Weinglas, dafür schlitzt du den Körper bis zur Hälfte ein.
+
+Dazu passen die {flower|Blume} und für die Raupe die {leaf|Blätter}.
+=== gingerbread-house
+--- en
+## Plan it over two days
+
+| When | Step | Time |
+|=|3|5|2|
+| Evening before | Make the dough, wrap it, chill it | 30 min |
+| Morning | Roll out, cut with the template, bake | 1.5 h |
+| Noon | Trim edges, let everything cool completely | 1 h |
+| Afternoon | Glue the walls, support them, wait | 1 h |
+| Evening | Add the roof, leave it overnight | 15 min |
+| Next day | Decorate | As long as you like |
+
+The waiting is the secret. Most houses collapse because someone was impatient.
+
+## Finding the mistake
+
+| Problem | Reason | Rescue |
+|=|3|4|3|
+| Pieces have spread | Too much baking powder, warm dough | Trim while hot |
+| Walls are bent | Not yet cool when moved | Weigh down under a board |
+| Icing runs | Too much egg white | Stir in icing sugar |
+| Wall broken | Too thin or too long in the oven | Glue on a strip from behind |
+
+## Decorating without chaos
+
+Decorate the walls lying flat, before you put them up. Fill the icing into a freezer bag and cut off a tiny corner. Put sweets in bowls by colour. For windows, crush boiled sweets, fill them into the opening and bake for the last three minutes. A light inside then makes them glow.
+
+If small children want to eat it, use pasteurised egg white or egg white powder. For decoration it lasts for weeks in a dry place, but only eat it in the first two. {christmas-tree|Paper trees} stand well next to it, and a {santa-letter|letter from Santa} leans against the door.
+--- de
+## Auf zwei Tage verteilen
+
+| Wann | Schritt | Dauer |
+|=|3|5|2|
+| Am Vorabend | Teig kneten, einwickeln, kalt stellen | 30 min |
+| Morgens | Ausrollen, mit Vorlage schneiden, backen | 1,5 h |
+| Mittags | Kanten begradigen, ganz auskühlen lassen | 1 h |
+| Nachmittags | Wände kleben, abstützen, warten | 1 h |
+| Abends | Dach auflegen, über Nacht stehen lassen | 15 min |
+| Am nächsten Tag | Verzieren | So lange ihr wollt |
+
+Das Warten ist das Geheimnis. Die meisten Häuser stürzen ein, weil jemand ungeduldig war.
+
+## Fehler finden
+
+| Problem | Grund | Rettung |
+|=|3|4|3|
+| Teile sind verlaufen | Zu viel Triebmittel, warmer Teig | Heiß nachschneiden |
+| Wände sind krumm | Zu früh bewegt | Unter einem Brett beschweren |
+| Guss läuft | Zu viel Eiweiß | Puderzucker einrühren |
+| Wand gebrochen | Zu dünn oder zu lange gebacken | Von hinten einen Streifen ankleben |
+
+## Verzieren ohne Chaos
+
+Verziert die Wände im Liegen, bevor ihr sie aufstellt. Füllt den Guss in einen Gefrierbeutel und schneidet eine winzige Ecke ab. Für Fenster zerkleinert ihr Bonbons, füllt sie in die Öffnung und backt sie die letzten drei Minuten mit. Ein LED-Licht im Haus lässt sie leuchten.
+
+Wollen kleine Kinder oder Schwangere naschen, nehmt pasteurisiertes Eiweiß oder Eiweißpulver. Als Deko hält das Haus trocken viele Wochen, essen solltet ihr es in den ersten zwei. Daneben stehen {christmas-tree|Tannenbäume} aus Papier, und an der Tür lehnt der {santa-letter|Brief vom Weihnachtsmann}.
+=== cupcake
+--- en
+## Toppers for every occasion
+
+| Occasion | On the topper |
+|=|3|7|
+| Birthday | One letter each, so the cakes spell the name |
+| Wedding | Initials and date, wrapper in the colour of the napkins |
+| School fair | Price and "contains nuts", readable from the queue |
+| Baby shower | Tiny socks, clouds, a question mark |
+| Farewell | One memory on each |
+
+With one letter per cake, count first: "HAPPY BIRTHDAY MIA" needs 16 cupcakes. Bake two more with hearts, in case somebody is hungry early.
+
+## Assembling a dozen in fifteen minutes
+
+1. Print six sheets of wrappers and one of toppers.
+2. Cut out the wrappers, roll them once over the edge of the table so they curve by themselves.
+3. Close with double-sided tape.
+4. Punch the toppers and stick two together with the toothpick between them.
+5. Put the cupcakes in shortly before guests arrive, then the toppers.
+
+## Carrying them safely
+
+Set the cupcakes in a muffin tin and pull a tall bag over it. For single ones, put them in a jam jar. Keep the toppers separate until you arrive, since moist icing softens the paper.
+
+Remove toothpicks before small children start eating. For a buffet, write names on small {name-tags|name tags}, and for the party there is the {birthday-invitation|invitation}. Round stickers in other sizes come from the {circles|circle template}.
+--- de
+## Topper für jeden Anlass
+
+| Anlass | Auf den Topper |
+|=|3|7|
+| Geburtstag | Je ein Buchstabe, zusammen ergibt es den Namen |
+| Hochzeit | Initialen und Datum, Banderole in der Farbe der Servietten |
+| Schulfest | Preis und „enthält Nüsse“, aus der Schlange lesbar |
+| Einschulung | Zahlen, Buchstaben und eine kleine Schultüte |
+| Abschied | Auf jedem eine Erinnerung |
+
+Bei einem Buchstaben pro Kuchen zählst du vorher: „ALLES GUTE MIA“ braucht 12 Stück. Back zwei mehr mit Herzen, falls jemand früher Hunger hat.
+
+## Ein Dutzend in fünfzehn Minuten
+
+1. Sechs Blatt Banderolen und ein Blatt Topper drucken.
+2. Banderolen ausschneiden und einmal über die Tischkante ziehen, dann rollen sie sich von selbst.
+3. Mit doppelseitigem Klebeband schließen.
+4. Topper ausstanzen, zwei zusammenkleben, Zahnstocher dazwischen.
+5. Kurz vor dem Servieren einsetzen.
+
+## Heil ans Ziel
+
+Stell die Cupcakes ins Muffinblech und zieh eine hohe Tüte darüber. Einzelne reisen in einem Schraubglas. Die Topper kommen erst vor Ort darauf, weil feuchte Creme das Papier aufweicht.
+
+Nimm die Zahnstocher heraus, bevor kleine Kinder zugreifen. Bei einem Kuchenverkauf gehören Schilder mit den Allergenen dazu, dafür passen {name-tags|Namensschilder}. Zur Feier gibt es die {birthday-invitation|Einladung}, runde Aufkleber in anderen Größen macht die {circles|Kreisvorlage}.
+=== t-shirt
+--- en
+## Which printing method fits your order?
+
+| Method | Suits | Look |
+|=|3|4|3|
+| Screen printing | From about 25 shirts, few colours | Strong, lasts for years |
+| Direct to garment | Single pieces, photos | Soft, many colours |
+| Vinyl from a cutter | Names and numbers on team shirts | Smooth, slightly raised |
+| Iron-on film | One shirt at home | Comes off after some washes |
+| Embroidery | Small logos on the chest | Precious, no fine lines |
+
+## Where does the motif go?
+
+- **Centre of the chest:** 8 to 11 inches wide for adults, about 6 for children.
+- **Left chest:** 3 to 4 inches, above the heart.
+- **Back:** begins 3 to 4 inches below the collar.
+- **Sleeve:** 2 to 3 inches, in the middle between shoulder and hem.
+
+Print the motif on paper at its real size, tape it to a shirt and look in the mirror. That avoids most disappointments.
+
+## Taking a group order
+
+1. Collect sizes with a list, and add one spare in M and L.
+2. State the colour as a number, not as "dark blue".
+3. Hand in the drawing as a vector file with fonts converted to outlines.
+4. Have a sample printed or at least a proof sent.
+5. Collect the money before you order.
+
+Only use pictures and lettering that you have made or have the right to use. For the order itself, take the {purchase-order|purchase order}. Ideas can be gathered on a {mind-map|mind map}, and the winner of a design contest gets a {certificate|certificate}.
+--- de
+## Welches Druckverfahren passt?
+
+| Verfahren | Geeignet für | Wirkung |
+|=|3|4|3|
+| Siebdruck | Ab etwa 25 Stück, wenige Farben | Kräftig, hält jahrelang |
+| Digitaldirektdruck | Einzelstücke, Fotos | Weich, viele Farben |
+| Flexfolie | Namen und Nummern auf Trikots | Glatt, leicht erhaben |
+| Bügelfolie | Ein Shirt zu Hause | Löst sich nach einigen Wäschen |
+| Stick | Kleine Logos auf der Brust | Edel, keine feinen Linien |
+
+## Wo sitzt das Motiv?
+
+- **Brust Mitte:** 20 bis 28 cm breit bei Erwachsenen, etwa 15 bei Kindern.
+- **Linke Brust:** 8 bis 10 cm, über dem Herzen.
+- **Rücken:** Beginn 8 bis 10 cm unter dem Kragen.
+- **Ärmel:** 5 bis 8 cm, mittig zwischen Schulter und Saum.
+
+Druck das Motiv in echter Größe auf Papier, kleb es auf ein Shirt und schau in den Spiegel.
+
+## Abschluss- oder Vereinsshirts bestellen
+
+1. Größen in einer Liste sammeln, je eines in M und L als Reserve.
+2. Farbe als Nummer angeben, nicht als „dunkelblau“.
+3. Zeichnung als Vektordatei abgeben, Schriften in Pfade umwandeln.
+4. Muster oder Korrekturabzug freigeben.
+5. Geld vor der Bestellung einsammeln.
+
+Nimm nur Bilder und Schriftzüge, die von dir stammen oder für die du die Rechte hast. Logos von Filmen, Marken oder Vereinen sind tabu, auch für eine Klasse. Für die Bestellung gibt es das {purchase-order|Bestellformular}, für den Sieger im Entwurfswettbewerb eine {certificate|Urkunde}.
+=== flower
+--- en
+## Which flower for what?
+
+| Page | Make this |
+|=|3|7|
+| Large flower | Window picture, colouring page, stencil for a bag |
+| Different shapes | Cards, garland, felt brooches |
+| Layered flower | Table decoration, hair clip, gift topping |
+
+## A layered flower that looks real
+
+1. Cut every layer twice from two shades of the same colour.
+2. Roll the petals of the large layer downwards, those of the small ones upwards.
+3. Press the centre with a round pencil end on a soft towel. The petals rise.
+4. Glue layer on layer, each one turned by half a petal.
+5. For the middle, cut fringes into a strip of yellow paper and roll it up tightly.
+6. Add the leaves last, one slightly bent.
+
+Crepe paper gives the softest petals, because it can be stretched. Coffee filters with a drop of watercolour make lovely poppies.
+
+## Ideas through the year
+
+- **Spring:** a garland for Easter with the {easter-egg|eggs}.
+- **Mother's Day:** one good quality of hers on each petal.
+- **Summer:** flowers on straws as signs in the vegetable bed.
+- **Autumn:** in ochre and rust together with the {leaf|leaves}.
+- **Winter:** white on white for the window.
+
+## Learning along the way
+
+Let children count petals: lilies have three (and three sepals that look the same), buttercups five, and daisies often 34 or 55. Many flowers follow the same series of numbers. A {butterfly|butterfly} is allowed to land on it.
+--- de
+## Welche Blume wofür?
+
+| Seite | Daraus wird |
+|=|3|7|
+| Große Blume | Fensterbild, Ausmalbild, Schablone für einen Beutel |
+| Verschiedene Formen | Karten, Girlande, Broschen aus Filz |
+| Blume in Schichten | Tischschmuck, Haarspange, Geschenkdeko |
+
+## So sieht die Schichtblume echt aus
+
+1. Schneid jede Schicht zweimal aus zwei Tönen derselben Farbe.
+2. Roll die Blätter der großen Schicht nach unten, die der kleinen nach oben.
+3. Drück die Mitte mit einem runden Stiftende auf ein weiches Handtuch. Die Blätter stellen sich auf.
+4. Kleb Schicht auf Schicht, jede um ein halbes Blatt gedreht.
+5. Für die Mitte schneidest du Fransen in einen gelben Streifen und rollst ihn fest auf.
+6. Die grünen Blätter kommen zuletzt.
+
+Krepppapier gibt die weichsten Blüten, weil es sich dehnen lässt. Aus Kaffeefiltern mit einem Tropfen Wasserfarbe wird schöner Mohn.
+
+## Ideen durchs Jahr
+
+- **Frühling:** Girlande zu Ostern mit den {easter-egg|Eiern}.
+- **Muttertag:** auf jedes Blütenblatt eine gute Eigenschaft.
+- **Einschulung:** Blüten auf die Schultüte kleben.
+- **Sommer:** Blumen am Stab als Schilder im Gemüsebeet.
+- **Herbst:** in Ocker und Rost mit den {leaf|Blättern}.
+
+## Nebenbei etwas lernen
+
+Zählt draußen Blütenblätter: Der Hahnenfuß hat fünf, der Raps vier in Kreuzform, die Lilie scheinbar sechs. Beim Gänseblümchen ist jedes weiße Blatt eine eigene kleine Blüte. Auf der fertigen Blume darf ein {butterfly|Schmetterling} landen.
+=== leaf
+--- en
+## Autumn colours and how to mix them
+
+| Tree | Colour | Mix |
+|=|3|3|4|
+| Maple | Fiery red to yellow | Yellow first, red into the wet paint from the tips |
+| Oak | Russet brown | Orange with a little blue |
+| Birch | Bright yellow | Yellow, a touch of green at the stem |
+| Beech | Copper | Red, yellow and a dab of brown |
+| Ginkgo | Golden yellow | Yellow, pure |
+
+## Five ideas for the leaves
+
+1. **Thankful tree:** put a branch in a vase and hang on the small leaves. Each evening someone writes one.
+2. **Leaf garland:** alternate sizes, fold along the vein, glue to a cord.
+3. **Place cards:** cut from firm paper, name in gold pen.
+4. **Hedgehog:** many small leaves become the spines on a round body.
+5. **Stencil with real structure:** place a real leaf under thin paper and rub with a wax crayon, then compare it with the drawing.
+
+## A walk with a mission
+
+Print the page with the medium leaves for each child. Whoever finds the matching tree colours the leaf. Look at the bark too, and collect one leaf each. At home, press them between newspaper under heavy books for a week.
+
+## Why leaves change colour
+
+In autumn the tree takes back the green from its leaves. The yellow was there all along and now shows. The red of the maple is made freshly, on sunny days with cold nights.
+
+Further decorations: the {pumpkin|pumpkin}, the {flower|flower} and for the caterpillar's supper the {butterfly|butterfly}.
+--- de
+## Herbstfarben und wie du sie mischst
+
+| Baum | Farbe | Mischung |
+|=|3|3|4|
+| Ahorn | Feuerrot bis Gelb | Erst Gelb, dann Rot von den Spitzen her in die nasse Farbe |
+| Eiche | Rostbraun | Orange mit etwas Blau |
+| Birke | Leuchtend gelb | Gelb, am Stiel ein Hauch Grün |
+| Buche | Kupfer | Rot, Gelb und ein Tupfer Braun |
+| Ginkgo | Goldgelb | Reines Gelb |
+
+## Fünf Ideen
+
+1. **Dankbaum:** Ast in eine Vase stellen, jeden Abend beschreibt jemand ein kleines Blatt und hängt es auf.
+2. **Girlande:** Größen abwechseln, an der Mittelader falten, an eine Schnur kleben.
+3. **Tischkarten:** aus festem Papier, Name mit Goldstift.
+4. **Igel:** Viele kleine Blätter werden zu Stacheln auf einem runden Körper.
+5. **Laterne:** Blätter aus Transparentpapier von innen auf ein Glas kleben, Teelicht hinein.
+
+## Spaziergang mit Auftrag
+
+Druck für jedes Kind die Seite mit den mittleren Blättern. Wer den passenden Baum findet, malt das Blatt aus. Sammelt von jedem eines und presst es eine Woche zwischen Zeitungen unter schweren Büchern. So entsteht ein Herbarium für die Schule, mit Name, Fundort und Datum.
+
+## Warum werden Blätter bunt?
+
+Im Herbst holt sich der Baum das Grün aus den Blättern zurück. Das Gelb war schon immer da und wird jetzt sichtbar. Das Rot des Ahorns bildet sich neu, am stärksten an sonnigen Tagen mit kalten Nächten.
+
+Dazu passen der {pumpkin|Kürbis}, die {flower|Blume} und der {butterfly|Schmetterling}.
+=== easter-egg
+--- en
+## Patterns that always work
+
+| Pattern | How |
+|=|3|7|
+| Bands | Divide the egg into five stripes, one pattern each |
+| Net | Slanting lines in both directions, a dot in each diamond |
+| Dots | Different sizes with the end of a pencil dipped in paint |
+| Mirror | Draw one half, fold, rub through |
+| Wax trick | Draw with white crayon, paint over with watercolour |
+
+## An egg hunt with the small eggs
+
+1. Print nine eggs, number them and write a clue on each.
+2. The first egg is on the breakfast plate: "Go where it is always cold."
+3. In the fridge is number two: "Look under what you wipe your feet on."
+4. Continue until number nine leads to the nest.
+5. For children who cannot read yet, draw the place.
+
+Hide them the evening before only if it stays dry. Count what you hide, and write the places down. Someone always finds number six in August.
+
+## Decorating the table
+
+Fold a paper egg, cut a slit across the middle and put a sprig of blossom through it. Write a name on it and it becomes a place card. For the window, cut out the inside, leave a frame and stick coloured tissue paper behind it.
+
+## The same patterns on real eggs
+
+Try them on paper first. Dye brown eggs with onion skins for a warm red and white ones with red cabbage for blue. A leaf held in place with an old stocking leaves a pale print.
+
+It goes with the {flower|flowers}, the {butterfly|butterflies} and a {gift-tags|gift tag} on the nest.
+--- de
+## Muster, die immer gelingen
+
+| Muster | So geht es |
+|=|3|7|
+| Bänder | Ei in fünf Streifen teilen, jeder bekommt ein eigenes Muster |
+| Netz | Schräge Linien in beide Richtungen, in jede Raute ein Punkt |
+| Punkte | Stiftende in Farbe tauchen, verschiedene Größen |
+| Spiegel | Eine Hälfte zeichnen, falten, durchreiben |
+| Wachstrick | Mit weißem Wachsstift malen, mit Wasserfarbe darübergehen |
+
+## Ostereiersuche mit den kleinen Eiern
+
+1. Neun Eier drucken, nummerieren und je einen Hinweis daraufschreiben.
+2. Das erste liegt auf dem Frühstücksteller: „Geh dorthin, wo es immer kalt ist.“
+3. Im Kühlschrank wartet Nummer zwei: „Sieh nach, worauf du die Schuhe abputzt.“
+4. So geht es weiter bis zum Nest.
+5. Für Kinder, die noch nicht lesen, zeichnest du den Ort.
+
+Zähl, was du versteckst, und schreib die Orte auf. Nummer sechs taucht sonst im August auf.
+
+## Vom Papier aufs echte Ei
+
+Probier die Muster zuerst auf Papier. Naturfarben gehen leicht: Zwiebelschalen färben warm rotbraun, Rotkohl blau, Kurkuma gelb, jeweils mit einem Schuss Essig. Ein Blatt, mit einem alten Strumpf festgebunden, hinterlässt einen hellen Abdruck. Die sorbischen Eier aus der Lausitz entstehen mit Wachs und Federkiel und sind eine gute Anregung für feine Muster.
+
+## Tisch und Fenster
+
+Schneid in die Mitte zwei Schlitze und steck einen Blütenzweig hindurch, schon hast du eine Tischkarte. Fürs Fenster schneidest du das Innere heraus und klebst Seidenpapier dahinter.
+
+Dazu passen {flower|Blumen}, {butterfly|Schmetterlinge} und ein {gift-tags|Anhänger} am Nest.
+=== circles
+--- en
+## What each size is good for
+
+| Diameter | Typical use |
+|=|2|8|
+| 2.5 cm (1 in) | Buttons, stickers, counters for games |
+| 4 cm (1 5/8 in) | Seals for envelopes, small jam jars |
+| 5 cm (2 in) | {cupcake|Cupcake toppers}, badges |
+| 6 cm (2 3/8 in) | Jam jar lids, pompoms |
+| 8 cm (3 1/8 in) | Biscuit cutters, small coasters |
+| 9 cm (3 1/2 in) | Coasters |
+| 12 cm (4 3/4 in) | The size of a CD, masks, patches |
+| 19 cm (7 1/2 in) | Clock face, spinner, paper plate |
+
+## Three projects
+
+**Clock for learning:** print the circle in twelve parts on card, write the numbers, fasten two hands with a paper fastener. Colour the quarters.
+
+**Fractions as pizza:** print the same circle four times. Leave one whole, cut the others into halves, quarters and twelfths. Then compare: how many twelfths make a quarter?
+
+**Pompom:** two rings from the 6 cm circle with a hole of 2 cm in the middle, lay them together, wrap with wool, cut along the edge, tie.
+
+## Perfect circles by hand
+
+For large circles, tie a pencil to a string and pin down the other end. For small ones, there is always something round at home: glasses, coins, rolls of tape. For very clean edges use a circle cutter and an old magazine as a mat.
+
+The number behind it: the edge of every circle is about 3.14 times as long as its diameter. Let children check with a thread. For tags, take the {gift-tags|gift tags}.
+--- de
+## Wofür welche Größe?
+
+| Durchmesser | Typisch für |
+|=|2|8|
+| 2,5 cm | Knöpfe, Aufkleber, Spielmarken |
+| 4 cm | Siegel für Umschläge, kleine Gläser |
+| 5 cm | {cupcake|Cupcake-Topper}, Buttons |
+| 6 cm | Deckel von Marmeladengläsern, Bommeln |
+| 8 cm | Kekse, kleine Untersetzer |
+| 9 cm | Untersetzer |
+| 12 cm | Größe einer CD, Flicken |
+| 19 cm | Zifferblatt, Glücksrad, Pappteller |
+
+## Drei Projekte
+
+**Lernuhr:** den Kreis mit zwölf Teilen auf Karton drucken, Zahlen eintragen, zwei Zeiger mit einer Musterklammer befestigen. Viertel farbig ausmalen.
+
+**Brüche als Pizza:** denselben Kreis viermal drucken. Einer bleibt ganz, die anderen werden in Halbe, Viertel und Zwölftel geschnitten. Wie viele Zwölftel sind ein Viertel?
+
+**Bommel:** zwei Ringe aus dem 6-cm-Kreis mit einem Loch von 2 cm, aufeinanderlegen, mit Wolle umwickeln, am Rand aufschneiden, abbinden.
+
+## Runde Kreise von Hand
+
+Für große Kreise bindest du einen Stift an eine Schnur und hältst das andere Ende fest. Für kleine findet sich immer etwas im Haus: Gläser, Münzen, Klebeband. Saubere Kanten macht ein Kreisschneider auf einer Schneidematte.
+
+Die Zahl dahinter: Der Rand jedes Kreises ist rund 3,14-mal so lang wie sein Durchmesser. Mit einem Faden lässt sich das nachmessen. Für Päckchen gibt es {gift-tags|Geschenkanhänger}.
+=== postcard
+--- en
+## Postcards for more than holidays
+
+| Occasion | One sentence is enough |
+|=|3|7|
+| Just because | "The bakery has your favourite buns again. I thought of you." |
+| New address | "From 1 March: 12 Mill Lane. The kettle is already unpacked." |
+| Thank you | "The scarf has been to work every day this week." |
+| Wedding or party | "Keep 12 June free. The rest will follow." |
+| For children | "Riddle: what has teeth and cannot bite? Answer next week." |
+
+## Laying out the back
+
+1. Left half for the text, right half for the address.
+2. Stamp at the top right, at least as much space as the box shows.
+3. Write the address in capitals and leave the bottom 5/8 inch free, since sorting machines print a code there.
+4. For abroad, put the country in English on the last line.
+5. Add the date. In twenty years you will be glad of it.
+
+## Printing it in good quality
+
+Use card of at least 80 lb cover (about 216 g/m²). Photos need 300 dpi, so a picture from your phone is easily large enough. Print one side, let it dry for ten minutes and then turn it over. Cut with a craft knife and metal ruler after printing.
+
+## A project for a class or club
+
+Everyone draws one front, and addresses are drawn by lot. Each week five cards are posted. At the end, all the cards come back for an exhibition.
+
+Longer letters go into the {envelope|envelope}. For a wedding, use the {save-the-date|save the date}, and for a picture to put up, the {photo-frame|photo frame}.
+--- de
+## Postkarten nicht nur aus dem Urlaub
+
+| Anlass | Ein Satz genügt |
+|=|3|7|
+| Einfach so | „Beim Bäcker gibt es wieder deine Lieblingsschnecken. Ich habe an dich gedacht.“ |
+| Neue Adresse | „Ab 1. März: Mühlweg 12. Der Wasserkocher ist schon ausgepackt.“ |
+| Danke | „Der Schal war diese Woche jeden Tag mit im Büro.“ |
+| Fest | „Halt dir den 12. Juni frei. Mehr folgt.“ |
+| Für Kinder | „Rätsel: Was hat Zähne und kann nicht beißen? Antwort nächste Woche.“ |
+
+## Die Rückseite richtig nutzen
+
+1. Links der Text, rechts die Anschrift.
+2. Marke oben rechts.
+3. Anschrift ohne Leerzeile: Name, Straße, Postleitzahl mit Ort. Darunter bleibt der Rand frei, weil dort ein Code gedruckt wird.
+4. Bei Auslandspost kommt das Land in Großbuchstaben in die letzte Zeile.
+5. Datum dazu. In zwanzig Jahren freust du dich darüber.
+
+## Als Postkarte verschicken
+
+Die Deutsche Post verlangt für den günstigeren Tarif 14 bis 23,5 cm Länge, 9 bis 12,5 cm Breite und Karton von 150 bis 500 g/m². Die Karten aus dieser Vorlage haben A6 und passen. Mit aufgeklebten dicken Teilen gehören sie in einen Umschlag.
+
+## Projekt für Klasse oder Verein
+
+Alle zeichnen eine Vorderseite, die Adressen werden verlost. Jede Woche gehen fünf Karten in die Post, am Ende gibt es eine Ausstellung.
+
+Längere Briefe kommen in den {envelope|Umschlag}. Für die Hochzeit gibt es {save-the-date|Save the Date}, für Bilder zum Aufhängen den {photo-frame|Fotorahmen}.
+
+src: Deutsche Post: Briefe in Deutschland | https://www.deutschepost.de/de/b/briefe-in-deutschland.html
+=== photo-frame
+--- en
+## A wall that does not look accidental
+
+| Arrangement | Works with |
+|=|3|7|
+| Row on a string | 5 to 9 small frames, all at the same height |
+| Block | 9 or 12 large ones, 1 inch apart |
+| Cloud | Different sizes around one large picture |
+| Stairs | Along the banister, following its slope |
+| Year | Twelve small ones, one per month |
+
+Lay everything on the floor first and photograph it. The middle of a group looks right at eye level, about 57 inches from the floor.
+
+## Choosing pictures that go together
+
+1. Decide on one thing they share: a place, a colour, a person or a year.
+2. Mix distances: one landscape, two people, one detail such as hands or shoes.
+3. Set all to black and white if the colours fight.
+4. Leave one frame empty. Visitors ask about it, and it reminds you to take more pictures.
+
+## Good captions
+
+Not "Summer 2026", but "Ten minutes before the thunderstorm". Not "Grandma", but "Grandma, explaining the rules again". The wide edge at the bottom is made for this.
+
+## More uses
+
+Guest book at a party: take photos, stick them in, and guests write beside them. Memory game: print twelve small frames twice. Family tree on the wall: names and dates in the margin, sorted like the {family-tree|family tree}. As a present, pack one in an {envelope|envelope} with a {gift-tags|gift tag}. For a picture that travels, choose the {postcard|postcard}.
+--- de
+## Eine Bilderwand, die gewollt aussieht
+
+| Anordnung | Passt mit |
+|=|3|7|
+| Reihe an der Schnur | 5 bis 9 kleine Rahmen auf gleicher Höhe |
+| Block | 9 oder 12 große, 2 bis 3 cm Abstand |
+| Wolke | Verschiedene Größen um ein großes Bild |
+| Treppe | Am Geländer entlang, in derselben Schräge |
+| Jahr | Zwölf kleine, eins pro Monat |
+
+Leg alles zuerst auf den Boden und fotografiere es. Die Mitte einer Gruppe wirkt auf Augenhöhe am besten, etwa 145 bis 150 cm über dem Boden.
+
+## Bilder, die zusammenpassen
+
+1. Such etwas Gemeinsames: ein Ort, eine Farbe, ein Mensch oder ein Jahr.
+2. Misch die Entfernungen: eine Landschaft, zwei Menschen, ein Detail wie Hände oder Schuhe.
+3. Mach alles schwarz-weiß, wenn die Farben streiten.
+4. Lass einen Rahmen leer. Besucher fragen danach, und du machst wieder Bilder.
+
+## Gute Bildtexte
+
+Nicht „Sommer 2026“, sondern „Zehn Minuten vor dem Gewitter“. Nicht „Oma“, sondern „Oma erklärt noch einmal die Regeln“. Dafür ist der breite Rand da.
+
+## Weitere Ideen
+
+- **Gästebuch:** Fotos auf dem Fest machen, einkleben, Gäste schreiben daneben.
+- **Memo-Spiel:** zwölf kleine Rahmen zweimal drucken.
+- **Ahnengalerie:** Namen und Daten auf den Rand, geordnet wie der {family-tree|Stammbaum}.
+- **Geschenk:** ein Bild im {envelope|Umschlag} mit {gift-tags|Anhänger}.
+
+Soll das Bild auf Reisen gehen, nimm die {postcard|Postkarte}.

@@ -1,0 +1,1689 @@
+=== student-resume
+--- en
+## Turning everyday life into proof
+
+| What you did | How it reads on a resume |
+|=|4|6|
+| Looked after the neighbour's children | Babysitter for two children aged 4 and 7, every Friday for a year |
+| Played football | Team captain, organised training for 14 players |
+| Helped at the school fair | Ran the cash desk, took 640 in one afternoon without a mistake |
+| Built a website for fun | Built and look after a website for a local band |
+
+Say how often, how many or how long. Then a hobby becomes experience.
+
+## Skills worth naming
+
+Languages with an honest level, programs you really use, a driving licence, first aid. Leave out "internet" and "teamwork". For a shop, mention mental arithmetic and that you can work on Saturdays. For an office, mention typing and spreadsheets.
+
+## Before you hand it in
+
+1. Let one adult and one friend read it. The adult finds mistakes, the friend finds sentences that do not sound like you.
+2. Print it on white paper, without folds, if you take it to a shop.
+3. Practise one sentence for the counter: "I am looking for a Saturday job. May I leave my resume with you?"
+4. Go when it is quiet, never at lunchtime in a restaurant.
+
+A short {cover-letter|cover letter} makes a difference, because few people your age write one. Later you can switch to the {resume|standard resume}.
+--- de
+## Aus dem Alltag werden Belege
+
+| Was du gemacht hast | So steht es im Lebenslauf |
+|=|4|6|
+| Auf Nachbarskinder aufgepasst | Babysitting für zwei Kinder (4 und 7), ein Jahr lang jeden Freitag |
+| Fußball gespielt | Mannschaftskapitän, Training für 14 Leute mitorganisiert |
+| Beim Schulfest geholfen | Kasse geführt, 640 € an einem Nachmittag, Abrechnung stimmte |
+| Website gebastelt | Website einer Band gebaut und betreut |
+
+Schreib dazu, wie oft, wie viele oder wie lange. Dann wird aus einem Hobby Erfahrung.
+
+## Praktikum, Ausbildung oder Nebenjob?
+
+| Bewerbung für | Das kommt nach oben |
+|=|3|7|
+| Schülerpraktikum | Schule, Lieblingsfächer, warum dieser Betrieb |
+| Ausbildung | Voraussichtlicher Abschluss, passende Praktika |
+| Nebenjob | Wann du Zeit hast, ab welchem Alter und ob du mobil bist |
+
+Unter 18 gelten für Nebenjobs strenge Regeln zu Alter, Stunden und Uhrzeiten. Der Betrieb kennt sie, frag trotzdem nach.
+
+## Bevor du abschickst
+
+1. Lass eine erwachsene Person und einen Freund lesen. Die eine findet Fehler, der andere Sätze, die nicht nach dir klingen.
+2. Fasse Lebenslauf, Anschreiben und Zeugnis in einem PDF zusammen.
+3. Nimm eine E-Mail-Adresse mit deinem Namen.
+4. Bewirb dich für Ausbildungsplätze früh, große Betriebe suchen schon ein Jahr vorher.
+
+Dazu gehört ein {cover-letter|Bewerbungsschreiben}. Später wechselst du zum {resume|klassischen Lebenslauf}.
+=== motivation-letter
+--- en
+## The thread that holds it together
+
+| Part | Question | Example |
+|=|2|3|5|
+| Opening | Which moment set you off? | "In the summer of 2024 our well ran dry, and I started measuring." |
+| Path | What did you do about it? | A school project, then a placement at the water board |
+| Gap | What are you missing now? | You can measure, but not model |
+| Programme | Why here? | The module on groundwater models, Professor Harper's field work |
+| Future | What for? | Planning water supply in small towns |
+
+If each part leads to the next, readers follow you to the end.
+
+## Making a sentence stronger
+
+*Weak:* I have always been passionate about the environment.
+
+*Strong:* For eleven months I measured the water level every morning before school.
+
+Whenever you write "passionate", "always" or "very", replace it with something you have done.
+
+## Four rounds of editing
+
+1. Cut the first paragraph and see whether the letter is better without it. It often is.
+2. Check every claim: is there an example?
+3. Search for the name of the university. Would the text also fit another one? Then it is not finished.
+4. Read it aloud to someone who knows you. Do they recognise you?
+
+Ask your referees early for a {recommendation-letter|letter of recommendation}, at least four weeks before the deadline.
+--- de
+## Der rote Faden
+
+| Teil | Frage | Beispiel |
+|=|2|3|5|
+| Einstieg | Welcher Moment war der Auslöser? | „Im Sommer 2024 fiel unser Brunnen trocken, und ich fing an zu messen.“ |
+| Weg | Was hast du daraus gemacht? | Ein Schulprojekt, danach ein Praktikum beim Wasserwerk |
+| Lücke | Was fehlt dir noch? | Du kannst messen, aber nicht modellieren |
+| Programm | Warum genau hier? | Das Modul Grundwassermodelle, die Feldwochen |
+| Ziel | Wofür? | Wasserversorgung in kleinen Städten planen |
+
+## Sätze stärker machen
+
+*Schwach:* Ich habe mich schon immer für die Umwelt begeistert.
+
+*Stark:* Elf Monate lang habe ich jeden Morgen vor der Schule den Wasserstand gemessen.
+
+Wo „schon immer“, „sehr“ oder „begeistert“ steht, gehört etwas hin, das du getan hast.
+
+## Studium, Stipendium oder Bewerbung?
+
+- **Studium:** Beziehe dich auf Module und Schwerpunkte. Manche Hochschulen verlangen eine Erklärung, dass du den Text selbst geschrieben hast.
+- **Stipendium:** Hier zählt neben Leistung meist dein Engagement. Zeig, was andere davon hatten.
+- **Bewerbung:** Als „dritte Seite“ ist das Motivationsschreiben freiwillig. Es lohnt sich nur, wenn es etwas Neues sagt. Sonst genügt das {cover-letter|Anschreiben}.
+
+## Überarbeiten in vier Runden
+
+1. Streich den ersten Absatz und prüf, ob es ohne ihn besser ist.
+2. Such zu jeder Behauptung das Beispiel.
+3. Würde der Text auch zu einer anderen Hochschule passen? Dann ist er nicht fertig.
+4. Lies ihn jemandem vor, der dich kennt.
+=== application-email
+--- en
+## Anatomy of a short email
+
+*Subject:* Application: Operations Coordinator, Jordan Ellis
+
+*First line:* Dear Ms Harper,
+
+*Why I write:* please find attached my application for the position advertised on your website on 11 January.
+
+*One reason:* For two years I have planned routes for 24 drivers, and I would like to do the same for your new depot.
+
+*Practical:* I can start on 1 March and am free for a call any afternoon.
+
+*Close:* Kind regards, Jordan Ellis, phone number
+
+## Attachments that open everywhere
+
+- One PDF with {cover-letter|cover letter}, {resume|resume} and certificates, in this order.
+- Keep it under 5 MB. Scan certificates in greyscale at 150 to 200 dpi.
+- Name it "Ellis-Jordan-Application.pdf".
+- Send it to yourself first and open it on your phone.
+
+## After you have sent it
+
+| When | What to do |
+|=|3|7|
+| Same day | Note date, company and contact in a list |
+| After 10 to 14 days | Send the follow-up from this template, once |
+| Day of the interview | Send a thank-you before the evening |
+| After a no | Thank them and ask whether you may apply again. Few do, and it is remembered. |
+
+Fill in the address field last. Then nothing can go out half finished.
+--- de
+## Aufbau einer kurzen Mail
+
+*Betreff:* Bewerbung als Disponentin, Kennziffer 2027-04, Jana Ellermann
+
+*Anrede:* Sehr geehrte Frau Lohmann,
+
+*Anlass:* im Anhang finden Sie meine Bewerbung für die Stelle, die Sie am 11. Januar auf Ihrer Website ausgeschrieben haben.
+
+*Ein Grund:* Seit zwei Jahren plane ich Touren für 24 Fahrerinnen und Fahrer und möchte das gern in Ihrem neuen Depot tun.
+
+*Praktisches:* Ich kann zum 1. März anfangen und bin nachmittags gut erreichbar.
+
+*Gruß:* Mit freundlichen Grüßen, Jana Ellermann, Telefonnummer
+
+## Anhänge, die überall aufgehen
+
+- Ein PDF mit {cover-letter|Anschreiben}, {resume|Lebenslauf} und Zeugnissen, in dieser Reihenfolge.
+- Höchstens 5 MB. Zeugnisse in Graustufen mit 150 bis 200 dpi scannen.
+- Dateiname „Bewerbung_Jana_Ellermann.pdf“.
+- Schick die Mail zuerst an dich selbst und öffne sie auf dem Handy.
+
+## Nach dem Absenden
+
+| Wann | Was |
+|=|3|7|
+| Am selben Tag | Datum, Firma und Ansprechperson in eine Liste schreiben |
+| Nach 10 bis 14 Tagen | Einmal nachfragen, mit der Vorlage von hier |
+| Am Tag des Gesprächs | Bis zum Abend kurz bedanken |
+| Nach einer Absage | Danken und fragen, ob du dich wieder bewerben darfst |
+
+Für die Agentur für Arbeit hebst du gesendete Mails auf, sie gelten als Nachweis deiner Bemühungen. Die Adresse trägst du als Letztes ein, dann geht nichts halb fertig raus.
+=== recommendation-letter
+--- en
+## From adjective to story
+
+| Adjective | Story |
+|=|2|8|
+| Reliable | "When our caterer cancelled at seven in the morning, Kim had soup for 80 people ready by noon." |
+| Curious | "After the course ended, Ana asked for the reading list of the next one." |
+| Good with people | "New volunteers asked to be on Sam's shift." |
+
+One such story carries the whole letter. The rest is framework.
+
+## Structure in five short paragraphs
+
+1. Who you are and how you know the person.
+2. What the person did with you, with dates.
+3. The story.
+4. One comparison: "among the best three of about sixty students I have taught".
+5. A clear sentence of recommendation and an offer to answer questions.
+
+## If you are asking for one
+
+Ask in person or by phone, and make it easy to say no: "Do you feel you know my work well enough for a strong letter?" Then send three things: the deadline and address, the advert or programme, and five bullet points on what you did together. Remind them once, a week before the deadline. Afterwards, tell them how it turned out and send a {thank-you-letter|thank-you letter}.
+
+For an employer who only wants facts such as dates and job title, the {employment-certificate|employment verification letter} is the right one.
+--- de
+## Vom Adjektiv zur Geschichte
+
+| Adjektiv | Geschichte |
+|=|2|8|
+| Zuverlässig | „Als der Caterer um sieben Uhr morgens absagte, stand mittags Kims Suppe für 80 Leute bereit.“ |
+| Neugierig | „Nach dem Kurs fragte Ana schon nach der Leseliste für den nächsten.“ |
+| Teamfähig | „Neue Freiwillige wollten immer in Sams Schicht.“ |
+
+Eine solche Geschichte trägt den ganzen Brief.
+
+## Aufbau in fünf kurzen Absätzen
+
+1. Wer du bist und woher du die Person kennst.
+2. Was sie bei dir gemacht hat, mit Zeitraum.
+3. Die Geschichte.
+4. Ein Vergleich: „unter den besten drei von rund sechzig Studierenden“.
+5. Ein klarer Satz, dass du sie empfiehlst, und deine Telefonnummer für Rückfragen.
+
+## Wenn du selbst eines brauchst
+
+Frag persönlich und mach ein Nein leicht: „Kennen Sie meine Arbeit gut genug für eine starke Empfehlung?“ Dann schickst du Frist und Adresse, die Ausschreibung und fünf Stichpunkte zur gemeinsamen Zeit. Erinnere einmal, eine Woche vor Ablauf. Danach berichtest du, was daraus wurde, und bedankst dich mit einem {thank-you-letter|Dankschreiben}.
+
+In Deutschland ersetzt die Empfehlung kein {arbeitszeugnis|Arbeitszeugnis}. Sie ergänzt es, vor allem bei Bewerbungen im Ausland und um Stipendien. Vorteil: Sie ist frei formuliert, und niemand sucht darin nach verschlüsselten Noten.
+=== professional-bio
+--- en
+## The same person, four lengths
+
+| Length | Where | Example |
+|=|2|3|5|
+| One line | Social profiles, name badge | Ana Reyes plans quieter streets. |
+| 50 words | Programme booklet | Who, what, one achievement, where |
+| 100 words | Website, stage introduction | Plus a second achievement and one personal detail |
+| 200 words | Press kit, book | Plus how it all began |
+
+Each version is the shorter one with something added. So write the single line first.
+
+## Finding the right line
+
+Finish this sentence: "I help … to …" Then remove "I help". From "I help towns to plan quieter streets" comes "Ana Reyes plans quieter streets". Job title and company can follow in the second sentence.
+
+## What makes organisers happy
+
+- Pronunciation of your name, if people often get it wrong.
+- A photo with a plain background, at least 1,000 pixels wide, with the photographer's name.
+- A version with 50 words exactly, so that nobody has to shorten it for you.
+- A date at the bottom of the file.
+
+Read it aloud. The introduction on stage will be spoken, and nested sentences trip everyone up. For applications, use the profile in the {cv|CV}, which speaks to one employer and not to an audience.
+--- de
+## Dieselbe Person in vier Längen
+
+| Länge | Wo | Beispiel |
+|=|2|3|5|
+| Eine Zeile | Profile, Namensschild | Ana Reyes plant leisere Straßen. |
+| 50 Wörter | Programmheft | Wer, was, eine Leistung, wo |
+| 100 Wörter | Website, Ansage auf der Bühne | Dazu eine zweite Leistung und ein persönliches Detail |
+| 200 Wörter | Pressemappe, Buch | Dazu, wie alles anfing |
+
+Jede Fassung ist die kürzere mit einer Zugabe. Schreib also zuerst die eine Zeile.
+
+## So findest du die eine Zeile
+
+Beende den Satz „Ich helfe … dabei, …“ und streich dann „Ich helfe“. Aus „Ich helfe Städten dabei, leisere Straßen zu planen“ wird „Ana Reyes plant leisere Straßen“. Position und Firma folgen im zweiten Satz.
+
+## Damit machst du Veranstaltern eine Freude
+
+- Ein Hinweis zur Aussprache deines Namens, falls er oft falsch gesagt wird.
+- Ein Foto mit ruhigem Hintergrund, mindestens 1.000 Pixel breit, mit Namen der Fotografin oder des Fotografen.
+- Eine Fassung mit genau 50 Wörtern, damit niemand für dich kürzt.
+- Das Datum am Ende der Datei.
+
+Lies den Text laut. Auf der Bühne wird er gesprochen, und Schachtelsätze bringen jeden ins Stolpern. Für Bewerbungen passt das Profil im {cv|modernen Lebenslauf} besser, weil es sich an einen einzigen Arbeitgeber richtet.
+=== biodata
+--- en
+## Writing about yourself without sounding like a form
+
+*Flat:* I am a simple, caring and family-oriented person.
+
+*Alive:* I ring my grandmother every Sunday, and I am learning to cook her fish curry.
+
+Two such sentences are enough. Then add one about what you hope for in a partner, phrased as something you want to share and not as a list of conditions.
+
+## Which details for whom?
+
+| Stage | Share |
+|=|3|7|
+| First contact | First name, age, town, education, work, a few words about the family |
+| After a first talk | Family details, photo, phone number of a parent or relative |
+| Once both sides agree | Full address, further documents |
+
+A PDF that has been forwarded five times cannot be called back. Keep a version without a phone number and address for the first round.
+
+## Preparing it together
+
+1. Write your own part first, before the family adds theirs.
+2. Agree on what is nobody's business, such as income or health.
+3. Let a brother, sister or friend check whether it sounds like you.
+4. Be honest about age, previous marriages and plans to move. It comes out anyway, and later is worse.
+
+The decision belongs to the two people it concerns. A biodata opens a conversation and replaces none. For a job you need something else, namely a {cv|CV}.
+=== job-description
+--- en
+## Tasks as sentences with a purpose
+
+| Usual | Better |
+|=|4|6|
+| Responsible for stock | You make sure that no customer hears "sold out" |
+| Customer contact | You answer about 40 calls a day, mostly questions about delivery dates |
+| Willing to work under pressure | In December we are busy, in January we take time off |
+
+Readers can picture the second column. That also keeps away those whom the job would not suit.
+
+## Must or can be learnt?
+
+Ask three questions about each requirement: Would we turn down an otherwise perfect person without it? Can it be learnt within three months? Did the last person have it on day one? Usually a list of twelve shrinks to four.
+
+## Fair wording
+
+- Use neutral job titles and avoid "young team" or "digital native". They exclude people and can be unlawful.
+- Ask for skills, not for years: "can run a monthly payroll" instead of "ten years of experience".
+- Say what help is available for people with disabilities.
+- Name a contact for questions, with a phone number.
+
+## From the advert to the first day
+
+Use the same text for the interview questions, so everyone is asked the same things. After the decision comes the {job-offer-letter|job offer letter}, then the {employment-contract|contract} and the {onboarding-plan|onboarding plan}.
+--- de
+## Aufgaben als Sätze mit Zweck
+
+| Üblich | Besser |
+|=|4|6|
+| Verantwortlich für das Lager | Du sorgst dafür, dass kein Kunde „ausverkauft“ hört |
+| Kundenkontakt | Du beantwortest etwa 40 Anrufe am Tag, meist zu Lieferterminen |
+| Belastbarkeit | Im Dezember ist viel los, im Januar bauen wir Stunden ab |
+
+## Stelle beschreiben oder Stelle ausschreiben?
+
+Die interne Beschreibung regelt Aufgaben, Vertretung und Befugnisse und hilft bei Eingruppierung und {arbeitszeugnis|Zeugnis}. Die Anzeige wirbt. Aus dem internen Text wird eine Anzeige, wenn du die drei wichtigsten Aufgaben behältst und Gehalt, Ort und Arbeitszeit nach oben ziehst.
+
+## Diskriminierungsfrei formulieren
+
+Das Gleichbehandlungsgesetz gilt schon für die Anzeige. Wer es verletzt, riskiert eine Entschädigung.
+
+- Schreib die Stelle für alle Geschlechter aus, zum Beispiel mit „(m/w/d)“.
+- Vermeide „junges Team“, „Berufsanfänger“ und „Muttersprachler“. Besser: „Deutsch auf Niveau C1“.
+- Verlange nur, was die Arbeit wirklich erfordert.
+- Verlang kein Foto.
+
+Die Entgelttransparenz-Richtlinie der EU verlangt, dass Bewerber das Einstiegsgehalt oder die Spanne vor dem Gespräch erfahren. Die Frist zur Umsetzung ist im Juni 2026 abgelaufen, ein deutsches Gesetz fehlt noch (Stand Dezember 2026). Nenn die Spanne trotzdem schon in der Anzeige, das spart beiden Seiten Zeit.
+
+Danach folgen {job-offer-letter|Jobangebot}, {employment-contract|Arbeitsvertrag} und {onboarding-plan|Einarbeitungsplan}.
+
+src: § 11 AGG: Ausschreibung | https://www.gesetze-im-internet.de/agg/__11.html
+src: Richtlinie (EU) 2023/970: Entgelttransparenz | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32023L0970
+=== job-offer-letter
+--- en
+## Say it by phone, prove it in writing
+
+A good call takes five minutes: congratulate, name the salary and the start date, ask for questions, say when the letter will arrive. Send it the same day. Candidates with several offers often take the one that came first and was clearest.
+
+## Points people forget
+
+| Point | Why it matters |
+|=|3|7|
+| Reply-by date | Without one the offer hangs in the air and the second choice waits |
+| Conditions | Work permit, references, medical check: what happens if one fails? |
+| Bonus | Promised, or possible? "Up to 10%, depending on company results" |
+| Place of work | Which days at home, and who pays for the equipment? |
+| Notice at the old job | The start date must be realistic |
+
+## While you wait
+
+Do not turn down the other candidates until the signed answer is there. If the deadline passes, ring once. If the person says no, ask what tipped the balance and thank them. People come back after two years more often than you would think.
+
+After a yes, the first weeks begin: send the {employment-contract|contract} within a few days and share the {onboarding-plan|onboarding plan}, so that the time until the first day does not feel like silence.
+--- de
+## Erst anrufen, dann schreiben
+
+Ein guter Anruf dauert fünf Minuten: gratulieren, Gehalt und Startdatum nennen, Fragen beantworten, sagen, wann das Schreiben kommt. Verschick es am selben Tag. Wer mehrere Zusagen hat, nimmt oft die, die zuerst da und am klarsten war.
+
+## Vorsicht, Vertrag!
+
+Ein Arbeitsvertrag kann auch mündlich entstehen. Sagst du „Sie haben die Stelle ab 1. März für 3.400 €“ und die andere Seite sagt Ja, ist er geschlossen. Soll erst die Unterschrift zählen, schreib es dazu: „Das Arbeitsverhältnis kommt mit Unterzeichnung des Arbeitsvertrags zustande.“ Eine Befristung muss auf jeden Fall vor dem ersten Arbeitstag schriftlich vereinbart sein.
+
+## Was oft vergessen wird
+
+| Punkt | Warum er zählt |
+|=|3|7|
+| Antwortfrist | Sonst hängt das Angebot in der Luft, und die zweite Wahl wartet |
+| Bedingungen | Arbeitserlaubnis, Führerschein: Was gilt, wenn etwas fehlt? |
+| Zustimmung des Betriebsrats | In Betrieben mit mehr als 20 Wahlberechtigten vor jeder Einstellung nötig |
+| Kündigungsfrist beim alten Arbeitgeber | Der Starttermin muss möglich sein |
+
+Sag den anderen erst ab, wenn die Zusage da ist. Bewahr ihre Unterlagen danach nur so lange auf, wie noch Ansprüche möglich sind, meist etwa sechs Monate.
+
+Danach folgen {employment-contract|Arbeitsvertrag} und {onboarding-plan|Einarbeitungsplan}.
+
+src: § 99 BetrVG: Mitbestimmung bei Einstellungen | https://www.gesetze-im-internet.de/betrvg/__99.html
+src: § 14 TzBfG: Befristung | https://www.gesetze-im-internet.de/tzbfg/__14.html
+=== employment-certificate
+--- en
+## Who asks for what
+
+| Who asks | They want to see |
+|=|3|7|
+| Landlord | Permanent job, since when, income per month |
+| Bank | The same, plus whether notice has been given |
+| Visa office | Position, salary, approved leave with dates, and that you will return to the job |
+| New employer | Job title and dates only |
+
+So ask what the paper is for before you write. A letter for a visa without the travel dates will come back.
+
+## If you are the employee
+
+1. Write to HR and name the purpose, the addressee and the date you need it.
+2. Say explicitly whether your salary may be included.
+3. Allow at least a week.
+4. Check spelling and dates before you pass it on. An authority will compare them with your passport.
+
+If the company does not reply, your contract together with the last three payslips is often accepted instead.
+
+## If you are the employer
+
+Take the details from the personnel file, not from memory. Do not speculate about the future: "employed without a fixed end date" is a fact, "we plan to keep her" is not. If someone rings to check a letter, call back on a number you have looked up yourself. Give no information that is not in the letter. If the work is to be judged, write a {recommendation-letter|letter of recommendation} instead.
+--- de
+## Wer was sehen will
+
+| Wer fragt | Was drinstehen soll |
+|=|3|7|
+| Vermieter | Unbefristet oder befristet, seit wann, Einkommen im Monat |
+| Bank | Dasselbe, dazu ob gekündigt ist |
+| Visastelle | Position, Gehalt, genehmigter Urlaub mit Daten |
+| Kita oder Hort | Arbeitszeiten und Tage |
+| Neuer Arbeitgeber | Nur Position und Zeitraum |
+
+Frag also zuerst nach dem Zweck. Vieles hat ein eigenes Formular, zum Beispiel die Kita.
+
+## Drei Papiere, die leicht verwechselt werden
+
+- **Diese Bescheinigung** bestätigt ein laufendes oder früheres Arbeitsverhältnis, formlos.
+- **Die Arbeitsbescheinigung für das Arbeitslosengeld** übermittelt der Arbeitgeber elektronisch an die Agentur für Arbeit. Ein Brief reicht dort nicht.
+- **Das {arbeitszeugnis|Arbeitszeugnis}** beurteilt auf Wunsch auch Leistung und Verhalten.
+
+## So bekommst du sie schnell
+
+1. Nenne der Personalabteilung Zweck, Empfänger und Termin.
+2. Sag ausdrücklich, ob dein Gehalt darin stehen darf.
+3. Plane mindestens eine Woche ein.
+4. Vergleiche Namen und Daten mit deinem Ausweis.
+
+Kommt nichts, akzeptieren viele Vermieter den Arbeitsvertrag mit den letzten drei Gehaltsabrechnungen. Schwärze darauf, was niemanden angeht, etwa die Steuerklasse und die Konfession.
+
+src: § 312 SGB III: Arbeitsbescheinigung | https://www.gesetze-im-internet.de/sgb_3/__312.html
+=== onboarding-plan
+--- en
+## The first day, hour by hour
+
+| Time | What happens |
+|=|2|8|
+| 9:30 | Someone waits at the door. Start later than the rest of the team, so the desk is ready. |
+| 9:45 | Coffee and a round of names, no more than ten |
+| 10:30 | Laptop, passwords, first login together |
+| 12:00 | Lunch with the buddy, already booked |
+| 13:30 | Talk with the manager: what will be good after 90 days? |
+| 15:00 | One small real task |
+| 16:30 | "What was unclear today?" and home early |
+
+## Between the signature and the start
+
+This is where many people begin to doubt. One message in the middle is enough: who will meet them, where to park, what to wear, when lunch is. Send the plan along with it.
+
+## Questions for the talks after 30, 60 and 90 days
+
+- What surprised you, for better or worse?
+- What do you still have to ask for every time?
+- What would you change if you could?
+- Do you know what is expected of you by the next talk?
+
+Write down the answers to the third question. New eyes see things for about three months, after which they have got used to them.
+
+Recurring tasks are easier to learn with an {sop|SOP}. The goals after the first months move on to the {performance-review|performance review}.
+--- de
+## Der erste Tag, Stunde für Stunde
+
+| Zeit | Was passiert |
+|=|2|8|
+| 9:30 | Jemand wartet an der Tür. Fangt später an als das Team, dann ist der Platz fertig. |
+| 9:45 | Kaffee und Vorstellung, höchstens zehn Namen |
+| 10:30 | Laptop, Passwörter, erste Anmeldung zu zweit |
+| 12:00 | Mittagessen mit der Patin oder dem Paten, schon reserviert |
+| 13:30 | Gespräch mit der Führungskraft: Was ist nach 90 Tagen gut? |
+| 15:00 | Eine kleine echte Aufgabe |
+| 16:30 | „Was war heute unklar?“ und früher nach Hause |
+
+## Papierkram vor dem Start
+
+Steuer-ID, Sozialversicherungsnummer, Krankenkasse und Bankverbindung brauchst du für die erste Abrechnung. Die Anmeldung zur Sozialversicherung folgt mit der ersten Abrechnung, in einigen Branchen wie Bau und Gastronomie schon vor Arbeitsbeginn. Die Unterweisung zur Arbeitssicherheit gehört auf den ersten Tag, mit Unterschrift.
+
+## Fragen nach 30, 60 und 90 Tagen
+
+- Was hat dich überrascht, im Guten wie im Schlechten?
+- Wonach musst du immer noch jedes Mal fragen?
+- Was würdest du ändern?
+- Weißt du, was bis zum nächsten Gespräch erwartet wird?
+
+Schreib die Antworten auf die dritte Frage auf. Neue sehen etwa drei Monate lang, was allen anderen nicht mehr auffällt.
+
+Wiederkehrende Aufgaben lernt man leichter mit einer {sop|Arbeitsanweisung}. Danach geht es im {performance-review|Mitarbeitergespräch} weiter.
+
+src: § 12 ArbSchG: Unterweisung | https://www.gesetze-im-internet.de/arbschg/__12.html
+src: § 28a SGB IV: Meldepflicht | https://www.gesetze-im-internet.de/sgb_4/__28a.html
+=== performance-review
+--- en
+## Sentences that help and sentences that hurt
+
+| Instead of | Say |
+|=|4|6|
+| You are always late | On three Mondays in May you came after 9:15. What was the reason? |
+| You need to communicate better | The customer heard about the delay from the driver. I would have liked you to call first. |
+| Good job | The way you calmed Mr Lowe down saved us the contract |
+| Everyone says that … | I have noticed that … |
+
+The pattern behind it: situation, behaviour, effect, question.
+
+## An hour that is well spent
+
+1. Five minutes to arrive, phones away.
+2. Fifteen minutes in which the employee looks back. You only ask questions.
+3. Fifteen minutes for your view, starting with where you differ.
+4. Fifteen minutes on what comes next: tasks, learning, wishes.
+5. Ten minutes to write down goals together, in the words of both.
+
+## If you are the one being reviewed
+
+Bring three results with figures, one thing that went wrong and what you learnt from it, and one wish. Collect them during the year in a file, because nobody remembers March in November. If criticism takes you by surprise, ask for an example and for a second appointment. You do not have to answer straight away.
+
+Write the goals as {smart-goals|SMART goals}. For the first months in a job, the {onboarding-plan|onboarding plan} is the better guide.
+--- de
+## Sätze, die helfen, und Sätze, die verletzen
+
+| Statt | Besser |
+|=|4|6|
+| Du kommst immer zu spät | An drei Montagen im Mai warst du nach 9:15 Uhr da. Was war los? |
+| Du musst besser kommunizieren | Der Kunde hat vom Fahrer erfahren, dass es später wird. Ich hätte mir gewünscht, dass du vorher anrufst. |
+| Gut gemacht | Wie du Herrn Lowe beruhigt hast, hat uns den Auftrag gerettet |
+| Alle sagen, dass … | Mir ist aufgefallen, dass … |
+
+Dahinter steckt immer dasselbe: Situation, Verhalten, Wirkung, Frage.
+
+## Eine gut genutzte Stunde
+
+1. Fünf Minuten ankommen, Handys weg.
+2. Fünfzehn Minuten blickt die Mitarbeiterin oder der Mitarbeiter zurück. Du fragst nur.
+3. Fünfzehn Minuten für deine Sicht, beginnend mit den Unterschieden.
+4. Fünfzehn Minuten für das, was kommt: Aufgaben, Lernen, Wünsche.
+5. Zehn Minuten, um Ziele gemeinsam aufzuschreiben.
+
+## Deine Rechte im Gespräch
+
+Du darfst verlangen, dass deine Leistung und deine Möglichkeiten im Betrieb mit dir besprochen werden, und dazu ein Mitglied des Betriebsrats mitnehmen. Du darfst außerdem deine Personalakte ansehen und eine eigene Erklärung hinzufügen. Überrascht dich Kritik, bitte um ein Beispiel und einen zweiten Termin.
+
+Ziele schreibt ihr als {smart-goals|SMART-Ziele}. In den ersten Monaten passt der {onboarding-plan|Einarbeitungsplan} besser.
+
+src: § 82 BetrVG: Anhörungs- und Erörterungsrecht | https://www.gesetze-im-internet.de/betrvg/__82.html
+src: § 83 BetrVG: Einsicht in die Personalakten | https://www.gesetze-im-internet.de/betrvg/__83.html
+=== vacation-request
+--- en
+## Counting the days correctly
+
+**Example:** you want to be away from Thursday, 25 March to Monday, 5 April 2027, and you work Monday to Friday. In the UK, 26 March (Good Friday) and 29 March (Easter Monday) are bank holidays.
+
+| Dates | Working days |
+|=|6|4|
+| Thu 25 March | 1 |
+| Fri 26 March, bank holiday | 0 |
+| Mon 29 March, bank holiday | 0 |
+| Tue 30 March to Fri 2 April | 4 |
+| Mon 5 April | 1 |
+| **Total** | **6** |
+
+Twelve days away for six days of leave. In companies where bank holidays count as leave, the sum is different, so look at your contract.
+
+## A handover your cover will thank you for
+
+1. What is running, and what is the next step for each?
+2. Who may ring, and who has to wait until you are back?
+3. Where are files, keys and passwords managed?
+4. What may your cover decide alone?
+
+Half a page is enough. Go through it together on the second-last day, not on the last evening.
+
+## Before you switch off
+
+Set up the {out-of-office|out-of-office message}, take yourself off the list for meetings and block the first morning back for reading. If your request is refused, ask which week would work instead. For several people wanting the same week, a {work-schedule|work schedule} makes the gap visible.
+--- de
+## Urlaubstage richtig zählen
+
+**Beispiel:** Du willst von Donnerstag, 25. März, bis Montag, 5. April 2027, weg und arbeitest montags bis freitags. Karfreitag (26. März) und Ostermontag (29. März) sind Feiertage.
+
+| Zeitraum | Urlaubstage |
+|=|6|4|
+| Do 25. März | 1 |
+| Fr 26. März, Feiertag | 0 |
+| Mo 29. März, Feiertag | 0 |
+| Di 30. März bis Fr 2. April | 4 |
+| Mo 5. April | 1 |
+| **Summe** | **6** |
+
+Zwölf freie Tage am Stück für sechs Urlaubstage.
+
+## Was viele nicht wissen
+
+- **Krank im Urlaub:** Mit ärztlichem Attest zählen diese Tage nicht als Urlaub. Hol das Attest am ersten Tag, auch im Ausland.
+- **Ein langes Stück:** Bei mehr als zwölf Werktagen Anspruch müssen mindestens zwölf am Stück gewährt werden.
+- **Neue Stelle:** Den vollen Anspruch hast du nach sechs Monaten, vorher ein Zwölftel pro vollem Monat.
+- **Verfall:** Urlaub verfällt meist nur, wenn der Arbeitgeber dich vorher klar darauf hingewiesen hat.
+- **Einfach fahren geht nicht.** Eigenmächtiger Urlaub kann die Kündigung kosten.
+
+## Übergabe auf einer halben Seite
+
+Was läuft, was ist der nächste Schritt, wer darf anrufen, was darf die Vertretung allein entscheiden? Geht es am vorletzten Tag gemeinsam durch. Dann stellst du die {out-of-office|Abwesenheitsnotiz} ein. Wollen mehrere dieselbe Woche frei, zeigt der {work-schedule|Dienstplan} die Lücke.
+
+src: § 7 BUrlG: Zeitpunkt und Übertragung | https://www.gesetze-im-internet.de/burlg/__7.html
+src: § 4 BUrlG: Wartezeit | https://www.gesetze-im-internet.de/burlg/__4.html
+src: § 9 BUrlG: Erkrankung während des Urlaubs | https://www.gesetze-im-internet.de/burlg/__9.html
+=== timesheet
+--- en
+## Minutes and decimals
+
+Half of all errors come from mixing them up: 7 hours and 30 minutes are 7.5 hours, not 7.3.
+
+| Minutes | Decimal |
+|=|5|5|
+| 6 | 0.1 |
+| 15 | 0.25 |
+| 20 | 0.33 |
+| 30 | 0.5 |
+| 45 | 0.75 |
+
+To convert, divide the minutes by 60. For an invoice, multiply the decimal by your hourly rate.
+
+## Recording hours without annoying yourself
+
+1. Write the start time as soon as you sit down, not in the evening.
+2. Enter breaks as they were. Ten minutes at the kettle may count as work, depending on the company.
+3. Add a note on unusual days: training, travel, someone's shift taken over.
+4. Compare the total with your target every Friday. Then you can still take time off.
+5. Have it signed at the end of the month.
+
+## Two views of the same sheet
+
+For employees, it proves overtime. Keep your own copy, and check it against the payslip. For freelancers, it shows which client really pays: divide the fee by the hours you spent, including emails and calls. Many are surprised. Then adjust the next {quote|quote}. If a team works in shifts, plan them in the {work-schedule|work schedule} and record what really happened here.
+--- de
+## Minuten und Dezimalzahlen
+
+Die Hälfte aller Fehler kommt daher: 7 Stunden 30 Minuten sind 7,5 Stunden, nicht 7,3.
+
+| Minuten | Dezimal |
+|=|5|5|
+| 6 | 0,1 |
+| 15 | 0,25 |
+| 20 | 0,33 |
+| 30 | 0,5 |
+| 45 | 0,75 |
+
+Zum Umrechnen teilst du die Minuten durch 60.
+
+## Was das Arbeitszeitgesetz vorgibt
+
+| Regel | Wert |
+|=|5|5|
+| Tägliche Arbeitszeit | 8 Stunden, bis 10, wenn der Schnitt über 6 Monate bei 8 bleibt |
+| Pause bei mehr als 6 Stunden | 30 Minuten |
+| Pause bei mehr als 9 Stunden | 45 Minuten |
+| Ruhezeit bis zum nächsten Dienst | 11 Stunden |
+
+Eine Pause zählt ab 15 Minuten am Stück. Samstage sind Werktage. Für Minijobs und in einigen Branchen müssen Beginn, Ende und Dauer spätestens nach sieben Tagen notiert und zwei Jahre aufbewahrt werden.
+
+## So klappt es ohne Ärger
+
+1. Beginn sofort eintragen, nicht erst am Abend.
+2. Besonderheiten notieren: Schulung, Dienstreise, übernommene Schicht.
+3. Jeden Freitag mit dem Soll vergleichen. Dann lässt sich noch etwas abbauen.
+4. Am Monatsende unterschreiben lassen und eine Kopie behalten.
+
+Schichten planst du im {work-schedule|Dienstplan}, hier steht, was wirklich war.
+
+src: § 3 ArbZG: Arbeitszeit | https://www.gesetze-im-internet.de/arbzg/__3.html
+src: § 4 ArbZG: Ruhepausen | https://www.gesetze-im-internet.de/arbzg/__4.html
+src: § 17 MiLoG: Aufzeichnungspflicht | https://www.gesetze-im-internet.de/milog/__17.html
+=== work-schedule
+--- en
+## Building a week that works
+
+1. Write the need for each shift first: how many people, with which skills?
+2. Enter approved leave, school days and appointments.
+3. Fill the unpopular shifts next, such as weekends. They are the bottleneck.
+4. Then the rest, starting with those who have the fewest choices.
+5. Check rest times and total hours.
+6. Let one other person look at it before it goes up.
+
+## Dividing weekends fairly
+
+Keep a small count: who has worked how many Saturdays, Sundays and holidays this year? Hang it next to the schedule. Most complaints are not about one shift but about the feeling that it is always the same people. With a visible count, that ends.
+
+## When someone falls ill
+
+| Prepare | How |
+|=|3|7|
+| On-call list | Who can step in on which day, asked in advance, not at 6 am |
+| Swap rule | Two people may swap if both have the skills and tell you |
+| Minimum | From how few people do you close or shorten the hours? |
+| Afterwards | Give the time back within two weeks |
+
+A short-notice change should be a request. In some US cities and in several countries, employers must announce shifts a set time in advance or pay extra. Hours really worked go into the {timesheet|timesheet}, wishes for time off arrive as a {vacation-request|leave request}.
+--- de
+## Eine Woche, die aufgeht
+
+1. Schreib zuerst den Bedarf auf: Wie viele Leute pro Schicht, mit welchen Kenntnissen?
+2. Trag genehmigten Urlaub, Berufsschule und Termine ein.
+3. Besetz dann die unbeliebten Schichten, etwa am Wochenende. Dort wird es eng.
+4. Danach den Rest, beginnend mit denen, die am wenigsten Auswahl haben.
+5. Prüf Ruhezeiten und Stunden.
+6. Lass eine zweite Person darüberschauen.
+
+## Regeln, an die du denken musst
+
+- **Ruhezeit:** 11 Stunden. Spätdienst bis 22 Uhr und Frühdienst um 6 geht also nicht. Krankenhäuser und Gastronomie dürfen auf 10 verkürzen, wenn sie es ausgleichen.
+- **Sonntage:** Mindestens 15 im Jahr bleiben frei. Für einen gearbeiteten Sonntag gibt es innerhalb von zwei Wochen einen Ersatzruhetag.
+- **Arbeit auf Abruf:** Mindestens vier Tage vorher ankündigen, sonst darf man ablehnen.
+- **Betriebsrat:** Er bestimmt bei Beginn und Ende der Arbeitszeit mit.
+- **Jugendliche und Schwangere:** eigene, strengere Zeiten.
+
+## Wochenenden gerecht verteilen
+
+Führ eine kleine Strichliste, wer wie viele Samstage, Sonntage und Feiertage hatte, und häng sie neben den Plan. Der meiste Ärger entsteht nicht durch eine Schicht, sondern durch das Gefühl, dass es immer dieselben trifft.
+
+Geleistete Stunden kommen in den {timesheet|Stundenzettel}, freie Tage über den {vacation-request|Urlaubsantrag}.
+
+src: § 5 ArbZG: Ruhezeit | https://www.gesetze-im-internet.de/arbzg/__5.html
+src: § 11 ArbZG: Ausgleich für Sonntage | https://www.gesetze-im-internet.de/arbzg/__11.html
+src: § 12 TzBfG: Arbeit auf Abruf | https://www.gesetze-im-internet.de/tzbfg/__12.html
+src: § 87 BetrVG: Mitbestimmung | https://www.gesetze-im-internet.de/betrvg/__87.html
+=== complaint-letter
+--- en
+## What a request sounds like
+
+| Too soft | Too hard | Right |
+|=|3|3|4|
+| I would be happy if you could look into it | I will sue you | Please replace the kettle or refund 49.90 by 28 January |
+
+A clear request can be granted by the first person who reads it. That is the aim.
+
+## Building your case
+
+1. **What and when:** product, order number, date of purchase.
+2. **What is wrong:** one or two sentences, with the date you first noticed it.
+3. **What you have done:** calls with date and name.
+4. **What you want:** one thing and a deadline.
+5. **What is attached:** numbered copies.
+
+## Your next steps if they say no
+
+| Step | When it helps |
+|=|3|7|
+| Write to the manufacturer | The shop has closed or refuses, and there is a guarantee |
+| Ask your card provider | Goods never arrived or the shop has gone bust |
+| Contact an ombudsman | Banks, energy, telecoms and insurance often have one, free of charge |
+| Small claims court | Larger sums, clear evidence |
+
+Note every call from now on: date, name, what was promised. Stay friendly with the person on the phone, who did not break your kettle. If you want to end a contract because of the problem, use the {cancellation-letter|cancellation letter}. For other matters, start from the {formal-letter|formal letter}.
+--- de
+## Was du verlangen kannst, und in welcher Reihenfolge
+
+1. **Reparatur oder neue Ware.** Beim Kauf wählst du, solange es nicht unverhältnismäßig teuer ist. Den Versand zahlt der Händler.
+2. **Geld zurück oder Preisnachlass,** wenn das nicht klappt, verweigert wird oder zu lange dauert.
+3. **Schadensersatz,** wenn der Händler schuld ist und dir ein Schaden entstanden ist.
+
+Ansprechpartner ist immer der Händler, auch wenn er dich an den Hersteller verweist. Den Kassenzettel brauchst du nicht zwingend, ein Kontoauszug beweist den Kauf ebenso.
+
+## Wer muss was beweisen?
+
+Zeigt sich der Fehler innerhalb eines Jahres nach dem Kauf, wird bei Privatkunden vermutet, dass er von Anfang an da war. Der Händler muss das Gegenteil beweisen. Danach liegt es an dir. Melde dich also früh.
+
+## Handwerker und Reisen
+
+| Fall | Darauf kommt es an |
+|=|3|7|
+| Handwerk | Mangel melden, Frist zur Nacherfüllung setzen, erst danach jemand anderen beauftragen |
+| Pauschalreise | Noch vor Ort bei der Reiseleitung melden, sonst gibt es oft nichts zurück |
+| Paket beschädigt | Innerhalb von sieben Tagen melden, Verpackung aufheben |
+
+## Wenn niemand antwortet
+
+Schick eine zweite, letzte Aufforderung mit Datum. Danach helfen Verbraucherzentrale oder Schlichtungsstelle. Willst du den Vertrag ganz beenden, nimm bei Onlinekäufen in den ersten 14 Tagen den {withdrawal-letter|Widerruf}, sonst die {cancellation-letter|Kündigung}.
+
+src: § 439 BGB: Nacherfüllung | https://www.gesetze-im-internet.de/bgb/__439.html
+src: § 477 BGB: Beweislastumkehr | https://www.gesetze-im-internet.de/bgb/__477.html
+src: § 651o BGB: Mängelanzeige bei Reisen | https://www.gesetze-im-internet.de/bgb/__651o.html
+=== cancellation-letter
+--- en
+## Find three facts first
+
+| Fact | Where it is |
+|=|3|7|
+| Contract or customer number | Top right on any invoice |
+| End of the minimum term | In the confirmation you got when signing up |
+| Notice period | In the terms, under "Termination" or "Ending your contract" |
+
+Write the last possible day into your calendar, with a reminder two weeks earlier.
+
+## How to send it
+
+1. Look for a cancel button in your account or app first and take a screenshot of the confirmation.
+2. If there is none, send this letter by email and ask for a reply.
+3. No answer after a week? Post it with proof of delivery.
+4. Check your bank account after the end date. If money is still being taken, object at your bank and attach the confirmation.
+
+## When they try to keep you
+
+Expect a call with an offer. Decide beforehand what would make you stay. If nothing would, one sentence is enough: "Thank you, please just confirm the date." You do not owe anyone a reason.
+
+## Special cases
+
+- **Death of the customer:** attach a copy of the death certificate, most providers end the contract at once.
+- **Moving:** ask whether the service exists at the new address. The {moving-checklist|moving checklist} lists other contracts to look at.
+- **Flat and job** have their own letters: {lease-termination|lease termination} and {resignation-letter|resignation}.
+--- de
+## Fristen im Überblick
+
+| Vertrag | Was meist gilt |
+|=|3|7|
+| Handy, Internet | Höchstens 24 Monate Laufzeit, danach jederzeit mit einem Monat Frist |
+| Fitnessstudio, Streaming, Zeitschrift | Verträge ab März 2022: nach der ersten Laufzeit jederzeit mit einem Monat Frist |
+| Kfz-Versicherung | Meist zum 31. Dezember, Kündigung muss bis 30. November da sein |
+| Andere Versicherungen | Häufig drei Monate zum Ende des Versicherungsjahres |
+| Strom und Gas, Grundversorgung | Zwei Wochen, jederzeit |
+| Verein | Steht in der Satzung |
+
+Im Zweifel schreibst du „zum nächstmöglichen Zeitpunkt“.
+
+## Der Kündigungsbutton
+
+Wer Verträge online anbietet, muss auf der Website eine Schaltfläche wie „Verträge hier kündigen“ haben. Dafür brauchst du kein Kundenkonto. Speichere die Bestätigung, die sofort kommen muss. Fehlt der Button, darfst du jederzeit ohne Frist kündigen.
+
+## Früher heraus
+
+- **Preiserhöhung:** Bei Strom, Internet und Versicherungen meist mit Sonderkündigungsrecht, aber nur innerhalb kurzer Frist.
+- **Umzug:** Internet ja, wenn der Anbieter am neuen Ort nicht liefern kann. Beim Fitnessstudio reicht ein Umzug in der Regel nicht.
+- **Dauerhafte Krankheit:** Beim Fitnessstudio mit Attest möglich.
+
+Ruft der Anbieter an, genügt: „Bitte bestätigen Sie nur das Datum.“ Für Wohnung und Arbeit gibt es eigene Schreiben: {lease-termination|Mietvertrag} und {resignation-letter|Arbeitsvertrag}.
+
+src: § 312k BGB: Kündigung im elektronischen Geschäftsverkehr | https://www.gesetze-im-internet.de/bgb/__312k.html
+src: § 309 BGB: Laufzeit und Verlängerung | https://www.gesetze-im-internet.de/bgb/__309.html
+src: § 56 TKG: Vertragslaufzeit und Kündigung | https://www.gesetze-im-internet.de/tkg_2021/__56.html
+=== withdrawal-letter
+--- de
+## Schritt für Schritt zum Geld zurück
+
+1. Prüf das Datum: 14 Tage ab dem Tag, an dem die Ware ankam. Bei Dienstleistungen zählt der Vertragsschluss.
+2. Schick den Widerruf ab, am besten per E-Mail. Es genügt, dass du ihn vor Ablauf absendest.
+3. Verpack die Ware und schick sie innerhalb von 14 Tagen zurück. Fotografiere sie vorher und heb den Beleg auf.
+4. Der Händler zahlt innerhalb von 14 Tagen zurück, auch die normalen Kosten für den Hinversand. Er darf warten, bis die Ware oder ein Nachweis da ist.
+
+## Widerruf, Umtausch oder Reklamation?
+
+| | Wann | Was du brauchst |
+|=|2|4|4|
+| **Widerruf** | Online, am Telefon oder an der Haustür gekauft | 14 Tage, keinen Grund |
+| **Umtausch** | Im Laden gekauft, gefällt nicht | Kulanz des Ladens |
+| **{complaint-letter|Reklamation}** | Ware ist kaputt oder falsch | Zwei Jahre Zeit, überall |
+
+## Ausprobieren ist erlaubt
+
+Du darfst die Ware so prüfen wie im Geschäft: anziehen, aufbauen, einschalten. Wer mehr tut, zum Beispiel die Schuhe draußen trägt, zahlt möglicherweise einen Ausgleich. Die Originalverpackung ist hilfreich, aber keine Bedingung.
+
+## Abo oder Dienstleistung?
+
+Hat der Handwerker oder Anbieter auf deinen Wunsch schon vor Ablauf der 14 Tage begonnen, zahlst du den bis dahin erbrachten Teil. Nach vollständiger Leistung kann das Recht ganz erlöschen. Ist die Frist vorbei, hilft nur noch die {cancellation-letter|Kündigung}. Bei Verkäufen zwischen Privatleuten gibt es kein Widerrufsrecht.
+
+src: § 355 BGB: Widerrufsrecht | https://www.gesetze-im-internet.de/bgb/__355.html
+src: § 357 BGB: Rechtsfolgen des Widerrufs | https://www.gesetze-im-internet.de/bgb/__357.html
+src: § 312g BGB: Widerrufsrecht und Ausnahmen | https://www.gesetze-im-internet.de/bgb/__312g.html
+=== school-absence
+--- en
+## Which wording for which reason?
+
+| Reason | Sentence |
+|=|3|7|
+| Illness | "Mia was unwell on 12 and 13 January and could not come to school." |
+| Appointment | "Mia has a medical appointment on 20 January and will be back by 11:30." |
+| Family | "We ask for leave on 5 March for a funeral in the family." |
+| Late | "Mia's bus was cancelled this morning. She arrived at 8:40." |
+
+You do not need more. If something serious is behind it, a talk with the class teacher is better than a letter.
+
+## Catching up without stress
+
+1. Ask a classmate on the first evening what was done.
+2. Copy only the important pages, not everything.
+3. Ask which tests have been missed and agree on a date.
+4. For longer absences, ask the school for a plan by subject.
+
+## Absent often?
+
+Write down the days for a month. If it is always Monday or always before sport, something else may be behind it: worry, conflict, too little sleep. Ask gently and speak with the school early.
+
+## Holidays during term
+
+In England, heads may only allow this in exceptional circumstances, and parents can be fined for unauthorised absence. Other countries have similar rules. Ask well ahead and wait for the reply before you book.
+
+A clearly filled {timetable|timetable} at home shows at a glance what your child has missed.
+
+src: GOV.UK: School attendance and absence | https://www.gov.uk/school-attendance-absence
+--- de
+## Welche Formulierung für welchen Grund?
+
+| Grund | Satz |
+|=|3|7|
+| Krankheit | „Mia konnte am 12. und 13. Januar wegen Krankheit nicht am Unterricht teilnehmen.“ |
+| Arzttermin | „Mia hat am 20. Januar einen Arzttermin und kommt zur vierten Stunde.“ |
+| Familie | „Wir bitten um Beurlaubung am 5. März wegen einer Beerdigung.“ |
+| Sport | „Mia kann bis 30. Januar wegen einer Verletzung nicht am Sportunterricht teilnehmen.“ |
+
+Die Krankheit musst du nicht nennen. Beim Sport bleibt dein Kind meist trotzdem anwesend und schaut zu.
+
+## Entschuldigung und Beurlaubung sind zweierlei
+
+Eine Entschuldigung kommt hinterher, eine Beurlaubung beantragst du vorher. Schulpflicht ist Ländersache, deshalb unterscheiden sich Fristen und Zuständigkeit. Einzelne Tage genehmigt oft die Klassenleitung, längere die Schulleitung. Auf der Website deiner Schule steht, was gilt.
+
+Wer das Kind ohne Erlaubnis früher in die Ferien nimmt, riskiert ein Bußgeld. An Flughäfen wird in den Tagen vor den Ferien immer wieder kontrolliert.
+
+## Verpasstes nachholen
+
+1. Am ersten Abend jemanden aus der Klasse fragen.
+2. Nur die wichtigen Seiten abschreiben.
+3. Nach verpassten Tests fragen und einen Termin vereinbaren.
+
+Fehlt dein Kind oft, notiere einen Monat lang die Tage. Trifft es immer den Montag oder den Sporttag, steckt vielleicht Sorge oder Streit dahinter. Dann hilft ein Gespräch mehr als ein Brief. Der {timetable|Stundenplan} zeigt, was ausgefallen ist.
+=== thank-you-letter
+--- en
+## One detail makes the difference
+
+| Forgettable | Stays in the drawer for years |
+|=|4|6|
+| Thank you for your support | You stayed until eleven that evening, although your own children were waiting |
+| Thank you for the lovely present | The scarf is on the hook by the door, and I have worn it every day since Sunday |
+| Thank you for your donation | Your 50 paid for three new footballs. The first is already in the river. |
+
+## A small framework
+
+1. What did you do for me?
+2. What did it change?
+3. What do I think of when I remember it?
+4. A look ahead: "See you in May."
+
+Four sentences, two minutes.
+
+## Special occasions
+
+- **After a job interview:** the same day, by email, with one point from the conversation that made you think.
+- **After a wedding:** within about three months. Keep a list of who gave what while you unwrap.
+- **After a funeral:** a card with a few words is enough, nobody counts the weeks.
+- **To a team:** name each person once. If you leave somebody out, it hurts more than no letter at all.
+- **To a teacher:** let the child write or draw something as well.
+
+For something official, a {certificate|certificate of appreciation} goes with it. If you want to help somebody move ahead, a {recommendation-letter|recommendation} is the greater gift.
+--- de
+## Ein Detail macht den Unterschied
+
+| Schnell vergessen | Liegt Jahre in der Schublade |
+|=|4|6|
+| Danke für Ihre Unterstützung | Sie sind an dem Abend bis elf geblieben, obwohl zu Hause Ihre Kinder warteten |
+| Danke für das schöne Geschenk | Der Schal hängt an der Tür, und ich trage ihn seit Sonntag jeden Tag |
+| Danke für Ihre Spende | Ihre 50 € wurden drei neue Fußbälle. Der erste schwimmt schon im Bach. |
+
+## Ein kleines Gerüst
+
+1. Was hast du für mich getan?
+2. Was hat sich dadurch geändert?
+3. Woran denke ich, wenn ich mich erinnere?
+4. Ein Blick nach vorn: „Bis im Mai.“
+
+## Besondere Anlässe
+
+- **Nach dem Vorstellungsgespräch:** am selben Tag per Mail, mit einem Gedanken aus dem Gespräch.
+- **Nach der Hochzeit:** innerhalb von etwa drei Monaten. Schreibt beim Auspacken mit, was von wem kam.
+- **Nach einem Trauerfall:** Eine Karte mit wenigen Worten genügt, niemand zählt die Wochen.
+- **An ein Team:** Nenn jeden einmal. Wer fehlt, merkt es.
+- **An Spender:** Bis 300 € reicht dem Finanzamt meist der Kontoauszug mit einem Beleg des Vereins, darüber braucht es eine Zuwendungsbestätigung.
+
+Offizieller wird es mit einer {certificate|Urkunde}. Willst du jemanden beruflich voranbringen, ist ein {recommendation-letter|Empfehlungsschreiben} das größere Geschenk.
+
+src: § 50 EStDV: Zuwendungsbestätigung | https://www.gesetze-im-internet.de/estdv_1955/__50.html
+=== out-of-office
+--- en
+## Which message for which absence?
+
+| Absence | What the sender needs | Length |
+|=|3|5|2|
+| Holiday | Date of return, who helps | 3 lines |
+| Illness | That you are away, who helps. No reason, no date if you do not know it | 2 lines |
+| Parental leave | Name of the successor, no "I will be back" | 3 lines |
+| Business trip | That replies take a day longer | 1 line |
+| You have left | Who has taken over, for the next few weeks | 2 lines |
+
+## Three details that prevent chaos on your return
+
+1. Give the day after your return as the date. You gain one quiet day for the inbox.
+2. Set separate texts for colleagues and for outsiders. Outsiders do not need internal phone numbers.
+3. Turn it on yourself and send a test from your private address.
+
+## Phrases to avoid
+
+- "I have limited access to email" sounds as if you were reading after all.
+- "In urgent cases, call me on my mobile" makes everything urgent.
+- Jokes grow old after the third reply to the same person.
+- "I am in Portugal until the 20th" tells strangers that your home is empty.
+
+A good handover to your cover matters more than any wording. The questions for it are on the page for the {vacation-request|leave request}. Back in the office, your {email-signature|email signature} can announce the next absence a week ahead.
+--- de
+## Welcher Text für welche Abwesenheit?
+
+| Abwesenheit | Was der Absender braucht | Länge |
+|=|3|5|2|
+| Urlaub | Rückkehr, wer hilft | 3 Zeilen |
+| Krankheit | Dass du nicht da bist und wer hilft. Keinen Grund. | 2 Zeilen |
+| Elternzeit | Name der Nachfolge statt „ab 2028 wieder da“ | 3 Zeilen |
+| Dienstreise | Dass die Antwort einen Tag länger dauert | 1 Zeile |
+| Ausgeschieden | Wer übernommen hat, für einige Wochen | 2 Zeilen |
+
+## So wird der erste Tag zurück erträglich
+
+1. Nenn als Datum den Tag nach deiner Rückkehr. Dann hast du einen ruhigen Tag für das Postfach.
+2. Richte getrennte Texte für intern und extern ein.
+3. Schick dir von deiner privaten Adresse eine Testmail.
+
+## Weitergeleitet oder nicht?
+
+Schreib klar, was mit der Mail passiert: „Ihre Nachricht wird nicht weitergeleitet.“ Geht es um Fristen, Aufträge oder Kündigungen, muss jemand das Postfach lesen, denn eine Mail kann auch dann als zugegangen gelten, wenn du am Strand liegst. Regelt den Zugriff vorher mit der Vertretung und dem Betrieb und nicht über weitergegebene Passwörter.
+
+## Besser weglassen
+
+„In dringenden Fällen mobil erreichbar“ macht alles dringend. Und „bis 20. auf Mallorca“ verrät Fremden, dass deine Wohnung leer steht.
+
+Fragen für eine gute Übergabe stehen beim {vacation-request|Urlaubsantrag}. In der {email-signature|E-Mail-Signatur} kannst du die Abwesenheit schon eine Woche vorher ankündigen.
+=== santa-letter
+--- en
+## Details that make a child gasp
+
+| Ordinary | Magical |
+|=|4|6|
+| You were good this year | I saw you give Ben your last biscuit in October |
+| I hope you like your presents | The elves needed three tries to tie the bow on yours |
+| Greetings from the North Pole | It is minus 24 today, and Rudolph has a cold nose |
+| Leave me something to eat | Last year's biscuits were excellent. The carrot was gone before I had parked. |
+
+## By age
+
+- **Three to five:** six sentences, one animal, one thing the child can do now.
+- **Six to eight:** a small puzzle or a secret task, such as doing something kind without anyone noticing.
+- **Nine and over:** a wink. "You may have your doubts by now. Then help me with the little ones."
+
+## The delicate points
+
+Do not threaten or list bad behaviour. Do not promise a present unless it is already in the house. For children whose parents live apart, let Santa know both homes. And write in a different hand, or print it, since children recognise your handwriting.
+
+## If a reply is expected
+
+Children like to write back. Have a {christmas-wish-list|wish list} ready to fill in, and put it in an {envelope|envelope} you have folded together. In some countries the post office answers letters to Santa, usually if they are sent by early December.
+--- de
+## Details, bei denen Kinder staunen
+
+| Gewöhnlich | Zauberhaft |
+|=|4|6|
+| Du warst dieses Jahr brav | Ich habe gesehen, wie du Ben im Oktober deinen letzten Keks gegeben hast |
+| Viel Spaß mit den Geschenken | Die Wichtel brauchten drei Versuche für deine Schleife |
+| Grüße vom Nordpol | Heute sind es minus 24 Grad, und Rudolf hat eine kalte Nase |
+| Stell mir etwas hin | Die Kekse letztes Jahr waren hervorragend. Die Möhre war weg, bevor ich geparkt hatte. |
+
+## Nach Alter
+
+- **Drei bis fünf Jahre:** sechs Sätze, ein Tier, eine Sache, die das Kind jetzt kann.
+- **Sechs bis acht:** ein Rätsel oder ein geheimer Auftrag, zum Beispiel heimlich etwas Nettes tun.
+- **Ab neun:** mit Augenzwinkern. „Vielleicht hast du deine Zweifel. Dann hilf mir bei den Kleinen.“
+
+## Weihnachtsmann, Christkind oder Nikolaus?
+
+Frag vorher, wer in der Familie kommt. Für das Christkind passen goldene Sterne und eine feinere Schrift, für den Nikolaus ein Brief am 6. Dezember im Stiefel. Droh nicht und zähl keine Fehler auf. Leben die Eltern getrennt, kennt der Weihnachtsmann beide Wohnungen.
+
+## Wenn eine Antwort kommen soll
+
+Leg einen {christmas-wish-list|Wunschzettel} bereit und faltet zusammen einen {envelope|Umschlag}. Mehrere Weihnachtspostämter, zum Beispiel in Himmelpfort, beantworten Briefe von Kindern, wenn sie früh im Dezember ankommen.
+=== address-labels
+--- en
+## If the print has shifted
+
+| What you see | Reason | Remedy |
+|=|3|3|4|
+| Every row slips a little more | Scaling is not 100% | Set "Actual size" |
+| Everything is off by the same amount | Printer pulls the sheet in crooked or low | Move the top margin in Word by that amount |
+| Only the right column is cut off | Paper is set to A4 | Choose Letter in Word and in the printer |
+| Ink smears | Sheet is for laser printers | Use sheets marked for inkjet |
+
+## Thirty different addresses from Excel
+
+1. Create a table with columns for name, street, city, state and zip code.
+2. Close Excel.
+3. In Word, choose Mailings, Start Mail Merge, Labels and pick the size.
+4. Select the table under "Select Recipients".
+5. Insert the fields into the first label and click "Update Labels".
+6. Preview, then print page one on plain paper.
+
+Zip codes that begin with 0 lose the zero in Excel. Format the column as text before you type.
+
+## Not only for letters
+
+The same sheet labels jam jars, storage boxes, children's books, cables and spice tins. For things that get wet, cover the label with clear tape. For parcels it is too small, so use the {envelope|envelope} or a half sheet with the address in large letters. Business letters look best with a matching {letterhead|letterhead}.
+--- de
+## Wenn der Druck verrutscht
+
+| Was du siehst | Grund | Abhilfe |
+|=|3|3|4|
+| Jede Reihe rutscht etwas mehr | Skalierung ist nicht 100 % | „Tatsächliche Größe“ einstellen |
+| Alles ist gleich weit verschoben | Der Drucker zieht den Bogen anders ein | Oberen Rand in Word um dieses Maß ändern |
+| Rechts wird abgeschnitten | Papier steht auf Letter | A4 in Word und im Drucker wählen |
+| Tinte verwischt | Bogen ist für Laserdrucker | Bögen für Tintenstrahldrucker nehmen |
+
+## Verschiedene Adressen aus Excel
+
+1. Tabelle mit Name, Straße, PLZ und Ort anlegen und schließen.
+2. In Word unter Sendungen den Seriendruck für Etiketten starten.
+3. Größe wählen, dann unter „Empfänger auswählen“ die Tabelle öffnen.
+4. Felder in das erste Etikett einfügen und „Etiketten aktualisieren“ klicken.
+5. Vorschau ansehen und Seite eins auf normalem Papier testen.
+
+Postleitzahlen mit einer Null am Anfang verliert Excel gern. Formatiere die Spalte vorher als Text.
+
+## Die Anschrift, wie die Post sie lesen kann
+
+Name, Straße mit Hausnummer, Postleitzahl und Ort, linksbündig und ohne Leerzeile dazwischen. Bei Auslandspost kommt das Land in Großbuchstaben darunter. Eine Schrift ohne Schnörkel in mindestens 10 Punkt hilft den Sortiermaschinen.
+
+Die Bögen taugen auch für Marmelade, Kisten, Kabel und Gewürze. Für Geschäftsbriefe gibt es den passenden {letterhead|Briefkopf}.
+=== email-signature
+--- en
+## Which one do you need?
+
+| Situation | Content |
+|=|3|7|
+| First contact with a customer | Name, role, company, phone, website, legal details |
+| Reply within a conversation | First name and phone |
+| Freelancer | Name, what you do, portfolio link |
+| Student or job seeker | Name, field of study, phone |
+| Club or volunteer work | Name, office, club, website |
+
+## So that it looks right everywhere
+
+1. Use one typeface that every device has, such as Arial or Verdana, at 10 to 11 points.
+2. Write web addresses out in full. Links hidden behind words often get lost when a mail is forwarded.
+3. If you want a logo, keep it small, about 150 pixels wide, and add a description.
+4. Check it in dark mode. Black text with a fixed colour can become invisible there.
+
+## What can go
+
+Quotes, notes about saving paper, three logos of prizes and the long paragraph saying that the email is confidential. That last one has hardly any legal effect if the email went to the wrong person, and it makes every reply longer.
+
+A useful extra is one line that changes: "On leave from 5 to 16 July" or "New: open on Saturdays". It is read more often than any advert. For the absence itself there is the {out-of-office|out-of-office message}.
+
+src: GOV.UK: Signs, stationery and promotional material | https://www.gov.uk/running-a-limited-company/signs-stationery-and-promotional-material
+--- de
+## Welche brauchst du?
+
+| Situation | Inhalt |
+|=|3|7|
+| Erster Kontakt mit Kunden | Name, Funktion, Firma, Telefon, Website, Pflichtangaben |
+| Antwort im laufenden Gespräch | Vorname und Telefon, bei Firmen genügt der kurze Block |
+| Freiberuflich | Vor- und Nachname, Tätigkeit, Anschrift, Portfolio |
+| Studium oder Jobsuche | Name, Fach, Telefon |
+| Verein | Name, Amt, Verein, Website |
+
+## Beispiel für eine GmbH
+
+*Jana Ellermann, Vertrieb, Telefon 030 1234567*
+
+*Nordholz GmbH, Sitz: Bremen, Amtsgericht Bremen, HRB 12345, Geschäftsführung: Kim Lohmann*
+
+Zwei Zeilen genügen für alle Pflichtangaben. Fehlen sie, kann das Registergericht ein Zwangsgeld festsetzen.
+
+## Damit sie überall gut aussieht
+
+1. Nimm eine Schrift, die jedes Gerät hat, etwa Arial oder Verdana mit 10 bis 11 Punkt.
+2. Schreib Webadressen aus.
+3. Halte ein Logo klein, etwa 150 Pixel breit, und gib ihm einen Alternativtext.
+4. Prüf sie im Dunkelmodus.
+
+## Was weg kann
+
+Sprüche, Hinweise zum Papiersparen und der lange Absatz über Vertraulichkeit. Er ist rechtlich fast wirkungslos und macht jede Antwort länger. Nützlich ist dagegen eine Zeile, die sich ändert: „Vom 5. bis 16. Juli im Urlaub“. Für die Zeit selbst gibt es die {out-of-office|Abwesenheitsnotiz}.
+
+src: § 35a GmbHG: Angaben auf Geschäftsbriefen | https://www.gesetze-im-internet.de/gmbhg/__35a.html
+src: § 37a HGB: Angaben auf Geschäftsbriefen | https://www.gesetze-im-internet.de/hgb/__37a.html
+=== formal-email
+--- en
+## Before and after
+
+*Before:* "Hi, I just wanted to check whether maybe you had a chance to look at the thing I sent last week, no rush, but it would be great to hear something at some point."
+
+*After:* "Dear Ms Harper, could you confirm the delivery date for order 4471 by Thursday? We have to book the crane by Friday. Kind regards, Jordan Ellis"
+
+The second one is shorter and still friendlier, because the reader knows what to do.
+
+## Subject lines that get opened
+
+| Weak | Strong |
+|=|4|6|
+| Question | Is the room free on 12 June? |
+| Meeting | Moving Tuesday's meeting to 3 pm: is that all right? |
+| Important!!! | Your signature is needed by Wednesday: lease Mill Lane |
+| Hello | Application for the placement in July, Ana Reyes |
+
+## Greeting and close
+
+| Relationship | Start | End |
+|=|3|3|4|
+| Unknown, official | Dear Ms Harper, | Yours sincerely or Kind regards |
+| Known from work | Hello Kim, | Best wishes |
+| Unknown team | Hello, | Kind regards |
+
+If you are not sure about someone's gender, use the full name: "Dear Kim Harper". Follow the tone of the reply. If the answer begins with "Hi Jordan", you may do so too.
+
+## Anger
+
+Write it, leave the address empty and sleep on it. For a real complaint, the {complaint-letter|complaint letter} has a structure that works. On paper, use the {formal-letter|formal letter}.
+--- de
+## Vorher und nachher
+
+*Vorher:* „Hallo, ich wollte nur mal nachfragen, ob Sie vielleicht schon dazu gekommen sind, sich das anzusehen, was ich letzte Woche geschickt habe, eilt nicht.“
+
+*Nachher:* „Guten Tag Frau Lohmann, können Sie mir bis Donnerstag den Liefertermin für Auftrag 4471 bestätigen? Wir müssen am Freitag den Kran buchen. Mit freundlichen Grüßen, Jana Ellermann“
+
+Die zweite ist kürzer und trotzdem freundlicher, weil klar ist, was zu tun ist.
+
+## Betreffzeilen, die geöffnet werden
+
+| Schwach | Stark |
+|=|4|6|
+| Frage | Ist der Raum am 12. Juni frei? |
+| Termin | Dienstag auf 15 Uhr verschieben, passt das? |
+| Wichtig!!! | Unterschrift bis Mittwoch nötig: Mietvertrag Mühlweg |
+| Hallo | Bewerbung für das Praktikum im Juli, Ana Reyes |
+
+## Anrede und Gruß
+
+| Verhältnis | Anfang | Ende |
+|=|3|4|3|
+| Behörde, unbekannt | Sehr geehrte Damen und Herren, | Mit freundlichen Grüßen |
+| Geschäftlich | Guten Tag Herr Harms, | Freundliche Grüße |
+| Gut bekannt | Hallo Kim, | Viele Grüße |
+
+Bist du beim Geschlecht unsicher, schreib „Guten Tag Kim Lohmann“. Bei Lehrenden an der Hochschule gehört der Titel dazu: „Sehr geehrte Frau Professorin Lohmann“.
+
+## Wann eine E-Mail nicht reicht
+
+Kündigungen von Arbeit und Wohnung brauchen Papier und Unterschrift. Bei Fristen gegenüber Behörden fragst du nach, denn eine einfache Mail genügt oft nicht. Dann nimmst du den {formal-letter|Geschäftsbrief}, bei Ärger die {complaint-letter|Reklamation}.
+=== loan-agreement
+--- en
+## Decide these six things together
+
+| Point | Example |
+|=|3|7|
+| Amount | 3,000, paid by bank transfer on 1 February |
+| Interest | None, or 2% a year |
+| Repayment | 150 on the first of each month, 20 times |
+| Early repayment | Allowed at any time without a fee |
+| Missed payment | Two weeks' grace, then a talk; after three missed payments the rest is due |
+| Death or separation | The debt remains, the heirs or both partners pay |
+
+The last line feels awkward. That is why it belongs in the contract and not in an argument at Christmas.
+
+## Lending without losing the friendship
+
+1. Lend only what you could do without.
+2. Say no once and clearly if you do not want to. "Let me think about it" for three weeks is worse.
+3. Set up a standing order. Then nobody has to ask.
+4. Keep it out of birthdays and family dinners.
+5. When it is paid back, write "settled" with the date on both copies.
+
+## Tax in the US
+
+If you lend a larger sum to family without interest or far below the market rate, the IRS may treat the missing interest as a gift. It publishes the minimum rates each month. For small loans this rarely matters. Ask an adviser if you are unsure.
+
+For a simple promise with a payment table, the {promissory-note|promissory note} is enough. How the instalments add up is shown by the {loan-calculator|loan calculator}.
+
+src: IRS: Applicable federal rates | https://www.irs.gov/applicable-federal-rates
+--- de
+## Diese sechs Punkte klärt ihr gemeinsam
+
+| Punkt | Beispiel |
+|=|3|7|
+| Betrag | 3.000 €, überwiesen am 1. Februar |
+| Zinsen | Keine oder 2 % im Jahr |
+| Rückzahlung | 150 € am Ersten jedes Monats, 20 Raten |
+| Früher zurückzahlen | Jederzeit ohne Gebühr |
+| Rate bleibt aus | Zwei Wochen Aufschub, dann ein Gespräch. Nach drei Raten Rückstand ist der Rest fällig. |
+| Tod oder Trennung | Die Schuld bleibt bestehen |
+
+## Verleihen, ohne die Freundschaft zu verlieren
+
+1. Verleih nur, worauf du verzichten könntest.
+2. Sag einmal klar Nein, wenn du nicht willst.
+3. Richtet einen Dauerauftrag ein, dann muss niemand fragen.
+4. Schreibt „erledigt“ mit Datum auf beide Exemplare, wenn alles bezahlt ist.
+
+## Steuern
+
+Zinsen, die du bekommst, sind Kapitalerträge. Sie gehören in die Steuererklärung, soweit sie mit anderen Erträgen über dem Sparerpauschbetrag von 1.000 € liegen, bei gemeinsam veranlagten Paaren 2.000 €.
+
+Verleihst du viel Geld ganz ohne Zinsen, sieht das Finanzamt im Zinsvorteil eine Schenkung. Zwischen Eltern und Kindern ist das wegen des Freibetrags von 400.000 € meist kein Problem. Unter Freunden liegt er bei 20.000 € in zehn Jahren.
+
+Willst du nur festhalten, dass jemand dir etwas schuldet, genügt der {promissory-note|Schuldschein}. Raten rechnet der {loan-calculator|Tilgungsplan} aus.
+
+src: § 488 BGB: Darlehensvertrag | https://www.gesetze-im-internet.de/bgb/__488.html
+src: § 20 EStG: Einkünfte aus Kapitalvermögen | https://www.gesetze-im-internet.de/estg/__20.html
+src: § 16 ErbStG: Freibeträge | https://www.gesetze-im-internet.de/erbstg_1974/__16.html
+=== sales-contract
+--- en
+## Describe it so that a stranger would recognise it
+
+| Item | Write down |
+|=|3|7|
+| Bicycle | Make, model, colour, frame number, what was replaced |
+| Phone or laptop | Model, storage, serial number, battery condition, account signed out |
+| Camera | Body and lens with serial numbers, number of shots if known |
+| Musical instrument | Maker, year, repairs, case included or not |
+| Furniture | Size, material, scratches and stains, who carries it downstairs |
+
+## Avoiding tricks when you sell
+
+1. Hand over the item only when the money is really in your account, or against cash.
+2. Do not accept payments above the agreed price with a request to send the rest back.
+3. Do not click on links "to receive your payment". Payment apps never need your card number for that.
+4. If you ship it, use tracking and photograph the contents and the packed parcel.
+5. Reset devices and remove them from your account in front of the buyer.
+
+## Avoiding tricks when you buy
+
+Meet in daylight, try everything, compare the serial number with the paper and ask for the original receipt. If the price is far too good, it usually has a reason, and stolen goods normally have to be returned even if you paid for them.
+
+A {receipt|receipt} is included if the contract says "paid in full". For cars, use the {car-bill-of-sale|car bill of sale}, because the authorities need more details.
+--- de
+## So beschreiben, dass Fremde es erkennen
+
+| Gegenstand | Das gehört hinein |
+|=|3|7|
+| Fahrrad | Marke, Modell, Farbe, Rahmennummer, erneuerte Teile |
+| Handy oder Laptop | Modell, Speicher, Seriennummer, Zustand des Akkus, vom Konto abgemeldet |
+| Kamera | Gehäuse und Objektiv mit Seriennummern |
+| Instrument | Hersteller, Baujahr, Reparaturen, Koffer dabei oder nicht |
+| Möbel | Maße, Material, Kratzer, wer trägt |
+
+## Haftung als Privatperson
+
+Ohne Ausschluss haftest du zwei Jahre für Mängel, die bei der Übergabe schon da waren. Mit einem Satz wie „Die Haftung für Sachmängel ist ausgeschlossen“ kannst du das als Privatperson ändern. Zwei Grenzen bleiben: Was du verschweigst, obwohl du es weißt, und was du zusagst („Akku ist neu“), dafür stehst du gerade. Wer regelmäßig verkauft, gilt schnell als Händler und kann die Haftung nicht ausschließen.
+
+## Betrug vermeiden
+
+1. Ware erst übergeben, wenn das Geld da ist, oder gegen Bargeld.
+2. Keine Links anklicken, „um die Zahlung zu empfangen“.
+3. Zahlungsdienste „für Freunde“ bieten Käufern keinen Schutz.
+4. Beim Versand Sendungsnummer nutzen und Inhalt fotografieren.
+5. Beim Kauf Seriennummer vergleichen und nach dem Originalbeleg fragen. An gestohlenen Sachen wirst du auch dann nicht Eigentümer, wenn du bezahlt hast.
+
+Bei Bargeld gibt es dazu eine {receipt|Quittung}. Für Autos nimm den {car-bill-of-sale|Kfz-Kaufvertrag}.
+
+src: § 438 BGB: Verjährung der Mängelansprüche | https://www.gesetze-im-internet.de/bgb/__438.html
+src: § 444 BGB: Haftungsausschluss | https://www.gesetze-im-internet.de/bgb/__444.html
+src: § 935 BGB: Abhandengekommene Sachen | https://www.gesetze-im-internet.de/bgb/__935.html
+=== nda
+--- en
+## Describing the secret
+
+| Too broad | Usable |
+|=|4|6|
+| All information | The recipe and production method for the "Nova" glaze |
+| Our idea | The concept paper of 14 January, 12 pages |
+| Customer data | The customer list as of January 2027 and the discounts in it |
+
+Things that are already public, that the other side knew before or develops on its own are normally excluded. Say so, because it makes the agreement fairer and easier to defend.
+
+## When you should not rely on it
+
+- **Investors and large companies** often refuse. Show them what is not secret.
+- **Employees** are bound mainly by their contract and the law. Look there first.
+- **Reporting wrongdoing** must remain possible. An NDA cannot forbid people to report crimes.
+
+## Protecting a secret in practice
+
+1. Give each person only the part they need.
+2. Mark documents "Confidential" with date and recipient.
+3. Keep a list of who received what and when.
+4. Ask for return or deletion once the talks end.
+5. Consider a patent, design or trade mark before you publish anything.
+
+A court will ask what you did to keep it secret. A signed paper alone, with the file open to everyone, is a weak case. If the talks go well, an {mou|MOU} records the direction, and later a contract follows, for example the {freelance-contract|freelance contract}.
+--- de
+## Das Geheimnis beschreiben
+
+| Zu weit | Brauchbar |
+|=|4|6|
+| Alle Informationen | Rezeptur und Herstellung der Glasur „Nova“ |
+| Unsere Idee | Konzept vom 14. Januar, 12 Seiten |
+| Kundendaten | Kundenliste, Stand Januar 2027, mit Rabatten |
+
+Eine Klausel, die einfach alles umfasst, kann in vorformulierten Verträgen unwirksam sein.
+
+## Ohne Schutzmaßnahmen kein Geheimnis
+
+Nach dem Geschäftsgeheimnisgesetz ist nur geschützt, was du auch wirklich schützt. Verlangt werden angemessene Maßnahmen, und ein NDA ist eine davon. Dazu gehören:
+
+1. Jeder bekommt nur den Teil, den er braucht.
+2. Dokumente tragen den Vermerk „Vertraulich“ mit Datum und Empfänger.
+3. Eine Liste zeigt, wer was wann erhalten hat.
+4. Dateien sind mit Passwort oder Zugriffsrechten gesichert.
+5. Nach dem Ende der Gespräche wird zurückgegeben oder gelöscht.
+
+Liegt die Datei für alle offen auf dem Server, hilft auch die beste Unterschrift wenig.
+
+## Was immer erlaubt bleibt
+
+Wer eine Straftat oder ein Fehlverhalten meldet, ist gesetzlich geschützt. Ein NDA kann das nicht verbieten. Auch Rückbau und Untersuchung eines frei verkauften Produkts sind grundsätzlich zulässig, wenn der Vertrag nichts anderes sagt.
+
+Laufen die Gespräche gut, hält eine {mou|Absichtserklärung} die Richtung fest. Danach folgt der Vertrag, zum Beispiel für {freelance-contract|freie Mitarbeit}.
+
+src: § 2 GeschGehG: Begriffsbestimmungen | https://www.gesetze-im-internet.de/geschgehg/__2.html
+src: § 3 GeschGehG: Erlaubte Handlungen | https://www.gesetze-im-internet.de/geschgehg/__3.html
+src: § 5 GeschGehG: Ausnahmen | https://www.gesetze-im-internet.de/geschgehg/__5.html
+=== power-of-attorney
+--- en
+## Which kind do you need?
+
+| Kind | For what | Ends |
+|=|3|5|3|
+| Single task ({authorization-letter|authorization letter}) | Collecting a parcel | When it is done |
+| General | Everyday matters while you are away | On the date you set or when you revoke it |
+| Durable or lasting | When you can no longer decide yourself | At death |
+| Medical | Treatment and care | At death |
+
+The third and fourth have their own official forms in most places. In England and Wales, a lasting power of attorney must be registered with the Office of the Public Guardian before it can be used.
+
+## Talk about it first
+
+1. What may the person decide alone, and when should they ring you?
+2. Where are passwords, keys and contracts?
+3. How do they record income and spending? A simple list with receipts protects both of you.
+4. Who steps in if they fall ill?
+
+## Limits that make sense
+
+Allow no gifts to the person themselves, set a sum above which they must ask, and set an end date. Two people who may only act together are safer but slower.
+
+## Taking it back
+
+Write to the person, ask for the original and inform every bank and office that has seen it. As long as the paper is in circulation, others may rely on it. That is why it is worth keeping a list of who has a copy.
+
+src: GOV.UK: Lasting power of attorney | https://www.gov.uk/power-of-attorney
+--- de
+## Welche Vollmacht brauchst du?
+
+| Art | Wofür | Besonderheit |
+|=|3|4|4|
+| {authorization-letter|Einzelvollmacht} | Paket oder Ausweis abholen | Formlos |
+| Vertretungsvollmacht (diese Vorlage) | Alltag, während du verreist bist | Du kreuzt an, was erlaubt ist |
+| Vorsorgevollmacht | Wenn du selbst nicht mehr entscheiden kannst | Muster des Bundesjustizministeriums nutzen, für ärztliche Eingriffe genaue Formulierungen nötig |
+| Bankvollmacht | Konto und Depot | Formular der Bank |
+
+Ehepartner dürfen seit 2023 im Notfall für höchstens sechs Monate über medizinische Fragen entscheiden. Eine Vorsorgevollmacht ersetzt das nicht, denn für Konto, Wohnung und Verträge gilt es nicht.
+
+## Vorher miteinander reden
+
+1. Was darf die Person allein entscheiden, und wann ruft sie an?
+2. Wo liegen Verträge, Schlüssel und Zugänge?
+3. Wie führt sie Buch? Eine Liste mit Belegen schützt beide.
+4. Wer springt ein, wenn sie ausfällt?
+
+## Grenzen, die sinnvoll sind
+
+Untersag Geschäfte der Person mit sich selbst, leg einen Betrag fest, ab dem sie fragen muss, und setz ein Enddatum.
+
+## Widerrufen
+
+Schreib der Person, verlang das Original zurück und informiere Banken und Ämter. Solange die Urkunde im Umlauf ist, dürfen andere darauf vertrauen. Vorsorgevollmachten kannst du im Zentralen Vorsorgeregister eintragen lassen, damit Gerichte sie finden.
+
+src: § 1358 BGB: Gegenseitige Vertretung von Ehegatten | https://www.gesetze-im-internet.de/bgb/__1358.html
+src: § 172 BGB: Vollmachtsurkunde | https://www.gesetze-im-internet.de/bgb/__172.html
+src: § 175 BGB: Rückgabe der Vollmachtsurkunde | https://www.gesetze-im-internet.de/bgb/__175.html
+=== freelance-contract
+--- en
+## The clauses behind most disputes
+
+| Dispute | Clause that prevents it |
+|=|4|6|
+| "That was part of it, surely?" | List of results plus a list of what is not included |
+| "Just one more small change" | Two rounds of revisions, then an hourly rate |
+| "We have decided against it" | Fee for work done so far, plus a share for reserved time |
+| "We need it for our US site too" | Usage rights with place, duration and medium |
+| "The invoice is with our finance team" | Date of payment, rights pass on only after payment |
+
+## A payment plan that carries you
+
+For a job of 6,000 over three months, 2,000 at the start, 2,000 after the draft and 2,000 on delivery work well. If the project stops, you are never more than one step out of pocket. For small jobs up to a few days, half in advance is common.
+
+## Before you sign a client's contract
+
+1. Look for unlimited liability. Limit it to the fee or to what your insurance pays.
+2. Look for a ban on working for others. As a freelancer you live on having several clients.
+3. Look for "all rights, worldwide, for ever". It is allowed, but it has its price.
+4. Look for payment after 60 or 90 days, and ask for 14 or 30.
+
+Asking for changes is normal and nobody will be offended. The {quote|quote} is the best basis for the list of results, the {timesheet|timesheet} shows afterwards whether the price was right, and an {nda|NDA} covers what is secret.
+--- de
+## Klauseln gegen den häufigsten Streit
+
+| Streit | Klausel, die ihn verhindert |
+|=|4|6|
+| „Das war doch mit drin?“ | Liste der Ergebnisse und Liste dessen, was nicht dazugehört |
+| „Nur noch eine Kleinigkeit“ | Zwei Korrekturrunden, danach Stundensatz |
+| „Wir machen es doch nicht“ | Vergütung für Geleistetes und ein Anteil für frei gehaltene Zeit |
+| „Wir brauchen es auch für Österreich“ | Nutzungsrechte mit Ort, Dauer und Medium |
+| „Die Rechnung liegt in der Buchhaltung“ | Zahlungsdatum, Rechte erst nach Bezahlung |
+
+## Scheinselbstständigkeit erkennen
+
+Entscheidend ist, wie ihr wirklich arbeitet, nicht, was im Vertrag steht.
+
+| Spricht für selbstständig | Spricht für angestellt |
+|=|5|5|
+| Eigene Geräte und Zeiten | Fester Platz im Dienstplan |
+| Mehrere Auftraggeber | Fast nur ein Auftraggeber auf Dauer |
+| Eigenes Risiko, eigene Preise | Weisungen, wie und wann zu arbeiten ist |
+| Darf Hilfe einsetzen | Muss Urlaub beantragen |
+
+Liegt ihr falsch, zahlt vor allem der Auftraggeber Sozialbeiträge nach. Klarheit bringt eine kostenlose Statusfeststellung bei der Deutschen Rentenversicherung, am besten gleich zu Beginn.
+
+## An die Künstlersozialabgabe denken
+
+Wer regelmäßig Kreative wie Texter, Grafikerinnen oder Fotografen beauftragt, zahlt meist zusätzlich einen kleinen Prozentsatz an die Künstlersozialkasse. Das ist Sache des Auftraggebers und darf nicht vom Honorar abgezogen werden.
+
+Grundlage für die Ergebnisse ist das {quote|Angebot}. Geheimes regelt ein {nda|NDA}.
+
+src: § 7a SGB IV: Feststellung des Erwerbsstatus | https://www.gesetze-im-internet.de/sgb_4/__7a.html
+src: § 7 SGB IV: Beschäftigung | https://www.gesetze-im-internet.de/sgb_4/__7.html
+src: § 24 KSVG: Abgabepflichtige Unternehmen | https://www.gesetze-im-internet.de/ksvg/__24.html
+=== promissory-note
+--- en
+## Filling in the payment table
+
+**Example:** 1,200 without interest, 100 on the first of each month.
+
+| No. | Due | Payment | Still open |
+|=|1|4|3|3|
+| 1 | 1 February | 100 | 1,100 |
+| 2 | 1 March | 100 | 1,000 |
+| 3 | 1 April | 100 | 900 |
+| … | | | |
+| 12 | 1 January | 100 | 0 |
+
+With interest, let the {loan-calculator|loan calculator} work out the instalments and copy them.
+
+## One payment or many?
+
+| Form | Suits |
+|=|3|7|
+| Whole amount on one date | The borrower expects money, for example from a sale |
+| Fixed instalments | A regular income |
+| On demand | Close family. The lender may ask at any time, so agree on notice of at least 30 days. |
+
+## Making it hold up
+
+1. Use full names and addresses, not nicknames.
+2. Name the date and the currency.
+3. The borrower signs, ideally before a witness who is not a relative.
+4. Every change is written on paper and signed again. A promise by phone to wait another month is quickly disputed.
+5. After each payment, both sides tick the table.
+
+Do not lend against blank paper: empty lines invite later additions, so cross them out. For larger amounts, for security such as a car, or if the lender takes on duties too, choose the {loan-agreement|loan agreement}.
+--- de
+## So füllst du den Zahlungsplan aus
+
+**Beispiel:** 1.200 € ohne Zinsen, 100 € am Ersten jedes Monats.
+
+| Nr. | Fällig | Rate | Noch offen |
+|=|1|4|3|3|
+| 1 | 1. Februar | 100 € | 1.100 € |
+| 2 | 1. März | 100 € | 1.000 € |
+| 3 | 1. April | 100 € | 900 € |
+| … | | | |
+| 12 | 1. Januar | 100 € | 0 € |
+
+Mit Zinsen rechnet dir der {loan-calculator|Tilgungsplan} die Raten aus.
+
+## Warum das Wort „Anerkenntnis“ wichtig ist
+
+Ein einfacher Zettel beweist nur, dass Geld geflossen ist. Erklärst du darin, eine Summe zu schulden, ist er ein starkes Beweismittel. Ein selbstständiges Schuldanerkenntnis nach dem BGB geht noch weiter und gilt unabhängig vom ursprünglichen Grund. Beides braucht Papier und Unterschrift, eine E-Mail genügt dafür nicht. Unterschreib deshalb nie eine Summe, die du nicht wirklich schuldest, auch nicht „nur für die Unterlagen“.
+
+## Damit er hält
+
+1. Volle Namen und Anschriften, keine Spitznamen.
+2. Leere Zeilen durchstreichen, damit niemand etwas ergänzt.
+3. Änderungen schriftlich mit neuer Unterschrift.
+4. Der Gläubiger behält das Original und gibt es nach der letzten Rate zurück. Darauf hast du einen Anspruch.
+5. Jede Zahlung im Plan abhaken.
+
+Eine Zahlung oder ein neues Anerkenntnis lässt die Verjährung von vorn beginnen. Sollen beide Seiten Pflichten übernehmen oder gibt es Sicherheiten, nimm den {loan-agreement|Darlehensvertrag}.
+
+src: § 781 BGB: Schuldanerkenntnis | https://www.gesetze-im-internet.de/bgb/__781.html
+src: § 371 BGB: Rückgabe des Schuldscheins | https://www.gesetze-im-internet.de/bgb/__371.html
+src: § 212 BGB: Neubeginn der Verjährung | https://www.gesetze-im-internet.de/bgb/__212.html
+=== mou
+--- en
+## Binding or not? Say it section by section
+
+| Section | Usually |
+|=|6|4|
+| Aim of the cooperation | Intention |
+| Who contributes what | Intention |
+| Timetable | Intention |
+| Confidentiality | Binding |
+| Who pays which costs until then | Binding |
+| No talks with others for a period | Binding, if agreed |
+| Which law applies | Binding |
+
+Words decide. "Shall" and "must" sound like duties, "intend to" and "plan to" like intentions. Do not mix them within one sentence.
+
+## Where an MOU is useful
+
+- Two clubs want to share a sports hall and need the paper for a grant.
+- A university and a company plan a joint course.
+- Two firms want to test a joint offer before they write a contract.
+- Partners from different countries need a common starting point.
+
+If two people only want to know whether they like working together, an email is enough.
+
+## From MOU to contract
+
+1. Set a date for the decision: contract, extension or goodbye.
+2. Note after each meeting which open point has been settled.
+3. Turn the settled points into the contract, word for word.
+4. State in the contract that it replaces the MOU.
+
+If secrets are exchanged, sign an {nda|NDA} first. A {project-plan|project plan} as an attachment shows whether both sides really mean the same thing.
+--- de
+## Was bindet, was nicht?
+
+| Abschnitt | Üblicherweise |
+|=|6|4|
+| Ziel der Zusammenarbeit | Absicht |
+| Beiträge beider Seiten | Absicht |
+| Zeitplan | Absicht |
+| Vertraulichkeit | Bindend |
+| Wer die Kosten bis dahin trägt | Bindend |
+| Keine Gespräche mit anderen für eine Zeit | Bindend, falls vereinbart |
+
+Die Wortwahl entscheidet. „Verpflichtet sich“ ist eine Pflicht, „beabsichtigt“ eine Absicht. Mischt beides nicht in einem Satz.
+
+## Auch unverbindlich hat Folgen
+
+Wer verhandelt, muss Rücksicht nehmen. Bricht eine Seite ohne Grund ab, nachdem sie den Vertrag als sicher dargestellt hat, kann sie die nutzlos gewordenen Ausgaben der anderen ersetzen müssen. Schreib deshalb hinein, dass jede Seite jederzeit ohne Angabe von Gründen aussteigen darf und ihre Kosten selbst trägt.
+
+Für manche Geschäfte gibt es Formvorschriften. Eine bindende Zusage, ein Grundstück oder GmbH-Anteile zu kaufen, gilt nur mit Notar, egal wie das Papier heißt.
+
+## Vom Letter of Intent zum Vertrag
+
+1. Setzt ein Datum für die Entscheidung: Vertrag, Verlängerung oder Abschied.
+2. Haltet nach jedem Treffen fest, welcher offene Punkt geklärt ist.
+3. Übernehmt die geklärten Punkte wörtlich.
+4. Schreibt in den Vertrag, dass er die Absichtserklärung ersetzt.
+
+Tauscht ihr Geheimnisse aus, kommt zuerst ein {nda|NDA}. Ein {project-plan|Projektplan} im Anhang zeigt, ob beide wirklich dasselbe meinen.
+
+src: § 311 BGB: Rechtsgeschäftsähnliche Schuldverhältnisse | https://www.gesetze-im-internet.de/bgb/__311.html
+src: § 311b BGB: Verträge über Grundstücke | https://www.gesetze-im-internet.de/bgb/__311b.html

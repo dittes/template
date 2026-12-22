@@ -1,0 +1,1874 @@
+=== quote
+--- en
+## From first call to signed quote
+
+1. Repeat the job in one sentence and have the customer confirm it. "You want the fence painted on both sides, grey, before Easter."
+2. Work out your hours, materials and travel, then add a margin for the unexpected.
+3. Write one line for each result, not for each hour.
+4. List what is not included, such as skips, permits or evening work.
+5. Set an end date and a line for the customer's signature.
+
+## A price the customer can follow
+
+| Hard to accept | Easy to accept |
+|=|4|6|
+| Painting work: 1,450 | Sand and prime 24 m of fence: 480 |
+| | Two coats, both sides, weatherproof: 790 |
+| | Materials and disposal: 180 |
+
+The total is the same. In the second version nobody has to ask what they are paying for.
+
+## When the job changes
+
+Send a short addition with its own price before you do the extra work. A message such as "The gate would be 120 more, shall I go ahead?" is enough, as long as the answer is in writing. After a yes, copy the lines into the {invoice|invoice}. For larger projects with several decision makers, a {project-proposal|project proposal} explains the reasons as well as the price.
+--- de
+## Verbindlich, freibleibend oder nur geschätzt?
+
+| Formulierung | Was sie bedeutet |
+|=|4|6|
+| „Angebot, gültig bis 31. März“ | Du bist bis dahin an den Preis gebunden. |
+| „Freibleibendes Angebot“ | Du bist nicht gebunden, der Vertrag kommt erst mit deiner Bestätigung zustande. |
+| „Kostenvoranschlag“ | Eine fachliche Schätzung. Wird es deutlich teurer, musst du das sofort mitteilen, und der Kunde darf kündigen. |
+
+Ohne Zusatz ist ein Angebot bindend, auch wenn das vielen nicht bewusst ist. Ein Enddatum schützt dich also mehr als den Kunden.
+
+## In fünf Schritten zum Angebot
+
+1. Fasse den Auftrag in einem Satz zusammen und lass ihn bestätigen.
+2. Rechne Stunden, Material und Fahrt zusammen und schlage etwas für Unvorhergesehenes auf.
+3. Schreib eine Zeile für jedes Ergebnis statt für jede Stunde.
+4. Nenne, was nicht enthalten ist, etwa Entsorgung oder Wochenendarbeit.
+5. Lass Platz für Datum und Unterschrift des Kunden.
+
+## Nachfassen, ohne zu drängen
+
+Ruf zwei bis drei Tage vor Ablauf an und frag: „Ist noch etwas offen, das ich klären kann?“ Kommt ein Nein, frag nach dem Grund. Das hilft beim nächsten Angebot mehr als jeder Ratgeber. Nach der Arbeit übernimmst du die Zeilen in die {invoice|Rechnung}.
+
+src: § 145 BGB: Bindung an den Antrag | https://www.gesetze-im-internet.de/bgb/__145.html
+src: § 649 BGB: Kostenanschlag | https://www.gesetze-im-internet.de/bgb/__649.html
+=== receipt
+--- en
+## Which details make it count
+
+| Detail | Example |
+|=|3|7|
+| Amount in figures and words | 350.00, three hundred and fifty |
+| Paid by | Jordan Ellis, 12 Mill Lane |
+| For | Used bicycle, frame number WTU 4471 |
+| How | Cash, or card, or transfer with reference |
+| Place and date | Leeds, 14 January 2027 |
+| Received by | Name in capitals and signature |
+
+## Typical situations
+
+- **Deposit for a room:** write "deposit, refundable" so that nobody later calls it rent.
+- **Part payment:** note the total, what has been paid so far and what is still open.
+- **Second-hand sale:** add a {sales-contract|bill of sale}, because a receipt proves the payment but not the condition of the goods.
+- **Donation:** charities usually have to use their own wording if the donor wants a tax benefit.
+
+## Lost or wrong?
+
+Never correct an amount by writing over it. Cross out the whole receipt, keep it, and write a new one with a new number. If the payer has lost theirs, write "copy" on the replacement. In a business, enter every receipt in your books on the same day, while the cash and the paper still match.
+--- de
+## Was auf die Quittung gehört
+
+| Angabe | Beispiel |
+|=|3|7|
+| Betrag in Ziffern und Worten | 350,00 €, dreihundertfünfzig |
+| Von wem | Jana Ellermann, Mühlweg 12 |
+| Wofür | Gebrauchtes Fahrrad, Rahmennummer WTU 4471 |
+| Wie bezahlt | Bar oder Überweisung mit Verwendungszweck |
+| Ort und Datum | Kassel, 14. Januar 2027 |
+| Empfangen von | Name in Druckschrift und Unterschrift |
+
+Betriebe geben zusätzlich den Steuersatz an. Bis 250 € brutto reicht die Quittung dann auch als Kleinbetragsrechnung.
+
+## Typische Fälle
+
+- **Mietkaution:** Schreib „Kaution“ dazu, sonst hält sie später jemand für Miete.
+- **Anzahlung:** Nenne Gesamtpreis, bisher Bezahltes und offenen Rest.
+- **Privatverkauf:** Die Quittung beweist nur die Zahlung. Zustand und Haftung regelt der {sales-contract|Kaufvertrag}.
+- **Spende:** Für das Finanzamt braucht es eine Zuwendungsbestätigung nach amtlichem Muster.
+
+## Verloren oder verschrieben?
+
+Bessere einen Betrag nie nach. Streich die ganze Quittung durch, heb sie auf und schreib eine neue mit neuer Nummer. Ein Ersatz bekommt den Vermerk „Zweitschrift“. So bleibt nachvollziehbar, dass nur einmal bezahlt wurde.
+
+src: § 368 BGB: Quittung | https://www.gesetze-im-internet.de/bgb/__368.html
+src: § 33 UStDV: Kleinbetragsrechnungen | https://www.gesetze-im-internet.de/ustdv_1980/__33.html
+=== payment-reminder
+--- en
+## A schedule that stays friendly and gets results
+
+| Day after the due date | Step |
+|=|3|7|
+| 3 to 5 | Check your own account and the reference, then send the friendly reminder |
+| 10 | Phone. Ask whether the invoice arrived and when it will be paid |
+| 14 to 20 | Final reminder with one last date |
+| After that date | Do what you announced: stop work, collection agency or small claims court |
+
+## What to say on the phone
+
+"I am calling about invoice 2027-014. Is there something wrong with it?" This question opens doors, because it offers the customer a reason other than lack of money. If the answer is a promise, repeat the date aloud and confirm it by email within the hour.
+
+## When the customer really cannot pay
+
+Offer instalments with fixed dates, in writing. Part of the money now is worth more than all of it in a dispute. A {promissory-note|promissory note} puts the plan on paper.
+
+## Preventing the next one
+
+Ask new customers for a deposit, send the {invoice|invoice} on the day you finish, and print a date rather than "30 days". UK businesses can claim statutory interest from other businesses for late payment, and mentioning this in the final reminder often helps.
+
+src: GOV.UK: Late commercial payments | https://www.gov.uk/late-commercial-payments-interest-debt-recovery
+--- de
+## Vom Vergessen bis zum Mahnbescheid
+
+| Zeitpunkt | Schritt |
+|=|3|7|
+| 3 bis 5 Tage nach Fälligkeit | Konto und Verwendungszweck prüfen, dann freundlich erinnern |
+| Nach 10 Tagen | Anrufen: „Stimmt etwas mit der Rechnung nicht?“ |
+| Nach 14 bis 20 Tagen | Letzte Mahnung mit einem festen Datum |
+| Danach | Mahnbescheid beim zentralen Mahngericht beantragen, das geht online |
+
+Drei Mahnungen sind kein Gesetz, sondern Gewohnheit. Eine genügt, und oft nicht einmal die, wenn ein Zahlungsdatum vereinbart war.
+
+## Was du verlangen darfst
+
+- **Verzugszinsen:** 5 Prozentpunkte über dem Basiszinssatz bei Privatleuten, 9 bei Unternehmen.
+- **Pauschale:** 40 € von Unternehmen, nicht von Privatleuten.
+- **Mahnkosten:** nur, was wirklich anfällt, also Porto und Papier. Die erste Mahnung, die den Verzug erst auslöst, bleibt kostenlos.
+
+## Wenn der Kunde nicht zahlen kann
+
+Biete Raten mit festen Terminen an und lass sie schriftlich bestätigen. Ein {promissory-note|Schuldschein} hält den Plan fest und erkennt die Forderung an. Sieh außerdem auf den Kalender: Forderungen verjähren meist nach drei Jahren zum Jahresende. Eine Mahnung hält das nicht auf, ein Mahnbescheid schon.
+
+src: § 288 BGB: Verzugszinsen | https://www.gesetze-im-internet.de/bgb/__288.html
+src: § 286 BGB: Verzug | https://www.gesetze-im-internet.de/bgb/__286.html
+src: § 204 BGB: Hemmung der Verjährung | https://www.gesetze-im-internet.de/bgb/__204.html
+=== purchase-order
+--- en
+## The life of an order
+
+1. Someone needs something and gets a {quote|quote}.
+2. The person with the budget approves it. Now the order gets its number.
+3. The supplier confirms price and delivery date.
+4. Goods arrive. Whoever unpacks them counts and signs the delivery note.
+5. The invoice comes in. Compare three papers: order, delivery note, invoice. If all three match, pay.
+
+This last step is called the three-way match. It catches double deliveries, wrong prices and invoices for things nobody ordered.
+
+## A clear line and a vague one
+
+| Vague | Clear |
+|=|4|6|
+| Paper, 10 | Copy paper Letter, 80 g/m², item 4471, 10 boxes of 5 reams |
+| Chairs, black | Office chair "Nova", black fabric, with armrests, 4 pieces |
+| Soon | Delivery by 12 March, 8 am to 3 pm, goods entrance |
+
+## If something is wrong
+
+Report missing or damaged goods the same day, with photos and the order number. Accept part deliveries only in writing and keep the order open until the rest has arrived. If you cancel, ask for a confirmation, because goods already on their way may still be charged. What has arrived belongs in the {inventory|inventory list}.
+--- de
+## Der Weg einer Bestellung
+
+1. Jemand braucht etwas und holt ein {quote|Angebot} ein.
+2. Wer das Budget verantwortet, gibt frei. Jetzt bekommt die Bestellung ihre Nummer.
+3. Der Lieferant bestätigt Preis und Termin.
+4. Die Ware kommt. Wer auspackt, zählt und unterschreibt den Lieferschein.
+5. Die Rechnung kommt. Vergleiche Bestellung, Lieferschein und Rechnung. Passen alle drei, wird bezahlt.
+
+## Genau oder ungenau
+
+| Ungenau | Genau |
+|=|4|6|
+| Papier, 10 | Kopierpapier A4, 80 g/m², Art. 4471, 10 Kartons zu 5 Paketen |
+| Stühle, schwarz | Bürostuhl „Nova“, Stoff schwarz, mit Armlehnen, 4 Stück |
+| Bald | Lieferung bis 12. März, 8 bis 15 Uhr, Warenannahme |
+
+## Ware sofort prüfen
+
+Unter Kaufleuten gilt eine strenge Regel: Wer Ware nicht unverzüglich untersucht und Mängel nicht sofort meldet, verliert seine Rechte. Schreib also am Tag der Lieferung, was fehlt oder kaputt ist, mit Fotos und Bestellnummer. Versteckte Fehler meldest du, sobald sie auffallen. Weicht die Auftragsbestätigung von deiner Bestellung ab, widersprich gleich, sonst gilt sie womöglich. Was angekommen ist, trägst du in die {inventory|Inventarliste} ein.
+
+src: § 377 HGB: Untersuchungs- und Rügepflicht | https://www.gesetze-im-internet.de/hgb/__377.html
+=== meeting-agenda
+--- en
+## Turning topics into questions
+
+| Topic | Better as a question |
+|=|4|6|
+| Website | Which of the two designs do we choose? |
+| Summer party | Do we book the lake house for 12 June? |
+| Budget | Where do we cut 5,000? |
+| Any other business | Who needs help this week? |
+
+A question tells everyone when an item is finished: as soon as it has an answer.
+
+## A one-hour agenda that works
+
+| Time | Item | Purpose |
+|=|2|5|3|
+| 0:00 | What has happened since last time | Inform, 5 minutes |
+| 0:05 | The most important decision | Decide, 25 minutes |
+| 0:30 | One topic that needs ideas | Discuss, 15 minutes |
+| 0:45 | Small questions | Decide, 5 minutes |
+| 0:50 | Read out decisions and tasks | 5 minutes |
+
+The last five minutes stay free.
+
+## Do you need the meeting at all?
+
+Cancel it if nothing has to be decided, if the one person who decides cannot come, or if a two-line message would do. Nobody has ever complained about an hour given back. If it does take place, copy the agenda into the {meeting-minutes|minutes}, and half of them are already written.
+--- de
+## Aus Themen werden Fragen
+
+| Thema | Besser als Frage |
+|=|4|6|
+| Website | Welchen der beiden Entwürfe nehmen wir? |
+| Sommerfest | Buchen wir das Haus am See für den 12. Juni? |
+| Haushalt | Wo sparen wir 5.000 €? |
+| Verschiedenes | Wer braucht diese Woche Hilfe? |
+
+Eine Frage zeigt, wann ein Punkt erledigt ist: sobald es eine Antwort gibt.
+
+## Tagesordnung für die Mitgliederversammlung
+
+1. Begrüßung, Feststellung der ordnungsgemäßen Einladung und der Beschlussfähigkeit
+2. Genehmigung der Tagesordnung
+3. Berichte von Vorstand und Kasse
+4. Bericht der Kassenprüfung und Entlastung des Vorstands
+5. Wahlen
+6. Anträge
+7. Verschiedenes, ohne Beschlüsse
+
+Beschlüsse sind nur gültig, wenn das Thema schon in der Einladung stand. „Satzungsänderung“ allein genügt meist nicht, schreib den geänderten Paragrafen dazu. Frist und Form der Einladung stehen in deiner Satzung.
+
+## Braucht es das Treffen überhaupt?
+
+Sag es ab, wenn nichts zu entscheiden ist, wenn die entscheidende Person fehlt oder wenn zwei Zeilen Text genügen. Findet es statt, kopierst du die Tagesordnung ins {meeting-minutes|Protokoll}.
+
+src: § 32 BGB: Mitgliederversammlung | https://www.gesetze-im-internet.de/bgb/__32.html
+=== press-release
+--- en
+## Finding the news in your news
+
+| What you want to say | What an editor hears | An angle that works |
+|=|3|3|4|
+| We are ten years old | So are many others | Baker has trained 40 refugees in ten years |
+| We have a new website | Advertising | Village shop now delivers by cargo bike |
+| We won a prize | Local interest at best | First school in the county to heat with waste warmth |
+
+Numbers, firsts, people and local ties turn an announcement into a story.
+
+## Sending it
+
+1. Pick ten people who have written about similar things. A hundred random addresses bring less.
+2. Use the headline as the subject line.
+3. Write two personal sentences above the text: why this fits their readers.
+4. Offer a picture with a caption and the photographer's name, as a link in good resolution.
+5. Be reachable by phone that day. Editors ring once.
+
+## Timing
+
+Tuesday to Thursday mornings work well for most newsrooms. Weekly papers need the text several days before they go to print, magazines months ahead. If nothing happens, one friendly call after two days is fine, a third email is not.
+
+For a page about the company itself, attach the {one-pager|one-pager} as background.
+--- de
+## Wo steckt die Nachricht?
+
+| Was du sagen willst | Was die Redaktion hört | Ein Dreh, der trägt |
+|=|3|3|4|
+| Wir werden zehn | Viele andere auch | Bäckerei hat in zehn Jahren 40 Geflüchtete ausgebildet |
+| Neue Website | Werbung | Dorfladen liefert jetzt mit dem Lastenrad |
+| Wir haben einen Preis | Höchstens lokal wichtig | Erste Schule im Kreis heizt mit Abwärme |
+
+Zahlen, Premieren, Menschen und der Bezug zum Ort machen aus einer Mitteilung eine Geschichte.
+
+## So verschickst du sie
+
+1. Such zehn Leute, die über Ähnliches geschrieben haben. Hundert beliebige Adressen bringen weniger.
+2. Nimm die Überschrift als Betreff.
+3. Schreib zwei persönliche Sätze darüber: Warum passt das zur Leserschaft?
+4. Verlinke ein Bild in guter Auflösung, mit Bildtext und Namen der Fotografin oder des Fotografen. Frag Abgebildete vorher um Erlaubnis.
+5. Sei an diesem Tag erreichbar. Redaktionen rufen nur einmal an.
+
+## Der richtige Zeitpunkt
+
+Dienstag bis Donnerstag am Vormittag passt für die meisten Tageszeitungen. Anzeigenblätter brauchen den Text einige Tage vor Druck, Magazine Monate vorher. Nach zwei Tagen darfst du einmal freundlich nachfragen. Als Hintergrund eignet sich das {one-pager|Firmenprofil}.
+=== incident-report
+--- en
+## Facts, not verdicts
+
+| Opinion | Fact |
+|=|4|6|
+| Sam was careless | Sam carried two boxes and could not see the step |
+| The floor was dangerous | There was water on the floor, about one metre wide, next to the sink |
+| It happened around noon | It happened at 11:50, two minutes after the delivery |
+
+The left column starts arguments. The right column can be checked by someone who was not there.
+
+## The first hour
+
+1. Help the injured person and call an ambulance if in doubt.
+2. Make the place safe so nobody else is hurt.
+3. Take photos: one wide, one close, one of the equipment.
+4. Write down the names and numbers of witnesses.
+5. Fill in this report while people still remember the order of events.
+
+## From incident to improvement
+
+Look for the cause behind the cause. "Slipped on water" is the start. Why was there water? Why had nobody wiped it up? Why was the leak not reported? The {root-cause-analysis|root cause analysis} leads you through it. Then write one measure with a name and a date. "Be more careful" is not a measure, "new seal by Friday, Kim" is. What could happen again belongs in the {risk-register|risk assessment}.
+
+Keep health details away from everyone who does not need them.
+--- de
+## Tatsachen statt Urteile
+
+| Urteil | Tatsache |
+|=|4|6|
+| Sam war unvorsichtig | Sam trug zwei Kisten und konnte die Stufe nicht sehen |
+| Der Boden war gefährlich | Neben der Spüle stand Wasser, etwa einen Meter breit |
+| Es war gegen Mittag | Es war 11:50 Uhr, zwei Minuten nach der Lieferung |
+
+## Wer muss informiert werden?
+
+- **Unfallversicherung:** wenn jemand mehr als drei Tage arbeitsunfähig ist oder stirbt. Der Betrieb hat dafür drei Tage Zeit, ab dem Moment, in dem er davon erfährt. Tödliche und schwere Unfälle meldest du sofort.
+- **Betriebsrat:** unterschreibt die Unfallanzeige mit.
+- **Verbandbuch:** hier gehört jede Erste Hilfe hinein, auch das Pflaster. Der Eintrag wird fünf Jahre aufbewahrt und hilft, wenn später Beschwerden auftreten.
+
+## Die erste Stunde
+
+1. Erste Hilfe leisten, im Zweifel 112 rufen.
+2. Gefahrenstelle sichern.
+3. Drei Fotos machen: Übersicht, Nahaufnahme, Gerät.
+4. Namen und Nummern der Zeugen notieren.
+5. Den Bericht noch am selben Tag ausfüllen.
+
+## Damit es nicht wieder passiert
+
+„Besser aufpassen“ ist keine Maßnahme, „neue Dichtung bis Freitag, Kim“ schon. Die {root-cause-analysis|Ursachenanalyse} führt dich zum eigentlichen Grund. Was wieder geschehen könnte, kommt in die {risk-register|Risikobewertung}. Gesundheitsdaten sieht nur, wer sie wirklich braucht.
+
+src: § 193 SGB VII: Anzeige eines Versicherungsfalls | https://www.gesetze-im-internet.de/sgb_7/__193.html
+src: DGUV: Dokumentation der Ersten Hilfe | https://www.dguv.de/fb-erstehilfe/themenfelder/dokumentation-von-erste-hilfe-leistungen/index.jsp
+=== sop
+--- en
+## An example of one good step
+
+| Not usable | Usable |
+|=|4|6|
+| Check the fridge temperature | Read the display on the left door. It must show between 2 and 5 °C. |
+| Clean the machine properly | Remove the filter, rinse it under hot water for one minute, let it dry |
+| Inform the manager if necessary | Above 7 °C: ring Kim on extension 14 and write the time in the log |
+
+Each step answers three questions: what do I do, how do I see that it worked, and what if it did not?
+
+## Which tasks deserve one?
+
+Start where mistakes are expensive, where only one person knows how it is done, or where the same question comes up every week. Leave the rest for later. Five procedures that people use are worth more than fifty in a folder.
+
+## Keeping it alive
+
+1. Give each SOP one owner by name.
+2. Hang it, or a code that links to it, where the work happens.
+3. Let every newcomer follow it in the first week and mark whatever is unclear.
+4. Change the version number and date with each edit, and remove old prints.
+
+Pictures help more than words when it comes to handles, switches and screens. If the process has several branches, add a {flowchart|flowchart} on top.
+--- de
+## So sieht ein brauchbarer Schritt aus
+
+| Hilft nicht | Hilft |
+|=|4|6|
+| Kühlschrank prüfen | Anzeige an der linken Tür ablesen. Sie muss zwischen 2 und 5 °C liegen. |
+| Maschine gründlich reinigen | Filter herausnehmen, eine Minute heiß abspülen, trocknen lassen |
+| Bei Bedarf Leitung informieren | Über 7 °C: Kim unter der 14 anrufen und die Uhrzeit ins Protokoll schreiben |
+
+Jeder Schritt beantwortet drei Fragen: Was tue ich? Woran sehe ich, dass es geklappt hat? Und was, wenn nicht?
+
+## Welche Aufgaben zuerst?
+
+Fang dort an, wo Fehler teuer sind, wo nur eine Person Bescheid weiß oder wo jede Woche dieselbe Frage kommt. Fünf Anweisungen, die benutzt werden, sind mehr wert als fünfzig im Ordner.
+
+## Damit sie aktuell bleibt
+
+1. Jede Anweisung bekommt eine verantwortliche Person.
+2. Sie hängt dort, wo gearbeitet wird, notfalls als QR-Code.
+3. Neue Leute arbeiten in der ersten Woche danach und markieren Unklares.
+4. Bei jeder Änderung bekommt sie eine neue Versionsnummer mit Datum, und alte Ausdrucke verschwinden.
+
+Bei gefährlichen Stoffen oder Maschinen brauchst du zusätzlich eine Betriebsanweisung, die andere Regeln hat. Verzweigt sich der Ablauf, hilft ein {flowchart|Flussdiagramm} am Anfang.
+=== project-proposal
+--- en
+## Write it backwards
+
+Begin with the last paragraph, the decision: "Please approve 12,000 and two days a week of Kim's time until June." Then ask what the reader has to believe before saying yes. Usually it is four things:
+
+1. There is a real problem.
+2. This solution works.
+3. These people can do it.
+4. The benefit is larger than the cost.
+
+Every section proves one of them. Anything that proves none can go.
+
+## Showing the benefit in numbers
+
+| | Today | With the project |
+|=|4|3|3|
+| Hours per week spent on orders | 14 | 5 |
+| Mistakes per month | 11 | about 3 |
+| Cost per year | 21,000 | 7,500 |
+
+Say where each figure comes from. "Counted over four weeks in October" is worth more than two decimal places.
+
+## Who reads what
+
+The person who decides reads the first half page and the price. The person who advises them reads everything and looks for gaps. So put the summary on top and the details behind it, and talk to the adviser before you hand it in. Objections that you know about can be answered in the text.
+
+Once it is approved, turn the proposal into a {project-plan|project plan}.
+--- de
+## Schreib von hinten nach vorn
+
+Fang mit der Entscheidung an: „Bitte geben Sie 12.000 € und zwei Tage pro Woche von Kims Arbeitszeit bis Juni frei.“ Dann frag dich, was die Leser vorher glauben müssen. Meist sind es vier Dinge:
+
+1. Das Problem gibt es wirklich.
+2. Diese Lösung hilft.
+3. Diese Leute können das.
+4. Der Nutzen ist größer als der Aufwand.
+
+Jeder Abschnitt beweist einen davon. Was nichts beweist, fliegt raus.
+
+## Nutzen in Zahlen zeigen
+
+| | Heute | Mit dem Projekt |
+|=|4|3|3|
+| Stunden pro Woche für Bestellungen | 14 | 5 |
+| Fehler im Monat | 11 | etwa 3 |
+| Kosten im Jahr | 21.000 € | 7.500 € |
+
+Schreib dazu, woher die Zahlen stammen. „Vier Wochen im Oktober gezählt“ überzeugt mehr als zwei Nachkommastellen.
+
+## Bei Fördermitteln gilt zuerst die Ausschreibung
+
+Stiftungen und Ämter haben eigene Formulare, Fristen und Höchstgrenzen. Zwei Fallen kosten viele Vereine das Geld: Das Projekt darf oft noch nicht begonnen haben, wenn der Bescheid kommt, und Eigenmittel müssen ausgewiesen sein. Ruf vorher an, die meisten Stellen beraten gern. Nach der Zusage wird aus dem Antrag ein {project-plan|Projektplan}.
+=== memo
+--- en
+## An example you can take apart
+
+*Subject:* Front door closed for repairs, 8 to 12 March
+
+*First sentence:* From Monday, please use the entrance in the yard.
+
+*Why:* The lock is being replaced after two break-ins in the street.
+
+*What you need to do:* Give your visitors the new route. The code is the same as before.
+
+*Questions:* Kim, extension 14.
+
+That is five lines and it leaves nothing open. Most memos can be this short.
+
+## Memo, email or notice?
+
+| | Best for |
+|=|3|7|
+| **Chat message** | Anything that no longer matters tomorrow |
+| **Email** | Questions, answers, things for one or two people |
+| **Memo** | Rules, decisions and changes that people will look up again |
+| **{meeting-minutes|Minutes}** | What several people have agreed together |
+
+## Bad news
+
+Do not hide it in paragraph three. Say what is happening, why, what it means for the readers and when they will hear more. Tell those who are affected in person before the memo goes out. And leave out phrases such as "in these challenging times": people read them as a warning.
+--- de
+## Ein Beispiel zum Abschauen
+
+*Betreff:* Telefonat mit Frau Lohmann, Liefertermin Regale
+
+*Datum, Beteiligte:* 14. Januar 2027, 10:20 Uhr, Lohmann (Nordholz), Ellermann
+
+*Inhalt:* Die Regale kommen eine Woche später, am 29. Januar. Frau Lohmann sagt 5 % Nachlass zu.
+
+*Nächster Schritt:* Ellermann bittet bis morgen um schriftliche Bestätigung.
+
+Vier Angaben, keine Meinung. Mehr braucht eine Aktennotiz nicht.
+
+## Aktennotiz oder Memo?
+
+| | Aktennotiz | Memo |
+|=|2|4|4|
+| **Zweck** | Festhalten, was war | Mitteilen, was gilt |
+| **Leser** | Du selbst, Kollegen, vielleicht ein Gericht | Alle, die es betrifft |
+| **Zeitpunkt** | Sofort nach dem Gespräch | Bevor die Änderung kommt |
+
+## Warum sich die fünf Minuten lohnen
+
+Eine Notiz vom selben Tag wiegt im Streit mehr als jede Erinnerung nach einem halben Jahr. Noch stärker wird sie, wenn die andere Seite sie kennt. Schick deshalb eine kurze Mail hinterher: „Wie gerade besprochen: Lieferung am 29. Januar, 5 % Nachlass.“ Widerspricht niemand, hast du einen guten Beleg. Haben mehrere etwas gemeinsam beschlossen, nimm das {meeting-minutes|Protokoll}.
+=== letterhead
+--- en
+## What must be on it in the UK
+
+Limited companies show the full registered name, the registered number, where the company is registered and the address of the registered office. If you name directors, you must name all of them. Sole traders who use a business name add their own name and an address for official letters.
+
+In the US there is no general list. Use the legal name, address, phone number and website, plus a licence number if your trade requires one.
+
+## Setting it up so it stays put
+
+1. Fill in the template and check it on screen at 100%.
+2. Place the logo in the page header, not in the text. Otherwise it moves when you type.
+3. Save as "Word Template".
+4. Write a real letter of two pages with it and look at page two.
+5. Print one, fold it for the envelope and check that the address shows in the window.
+
+## Design that ages well
+
+Use one typeface in two weights and one colour. Leave the margins wide. Everything that changes, such as opening hours or a slogan of the year, belongs elsewhere. It looks best when the {business-card|business card} and the {email-signature|email signature} use the same colour and order.
+
+src: GOV.UK: Signs, stationery and promotional material | https://www.gov.uk/running-a-limited-company/signs-stationery-and-promotional-material
+--- de
+## Pflichtangaben auf einen Blick
+
+| Rechtsform | Das muss auf den Geschäftsbrief |
+|=|3|7|
+| GmbH, UG | Name mit Rechtsform, Sitz, Registergericht, HRB-Nummer, alle Geschäftsführenden mit Nachnamen und einem ausgeschriebenen Vornamen, Vorsitz des Aufsichtsrats, falls vorhanden |
+| e. K. | Firma mit Zusatz, Ort der Niederlassung, Registergericht, HRA-Nummer |
+| Einzelunternehmen, Freie | Vor- und Nachname, Anschrift |
+
+Das gilt auch für E-Mails, Angebote und Bestellungen, solange sie an bestimmte Empfänger gehen. Steuernummer und Bankverbindung sind im Briefkopf freiwillig, auf der {invoice|Rechnung} aber braucht es die Steuernummer oder die USt-IdNr.
+
+## So bleibt alles an seinem Platz
+
+1. Vorlage ausfüllen und bei 100 % ansehen.
+2. Logo in die Kopfzeile setzen, sonst rutscht es beim Tippen.
+3. Als Word-Vorlage (.dotx) speichern.
+4. Einen echten Brief mit zwei Seiten schreiben und Seite zwei prüfen.
+5. Ausdrucken, falten und kontrollieren, ob die Anschrift im Fenster sitzt.
+
+Eine Schrift in zwei Stärken und eine Farbe genügen. Passend dazu gibt es {business-card|Visitenkarte} und {email-signature|E-Mail-Signatur}.
+
+src: § 35a GmbHG: Angaben auf Geschäftsbriefen | https://www.gesetze-im-internet.de/gmbhg/__35a.html
+src: § 37a HGB: Angaben auf Geschäftsbriefen | https://www.gesetze-im-internet.de/hgb/__37a.html
+=== proforma-invoice
+--- en
+## Four situations in which you need one
+
+| Situation | What it is for |
+|=|3|7|
+| Payment in advance | The customer's accounts department needs a paper before it transfers money |
+| Export | Customs wants to know what is in the parcel and what it is worth |
+| Import licence or letter of credit | The buyer's bank or authority checks the deal beforehand |
+| Samples and repairs | Nothing is sold, yet the goods cross a border |
+
+## Filling in the customs lines
+
+- **Description:** what it is, what it is made of, what it is used for. "Cotton T-shirt, knitted, for adults".
+- **Tariff code:** at least the first six digits are the same worldwide. Your national customs website has a search tool.
+- **Origin:** the country where the goods were made, not where you bought them.
+- **Value:** the real price, or what a buyer would pay for a sample.
+- **Delivery term:** who pays for transport and duty, for example DAP or DDP with a place name.
+
+## Before the parcel leaves
+
+Compare the number of packages, weights and values with the label. Put one copy inside and one in a pocket on the outside. Couriers such as postal services often have their own form as well. Once you have been paid or have delivered, send the real {invoice|invoice}.
+--- de
+## Wofür du eine brauchst
+
+| Anlass | Zweck |
+|=|3|7|
+| Vorkasse | Die Buchhaltung des Kunden braucht einen Beleg, bevor sie überweist |
+| Versand in Länder außerhalb der EU | Der Zoll will wissen, was im Paket ist und was es wert ist |
+| Muster und Reparaturen | Nichts wird verkauft, aber die Ware überquert eine Grenze |
+| Einfuhrlizenz | Bank oder Behörde des Käufers prüft das Geschäft vorab |
+
+Innerhalb der EU brauchst du für normale Waren keine Zollpapiere.
+
+## Die Zeilen für den Zoll
+
+- **Beschreibung:** was es ist, woraus und wofür. „T-Shirt aus Baumwolle, gestrickt, für Erwachsene“.
+- **Zolltarifnummer:** Die ersten sechs Stellen gelten weltweit. Die vollständige Nummer findest du im elektronischen Zolltarif des deutschen Zolls.
+- **Ursprung:** das Land der Herstellung, nicht das des Einkaufs.
+- **Wert:** der echte Preis oder bei Mustern, was ein Käufer zahlen würde.
+- **Lieferbedingung:** wer Transport und Abgaben zahlt, zum Beispiel DAP oder DDP mit Ort.
+
+## Vorsicht mit der Steuer
+
+Weist du Umsatzsteuer in einem Papier aus, das wie eine Rechnung aussieht, kannst du sie dem Finanzamt schulden. Schreib deshalb deutlich „Proformarechnung“ darüber und nutze einen eigenen Nummernkreis. Nach Lieferung oder Zahlung folgt die richtige {invoice|Rechnung}.
+
+src: Zoll: Elektronischer Zolltarif | https://auskunft.ezt-online.de/ezto/Welcome.do
+=== price-list
+--- en
+## Three ways to show a price
+
+| Form | When it fits | Example |
+|=|2|4|4|
+| Fixed price | The work is always the same | Service for one bicycle: 65 |
+| "From" price | One thing changes the effort | Haircut from 38, long hair from 48 |
+| Price per unit | The customer decides how much | Per metre of fabric: 14 |
+
+Avoid "price on request" for standard services. Many people never request it and go next door instead.
+
+## Order influences the choice
+
+People read the first and the last line of a group most carefully. Put the service you would recommend at the top, and place a larger package beside it so the middle one seems reasonable. Three choices per group are enough.
+
+## Raising prices without losing people
+
+1. Decide on the new price by working out your costs, not by looking at the neighbour.
+2. Tell regular customers four weeks ahead, in one sentence and without apologising.
+3. Honour the old price for appointments that are already booked.
+4. Remove every old list, including the one on your website and in search engine profiles.
+
+On a market stall the list has to be readable from two metres away. Use at least 24 points and leave out the descriptions. For a café, take the {menu|menu} instead.
+--- de
+## Drei Arten, einen Preis zu nennen
+
+| Form | Passt, wenn | Beispiel |
+|=|2|4|4|
+| Festpreis | die Arbeit immer gleich ist | Inspektion Fahrrad: 65 € |
+| „ab“-Preis | ein Umstand den Aufwand ändert | Haarschnitt ab 38 €, lange Haare ab 48 € |
+| Preis je Einheit | die Kundschaft die Menge wählt | Stoff je Meter: 14 € |
+
+„Preis auf Anfrage“ schreckt bei Standardleistungen ab. Viele fragen nie und gehen nach nebenan.
+
+## Regeln für Preise gegenüber Privatleuten
+
+- Nenne den Gesamtpreis mit Umsatzsteuer und allem, was zwingend dazukommt.
+- Bei Ware nach Gewicht, Volumen oder Länge gehört der Grundpreis dazu, etwa je Kilogramm oder Liter.
+- Friseure, Reinigungen, Werkstätten und ähnliche Betriebe hängen ein Verzeichnis der wichtigsten Leistungen gut sichtbar aus.
+- Bei Rabatten auf Waren nennst du den niedrigsten Preis der letzten 30 Tage.
+
+## Preise erhöhen, ohne Kunden zu verlieren
+
+1. Rechne deine Kosten durch, statt beim Nachbarn abzuschreiben.
+2. Sag es Stammkunden vier Wochen vorher, in einem Satz und ohne Entschuldigung.
+3. Halte bei gebuchten Terminen den alten Preis.
+4. Entferne jede alte Liste, auch auf der Website und in Online-Profilen.
+
+Für ein Café passt die {menu|Speisekarte} besser.
+
+src: § 3 PAngV: Gesamtpreis | https://www.gesetze-im-internet.de/pangv_2022/__3.html
+src: § 11 PAngV: Preisermäßigungen | https://www.gesetze-im-internet.de/pangv_2022/__11.html
+src: § 12 PAngV: Preisangaben für Leistungen | https://www.gesetze-im-internet.de/pangv_2022/__12.html
+=== one-pager
+--- en
+## One page, five questions
+
+| Question | Space | Example |
+|=|3|2|5|
+| What do you do for whom? | One line | We repair school laptops within two days |
+| What is wrong today? | Two lines | A broken laptop is missing for three weeks on average |
+| How do you solve it? | Three points | Pick-up, loan device, fixed price |
+| Why believe you? | One number, one quote | 1,200 repairs in 2026, 14 schools |
+| What now? | One line | Book a free test month: name, phone |
+
+## Versions for different readers
+
+Customers want to know what changes for them. Investors look for market, numbers and team. Journalists need a founding year, a place, a person to quote and a photo. Keep one basic version and change only the headline, the proof and the request at the end. That takes ten minutes for each.
+
+## A test that hurts but helps
+
+Print it, give it to someone from outside your trade and take it away again after 30 seconds. Then ask: What do they do? For whom? Would you ring? If they cannot answer the first question, the headline is about you and not about the customer.
+
+If they want more, continue with the {pitch-deck|pitch deck} or the {business-plan|business plan}.
+--- de
+## Eine Seite, fünf Fragen
+
+| Frage | Platz | Beispiel |
+|=|3|2|5|
+| Was macht ihr für wen? | Eine Zeile | Wir reparieren Schul-Laptops in zwei Tagen |
+| Was läuft heute schief? | Zwei Zeilen | Ein defektes Gerät fehlt im Schnitt drei Wochen |
+| Wie löst ihr das? | Drei Punkte | Abholung, Leihgerät, Festpreis |
+| Warum euch glauben? | Eine Zahl, ein Zitat | 1.200 Reparaturen im Jahr 2026, 14 Schulen |
+| Was jetzt? | Eine Zeile | Kostenlosen Testmonat buchen: Name, Telefon |
+
+## Fassungen für verschiedene Leser
+
+Kunden wollen wissen, was sich für sie ändert. Banken und Investoren suchen Markt, Zahlen und Team. Die Presse braucht Gründungsjahr, Ort, eine Person zum Zitieren und ein Foto. Behalte eine Grundfassung und tausche nur Überschrift, Beleg und Aufforderung aus.
+
+## Floskeln und was stattdessen passt
+
+- „Innovative Lösungen“: Sag, was neu daran ist.
+- „Höchste Qualität“: Nenne eine Garantie oder eine Zahl.
+- „Ganzheitlicher Ansatz“: Zähl die drei Schritte auf.
+- „Langjährige Erfahrung“: Schreib „seit 2011“.
+
+Gib die Seite jemandem aus einer anderen Branche und nimm sie nach 30 Sekunden zurück. Kann die Person sagen, was ihr macht, ist sie fertig. Wer mehr will, bekommt das {pitch-deck|Pitch Deck} oder den {business-plan|Businessplan}.
+=== brochure
+--- en
+## What goes on which panel
+
+| Panel | Seen when | Content |
+|=|2|3|5|
+| Cover | Lying in the rack | One promise, one picture |
+| Flap folded inside | First thing after opening | The reader's question, or a surprising fact |
+| Three inside panels | Fully open | Offer, how it works, proof |
+| Back | Turned over | Address, map, opening hours, contact |
+
+## Write it before you design it
+
+1. Finish the sentence "After reading, people should …". It decides what goes in.
+2. Write all texts in a plain document and halve them.
+3. Place headings first. Someone who reads only those must understand the message.
+4. Choose three good photos rather than eight small ones.
+5. Leave a third of each panel empty.
+
+## Printing at home or in a shop?
+
+For up to fifty copies your own printer is fine. Use paper of 100 to 120 g/m², so that the text on the back does not shine through. A print shop wants a PDF with a bleed of 1/8 inch and pictures at 300 dpi. Order one proof first and fold it.
+
+Before you print hundreds, let two people check the phone number and the web address by actually using them. If you only need one page, a {one-pager|one-pager} is quicker.
+--- de
+## Was auf welche Seite gehört
+
+| Seite | Wann man sie sieht | Inhalt |
+|=|2|3|5|
+| Titel | Im Ständer | Ein Versprechen, ein Bild |
+| Eingeklappte Seite | Als Erstes beim Öffnen | Die Frage der Leser oder eine überraschende Tatsache |
+| Drei Innenseiten | Ganz geöffnet | Angebot, Ablauf, Beweis |
+| Rückseite | Beim Umdrehen | Adresse, Karte, Öffnungszeiten, Kontakt |
+
+## Erst schreiben, dann gestalten
+
+1. Beende den Satz „Nach dem Lesen sollen die Leute …“.
+2. Schreib alle Texte in ein leeres Dokument und kürze sie auf die Hälfte.
+3. Setz zuerst die Überschriften. Wer nur sie liest, muss die Botschaft verstehen.
+4. Nimm drei gute Fotos statt acht kleiner.
+5. Lass ein Drittel jeder Seite frei.
+
+## Selbst drucken oder drucken lassen?
+
+Bis etwa fünfzig Stück genügt der eigene Drucker mit Papier von 100 bis 120 g/m², damit nichts durchscheint. Druckereien brauchen ein PDF mit meist 3 mm Beschnitt und Bilder mit 300 dpi. Bestell zuerst ein Muster und falte es.
+
+Prüft zu zweit Telefonnummer und Webadresse, indem ihr sie wirklich benutzt. Und klärt vor dem Verteilen, ob Briefkästen einen Aufkleber gegen Werbung haben, der gilt auch für Vereine und kleine Betriebe. Reicht dir eine Seite, ist der {one-pager|One-Pager} schneller.
+=== newsletter
+--- en
+## Headlines that get read
+
+| Flat | Better |
+|=|4|6|
+| Report from the committee | The playground gets its slide back in May |
+| Thank you to all helpers | 34 volunteers, 210 cakes, one broken tent |
+| Upcoming events | Three dates you should write down now |
+
+A headline that already contains the news gives something to those who only skim.
+
+## A production plan for a monthly issue
+
+| When | Task |
+|=|3|7|
+| All month | Drop dates, photos and quotes into one shared folder |
+| Day 20 | Choose the lead story, ask for missing texts with a word limit |
+| Day 24 | Copy the texts into the template and shorten them |
+| Day 26 | A second person checks names, dates and phone numbers |
+| Day 28 | Print and send |
+
+## Photos and permission
+
+Ask people before you publish their picture, and parents before you show children. A group photo from behind or a picture of hands at work often says as much. Write who took each photo.
+
+If the newsletter goes out by email, attach a PDF or send the text itself, but keep one list of addresses with the date each person agreed. Longer planning across several channels is easier in the {content-calendar|content calendar}.
+--- de
+## Überschriften, die gelesen werden
+
+| Matt | Besser |
+|=|4|6|
+| Bericht aus dem Vorstand | Der Spielplatz bekommt im Mai seine Rutsche zurück |
+| Dank an alle Helfer | 34 Freiwillige, 210 Kuchen, ein kaputtes Zelt |
+| Termine | Drei Daten, die du dir jetzt notieren solltest |
+
+## Plan für eine monatliche Ausgabe
+
+| Wann | Aufgabe |
+|=|3|7|
+| Den ganzen Monat | Termine, Fotos und Zitate in einem gemeinsamen Ordner sammeln |
+| Am 20. | Aufmacher wählen, fehlende Texte mit Zeichenzahl anfordern |
+| Am 24. | Texte einsetzen und kürzen |
+| Am 26. | Eine zweite Person prüft Namen, Daten und Nummern |
+| Am 28. | Drucken und verschicken |
+
+## Fotos und Erlaubnis
+
+Wer erkennbar abgebildet ist, muss grundsätzlich einwilligen. Bei Kindern fragst du die Eltern. Ausnahmen gibt es etwa für Bilder von Versammlungen, auf denen niemand im Mittelpunkt steht. Eine Aufnahme von hinten oder von arbeitenden Händen erzählt oft genauso viel. Nenne zu jedem Bild, wer es gemacht hat.
+
+Verschickst du per E-Mail, führ eine Liste mit Adresse und Datum der Einwilligung. Für die Planung über mehrere Kanäle gibt es den {content-calendar|Redaktionsplan}.
+
+src: § 22 KunstUrhG: Recht am eigenen Bild | https://www.gesetze-im-internet.de/kunsturhg/__22.html
+src: § 23 KunstUrhG: Ausnahmen | https://www.gesetze-im-internet.de/kunsturhg/__23.html
+=== survey
+--- en
+## Good and bad questions
+
+| Problem | Bad | Better |
+|=|2|4|4|
+| Leading | How great was our service? | How satisfied were you with our service? |
+| Two in one | Was it quick and friendly? | How long did you wait? How were you treated? |
+| Vague | Do you come often? | How many times did you come in the last month? |
+| Memory test | What did you pay last year? | What did you pay last time? |
+
+## In what order?
+
+Begin with something easy and interesting, put the important questions second and personal details last. People who have already answered eight questions are more willing to give their age group. Never start with it.
+
+## How many answers do you need?
+
+For a team of twenty, ask everyone. For customers, thirty answers show rough trends, and around a hundred make percentages worth reporting. More important than the number is who answers. If only regulars reply, you learn nothing about the people who stayed away.
+
+## After the last answer
+
+1. Count and write down the three clearest results.
+2. Read all open answers and sort them into groups.
+3. Decide on one change and tell those who took part. That is the best way to get answers next time.
+
+For a presentation of the results, use the {infographic|infographic}.
+--- de
+## Gute und schlechte Fragen
+
+| Problem | Schlecht | Besser |
+|=|2|4|4|
+| Suggestiv | Wie toll war unser Service? | Wie zufrieden warst du mit unserem Service? |
+| Zwei in einer | War es schnell und freundlich? | Wie lange hast du gewartet? Wie wurdest du behandelt? |
+| Ungenau | Kommst du oft? | Wie oft warst du im letzten Monat hier? |
+| Gedächtnistest | Was hast du letztes Jahr bezahlt? | Was hast du beim letzten Mal bezahlt? |
+
+## Die Reihenfolge
+
+Beginne mit etwas Leichtem, stell die wichtigen Fragen als Zweites und persönliche Angaben ans Ende. Wer schon acht Fragen beantwortet hat, nennt eher seine Altersgruppe.
+
+## Wie viele Antworten reichen?
+
+Im Team mit zwanzig Leuten fragst du alle. Bei Kunden zeigen dreißig Antworten grobe Tendenzen, ab etwa hundert lohnen sich Prozentzahlen. Wichtiger ist, wer antwortet: Machen nur Stammgäste mit, erfährst du nichts über die, die weggeblieben sind.
+
+## Für die Schule und die Hausarbeit
+
+Leg vor dem Verteilen fest, wie du jede Frage auswertest. Skalen lassen sich als Balken zeigen, offene Fragen sortierst du in Gruppen. Schreib in den Methodenteil, wen du wann und wie gefragt hast und wie viele geantwortet haben. Weiter geht es mit der {hausarbeit|Hausarbeit} oder der {infographic|Infografik}.
+=== inventory
+--- en
+## Choosing the right columns
+
+| Use | Must have | Leave out |
+|=|2|5|3|
+| Shop or storeroom | Item number, place, quantity, minimum, supplier | Photos |
+| Household for insurance | Room, item, year, price, receipt | Minimum |
+| Club or school | Item, place, who has borrowed it | Value per piece for small things |
+
+## Setting the minimum stock
+
+Multiply what you use per day by the number of days a delivery takes, then add a few days in reserve. If you sell four bags a day and a delivery takes five days, the minimum is 20 plus a reserve of 8. At 28 you reorder.
+
+## The first count
+
+1. Tidy up first. Counting a mess takes twice as long.
+2. Work in pairs: one counts, one writes.
+3. Go shelf by shelf from left to right and put a sticker on finished shelves.
+4. Count a random tenth again at the end. If it differs, look at that area once more.
+5. Note the date. A count without one is worthless after a week.
+
+New goods arrive with a {purchase-order|purchase order}, so enter them on the same day. For a household, store the list outside your home, for example in the cloud. After a fire it does not help on the burnt computer.
+--- de
+## Welche Spalten du brauchst
+
+| Zweck | Wichtig | Kann weg |
+|=|2|5|3|
+| Laden oder Lager | Nummer, Platz, Menge, Mindestbestand, Lieferant | Fotos |
+| Hausrat für die Versicherung | Raum, Gegenstand, Jahr, Preis, Beleg | Mindestbestand |
+| Verein oder Schule | Gegenstand, Ort, wer ihn ausgeliehen hat | Wert bei Kleinteilen |
+
+## Mindestbestand ausrechnen
+
+Verbrauch pro Tag mal Lieferzeit in Tagen, dazu ein paar Tage Reserve. Verkaufst du vier Säcke am Tag und die Lieferung braucht fünf Tage, sind das 20 plus 8 Reserve. Bei 28 bestellst du nach.
+
+## Inventur zum Jahresende
+
+1. Räum vorher auf. Unordnung zu zählen dauert doppelt so lange.
+2. Arbeitet zu zweit: Eine Person zählt, die andere schreibt.
+3. Geht Regal für Regal von links nach rechts und markiert, was fertig ist.
+4. Zählt am Ende ein Zehntel zur Kontrolle nach.
+5. Datum und Unterschrift nicht vergessen.
+
+Wer Bücher führen muss, ist zu dieser Bestandsaufnahme verpflichtet, und die Listen werden zehn Jahre aufbewahrt. Wer nur eine Einnahmenüberschussrechnung macht, braucht keine Inventur, führt aber ein Verzeichnis der Anlagegüter.
+
+Beim Hausrat speicherst du die Liste außerhalb der Wohnung. Neue Ware kommt mit der {purchase-order|Bestellung} und wird am selben Tag eingetragen.
+
+src: § 240 HGB: Inventar | https://www.gesetze-im-internet.de/hgb/__240.html
+src: § 147 AO: Aufbewahrungsfristen | https://www.gesetze-im-internet.de/ao_1977/__147.html
+=== content-calendar
+--- en
+## A mix that does not feel like advertising
+
+| Kind of post | Share | Example for a bike shop |
+|=|3|2|5|
+| Help | About half | How to find a slow puncture |
+| People and work | About a quarter | Kim explains why the green bike took three weeks |
+| Questions | A few | Which route do you take to work? |
+| Offers | At most one in five | Spring service, book until 15 March |
+
+## Filling a month in one hour
+
+1. Enter fixed dates: holidays, events, season, launches.
+2. List ten questions customers have asked you lately. Each one is a post.
+3. Give every week one main topic.
+4. Turn each topic into two or three formats: a photo, a short video, a text.
+5. Leave gaps for whatever happens.
+
+## Learning from the numbers
+
+Look only once a month and at one figure that matters to you, such as messages, bookings or saved posts. Likes feel nice but pay no rent. Mark the three best posts in green and ask what they have in common. Then make more of that and drop the weakest format.
+
+If two or more people post, add a column for who approves. For longer texts by email, use the {newsletter|newsletter}, and for the media the {press-release|press release}.
+--- de
+## Eine Mischung, die nicht nach Werbung klingt
+
+| Art | Anteil | Beispiel Fahrradladen |
+|=|3|2|5|
+| Hilfe | Etwa die Hälfte | So findest du ein schleichendes Loch |
+| Menschen und Arbeit | Etwa ein Viertel | Kim erklärt, warum das grüne Rad drei Wochen brauchte |
+| Fragen | Einige | Welchen Weg nimmst du zur Arbeit? |
+| Angebote | Höchstens jeder fünfte | Frühjahrscheck, buchbar bis 15. März |
+
+## Einen Monat in einer Stunde füllen
+
+1. Feste Termine eintragen: Feiertage, Veranstaltungen, Saison.
+2. Zehn Fragen aufschreiben, die Kunden zuletzt gestellt haben. Jede ist ein Beitrag.
+3. Jeder Woche ein Hauptthema geben.
+4. Aus jedem Thema zwei oder drei Formate machen: Foto, kurzes Video, Text.
+5. Lücken für Spontanes lassen.
+
+## Rechtliches in Kürze
+
+Musik, Bilder und Texte anderer brauchen eine Erlaubnis, auch wenn die App sie anbietet, denn die Lizenz gilt oft nur privat. Bezahlte Beiträge kennzeichnest du deutlich als Werbung. Ein geschäftliches Profil braucht ein Impressum, ein Link genügt.
+
+## Aus Zahlen lernen
+
+Schau einmal im Monat auf eine Zahl, die dir etwas bringt, etwa Anfragen oder Buchungen. Markiere die drei besten Beiträge und mach mehr davon. Für längere Texte gibt es den {newsletter|Newsletter}, für die Medien die {press-release|Pressemitteilung}.
+
+src: § 5 DDG: Allgemeine Informationspflichten | https://www.gesetze-im-internet.de/ddg/__5.html
+src: § 6 DDG: Kommerzielle Kommunikation | https://www.gesetze-im-internet.de/ddg/__6.html
+=== org-chart
+--- en
+## Which form fits?
+
+| Form | Shows | Good for |
+|=|2|4|4|
+| Levels from top to bottom | Who reports to whom | Companies with clear departments |
+| Flat team chart | Roles and tasks | Small teams, clubs, start-ups |
+| Matrix | Two reporting lines | Project organisations |
+
+## Drawing it step by step
+
+1. List all roles, not people. One person can fill two.
+2. Ask for each role: who decides about leave, pay and priorities? That is the line upwards.
+3. Put roles on the same level only if they carry similar responsibility.
+4. Draw advisory roles at the side with a dotted line.
+5. Now add the names.
+
+## What a chart reveals
+
+- More than eight or nine lines leading to one box: that person has become a bottleneck.
+- A box with only one line below it: is this level needed?
+- One name in three boxes: what happens when this person is ill?
+- A task that nobody can find on the chart: it is probably being done badly or twice.
+
+Show the draft to those on it before you publish it. Being drawn one level lower than expected causes more trouble than most changes themselves. Who does what within a project is better shown in a {raci|RACI matrix}, and new people find the chart in their {onboarding-plan|onboarding plan}.
+--- de
+## Welche Form passt?
+
+| Form | Zeigt | Geeignet für |
+|=|2|4|4|
+| Linie von oben nach unten | Wer an wen berichtet | Betriebe mit klaren Abteilungen |
+| Flaches Teamdiagramm | Rollen und Aufgaben | Kleine Teams, Vereine, Start-ups |
+| Matrix | Zwei Berichtswege | Projektorganisation |
+| Stabsstelle | Beratung ohne Weisungsrecht | Recht, Datenschutz, Assistenz |
+
+## Schritt für Schritt
+
+1. Schreib alle Rollen auf, noch keine Namen. Eine Person kann zwei haben.
+2. Frag bei jeder: Wer entscheidet über Urlaub, Gehalt und Vorrang? Das ist die Linie nach oben.
+3. Setz Rollen nur dann nebeneinander, wenn sie ähnlich viel verantworten.
+4. Stabsstellen kommen seitlich an eine Linie.
+5. Jetzt trägst du die Namen ein.
+
+## Was das Bild verrät
+
+- Mehr als acht oder neun Linien führen zu einem Kästchen: Hier staut sich die Arbeit.
+- Unter einem Kästchen hängt nur eines: Braucht es diese Ebene?
+- Ein Name steht dreimal da: Was passiert bei Krankheit?
+- Eine Aufgabe ist nirgends zu finden: Dann macht sie vermutlich niemand richtig.
+
+Zeig den Entwurf zuerst den Leuten, die darin vorkommen. Veröffentlichst du ihn im Internet, frag sie vorher nach Namen und Foto. Wer im Projekt was tut, klärt die {raci|RACI-Matrix}. Neue finden das Bild im {onboarding-plan|Einarbeitungsplan}.
+=== business-model-canvas
+--- en
+## An example: repair café with a shop
+
+| Field | Entry |
+|=|3|7|
+| Customer segments | People with bikes older than five years; commuters |
+| Value | Repaired while you drink a coffee |
+| Channels | Shop window, map apps, two employers nearby |
+| Relationships | Repair card, reminder before spring |
+| Revenue | Repairs, coffee, yearly service pass |
+| Key resources | Workshop, two mechanics, espresso machine |
+| Key activities | Repairing, serving, ordering parts |
+| Partners | Parts dealer, city cycling club |
+| Costs | Rent, wages, parts |
+
+Now read it as a story from right to left. If one field does not fit the rest, you have found your weak point.
+
+## From guess to knowledge
+
+1. Mark every entry you cannot prove.
+2. Choose the one that would sink the whole idea if it were wrong. Usually it is "people will pay for this".
+3. Test it cheaply in a week: ten conversations, a page with a sign-up form, a stall on Saturday.
+4. Correct the canvas and date it.
+
+After three or four rounds it is time for figures in the {cash-flow|cash flow forecast} and, for a bank, the {business-plan|business plan}. The {swot|SWOT analysis} adds the view of competitors, which the canvas leaves out.
+--- de
+## Beispiel: Fahrradwerkstatt mit Café
+
+| Feld | Eintrag |
+|=|3|7|
+| Kundensegmente | Leute mit Rädern über fünf Jahre, Pendler |
+| Wertangebot | Repariert, während du einen Kaffee trinkst |
+| Kanäle | Schaufenster, Karten-Apps, zwei Arbeitgeber in der Nähe |
+| Kundenbeziehung | Reparaturpass, Erinnerung vor dem Frühling |
+| Einnahmen | Reparaturen, Kaffee, Jahrespass |
+| Schlüsselressourcen | Werkstatt, zwei Mechaniker, Espressomaschine |
+| Schlüsselaktivitäten | Reparieren, bedienen, Teile bestellen |
+| Partner | Teilehändler, Fahrradclub |
+| Kosten | Miete, Löhne, Teile |
+
+Lies es von rechts nach links als Geschichte. Passt ein Feld nicht dazu, hast du deine schwache Stelle gefunden.
+
+## Von der Vermutung zum Wissen
+
+1. Markiere alles, was du nicht belegen kannst.
+2. Wähl den Punkt, an dem die ganze Idee scheitern würde. Meist ist es „Dafür zahlen Leute“.
+3. Teste ihn in einer Woche mit wenig Geld: zehn Gespräche, eine Seite mit Anmeldung, ein Stand am Samstag.
+4. Berichtige das Canvas und schreib das Datum dazu.
+
+Nach drei oder vier Runden kommen Zahlen in den {cash-flow|Liquiditätsplan} und für die Bank der {business-plan|Businessplan}. Den Blick auf die Konkurrenz, der im Canvas fehlt, ergänzt die {swot|SWOT-Analyse}.
+=== balance-sheet
+--- en
+## A small example
+
+| Assets | | Equity and liabilities | |
+|=|4|2|4|2|
+| Equipment | 18,000 | Owner's equity | 21,000 |
+| Stock | 7,000 | Bank loan | 9,000 |
+| Unpaid invoices | 5,000 | Unpaid supplier bills | 4,000 |
+| Cash and bank | 4,000 | | |
+| **Total** | **34,000** | **Total** | **34,000** |
+
+Equity is always what is left: assets minus debts. If you calculate it last, the sheet balances. If you know it from last year, add the profit and subtract what you took out. When the two figures differ, something is missing.
+
+## Three numbers to look at
+
+- **Equity ratio:** 21,000 divided by 34,000 is 62%. The higher it is, the longer you survive a bad year.
+- **Can you pay your bills?** Cash, unpaid invoices and stock are 16,000, short-term debts 4,000. That is four times as much. Below one it gets tight.
+- **Money stuck with customers:** compare unpaid invoices with last year. If they grow faster than sales, send {payment-reminder|reminders} sooner.
+
+## Which goes with which?
+
+The balance sheet is a photo, the {profit-loss|profit and loss statement} is the film between two photos, and the {cash-flow|cash flow forecast} looks ahead. Banks usually ask for all three.
+--- de
+## Ein kleines Beispiel
+
+| Aktiva | | Passiva | |
+|=|4|2|4|2|
+| Ausstattung | 18.000 € | Eigenkapital | 21.000 € |
+| Waren | 7.000 € | Bankkredit | 9.000 € |
+| Offene Rechnungen | 5.000 € | Offene Lieferantenrechnungen | 4.000 € |
+| Kasse und Bank | 4.000 € | | |
+| **Summe** | **34.000 €** | **Summe** | **34.000 €** |
+
+Das Eigenkapital ist immer der Rest: Vermögen minus Schulden. Wer es zuletzt ausrechnet, bekommt beide Seiten gleich. Zur Kontrolle nimmst du den Wert vom Vorjahr, zählst den Gewinn und Einlagen dazu und ziehst Entnahmen ab.
+
+## Drei Zahlen, auf die es ankommt
+
+- **Eigenkapitalquote:** 21.000 geteilt durch 34.000 ergibt 62 %.
+- **Liquidität:** Kasse, offene Rechnungen und Waren sind 16.000 €, kurzfristige Schulden 4.000 €. Das ist das Vierfache. Unter eins wird es eng.
+- **Geld bei Kunden:** Wachsen offene Rechnungen schneller als der Umsatz, schick früher {payment-reminder|Erinnerungen}.
+
+## Gliederung nach dem Gesetz
+
+Kapitalgesellschaften richten sich nach § 266 HGB: links Anlagevermögen und Umlaufvermögen, rechts Eigenkapital, Rückstellungen und Verbindlichkeiten. Kleine Gesellschaften dürfen kürzen. Die Vorlage folgt dieser Ordnung in vereinfachter Form. Dazu gehören die {profit-loss|GuV} für den Zeitraum und der {cash-flow|Liquiditätsplan} für den Blick nach vorn.
+
+src: § 266 HGB: Gliederung der Bilanz | https://www.gesetze-im-internet.de/hgb/__266.html
+=== expense-report
+--- en
+## Sorting out a trip in ten minutes
+
+1. Lay the receipts in order of date and number them.
+2. Enter one line for each, with the same number.
+3. Write the reason, not only the item: "Lunch with Ms Harper, project Depot".
+4. Add the distance driven, from door to door.
+5. Subtract any advance and sign.
+
+## What is usually paid, and what is not
+
+| Usually yes | Ask first | Usually no |
+|=|4|3|3|
+| Train, flight, hotel | Seat upgrades | Fines |
+| Taxi with a receipt | Laundry on long trips | Minibar |
+| Meals within the limit | Tips | Lost property |
+| Parking | Working in a café | Travel for partners |
+
+Company rules come first. If there are none, agree on limits before the trip, not after it.
+
+## For managers
+
+Pay within two weeks. Employees who lend money to the company for a month stop travelling gladly. Set one limit per night and per day, and check only what is above it. A missing receipt for a small amount can be replaced by a signed note with date, place and reason.
+
+Freelancers copy the total into the {invoice|invoice} as a separate line and attach the copies. Regular driving belongs in a mileage log, because tax offices want each journey with date, purpose and distance.
+--- de
+## Eine Reise in zehn Minuten abrechnen
+
+1. Belege nach Datum legen und nummerieren.
+2. Für jeden eine Zeile mit derselben Nummer eintragen.
+3. Den Anlass dazuschreiben: „Mittagessen mit Frau Lohmann, Projekt Depot“.
+4. Gefahrene Kilometer eintragen.
+5. Vorschuss abziehen und unterschreiben.
+
+## Verpflegung im Inland
+
+| Dauer | Pauschale |
+|=|6|4|
+| Mehr als 8 Stunden ohne Übernachtung | 14 € |
+| An- und Abreisetag bei Übernachtung | je 14 € |
+| Voller Tag (24 Stunden) | 28 € |
+
+Bekommst du Mahlzeiten gestellt, wird gekürzt: 5,60 € für das Frühstück, je 11,20 € für Mittag- und Abendessen. Quittungen für Essen brauchst du bei den Pauschalen nicht. Nach drei Monaten an derselben Tätigkeitsstätte entfallen sie.
+
+**Beispiel:** Montag Anreise, Dienstag vor Ort, Mittwoch Rückreise, zweimal Hotel mit Frühstück. Das sind 14 + 28 + 14 = 56 €, minus zweimal 5,60 € ergibt 44,80 €.
+
+## Belege richtig aufheben
+
+Hotelrechnungen sollten auf die Firma ausgestellt sein, sonst ist der Vorsteuerabzug in Gefahr. Bei Bewirtung gehören Anlass und Teilnehmer auf den Beleg. Für einen verlorenen Beleg schreibst du einen Eigenbeleg mit Datum, Ort, Betrag und Grund. Selbstständige übernehmen die Summe in ihre {invoice|Rechnung}.
+
+src: § 9 EStG: Werbungskosten, Verpflegung und Fahrten | https://www.gesetze-im-internet.de/estg/__9.html
+=== profit-loss
+--- en
+## Reading it from top to bottom
+
+| Line | Example | What it tells you |
+|=|3|2|5|
+| Sales | 80,000 | How much you sold |
+| minus direct costs | 32,000 | Material and work for exactly these sales |
+| **Gross profit** | **48,000** | 60% margin: is the price right? |
+| minus overheads | 39,000 | Rent, office, insurance, advertising |
+| **Operating profit** | **9,000** | Does the business carry itself? |
+| minus interest and tax | 2,500 | |
+| **Net profit** | **6,500** | What remains |
+
+## Which lever helps most?
+
+Take the example above. Raising prices by 5% brings 4,000 more, as long as customers stay. Selling 5% more brings only 2,400, because material costs rise too. Cutting overheads by 5% saves 1,950. In small companies the price is nearly always the strongest lever and the last one people touch.
+
+## Mistakes that distort the result
+
+- Your own work is missing. Sole owners should at least note what a replacement would cost.
+- Large purchases sit in one month. Spread a machine over the years you use it.
+- Loan repayments are entered as a cost. Only the interest is.
+- Private and business spending share an account.
+
+Use the {balance-sheet|balance sheet} for what you own and the {cash-flow|cash flow forecast} for when the money arrives.
+--- de
+## Von oben nach unten lesen
+
+| Zeile | Beispiel | Was sie sagt |
+|=|3|2|5|
+| Umsatz | 80.000 € | Wie viel du verkauft hast |
+| minus direkte Kosten | 32.000 € | Material und Fremdleistung für genau diese Verkäufe |
+| **Rohertrag** | **48.000 €** | 60 % Marge: Stimmt der Preis? |
+| minus Gemeinkosten | 39.000 € | Miete, Büro, Versicherung, Werbung |
+| **Betriebsergebnis** | **9.000 €** | Trägt sich das Geschäft? |
+| minus Zinsen und Steuern | 2.500 € | |
+| **Gewinn** | **6.500 €** | Was übrig bleibt |
+
+## Welcher Hebel wirkt am stärksten?
+
+Im Beispiel bringen 5 % höhere Preise 4.000 €, solange die Kunden bleiben. 5 % mehr verkaufte Menge bringen nur 2.400 €, weil auch die Materialkosten steigen. 5 % weniger Gemeinkosten sparen 1.950 €. In kleinen Betrieben ist der Preis fast immer der stärkste Hebel und der letzte, den jemand anfasst.
+
+## Was das Ergebnis verfälscht
+
+- **Eigene Arbeit fehlt.** Einzelunternehmer zahlen sich kein Gehalt, sondern entnehmen Geld. Notiere trotzdem, was ein Ersatz kosten würde.
+- **Große Anschaffungen stehen in einem Monat.** Verteil sie über die Nutzungsdauer (Abschreibung).
+- **Tilgung ist als Kosten gebucht.** Nur die Zinsen gehören hierher.
+- **Brutto und netto sind gemischt.** Wer Umsatzsteuer abführt, rechnet durchgehend netto.
+
+Was du besitzt, steht in der {balance-sheet|Bilanz}, wann das Geld kommt, im {cash-flow|Liquiditätsplan}.
+=== cash-flow
+--- en
+## Profit on paper, trouble at the bank
+
+A joiner lands an order worth 20,000. This is what happens to the account:
+
+| Month | In | Out | Balance |
+|=|2|2|3|3|
+| Start | | | 6,000 |
+| March: buys wood | 0 | 8,000 | minus 2,000 |
+| April: wages | 0 | 5,000 | minus 7,000 |
+| May: writes the invoice | 0 | 1,000 | minus 8,000 |
+| June: customer pays | 20,000 | 1,000 | 11,000 |
+
+The order brings a profit of 5,000, and yet the business is broke from March to May. The forecast shows this in February, while there is still time to act.
+
+## What to do about a red month
+
+1. Ask for a third of the price up front.
+2. Send the {invoice|invoice} on the day of delivery and agree on 14 days.
+3. Move purchases or ask the supplier for longer terms.
+4. Talk to the bank now. A credit line is easier to get while you do not need it.
+5. Postpone what can wait, starting with your own wishes.
+
+## Three versions, one hour
+
+Copy the sheet twice. In the first copy, sales are 20% lower. In the second, everyone pays a month late. If you survive both, you can sleep. For past months, use the {profit-loss|profit and loss statement}.
+--- de
+## Gewinn auf dem Papier, Loch auf dem Konto
+
+Eine Tischlerei bekommt einen Auftrag über 20.000 €. Das passiert auf dem Konto:
+
+| Monat | Rein | Raus | Stand |
+|=|3|2|2|3|
+| Anfang | | | 6.000 € |
+| März: Holz kaufen | 0 | 8.000 € | −2.000 € |
+| April: Löhne | 0 | 5.000 € | −7.000 € |
+| Mai: Rechnung schreiben | 0 | 1.000 € | −8.000 € |
+| Juni: Kunde zahlt | 20.000 € | 1.000 € | 11.000 € |
+
+Der Auftrag bringt 5.000 € Gewinn, und trotzdem ist der Betrieb drei Monate lang im Minus. Der Plan zeigt das schon im Februar.
+
+## Was bei einem roten Monat hilft
+
+1. Ein Drittel als Anzahlung vereinbaren.
+2. Die {invoice|Rechnung} am Tag der Lieferung schicken, zahlbar in 14 Tagen.
+3. Einkäufe verschieben oder ein längeres Zahlungsziel aushandeln.
+4. Jetzt mit der Bank reden. Einen Kreditrahmen bekommt man leichter, solange man ihn nicht braucht.
+5. Beim Finanzamt früh um Stundung oder kleinere Vorauszahlungen bitten.
+
+## Diese Zahlungen vergessen viele
+
+Umsatzsteuer am 10. des Folgemonats oder nach dem Quartal, Einkommensteuer im März, Juni, September und Dezember, Beiträge zur Berufsgenossenschaft, Jahresrechnungen für Versicherungen und die Nachzahlung für das erste gute Jahr. Trag sie als Erstes ein. Für vergangene Monate gibt es die {profit-loss|GuV}.
+
+src: § 37 EStG: Einkommensteuer-Vorauszahlung | https://www.gesetze-im-internet.de/estg/__37.html
+src: § 18 UStG: Voranmeldung | https://www.gesetze-im-internet.de/ustg_1980/__18.html
+=== loan-calculator
+--- en
+## Monthly payment or total cost?
+
+Here is a loan of $20,000 at 7% interest per year, with two different terms:
+
+| Term | Per month | Interest in total |
+|=|3|3|4|
+| 3 years | $617.54 | $2,231 |
+| 5 years | $396.02 | $3,761 |
+
+The longer loan feels cheaper and costs about $1,500 more. Try both terms in the sheet before you sign anything.
+
+## What an extra payment does
+
+Money you pay on top goes entirely towards the debt. It also saves all the interest that this part would have cost until the end. That is why an extra payment in year one helps far more than one in year four. Check your contract first: some lenders charge a fee for paying early.
+
+## Comparing two offers
+
+1. Enter both with the same amount and the same term.
+2. Compare the total paid, including fees and any insurance.
+3. Ask whether the rate is fixed. With a variable one, calculate again with two points more.
+4. Look at what happens at the end. A large final payment makes the monthly amount look small.
+
+Whether the payment fits into your month is something the {monthly-budget|monthly budget} shows. Borrowing from family? Then a {loan-agreement|loan agreement} keeps the peace.
+--- de
+## Beispiel: 200.000 € für ein Haus
+
+Bei 4 % Sollzins und 2 % anfänglicher Tilgung zahlst du im Monat 1.000 €. Im ersten Monat sind davon rund 667 € Zinsen und nur 333 € Tilgung. Bleibt der Zins gleich, bist du nach etwa 27,5 Jahren schuldenfrei. Mit 3 % Tilgung steigt die Rate auf 1.167 €, und es dauert rund 21 Jahre.
+
+| | 2 % Tilgung | 3 % Tilgung |
+|=|4|3|3|
+| Rate | 1.000 € | 1.167 € |
+| Laufzeit | etwa 27,5 Jahre | etwa 21 Jahre |
+| Zinsen insgesamt | etwa 130.000 € | etwa 97.000 € |
+
+Verändere den Tilgungssatz in der Tabelle und sieh zu, was passiert.
+
+## Sollzins, Effektivzins, Zinsbindung
+
+- **Sollzins:** Damit rechnet die Bank deine Rate aus. Er gehört in diese Tabelle.
+- **Effektivzins:** Er enthält weitere Kosten. Damit vergleichst du Angebote.
+- **Zinsbindung:** So lange bleibt der Zins fest. Danach ist oft noch eine große Restschuld übrig. Lies sie in der Tabelle in der passenden Zeile ab.
+
+Zehn Jahre nach vollständiger Auszahlung darfst du ein Darlehen mit festem Zins immer mit sechs Monaten Frist kündigen, egal was im Vertrag steht.
+
+Ob die Rate passt, zeigt das {monthly-budget|Haushaltsbuch}. Leihst du dir Geld in der Familie, nimm den {loan-agreement|privaten Darlehensvertrag}.
+
+src: § 489 BGB: Kündigungsrecht des Darlehensnehmers | https://www.gesetze-im-internet.de/bgb/__489.html
+=== root-cause-analysis
+--- en
+## An example with five whys
+
+**Problem:** On 9 of 40 days in autumn, the first delivery left more than 30 minutes late.
+
+1. Why? The van was not loaded. 
+2. Why? The goods were not ready on the ramp.
+3. Why? The night shift did not know which orders came first.
+4. Why? The list is printed at 6 am, but loading starts at 5.
+5. Why? The print time dates from a year when the shop opened later.
+
+**Cause:** the print time. **Fix:** print at 4:30. **Proof:** count late departures for the next 40 days.
+
+Notice that the first answer could have been "the driver is slow". With that answer the real cause would never have been found.
+
+## Quick fix and lasting fix
+
+| | Question | In the example |
+|=|2|4|4|
+| Contain | What protects customers today? | A second person loads |
+| Correct | What removes the cause? | New print time |
+| Prevent | Where else could this happen? | Check the lists of the other two shifts |
+
+## Choosing the right tool
+
+If one chain of causes explains the problem, five whys are enough. If you suspect several causes at once, collect them in the {fishbone|fishbone diagram} first. If something has already gone wrong and someone was hurt, begin with the {incident-report|incident report}.
+--- de
+## Beispiel mit fünf Mal Warum
+
+**Problem:** An 9 von 40 Tagen im Herbst fuhr die erste Tour mehr als 30 Minuten zu spät los.
+
+1. Warum? Der Wagen war nicht beladen.
+2. Warum? Die Ware stand nicht an der Rampe.
+3. Warum? Die Nachtschicht wusste nicht, welche Aufträge zuerst kommen.
+4. Warum? Die Liste wird um 6 Uhr gedruckt, geladen wird ab 5.
+5. Warum? Die Druckzeit stammt aus einem Jahr, in dem später geöffnet wurde.
+
+**Ursache:** die Druckzeit. **Abhilfe:** Druck um 4:30 Uhr. **Nachweis:** verspätete Abfahrten in den nächsten 40 Tagen zählen.
+
+Die erste Antwort hätte auch „der Fahrer ist langsam“ heißen können. Dann wäre die Ursache nie gefunden worden.
+
+## Der 8D-Report in der Praxis
+
+| Frist beim Kunden | Was meist erwartet wird |
+|=|4|6|
+| Etwa 24 bis 48 Stunden | D1 bis D3: Team, Problem, Sofortmaßnahme |
+| Etwa zwei Wochen | D4 und D5: Ursache und geplante Abhilfe |
+| Nach Umsetzung | D6 bis D8: Wirksamkeit, Vorbeugung, Abschluss |
+
+Die genauen Fristen stehen in der Vereinbarung mit deinem Kunden. Schreib in D3, welche Teile schon ausgeliefert sind, denn danach wird immer gefragt.
+
+Vermutest du mehrere Ursachen, sammle sie zuerst im {fishbone|Ishikawa-Diagramm}. Wurde jemand verletzt, beginn mit dem {incident-report|Unfallbericht}.
+=== prd
+--- en
+## Requirements that can be tested
+
+| Wish | Requirement |
+|=|4|6|
+| The search should be fast | Results appear within one second for 10,000 items |
+| Easy to use | A new user books an appointment without help in under two minutes |
+| Works on phones | All steps can be done on a screen 360 pixels wide |
+| Secure | After five wrong passwords the account is locked for 15 minutes |
+
+Words such as fast, modern, simple and flexible are a signal that a number is missing.
+
+## Sorting by priority
+
+Must, should, could, not now. A simple test for "must": would you delay the launch if it were missing? If not, it is a "should". In a healthy document less than half is marked as must.
+
+## Working with the document
+
+1. Write the problem and the goal alone, on half a page.
+2. Discuss that half page with design and engineering before you add a single requirement.
+3. Fill in the rest together, including what you will not build.
+4. Freeze a version when work starts. Later changes get a date and a reason.
+5. After launch, compare the goal with the numbers and write the result underneath.
+
+Then cut the document into {user-story|user stories}. A picture of the steps, drawn as a {flowchart|flowchart}, saves many questions.
+--- de
+## Anforderungen, die man prüfen kann
+
+| Wunsch | Anforderung |
+|=|4|6|
+| Die Suche soll schnell sein | Ergebnisse erscheinen bei 10.000 Artikeln innerhalb einer Sekunde |
+| Einfach zu bedienen | Neue Nutzer buchen ohne Hilfe in unter zwei Minuten einen Termin |
+| Läuft auf dem Handy | Alle Schritte gehen auf 360 Pixel Breite |
+| Sicher | Nach fünf falschen Passwörtern ist das Konto 15 Minuten gesperrt |
+
+Bei schnell, modern, einfach und flexibel fehlt fast immer eine Zahl.
+
+## Lastenheft als Teil des Vertrags
+
+Holst du Angebote ein, ist das Lastenheft die gemeinsame Grundlage. Nur wenn alle dasselbe Papier haben, kannst du Preise vergleichen. Häng es später an den Vertrag und leg fest, wie Änderungen laufen: schriftlich, mit Preis und neuem Termin. Vereinbare außerdem, woran ihr bei der Abnahme erkennt, dass etwas fertig ist. Dafür taugen genau die Sätze aus der rechten Spalte.
+
+## Muss, soll, kann
+
+Frag bei jedem Muss: Würden wir den Start verschieben, wenn das fehlt? Wenn nicht, ist es ein Soll. In einem gesunden Lastenheft ist weniger als die Hälfte Pflicht. Schreib auch auf, was ihr bewusst nicht baut.
+
+Danach teilst du alles in {user-story|User Stories}. Ein {flowchart|Flussdiagramm} der Schritte erspart viele Rückfragen.
+=== project-plan
+--- en
+## Plan backwards: a small example
+
+A club wants to open its new clubhouse on Saturday, 12 June 2027.
+
+| Milestone | Date | Must be true |
+|=|3|3|4|
+| Opening | 12 June | Guests can come in |
+| Trial evening | 5 June | Kitchen, light and toilets work |
+| Building finished | 28 May | Handover signed |
+| Furniture ordered | 26 March | Six weeks delivery plus reserve |
+| Budget approved | 5 March | Decision by the board |
+
+The end date was fixed, so the board must decide in March. Planned forwards, that would have come as a surprise.
+
+## A goal with an end
+
+*Vague:* We want a nice clubhouse.
+
+*Clear:* On 12 June the clubhouse is open, seats 60 people, has passed the fire inspection and has cost no more than 45,000.
+
+## The three sentences for trouble
+
+Write them down at the start, while everybody is relaxed. What do we give up first if time runs short: scope, date or money? Who may decide that? How quickly do we have to tell them? With these answers, most crises become a phone call.
+
+Dependencies between many tasks belong in the {gantt-chart|Gantt chart}, dangers in the {risk-register|risk assessment}, and the weekly news in the {status-report|status report}.
+--- de
+## Rückwärts planen: ein kleines Beispiel
+
+Ein Verein will sein neues Vereinsheim am Samstag, dem 12. Juni 2027, eröffnen.
+
+| Meilenstein | Termin | Dann muss gelten |
+|=|3|3|4|
+| Eröffnung | 12. Juni | Gäste können kommen |
+| Probeabend | 5. Juni | Küche, Licht und Toiletten funktionieren |
+| Bau fertig | 28. Mai | Abnahme unterschrieben |
+| Möbel bestellt | 26. März | Sechs Wochen Lieferzeit und Reserve |
+| Budget frei | 5. März | Beschluss des Vorstands |
+
+Weil das Ende feststand, muss der Vorstand schon im März entscheiden. Vorwärts geplant wäre das eine Überraschung geworden.
+
+## Ein Ziel mit Ende
+
+*Unklar:* Wir wollen ein schönes Vereinsheim.
+
+*Klar:* Am 12. Juni ist das Heim offen, hat 60 Sitzplätze, die Brandschau bestanden und höchstens 45.000 € gekostet.
+
+## Drei Sätze für schlechte Zeiten
+
+Schreibt sie am Anfang auf. Worauf verzichten wir zuerst, wenn die Zeit knapp wird: Umfang, Termin oder Geld? Wer darf das entscheiden? Wie schnell muss diese Person es erfahren? Mit diesen Antworten wird aus den meisten Krisen ein Telefonat.
+
+Viele abhängige Aufgaben gehören ins {gantt-chart|Gantt-Diagramm}, Gefahren in die {risk-register|Risikobewertung}, Neuigkeiten in den {status-report|Statusbericht}.
+=== status-report
+--- en
+## The same week, written twice
+
+| Activity report | Status report |
+|=|5|5|
+| Had three meetings with the supplier | Supplier confirmed: delivery on 9 April |
+| Continued work on the login | Login works, two of five screens are missing |
+| There are some problems with the budget | We will be 3,000 over. Please decide by Friday whether we drop the second screen |
+
+The right column can be read without knowing the project. That is the test.
+
+## Rules for the traffic lights
+
+Agree on them once, or each person colours by mood.
+
+| Colour | Time | Budget |
+|=|2|4|4|
+| Green | No more than two days behind | Within 5% |
+| Yellow | Up to two weeks behind, plan exists | 5 to 10% over |
+| Red | No plan to catch up | More than 10% over |
+
+Every yellow or red light needs one sentence: what is wrong, what we are doing, what we need from you.
+
+## Writing it in fifteen minutes
+
+Copy last week's report and change it. Go through the milestones, then the risks, then the open decisions. Remove what is finished. If you find nothing to change, that is also news: ask why nothing has moved.
+
+The {project-plan|project plan} supplies the milestones, the {risk-register|risk assessment} the dangers.
+--- de
+## Dieselbe Woche, zweimal geschrieben
+
+| Tätigkeitsbericht | Statusbericht |
+|=|5|5|
+| Drei Termine mit dem Lieferanten gehabt | Lieferant bestätigt: Lieferung am 9. April |
+| Weiter am Login gearbeitet | Login läuft, zwei von fünf Masken fehlen |
+| Es gibt Probleme mit dem Budget | Wir landen 3.000 € darüber. Bitte bis Freitag entscheiden, ob die zweite Maske entfällt |
+
+Die rechte Spalte versteht auch, wer das Projekt nicht kennt. Das ist der Maßstab.
+
+## Regeln für die Ampel
+
+Legt sie einmal fest, sonst färbt jeder nach Stimmung.
+
+| Farbe | Zeit | Budget |
+|=|2|4|4|
+| Grün | Höchstens zwei Tage Verzug | Bis 5 % Abweichung |
+| Gelb | Bis zwei Wochen Verzug, Plan vorhanden | 5 bis 10 % darüber |
+| Rot | Kein Plan, um aufzuholen | Mehr als 10 % darüber |
+
+Zu jedem Gelb oder Rot gehört ein Satz: Was ist los, was tun wir, was brauchen wir von euch?
+
+## In fünfzehn Minuten fertig
+
+Kopier den Bericht der letzten Woche und ändere ihn. Geh erst die Meilensteine durch, dann die Risiken, dann offene Entscheidungen. Findest du nichts zu ändern, ist auch das eine Nachricht: Frag, warum sich nichts bewegt.
+
+Meilensteine liefert der {project-plan|Projektplan}, Gefahren die {risk-register|Risikobewertung}.
+=== smart-goals
+--- en
+## Six wishes and the goals behind them
+
+| Wish | SMART goal |
+|=|3|7|
+| Get fitter | Run 5 km without a break by 30 June, training on Tuesdays and Saturdays |
+| Read more | Finish one book a month until December, 20 minutes before going to sleep |
+| Better grades | Move from C to B in maths by the summer report, with two practice sheets a week |
+| More customers | Win ten new regular customers by the end of September, through two events in the shop |
+| Save money | Put aside 1,200 by December, 100 on the first of each month |
+| Better teamwork | By May, every request gets a first reply within one working day |
+
+## The weak spot is usually "achievable"
+
+Look at what you managed last time and add about a tenth. If you have never run, five kilometres by June is brave, a marathon is a wish. It also helps to write down the smallest version for bad weeks, such as "at least put my shoes on and walk to the park".
+
+## Checking in
+
+Set three dates on the way and note what you want to see by then. If you are behind at the first one, change the plan. If you are behind at the second one, change the goal. That is not failure, it is the reason why the dates are there.
+
+For daily steps, tick the {habit-tracker|habit tracker}. At work, the goals go into the {performance-review|performance review}.
+--- de
+## Sechs Wünsche und die Ziele dahinter
+
+| Wunsch | SMARTes Ziel |
+|=|3|7|
+| Fitter werden | Bis 30. Juni 5 km ohne Pause laufen, Training dienstags und samstags |
+| Mehr lesen | Bis Dezember jeden Monat ein Buch, 20 Minuten vor dem Schlafen |
+| Bessere Noten | In Mathe bis zum Sommerzeugnis von 4 auf 3, mit zwei Übungsblättern pro Woche |
+| Mehr Kunden | Bis Ende September zehn neue Stammkunden durch zwei Abende im Laden |
+| Geld sparen | Bis Dezember 1.200 €, am Ersten jedes Monats 100 € |
+| Bessere Zusammenarbeit | Ab Mai bekommt jede Anfrage innerhalb eines Arbeitstags eine erste Antwort |
+
+## Knackpunkt ist meist „erreichbar“
+
+Schau, was du beim letzten Mal geschafft hast, und leg etwa ein Zehntel drauf. Notiere dir außerdem die kleinste Fassung für schlechte Wochen, zum Beispiel „wenigstens Schuhe anziehen und bis zum Park gehen“.
+
+## Unterwegs prüfen
+
+Leg drei Termine fest und schreib auf, was du bis dahin sehen willst. Liegst du beim ersten zurück, ändere den Plan. Beim zweiten ändere das Ziel. Das ist kein Scheitern, dafür sind die Termine da.
+
+Tägliche Schritte hakst du im {habit-tracker|Habit Tracker} ab. Ziele im Beruf gehören ins {performance-review|Mitarbeitergespräch}.
+=== user-story
+--- en
+## From a poor story to a good one
+
+*First try:* As a user I want a filter.
+
+*Second try:* As a parent I want to filter courses by age.
+
+*Third try:* As a parent of two children, I want to see only courses that fit both ages, so that I drive once instead of twice.
+
+The third version tells the team what it is really about. Perhaps the solution is not a filter at all but a view for siblings.
+
+## Acceptance criteria as examples
+
+- Given a mother has entered the ages 6 and 9, when she opens the list, then she sees only courses for both ages.
+- Given there is no such course, then the page suggests two courses at the same time.
+- Given no age has been entered, then the full list appears.
+
+Three to five criteria are enough. If you need more, the story is too large.
+
+## Ways to split a large story
+
+| Split by | Example |
+|=|3|7|
+| Steps | First search, then book, then pay |
+| Kinds of people | Parents first, course leaders later |
+| Rules | Without discounts first, then with them |
+| Quality | Works first, looks good second |
+
+Every part should be useful by itself. "Build the database" is not a story, because nobody outside the team notices. The larger picture is in the {prd|PRD}.
+--- de
+## Von der schwachen zur guten Story
+
+*Erster Versuch:* Als Nutzer möchte ich einen Filter.
+
+*Zweiter Versuch:* Als Mutter möchte ich Kurse nach Alter filtern.
+
+*Dritter Versuch:* Als Vater von zwei Kindern möchte ich nur Kurse sehen, die zu beiden passen, damit ich einmal statt zweimal fahre.
+
+Erst jetzt weiß das Team, worum es geht. Vielleicht ist die Lösung gar kein Filter, sondern eine Ansicht für Geschwister.
+
+## Akzeptanzkriterien als Beispiele
+
+- Angenommen, das Alter 6 und 9 ist eingetragen, dann zeigt die Liste nur Kurse für beide.
+- Gibt es keinen solchen Kurs, schlägt die Seite zwei Kurse zur selben Zeit vor.
+- Ist kein Alter eingetragen, erscheint die ganze Liste.
+
+Drei bis fünf Kriterien genügen. Brauchst du mehr, ist die Story zu groß.
+
+## Große Storys teilen
+
+| Teilen nach | Beispiel |
+|=|3|7|
+| Schritten | Erst suchen, dann buchen, dann bezahlen |
+| Personen | Zuerst Eltern, später Kursleitungen |
+| Regeln | Erst ohne Rabatte, dann mit |
+| Qualität | Erst funktioniert es, dann ist es schön |
+
+Jeder Teil soll für sich nützlich sein. „Datenbank anlegen“ ist keine Story, denn außerhalb des Teams merkt es niemand. Das große Bild steht im {prd|Lastenheft}.
+=== fishbone
+--- en
+## A filled-in example
+
+**Head:** 12% of parcels arrive late
+
+| Bone | Possible causes |
+|=|3|7|
+| People | New drivers do not know the routes, two people off sick |
+| Method | Route planned the evening before, late orders added by hand |
+| Machine | Scanner loses connection, one van in repair |
+| Material | Labels peel off in the rain |
+| Environment | Road works on the ring road since August |
+| Measurement | "Late" is counted from 12:00, but customers were promised 13:00 |
+
+Look at the last line. Part of the problem was in the counting.
+
+## Running the session
+
+1. Invite four to seven people, including someone who does the work every day.
+2. Write the problem at the head and make sure everybody agrees with the wording.
+3. Let everyone write notes in silence for five minutes.
+4. Sort the notes onto the bones and ask "and why is that?" for each one.
+5. Give each person three dots to vote for the most likely causes.
+6. Check the top two with data within a week.
+
+Silence at the beginning is important. Otherwise the loudest person decides what the cause is. The path from a confirmed cause to a lasting solution is described in the {root-cause-analysis|root cause analysis report}.
+--- de
+## Ein ausgefülltes Beispiel
+
+**Kopf:** 12 % der Pakete kommen zu spät
+
+| Gräte | Mögliche Ursachen |
+|=|3|7|
+| Mensch | Neue Fahrer kennen die Touren nicht, zwei Leute krank |
+| Methode | Tour am Vorabend geplant, späte Aufträge von Hand ergänzt |
+| Maschine | Scanner verliert die Verbindung, ein Wagen in der Werkstatt |
+| Material | Etiketten lösen sich bei Regen |
+| Mitwelt | Baustelle auf dem Ring seit August |
+| Messung | „Zu spät“ zählt ab 12 Uhr, zugesagt war 13 Uhr |
+
+Sieh dir die letzte Zeile an: Ein Teil des Problems steckte im Zählen.
+
+## So läuft die Runde
+
+1. Lade vier bis sieben Leute ein, darunter jemanden, der die Arbeit täglich macht.
+2. Schreib das Problem an den Kopf und klärt, ob alle der Formulierung zustimmen.
+3. Lass alle fünf Minuten still Zettel schreiben.
+4. Ordnet die Zettel den Gräten zu und fragt bei jedem: „Und warum ist das so?“
+5. Jede Person klebt drei Punkte auf die wahrscheinlichsten Ursachen.
+6. Prüft die ersten zwei innerhalb einer Woche mit Zahlen.
+
+Die Stille am Anfang ist wichtig, sonst bestimmt die lauteste Person die Ursache. Den Weg von der bestätigten Ursache zur dauerhaften Lösung beschreibt die {root-cause-analysis|Ursachenanalyse}.
+=== risk-register
+--- en
+## Making 1 to 5 mean the same for everyone
+
+| | Likelihood | Impact |
+|=|1|4|5|
+| 1 | Less than once in ten years | Hardly noticeable |
+| 2 | Once in several years | A day lost, small cost |
+| 3 | About once a year | A week lost, noticeable cost |
+| 4 | Several times a year | Month lost, customers affected |
+| 5 | Practically certain | The project or the business is in danger |
+
+Change the words to suit you, but agree on them before you rate anything. Otherwise you compare moods.
+
+## Four answers to a risk
+
+| Answer | Example: the only supplier fails |
+|=|3|7|
+| Avoid | Use a material that three suppliers have |
+| Reduce | Keep stock for four weeks |
+| Pass on | Agree on a penalty for late delivery, take out insurance |
+| Accept | Write down that you know it and live with it |
+
+Accepting is allowed. It just has to be a decision and not an oversight.
+
+## A rhythm that works
+
+Go through the red and yellow ones every two weeks and through all of them every three months. Ask three questions each time: Has anything changed? Has the measure been done? What is new? Risks that have passed are closed with a date and not deleted, because the next project will be glad of the list. The most serious ones appear in the {status-report|status report}.
+--- de
+## Damit 1 bis 5 für alle dasselbe heißt
+
+| | Wahrscheinlichkeit | Auswirkung |
+|=|1|4|5|
+| 1 | Seltener als einmal in zehn Jahren | Kaum spürbar |
+| 2 | Einmal in mehreren Jahren | Ein Tag verloren, geringe Kosten |
+| 3 | Etwa einmal im Jahr | Eine Woche verloren, spürbare Kosten |
+| 4 | Mehrmals im Jahr | Ein Monat verloren, Kunden betroffen |
+| 5 | Praktisch sicher | Projekt oder Betrieb in Gefahr |
+
+Pass die Wörter an, aber einigt euch, bevor ihr bewertet. Sonst vergleicht ihr Stimmungen.
+
+## Vier Antworten auf ein Risiko
+
+| Antwort | Beispiel: Der einzige Lieferant fällt aus |
+|=|3|7|
+| Vermeiden | Material nehmen, das drei Lieferanten haben |
+| Verringern | Vorrat für vier Wochen halten |
+| Übertragen | Vertragsstrafe vereinbaren, Versicherung abschließen |
+| Annehmen | Aufschreiben, dass ihr es wisst und damit lebt |
+
+Annehmen ist erlaubt, es muss nur eine Entscheidung sein und kein Versehen.
+
+## Im Arbeitsschutz gilt mehr
+
+Jeder Arbeitgeber muss die Gefährdungen am Arbeitsplatz beurteilen, auch bei nur einer beschäftigten Person, und das Ergebnis mit Maßnahmen dokumentieren. Dazu gehören auch psychische Belastungen. Für die Reihenfolge gilt: erst die Gefahr beseitigen, dann technisch sichern, dann organisieren, persönliche Schutzausrüstung zuletzt. Deine Berufsgenossenschaft hat kostenlose Vorlagen für fast jede Branche.
+
+src: § 5 ArbSchG: Beurteilung der Arbeitsbedingungen | https://www.gesetze-im-internet.de/arbschg/__5.html
+src: § 6 ArbSchG: Dokumentation | https://www.gesetze-im-internet.de/arbschg/__6.html
+src: § 4 ArbSchG: Allgemeine Grundsätze | https://www.gesetze-im-internet.de/arbschg/__4.html
+=== raci
+--- en
+## An example: a summer party
+
+| Task | Kim | Sam | Ana | Board |
+|=|4|2|2|2|2|
+| Set the budget | C | I | I | A/R |
+| Book the venue | A/R | C | I | I |
+| Invitations | A | R | C | |
+| Catering | I | A/R | C | |
+| Clean up | A | R | R | |
+
+Read it across: does every row have exactly one A? Then read it down: does Sam have too many R? Is there someone with nothing but I, who could be left out of the meetings?
+
+## The arguments worth having
+
+- **"But we decide that together."** Then agree on who has the last word if you do not agree. That person is the A.
+- **"I have to be asked."** What happens if you are only told afterwards? If the answer is "nothing", it is an I.
+- **"My manager is always accountable."** Then she becomes the bottleneck. Give the A to the lowest level that can really answer for it.
+
+## When it is worth the effort
+
+A matrix pays off when several departments work together, when tasks keep falling between two chairs or when a new team starts. For three people in one room, a conversation is enough. Ten to twenty rows are plenty. Dates belong in the {gantt-chart|Gantt chart}, permanent roles in the {org-chart|org chart}.
+--- de
+## Beispiel: Sommerfest
+
+| Aufgabe | Kim | Sam | Ana | Vorstand |
+|=|4|2|2|2|2|
+| Budget festlegen | C | I | I | A/R |
+| Ort buchen | A/R | C | I | I |
+| Einladungen | A | R | C | |
+| Essen und Trinken | I | A/R | C | |
+| Aufräumen | A | R | R | |
+
+Lies zuerst quer: Hat jede Zeile genau ein A? Dann von oben nach unten: Hat Sam zu viele R? Gibt es jemanden mit lauter I, der nicht in jede Besprechung muss?
+
+## Streit, der sich lohnt
+
+- **„Das entscheiden wir gemeinsam.“** Dann klärt, wer das letzte Wort hat, wenn ihr euch nicht einigt. Diese Person bekommt das A.
+- **„Mich muss man fragen.“** Was passiert, wenn du es erst danach erfährst? Lautet die Antwort „nichts“, ist es ein I.
+- **„Verantwortlich ist immer die Chefin.“** Dann staut sich alles bei ihr. Gib das A so weit nach unten, wie jemand wirklich dafür geradestehen kann.
+
+## Wann sich der Aufwand lohnt
+
+Wenn mehrere Abteilungen zusammenarbeiten, wenn Aufgaben zwischen zwei Stühle fallen oder ein neues Team beginnt. Bei drei Leuten in einem Raum genügt ein Gespräch. Zehn bis zwanzig Zeilen reichen. Termine gehören ins {gantt-chart|Gantt-Diagramm}, dauerhafte Rollen ins {org-chart|Organigramm}.
+=== swot
+--- en
+## An example: a small bakery
+
+| | Helps | Harms |
+|=|2|4|4|
+| **Inside** | Own sourdough, 30 years of regulars | Opens at 8, no card payment |
+| **Outside** | New offices across the road | Supermarket now bakes on site |
+
+## Four sentences that turn it into a plan
+
+1. **Strength and opportunity:** we offer the offices a sourdough breakfast box.
+2. **Weakness and opportunity:** we open at 6:30 and take cards, or the offices will go elsewhere.
+3. **Strength and threat:** we show how the bread is made, which the supermarket cannot.
+4. **Weakness and threat:** if we change nothing, we lose the early customers first.
+
+Now the list has become a decision. Choose two of the four sentences and give each a name and a date.
+
+## Common mistakes
+
+- **Everything is a strength.** Ask for proof. "Friendly team" counts only if customers say so without being asked.
+- **Wishes under opportunities.** An opportunity exists even if you do nothing, such as new neighbours, a new law or a rival closing down.
+- **No comparison.** You are strong or weak only in relation to someone. Write the competitor's name next to it.
+
+The next step for a new idea is the {business-model-canvas|business model canvas}, for goals the {smart-goals|SMART goals}, and for dangers the {risk-register|risk assessment}.
+--- de
+## Beispiel: eine kleine Bäckerei
+
+| | Hilft | Schadet |
+|=|2|4|4|
+| **Innen** | Eigener Sauerteig, Stammkunden seit 30 Jahren | Öffnet erst um 8, keine Kartenzahlung |
+| **Außen** | Neue Büros gegenüber | Supermarkt backt jetzt selbst auf |
+
+## Vier Sätze, die daraus einen Plan machen
+
+1. **Stärke und Chance:** Wir bieten den Büros eine Frühstückskiste mit Sauerteigbrot an.
+2. **Schwäche und Chance:** Wir öffnen um 6:30 Uhr und nehmen Karten, sonst gehen die Büros woandershin.
+3. **Stärke und Risiko:** Wir zeigen, wie unser Brot entsteht. Das kann der Supermarkt nicht.
+4. **Schwäche und Risiko:** Ändern wir nichts, verlieren wir zuerst die Frühaufsteher.
+
+Aus der Liste ist eine Entscheidung geworden. Wählt zwei der vier Sätze und gebt jedem einen Namen und ein Datum.
+
+## Häufige Fehler
+
+- **Alles ist eine Stärke.** Verlang Belege. „Nettes Team“ zählt nur, wenn Kunden es ungefragt sagen.
+- **Wünsche stehen unter Chancen.** Eine Chance gibt es auch, wenn du nichts tust: neue Nachbarn, ein neues Gesetz, ein Konkurrent, der schließt.
+- **Der Vergleich fehlt.** Stark oder schwach bist du nur gegenüber jemandem. Schreib den Namen dazu.
+
+Für eine neue Idee geht es weiter mit dem {business-model-canvas|Business Model Canvas}, für Ziele mit {smart-goals|SMART-Zielen}, für Gefahren mit der {risk-register|Risikobewertung}.
+=== flowchart
+--- en
+## From sticky notes to a clean chart
+
+1. Decide where the process starts and where it ends. "Customer calls" to "parts delivered".
+2. Write each step on its own note, beginning with a verb: check, print, call.
+3. Put the notes in order together with the people who do the work.
+4. Turn every "it depends" into a diamond with a question.
+5. Look for loops: where does work go back, and how often?
+6. Only then draw it in PowerPoint.
+
+## Good questions for diamonds
+
+| Unclear | Clear |
+|=|4|6|
+| Everything OK? | Is the order number on the form? |
+| Expensive? | Is the total above 500? |
+| Urgent? | Does the customer need it within 24 hours? |
+
+If two people could answer differently, the question is not finished.
+
+## What to look for afterwards
+
+- **Waiting:** where does paper lie around? Write the usual time next to it.
+- **Loops:** each way back costs twice. What could be checked earlier?
+- **Handovers:** information gets lost when a line changes lanes.
+- **Exceptions:** draw the normal case. The rare one gets a note.
+
+When the chart is right, write the individual steps as an {sop|SOP}. If the same step fails again and again, continue with the {root-cause-analysis|root cause analysis}.
+--- de
+## Von Klebezetteln zum fertigen Diagramm
+
+1. Leg fest, wo der Ablauf beginnt und wo er endet. „Kunde ruft an“ bis „Teile geliefert“.
+2. Schreib jeden Schritt auf einen Zettel, mit einem Verb: prüfen, drucken, anrufen.
+3. Ordne sie gemeinsam mit den Leuten, die die Arbeit machen.
+4. Mach aus jedem „kommt darauf an“ eine Raute mit einer Frage.
+5. Such Schleifen: Wo geht Arbeit zurück und wie oft?
+6. Erst dann zeichnest du in PowerPoint.
+
+## Gute Fragen für Rauten
+
+| Unklar | Klar |
+|=|4|6|
+| Alles in Ordnung? | Steht die Auftragsnummer auf dem Formular? |
+| Teuer? | Liegt die Summe über 500 €? |
+| Eilig? | Braucht der Kunde es innerhalb von 24 Stunden? |
+
+Könnten zwei Leute verschieden antworten, ist die Frage noch nicht fertig.
+
+## Worauf du danach achtest
+
+- **Warten:** Wo bleibt etwas liegen? Schreib die übliche Zeit dazu.
+- **Schleifen:** Jeder Rückweg kostet doppelt. Was ließe sich früher prüfen?
+- **Übergaben:** Wechselt eine Linie die Bahn, geht leicht etwas verloren.
+- **Ausnahmen:** Zeichne den Normalfall. Der seltene bekommt eine Notiz.
+
+Stimmt das Bild, schreibst du die Schritte als {sop|Arbeitsanweisung} auf. Scheitert immer derselbe Schritt, hilft die {root-cause-analysis|Ursachenanalyse}.

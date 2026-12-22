@@ -1,0 +1,2271 @@
+=== packing-list
+--- en
+## Adapting the list to the trip
+
+| Trip | Add | Leave at home |
+|=|2|4|4|
+| City break | Comfortable shoes, museum tickets, small day bag | Second pair of trousers |
+| Beach | Sun cream, hat, waterproof pouch, plastic bag for wet things | Thick jumper |
+| Hiking | Worn-in boots, blister plasters, head torch, map offline | Books |
+| With small children | Favourite toy, medicine for fever, snacks, a change of clothes for you too | Half of the toys |
+| Business | Charger, business cards, spare shirt | Hair dryer, ask the hotel |
+
+## Packing in half an hour
+
+1. Lay everything on the bed the evening before.
+2. Take away a third of the clothes.
+3. Put heavy things at the bottom near the wheels, shoes along the edge, rolled clothes on top.
+4. Keep liquids in a separate bag on top, where you can reach them.
+5. Weigh the suitcase. Stand on the bathroom scales with and without it.
+
+## Documents
+
+Check the expiry date of passports six weeks ahead, since many countries want them to be valid for several months after the trip. Children need their own. Keep prescriptions with the medicine, in its original box. Put addresses and booking codes into the {travel-itinerary|travel itinerary}.
+
+After the trip, tick what you really used and save that version. By the third holiday the list fits you exactly.
+--- de
+## Die Liste an die Reise anpassen
+
+| Reise | Dazu | Bleibt daheim |
+|=|2|4|4|
+| Städtetrip | Bequeme Schuhe, Tickets, kleiner Rucksack | Zweite Hose |
+| Strand | Sonnencreme, Hut, wasserdichte Hülle, Beutel für Nasses | Dicker Pullover |
+| Wandern | Eingelaufene Stiefel, Blasenpflaster, Stirnlampe, Karte offline | Bücher |
+| Mit kleinen Kindern | Lieblingskuscheltier, Fiebermittel, Snacks, Wechselkleidung auch für dich | Die Hälfte der Spielsachen |
+| Klassenfahrt | Bettwäsche, falls verlangt, Krankenkassenkarte, Taschengeld | Teure Geräte |
+
+## Packen in einer halben Stunde
+
+1. Leg am Vorabend alles aufs Bett.
+2. Nimm ein Drittel der Kleidung wieder weg.
+3. Schweres kommt nach unten zu den Rollen, Schuhe an den Rand, Gerolltes obenauf.
+4. Flüssiges in einen eigenen Beutel, griffbereit.
+5. Koffer wiegen: einmal mit und einmal ohne ihn auf die Waage stellen.
+
+## Papiere
+
+Prüf sechs Wochen vorher, ob die Ausweise noch gelten. Kinder brauchen ein eigenes Dokument, den Kinderreisepass gibt es nicht mehr neu. Reist ein Kind mit nur einem Elternteil oder den Großeltern, hilft eine formlose {authorization-letter|Vollmacht} mit Ausweiskopie. Die Versichertenkarte gilt in der EU auch auf der Rückseite, sieh nach, ob dort eine Nummer steht. Adressen und Buchungscodes kommen in den {travel-itinerary|Reiseplan}.
+
+Hak nach der Reise ab, was du wirklich gebraucht hast. Beim dritten Urlaub passt die Liste genau.
+=== moving-checklist
+--- en
+## The order that saves nerves
+
+| Weeks before | What |
+|=|2|8|
+| 12 | Give notice, collect quotes, ask for time off |
+| 8 | Sort out room by room: keep, sell, give away, throw away |
+| 6 | Book van and helpers, tell internet provider |
+| 4 | Pack what you do not need, order mail forwarding |
+| 2 | Change addresses, use up the freezer, reserve parking |
+| 1 | Pack the first-night box, defrost the fridge |
+| 0 | Photograph meters, hand over keys |
+
+## What belongs in the first-night box
+
+Toilet paper, light bulb, extension lead, kettle, mugs, bin bags, soap, towels, bedding, medicine, chargers, screwdriver, snacks, and the children's favourite toy.
+
+## Moving day without a hernia
+
+- Fill boxes to about 15 kg. Books go into small ones.
+- Load the heaviest furniture first and against the front wall of the van.
+- One person stays at the van, one directs in the new flat. Label the doors with the room names on the boxes.
+- Set up beds first. Everything else can wait until tomorrow.
+
+## Money
+
+Get three quotes and ask whether they include stairs, packing and insurance. Take photos of valuable things beforehand. Private helpers are usually not insured, so carry the television yourself.
+
+The {lease-termination|notice letter} comes first of all. For the contracts that do not move with you, there is the {cancellation-letter|cancellation letter}.
+--- de
+## Die Reihenfolge, die Nerven spart
+
+| Wochen vorher | Was |
+|=|2|8|
+| 12 | Wohnung kündigen, Angebote einholen, Urlaub beantragen |
+| 8 | Zimmer für Zimmer aussortieren |
+| 6 | Transporter und Helfer buchen, Internet ummelden |
+| 4 | Einpacken, was du nicht brauchst, Nachsendeauftrag stellen |
+| 2 | Adressen ändern, Halteverbot beantragen, Tiefkühler leeren |
+| 1 | Kiste für die erste Nacht packen, Kühlschrank abtauen |
+| 0 | Zählerstände fotografieren, Schlüssel übergeben |
+
+## Nach dem Umzug: Ämter und Verträge
+
+1. **Wohnsitz anmelden** innerhalb von zwei Wochen nach dem Einzug. Du brauchst Ausweise und die Wohnungsgeberbestätigung des Vermieters. Ein Mietvertrag reicht nicht.
+2. **Auto ummelden,** das Kennzeichen darfst du behalten.
+3. **Strom** ummelden, sonst landest du automatisch in der teuren Grundversorgung.
+4. **Rundfunkbeitrag:** Pro Wohnung zahlt nur eine Person. Wer dazuzieht, meldet sich ab.
+5. **Bank, Krankenkasse, Arbeitgeber, Schule, Hausarzt** informieren.
+
+## In die Kiste für die erste Nacht
+
+Toilettenpapier, Glühbirne, Verlängerungskabel, Wasserkocher, Becher, Müllbeutel, Handtücher, Bettzeug, Medikamente, Ladegeräte, Schraubendreher und das Lieblingskuscheltier.
+
+## Geld zurück
+
+Umzugskosten kannst du oft von der Steuer absetzen: beruflich veranlasst als Werbungskosten, privat als haushaltsnahe Dienstleistung, wenn du per Überweisung zahlst. Heb die Rechnungen auf.
+
+Am Anfang steht die {lease-termination|Kündigung der Wohnung}. Für Verträge, die nicht mitziehen, gibt es die {cancellation-letter|Vertragskündigung}.
+
+src: § 17 BMG: Anmeldung | https://www.gesetze-im-internet.de/bmg/__17.html
+src: § 19 BMG: Mitwirkung des Wohnungsgebers | https://www.gesetze-im-internet.de/bmg/__19.html
+src: § 35a EStG: Haushaltsnahe Dienstleistungen | https://www.gesetze-im-internet.de/estg/__35a.html
+=== birth-plan
+--- en
+## Wishes that staff can work with
+
+| Hard to use | Easy to use |
+|=|4|6|
+| I want a natural birth | Please offer me baths and changes of position before medicine |
+| No unnecessary interventions | Please explain why and what else is possible before you do something |
+| My partner should be involved | Sam would like to cut the cord and stay with the baby if I cannot |
+
+The second column tells someone who has never met you what to do at three in the morning.
+
+## Questions for the visit beforehand
+
+1. How many people can be with me, and may they change over?
+2. Which forms of pain relief do you have, and until when?
+3. Can I eat, drink and walk around?
+4. What happens if labour has to be started?
+5. How is skin contact handled after a caesarean?
+6. Who helps with feeding at night?
+
+## Plan B is part of the plan
+
+Write two or three lines for the case that things go differently: Who comes along to the operating theatre? What matters to you there? Who should be told? Many people feel better about a birth that took another course if they were asked along the way.
+
+Pack one copy in the hospital bag and give one to your companion. Your midwife or doctor knows your history, so talk about everything medical with them and not with a template. What else goes into the bag, you can note on the {packing-list|packing list}.
+--- de
+## Wünsche, mit denen das Team arbeiten kann
+
+| Schwer umzusetzen | Leicht umzusetzen |
+|=|4|6|
+| Ich will eine natürliche Geburt | Bitte bietet mir Wanne und andere Positionen an, bevor wir über Schmerzmittel sprechen |
+| Keine unnötigen Eingriffe | Bitte erklärt mir vorher, warum etwas nötig ist und was es sonst gibt |
+| Mein Partner soll dabei sein | Sam möchte die Nabelschnur durchschneiden und beim Baby bleiben, wenn ich es nicht kann |
+
+## Fragen beim Infoabend oder Anmeldegespräch
+
+1. Wie viele Begleitpersonen dürfen mit, und dürfen sie wechseln?
+2. Welche Schmerzmittel gibt es und bis wann?
+3. Wie viele Gebärende betreut eine Hebamme gleichzeitig?
+4. Was passiert, wenn eingeleitet werden muss?
+5. Wie läuft der Hautkontakt nach einem Kaiserschnitt?
+6. Gibt es Familienzimmer?
+
+## Plan B gehört dazu
+
+Schreib zwei oder drei Zeilen für den Fall, dass es anders kommt: Wer kommt mit in den OP? Was ist dir dort wichtig? Wer soll Bescheid wissen? Viele blicken zufriedener zurück, wenn sie unterwegs gefragt wurden.
+
+## Früh kümmern
+
+Eine Hebamme für das Wochenbett suchst du am besten, sobald du von der Schwangerschaft weißt, in vielen Städten sind sie knapp. Die gesetzliche Krankenkasse zahlt sie. Alles Medizinische besprichst du mit ihr oder deiner Ärztin und nicht mit einer Vorlage.
+
+Ein Exemplar kommt in die Kliniktasche, eins bekommt deine Begleitung. Für den Rest der Tasche hilft die {packing-list|Packliste}.
+=== cleaning-schedule
+--- en
+## How often is enough?
+
+| Task | Alone | Family or shared flat |
+|=|4|3|3|
+| Kitchen surfaces, sink | Daily | After each use |
+| Vacuuming | Every week | Two to three times a week |
+| Toilet and basin | Weekly | Twice a week |
+| Changing beds | Every two weeks | Every one to two weeks |
+| Fridge | Every two months | Monthly |
+| Windows | Twice a year | Twice a year |
+
+This is a starting point, not a law. With pets or allergies you need more, in a tidy one-person flat less.
+
+## Rules for shared flats
+
+1. Describe each job in one line: "Bathroom: toilet, basin, shower, floor, empty the bin".
+2. Rotate jobs, not dates. Everyone has one task per week.
+3. Agree on a day by which it must be done, for example Sunday evening.
+4. Swapping is fine if both sides say yes.
+5. If someone misses twice, they cook or buy the coffee.
+
+## Jobs children can do
+
+- **Three to five:** put toys in a box, carry laundry to the machine
+- **Six to nine:** set the table, dust, feed a pet
+- **Ten to twelve:** vacuum, empty the dishwasher
+- **Thirteen and over:** the bathroom, cooking a meal
+
+Work from top to bottom and from dry to wet. That way you clean each thing only once. Ten minutes with music and everyone at the same time beats any plan. For fixed evenings, note the tasks in the {weekly-planner|weekly planner}.
+--- de
+## Wie oft reicht?
+
+| Aufgabe | Allein | Familie oder WG |
+|=|4|3|3|
+| Arbeitsflächen, Spüle | Täglich | Nach jedem Kochen |
+| Staubsaugen | Jede Woche | Zwei- bis dreimal pro Woche |
+| Toilette und Waschbecken | Wöchentlich | Zweimal pro Woche |
+| Betten beziehen | Alle zwei Wochen | Alle ein bis zwei Wochen |
+| Kühlschrank | Alle zwei Monate | Monatlich |
+| Fenster | Zweimal im Jahr | Zweimal im Jahr |
+
+Das ist ein Anhaltspunkt und kein Gesetz.
+
+## Putzplan in der WG
+
+1. Beschreibt jede Aufgabe in einer Zeile: „Bad: Toilette, Becken, Dusche, Boden, Müll“.
+2. Jede Person hat pro Woche eine Aufgabe, dann wird gewechselt.
+3. Legt fest, bis wann sie erledigt ist, etwa bis Sonntagabend.
+4. Tauschen ist erlaubt, wenn beide zustimmen.
+5. Wer zweimal aussetzt, kocht für alle.
+
+## Treppenhaus und Kehrwoche
+
+Ob du die Treppe putzen musst, steht im Mietvertrag oder in einer Hausordnung, die zum Vertrag gehört. Ein Aushang im Flur allein genügt nicht. Übernimmt eine Firma die Reinigung, erscheinen die Kosten in der Nebenkostenabrechnung.
+
+## Was Kinder übernehmen können
+
+- **Drei bis fünf Jahre:** Spielzeug in die Kiste, Wäsche zur Maschine
+- **Sechs bis neun:** Tisch decken, Staub wischen
+- **Zehn bis zwölf:** saugen, Spülmaschine ausräumen
+- **Ab dreizehn:** Bad putzen, kochen
+
+Von oben nach unten und von trocken nach nass, so putzt du alles nur einmal. Feste Abende notierst du im {weekly-planner|Wochenplaner}.
+=== weekly-planner
+--- en
+## A Sunday ritual in ten minutes
+
+1. Look back: what is still open from last week? Move it, hand it over or drop it.
+2. Enter appointments, including the way there and back.
+3. Write down three goals. Ask: "What would make this a good week?"
+4. Give each goal a block of time on a certain day.
+5. Mark one evening as free and defend it.
+
+## An example
+
+| Goal | Block | Smallest version |
+|=|3|4|3|
+| Finish the application | Tuesday, 7 to 8:30 pm | Send it to one friend to read |
+| Exercise twice | Wednesday and Saturday morning | A walk of 20 minutes |
+| Call grandmother | Sunday after breakfast | Voice message |
+
+The right column rescues weeks in which everything goes wrong.
+
+## For families
+
+One sheet on the fridge for everybody works better than five calendars. Use one colour per person and add who picks up whom. Go through it together at Sunday breakfast, and children can enter their own things.
+
+## Weekly or daily?
+
+A weekly page is enough if your days are similar. Take the {daily-planner|daily planner} on days with many small things, during exams or when you work from home. What repeats every day belongs in the {habit-tracker|habit tracker}, and what must not be forgotten goes on the {todo-list|to-do list}.
+--- de
+## Ein Ritual für Sonntagabend
+
+1. Blick zurück: Was ist offen geblieben? Verschieben, abgeben oder streichen.
+2. Termine eintragen, auch die Wege.
+3. Drei Ziele aufschreiben. Frag dich: „Was macht diese Woche zu einer guten?“
+4. Jedem Ziel eine Zeit an einem bestimmten Tag geben.
+5. Einen Abend frei lassen und verteidigen.
+
+## Ein Beispiel
+
+| Ziel | Zeit | Kleinste Fassung |
+|=|3|4|3|
+| Bewerbung fertig machen | Dienstag, 19 bis 20:30 Uhr | Einer Freundin zum Lesen schicken |
+| Zweimal Sport | Mittwoch und Samstag früh | 20 Minuten spazieren |
+| Oma anrufen | Sonntag nach dem Frühstück | Sprachnachricht |
+
+Die rechte Spalte rettet Wochen, in denen alles schiefgeht.
+
+## Für Familien
+
+Ein Blatt am Kühlschrank für alle ist besser als fünf Kalender. Jede Person bekommt eine Farbe, und es steht dabei, wer wen abholt. Geht den Plan beim Sonntagsfrühstück gemeinsam durch. Kinder dürfen ihre Sachen selbst eintragen.
+
+## Woche oder Tag?
+
+Eine Wochenseite reicht, wenn deine Tage ähnlich sind. An Tagen mit vielen Kleinigkeiten, in Prüfungszeiten oder im Homeoffice hilft der {daily-planner|Tagesplaner}. Was sich täglich wiederholt, kommt in den {habit-tracker|Habit Tracker}, was nicht vergessen werden darf, auf die {todo-list|To-do-Liste}.
+=== daily-planner
+--- en
+## Sorting tasks by energy
+
+| Time | Energy | Suitable for |
+|=|3|3|4|
+| First two hours | High for most people | The thing you would like to put off |
+| Before lunch | Good | Conversations, meetings |
+| After lunch | Low | Emails, filing, errands |
+| Late afternoon | Second peak | Creative work, planning tomorrow |
+
+Night owls turn the table upside down. Watch yourself for three days and mark when you were wide awake.
+
+## A page filled in
+
+**Main tasks:** finish the draft, ring the landlord, 30 minutes outdoors.
+
+**9:00 to 10:30** draft, phone in another room. **10:45** landlord. **11:00 to 12:30** team meeting. **1:30 pm** small tasks in one go. **2:30 pm** draft, second round. **4:00 pm** walk. **5:00 pm** write tomorrow's three tasks.
+
+Notice the gaps. A day planned without gaps is a list of future disappointments.
+
+## The five-minute close
+
+Before you stop, tick off, move the rest and write down the first task for tomorrow. Then the head stops working in the evening. If a task has moved three times, ask what makes it so unpleasant. Often the first step is too large: "tax return" becomes "find the folder".
+
+For the bigger picture use the {weekly-planner|weekly planner}, for goals with a deadline the {smart-goals|SMART goals}.
+--- de
+## Aufgaben nach Energie sortieren
+
+| Zeit | Energie | Geeignet für |
+|=|3|3|4|
+| Erste zwei Stunden | Bei den meisten hoch | Das, was du gern aufschiebst |
+| Vor dem Mittag | Gut | Gespräche, Besprechungen |
+| Nach dem Essen | Niedrig | E-Mails, Ablage, Besorgungen |
+| Später Nachmittag | Zweites Hoch | Kreatives, Planung für morgen |
+
+Nachteulen drehen die Tabelle um. Beobachte dich drei Tage lang und markiere, wann du hellwach warst.
+
+## So kann eine Seite aussehen
+
+**Hauptaufgaben:** Entwurf fertig, Vermieter anrufen, 30 Minuten raus.
+
+**9:00 bis 10:30** Entwurf, Handy im Nebenzimmer. **10:45** Vermieter. **11:00 bis 12:30** Teamrunde. **13:30** Kleinkram am Stück. **14:30** Entwurf, zweite Runde. **16:00** Spaziergang. **17:00** drei Aufgaben für morgen.
+
+Achte auf die Lücken. Ein Tag ohne Lücken ist eine Liste künftiger Enttäuschungen.
+
+## Fünf Minuten zum Schluss
+
+Hak ab, verschieb den Rest und schreib die erste Aufgabe für morgen auf. Dann arbeitet der Kopf abends nicht weiter. Ist etwas dreimal gerutscht, frag dich, was daran so unangenehm ist. Oft ist nur der erste Schritt zu groß: Aus „Steuererklärung“ wird „Ordner suchen“.
+
+Für den Überblick gibt es den {weekly-planner|Wochenplaner}, für Ziele mit Termin die {smart-goals|SMART-Ziele}.
+=== habit-tracker
+--- en
+## Habits small enough to survive a bad day
+
+| Intention | Trackable habit | Tied to |
+|=|3|4|3|
+| Exercise more | Ten squats | While the kettle boils |
+| Read more | One page | After getting into bed |
+| Drink more water | One glass | Before each meal |
+| Be tidier | Clear one surface | Before switching off the light |
+| Learn a language | Five words | On the bus |
+
+You may always do more. The box counts as soon as the small version is done.
+
+## What to do when the chain breaks
+
+Leave the box empty and carry on the next day. Do not fill it in later and do not try to do double. If a habit has more gaps than ticks after two weeks, it is too big, in the wrong place in the day or simply not yours. Shrink it, move it or cross it out. All three count as progress.
+
+## Looking at the month
+
+1. Which row is the fullest? What makes it easy? Use the same trick for the next one.
+2. On which weekday are most gaps? Plan less there.
+3. Which habit no longer needs a tick? Congratulations, make room for a new one.
+
+Children enjoy it with stickers and three habits at most, such as brushing teeth, packing the school bag and feeding the cat. If you want to reach something by a certain date, start with {smart-goals|SMART goals} and put the steps here. The {vision-board|vision board} reminds you why you are doing it.
+--- de
+## Gewohnheiten, die auch schlechte Tage überstehen
+
+| Vorsatz | Zum Abhaken | Gekoppelt an |
+|=|3|4|3|
+| Mehr Sport | Zehn Kniebeugen | Während der Kaffee läuft |
+| Mehr lesen | Eine Seite | Sobald du im Bett liegst |
+| Mehr trinken | Ein Glas Wasser | Vor jeder Mahlzeit |
+| Ordentlicher werden | Eine Fläche freiräumen | Bevor das Licht ausgeht |
+| Sprache lernen | Fünf Wörter | In der Bahn |
+
+Mehr ist immer erlaubt. Das Kästchen zählt, sobald die kleine Fassung geschafft ist.
+
+## Wenn die Kette reißt
+
+Lass das Kästchen leer und mach am nächsten Tag weiter. Nichts nachtragen, nichts doppelt machen. Hat eine Gewohnheit nach zwei Wochen mehr Lücken als Häkchen, ist sie zu groß, liegt zur falschen Tageszeit oder passt nicht zu dir. Verkleinere, verschiebe oder streiche sie. Alles drei ist Fortschritt.
+
+## Am Monatsende
+
+1. Welche Zeile ist am vollsten? Was macht sie leicht? Nutze denselben Trick für die nächste.
+2. An welchem Wochentag sind die meisten Lücken? Nimm dir dort weniger vor.
+3. Welche Gewohnheit braucht kein Häkchen mehr? Dann ist Platz für eine neue.
+
+Kindern macht es mit Aufklebern Spaß, mit höchstens drei Zeilen wie Zähneputzen, Ranzen packen und Katze füttern. Willst du etwas bis zu einem Datum erreichen, beginn mit {smart-goals|SMART-Zielen}. Das {vision-board|Vision Board} erinnert dich daran, wofür du es tust.
+=== meal-planner
+--- en
+## A plan by theme instead of by recipe
+
+| Day | Theme | Example |
+|=|2|3|5|
+| Monday | Leftovers | Sunday's roast vegetables in a wrap |
+| Tuesday | Pasta | With beans and spinach |
+| Wednesday | Soup | Lentil, double amount |
+| Thursday | Quick | Eggs, potatoes, salad |
+| Friday | Fish or tofu | From the oven with rice |
+| Saturday | Someone else cooks | Children choose |
+| Sunday | Time to cook | Large tray for Monday too |
+
+With themes, the question "What shall we eat?" gets much smaller, and the week still tastes different every time.
+
+## From plan to shopping list
+
+1. Look at what has to be used up first.
+2. Choose dishes that share ingredients: half a cabbage in the soup, half in the salad.
+3. Write amounts for the number of people who are really there that day.
+4. Note only what is missing.
+
+## Saving money and food
+
+Cook from the plan, but swap days freely. Freeze bread in slices. Write the date on every box in the freezer. "Best before" is about quality, and many foods are still fine after it, so look, smell and taste. "Use by" on fresh meat and fish is about safety and should be respected.
+
+After a month you have four plans. Repeat them in the next month and change two dishes each. A longer list by supermarket area is the {shopping-list|shopping list}.
+--- de
+## Planen nach Themen statt nach Rezepten
+
+| Tag | Thema | Beispiel |
+|=|2|3|5|
+| Montag | Reste | Ofengemüse vom Sonntag im Wrap |
+| Dienstag | Nudeln | Mit Bohnen und Spinat |
+| Mittwoch | Suppe | Linsen, doppelte Menge |
+| Donnerstag | Schnell | Pellkartoffeln mit Quark |
+| Freitag | Fisch oder Tofu | Aus dem Ofen mit Reis |
+| Samstag | Jemand anderes kocht | Kinder suchen aus |
+| Sonntag | Zeit zum Kochen | Großes Blech, reicht auch für Montag |
+
+So wird die Frage „Was essen wir heute?“ viel kleiner, und trotzdem schmeckt jede Woche anders.
+
+## Vom Plan zur Einkaufsliste
+
+1. Sieh nach, was zuerst wegmuss.
+2. Wähl Gerichte mit gemeinsamen Zutaten: ein halber Kohl in die Suppe, die andere Hälfte in den Salat.
+3. Rechne mit den Personen, die an dem Tag wirklich da sind.
+4. Schreib nur auf, was fehlt.
+
+## Geld und Lebensmittel sparen
+
+Halt dich an den Plan, aber tausch die Tage, wie es passt. Frier Brot in Scheiben ein und schreib das Datum auf jede Dose. Das Mindesthaltbarkeitsdatum ist kein Wegwerfdatum: ansehen, riechen, probieren. Anders beim Verbrauchsdatum auf Hackfleisch oder frischem Fisch, danach gehört es in den Müll.
+
+Nach einem Monat hast du vier Pläne. Wiederhole sie und tausch jeweils zwei Gerichte. Eine längere Liste nach Abteilungen ist die {shopping-list|Einkaufsliste}.
+=== shopping-list
+--- en
+## A basic stock for quick meals
+
+| Shelf | Always at home | Becomes |
+|=|2|4|4|
+| Dry | Pasta, rice, lentils, oats, flour | Something hot in 20 minutes |
+| Tins and jars | Tomatoes, beans, chickpeas, tuna | Sauce, stew, salad |
+| Fridge | Eggs, butter, hard cheese, carrots | Omelette, gratin |
+| Freezer | Peas, spinach, bread | Vegetables without shopping |
+| Taste | Onions, garlic, oil, vinegar, stock | Everything |
+
+When you open the second-last pack, write it on the list. Then nothing runs out on a Sunday.
+
+## Paying less without cutting back
+
+1. Compare the price per kilo or per pound on the shelf label, not the price per pack.
+2. Look at the top and bottom shelves. The expensive brands stand at eye level.
+3. Buy fruit and vegetables in season.
+4. Take large packs only of things you are sure to use up.
+5. Do not go hungry, and go alone if you can.
+
+## Shopping for somebody else
+
+Write brand, amount and a replacement: "2 litres of milk, semi-skimmed, if none, whole". Add what must not be in it in case of allergies. Agree on how the money is returned and keep the {receipt|receipt}.
+
+If you plan the dishes for the whole week, start with the {meal-planner|meal planner}. For the freezer and store cupboard, a simple {inventory|inventory list} is worth it.
+--- de
+## Ein Vorrat für schnelle Gerichte
+
+| Fach | Immer da | Daraus wird |
+|=|2|4|4|
+| Trocken | Nudeln, Reis, Linsen, Haferflocken, Mehl | Etwas Warmes in 20 Minuten |
+| Dosen und Gläser | Tomaten, Bohnen, Kichererbsen | Soße, Eintopf, Salat |
+| Kühlschrank | Eier, Butter, Hartkäse, Möhren | Omelett, Auflauf |
+| Tiefkühler | Erbsen, Spinat, Brot | Gemüse ohne Einkauf |
+| Geschmack | Zwiebeln, Knoblauch, Öl, Essig, Brühe | Alles |
+
+Öffnest du die vorletzte Packung, kommt sie auf die Liste. Dann fehlt am Sonntag nichts.
+
+## Günstiger einkaufen
+
+1. Vergleich den Grundpreis am Regal, also den Preis je Kilo oder Liter.
+2. Schau nach oben und unten. Teure Marken stehen auf Augenhöhe.
+3. Kauf Obst und Gemüse nach Saison.
+4. Nimm große Packungen nur von Dingen, die sicher aufgebraucht werden.
+5. Geh nicht hungrig los.
+
+Leergut und Beutel stellst du am besten am Vorabend an die Tür.
+
+## Für andere einkaufen
+
+Schreib Marke, Menge und Ersatz auf: „2 Liter Milch, fettarm, sonst Vollmilch“. Bei Allergien gehört dazu, was nicht enthalten sein darf. Klärt vorher, wie das Geld zurückkommt, und heb den Bon auf.
+
+Planst du die ganze Woche, fang mit dem {meal-planner|Essensplan} an. Für Keller und Tiefkühler lohnt sich eine einfache {inventory|Vorratsliste}.
+=== vision-board
+--- en
+## From picture to first step
+
+| Picture | What it stands for | First small step |
+|=|3|3|4|
+| Tent by a lake | More time outdoors | Ask Sam about the weekend of 12 June |
+| Long table with guests | Friendship | Invite two people for soup on Friday |
+| Empty desk | Calm | Clear one drawer tonight |
+| Someone on a stage | Courage | Join the choir's trial evening |
+
+If you cannot think of a first step, the picture shows a dream. That is fine too, but then you know it.
+
+## An evening with friends
+
+1. Everybody brings three old magazines, scissors and glue.
+2. Ten minutes in silence: tear out what appeals to you, without thinking.
+3. Sort: what appears more than once? That is your theme.
+4. Glue down eight pictures, not more.
+5. Each person explains one picture. Speaking aloud makes it clearer.
+6. Fill in page two and exchange dates: "Ask me about it on 1 March."
+
+## Living with it
+
+Look at it at the start of each month. What has happened, what no longer fits? You may stick new things over old ones. In autumn, take a photo before you make the next one. After a few years you have a diary in pictures.
+
+A wish with a date becomes one of your {smart-goals|SMART goals}. Daily steps go into the {habit-tracker|habit tracker}. If you collect ideas rather than wishes, a {mind-map|mind map} suits you better.
+--- de
+## Vom Bild zum ersten Schritt
+
+| Bild | Wofür es steht | Erster kleiner Schritt |
+|=|3|3|4|
+| Zelt am See | Mehr Zeit draußen | Sam nach dem Wochenende am 12. Juni fragen |
+| Langer Tisch mit Gästen | Freundschaft | Zwei Leute am Freitag zur Suppe einladen |
+| Leerer Schreibtisch | Ruhe | Heute eine Schublade ausräumen |
+| Jemand auf der Bühne | Mut | Zur Probe des Chors gehen |
+
+Fällt dir kein erster Schritt ein, zeigt das Bild einen Traum. Auch das ist in Ordnung, aber dann weißt du es.
+
+## Ein Abend mit Freunden
+
+1. Alle bringen drei alte Zeitschriften, Schere und Kleber mit.
+2. Zehn Minuten Stille: herausreißen, was dich anspricht, ohne nachzudenken.
+3. Sortieren: Was kommt mehrmals vor? Das ist dein Thema.
+4. Acht Bilder aufkleben, nicht mehr.
+5. Jede Person erklärt eines. Laut ausgesprochen wird es klarer.
+6. Seite zwei ausfüllen und Termine tauschen: „Frag mich am 1. März danach.“
+
+## Damit leben
+
+Sieh es dir an jedem Monatsanfang an. Was ist passiert, was passt nicht mehr? Neues darf über Altes. Mach ein Foto, bevor du das nächste beginnst, dann entsteht mit den Jahren ein Tagebuch in Bildern.
+
+Ein Wunsch mit Datum wird zu einem deiner {smart-goals|SMART-Ziele}. Tägliche Schritte kommen in den {habit-tracker|Habit Tracker}. Sammelst du eher Ideen als Wünsche, passt die {mind-map|Mindmap}.
+=== travel-itinerary
+--- en
+## One day that leaves room
+
+| Time | Plan | If it rains or you are late |
+|=|2|4|4|
+| Morning | Castle, tickets for 10:00 | Tickets can be moved until 9:00 |
+| Afternoon | Walk through the old town | Market hall |
+| Evening | Dinner in the harbour, table at 7:30 pm | Soup place next to the hotel |
+
+One fixed thing, one possible thing, one place to eat. The right column is worth more than a fourth sight.
+
+## Building the plan
+
+1. Enter flights and accommodation first.
+2. Mark everything you want to see on a map and group it by district. One district per day saves hours.
+3. Check closing days. Many museums are closed on Mondays.
+4. Leave the day of arrival almost empty.
+5. After three full days, plan a slow one.
+
+## For a visa application
+
+Embassies compare the plan with the bookings. So the dates, towns and nights must match exactly, without a night missing. A table with date, town, accommodation and means of transport is enough, and sights are of little interest. Do not book anything non-refundable before the visa has been granted, unless the embassy asks for it. The current list of papers is on the website of the embassy.
+
+## Before you leave
+
+Save maps for offline use, share the plan with one person at home and tell your bank if you are travelling far. What goes into the suitcase is on the {packing-list|packing list}, and your emails are answered by the {out-of-office|out-of-office message}.
+--- de
+## Ein Tag, der Luft lässt
+
+| Zeit | Plan | Bei Regen oder Verspätung |
+|=|2|4|4|
+| Vormittag | Burg, Karten für 10:00 Uhr | Karten bis 9 Uhr umbuchbar |
+| Nachmittag | Spaziergang durch die Altstadt | Markthalle |
+| Abend | Essen am Hafen, Tisch um 19:30 Uhr | Suppenküche neben dem Hotel |
+
+Etwas Festes, etwas Mögliches, ein Ort zum Essen. Die rechte Spalte ist mehr wert als eine vierte Sehenswürdigkeit.
+
+## So entsteht der Plan
+
+1. Trag zuerst An- und Abreise und Unterkünfte ein.
+2. Markiere alles, was du sehen willst, auf einer Karte und fasse es nach Vierteln zusammen.
+3. Prüf Ruhetage. Viele Museen haben montags zu.
+4. Lass den Ankunftstag fast leer.
+5. Nach drei vollen Tagen kommt ein ruhiger.
+
+## Gut abgesichert ins Ausland
+
+- **Reise- und Sicherheitshinweise** des Auswärtigen Amts lesen, dort stehen auch Einreise- und Impfregeln.
+- **Auslandskrankenversicherung** abschließen. Die gesetzliche Kasse zahlt außerhalb Europas meist nichts und einen Rücktransport nie.
+- **Karte sperren:** In Deutschland und aus dem Ausland hilft die Nummer +49 116 116. Schreib sie auf Papier.
+- **Verspätung:** Bei Flügen ab der EU stehen dir ab drei Stunden oft 250 bis 600 € zu, bei der Bahn ab 60 Minuten 25 % des Preises.
+
+Was in den Koffer kommt, steht auf der {packing-list|Packliste}. Deine Mails beantwortet die {out-of-office|Abwesenheitsnotiz}.
+
+src: Auswärtiges Amt: Reise- und Sicherheitshinweise | https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/reise-und-sicherheitshinweise
+src: Sperr-Notruf 116 116 | https://www.sperr-notruf.de/
+src: EU: Fluggastrechte | https://europa.eu/youreurope/citizens/travel/passenger-rights/air/index_de.htm
+=== infographic
+--- en
+## Which layout for which message?
+
+| Your sentence | Layout |
+|=|6|4|
+| "Three things have changed" | Big numbers |
+| "This is how it works" | Steps |
+| "Seven in ten people do it" | Share of people |
+| "It used to be different" | Before and after |
+| "Remember these points" | List |
+
+If you need the word "and" twice in the sentence, it is two infographics.
+
+## Honest pictures
+
+1. Let bars start at zero. A cut-off axis turns 3% into a mountain.
+2. If you scale a circle, scale the area. A circle with twice the diameter is four times as large.
+3. Give the comparison: "40 more" means little without "than last year's 35".
+4. Say how many people were asked and when.
+5. Leave out figures you cannot trace back to a source.
+
+## From data to finished picture in an hour
+
+**Ten minutes:** find the sentence. **Ten:** choose three to five figures and throw out the rest. **Twenty:** enter them into the slide. **Ten:** remove everything that does not help, such as shadows, frames and second colours. **Ten:** show it to someone for five seconds and ask what they remember.
+
+For readers who cannot see it, add a text description when you post it. The figures can come from a {survey|survey}. If the picture is part of a talk, it fits into the {business-presentation|business presentation}.
+--- de
+## Welches Layout für welche Aussage?
+
+| Dein Satz | Layout |
+|=|6|4|
+| „Drei Dinge haben sich geändert“ | Große Zahlen |
+| „So funktioniert es“ | Schritte |
+| „Sieben von zehn Leuten machen es“ | Anteil in Figuren |
+| „Früher war es anders“ | Vorher und nachher |
+| „Merk dir diese Punkte“ | Liste |
+
+Brauchst du im Satz zweimal „und“, sind es zwei Infografiken.
+
+## Ehrliche Bilder
+
+1. Balken beginnen bei null. Eine abgeschnittene Achse macht aus 3 % einen Berg.
+2. Bei Kreisen zählt die Fläche. Doppelter Durchmesser ist die vierfache Größe.
+3. Nenn den Vergleich: „40 mehr“ sagt wenig ohne „als 35 im Vorjahr“.
+4. Schreib dazu, wie viele Leute wann befragt wurden.
+5. Lass Zahlen weg, deren Quelle du nicht findest.
+
+## In einer Stunde fertig
+
+**Zehn Minuten:** den Satz finden. **Zehn:** drei bis fünf Zahlen auswählen, den Rest streichen. **Zwanzig:** in die Folie eintragen. **Zehn:** alles entfernen, was nicht hilft, etwa Schatten, Rahmen und die zweite Farbe. **Zehn:** jemandem fünf Sekunden zeigen und fragen, was hängen blieb.
+
+Amtliche Zahlen findest du kostenlos beim Statistischen Bundesamt, mit Quellenangabe darfst du sie verwenden. Eigene kommen aus einer {survey|Umfrage}. Für Menschen, die das Bild nicht sehen, schreibst du beim Veröffentlichen eine Beschreibung dazu. Für einen Vortrag passt die Grafik in die {business-presentation|Präsentation}.
+=== portfolio
+--- en
+## Describing a project in four lines
+
+*Task:* The library wanted more teenagers to come in on Saturdays.
+
+*My part:* Concept, posters and the sign system. Photos by Ana Reyes.
+
+*Decision:* No pictures of books. We showed the sofa and the power sockets.
+
+*Result:* Saturday visits by under-18s rose from about 20 to 55 within three months.
+
+The third line is the most interesting for professionals, since it shows how you think.
+
+## Choosing projects
+
+| Keep | Drop |
+|=|5|5|
+| Work of the kind you want to do more of | Work you never want to do again |
+| A clear part of your own | "Took part in" |
+| Something finished, or honestly marked as a concept | Exercises from the first semester |
+| One surprise from another field | The fifth variation on the same thing |
+
+## By profession
+
+- **Photography:** series rather than single pictures, and one consistent style.
+- **Design and UX:** show sketches and rejected ideas as well, not just the shiny ending.
+- **Crafts:** before, during and after, with material and time needed.
+- **Text:** the headline and the first paragraph, plus a link to the rest.
+- **School and teacher training:** a piece of work and two sentences on what you learnt.
+
+Ask clients whether you may show the work, especially if it has not been published. Send it with a {cover-letter|cover letter} and link it in your {resume|resume} and {email-signature|email signature}.
+--- de
+## Ein Projekt in vier Zeilen
+
+*Aufgabe:* Die Bibliothek wollte samstags mehr Jugendliche anziehen.
+
+*Mein Anteil:* Konzept, Plakate und Leitsystem. Fotos: Ana Reyes.
+
+*Entscheidung:* Keine Bücher auf den Bildern. Wir zeigten das Sofa und die Steckdosen.
+
+*Ergebnis:* Samstags kamen nach drei Monaten rund 55 statt 20 Leute unter 18.
+
+Die dritte Zeile ist für Fachleute die spannendste, denn sie zeigt, wie du denkst.
+
+## Projekte auswählen
+
+| Behalten | Weglassen |
+|=|5|5|
+| Arbeiten, von denen du mehr machen willst | Arbeiten, die du nie wieder machen willst |
+| Dein Anteil ist klar | „Mitgewirkt an“ |
+| Fertig oder ehrlich als Konzept gekennzeichnet | Übungen aus dem ersten Semester |
+| Eine Überraschung aus einem anderen Gebiet | Die fünfte Variante desselben |
+
+## Mappe für die Hochschule
+
+Kunst- und Designhochschulen haben eigene Regeln zu Umfang, Format und Fristen, oft liegt die Abgabe Monate vor dem Studienbeginn. Meist wollen sie Skizzen, Versuche und eigene Themen sehen und keine perfekten Kopien. Nutz die Mappenberatung, sie ist kostenlos und zeigt dir, was dort zählt.
+
+## Rechte klären
+
+Frag Auftraggeber, ob du die Arbeit zeigen darfst, besonders vor der Veröffentlichung. Auch abgebildete Personen müssen einverstanden sein. Verschick das Portfolio mit dem {cover-letter|Anschreiben} und verlink es im {resume|Lebenslauf} und in der {email-signature|E-Mail-Signatur}.
+=== pitch-deck
+--- en
+## Titles that carry the message
+
+| Heading | Sentence |
+|=|3|7|
+| Problem | Small clinics lose nine hours a week on the phone |
+| Solution | Patients book by themselves, even without an app |
+| Market | 4,200 clinics in our region, 60 a month for each |
+| Traction | 38 clinics pay, two have left since the start |
+| Team | We ran a clinic for eight years |
+| Ask | 400,000 to reach 300 clinics by the end of 2028 |
+
+Read only the right column. It tells the whole story, and investors who skim read exactly that.
+
+## The market from the bottom up
+
+Take the number of customers you could really reach, multiply it by what they pay in a year. 4,200 clinics times 720 is about 3 million a year. This is smaller than a figure from a market study, and more credible. Then say what comes next: the neighbouring region, a second product.
+
+## The ten questions you will be asked
+
+What if a large company copies it? How do you win a customer, and what does it cost? Why now? What do customers use today? Who has left and why? What will the money be spent on? When will you need more? Who owns how much? What is the greatest danger? What do you do if we say no?
+
+Prepare a slide for each and keep them behind the last one. The figures come from the {cash-flow|cash flow forecast}, details from the {business-plan|business plan}. For the first email, a {one-pager|one-pager} is enough.
+--- de
+## Titel, die die Botschaft tragen
+
+| Überschrift | Satz |
+|=|3|7|
+| Problem | Kleine Praxen verlieren neun Stunden pro Woche am Telefon |
+| Lösung | Patienten buchen selbst, auch ohne App |
+| Markt | 4.200 Praxen in unserer Region, je 60 € im Monat |
+| Stand | 38 Praxen zahlen, zwei sind bisher abgesprungen |
+| Team | Wir haben acht Jahre lang eine Praxis geführt |
+| Bedarf | 400.000 €, um bis Ende 2028 auf 300 Praxen zu wachsen |
+
+Lies nur die rechte Spalte. Sie erzählt die ganze Geschichte, und genau so lesen eilige Investoren.
+
+## Den Markt von unten rechnen
+
+Nimm die Kunden, die du wirklich erreichen kannst, mal das, was sie im Jahr zahlen. 4.200 Praxen mal 720 € sind rund 3 Millionen Euro. Das ist weniger als in jeder Marktstudie und dafür glaubwürdig. Sag dann, was danach kommt.
+
+## Fragen, die sicher kommen
+
+Was, wenn ein Großer es nachmacht? Was kostet es, einen Kunden zu gewinnen? Warum gerade jetzt? Was nutzen Kunden heute? Wer ist gegangen und warum? Wofür gebt ihr das Geld aus? Wem gehört wie viel? Was ist die größte Gefahr?
+
+Bereite zu jeder eine Folie vor und leg sie hinter die letzte.
+
+## Wer kommt infrage?
+
+Business Angels für die erste Runde, danach Fonds. Daneben gibt es Förderung, etwa EXIST für Gründungen aus Hochschulen. Zahlen liefert der {cash-flow|Liquiditätsplan}, Einzelheiten der {business-plan|Businessplan}. Für die erste Mail reicht ein {one-pager|One-Pager}.
+=== timeline
+--- en
+## Which slide for which purpose?
+
+| You want to show | Slide |
+|=|6|4|
+| How a project runs from start to finish | Horizontal with milestones |
+| What is planned for each quarter | Roadmap with lanes |
+| How a company or a person came to be | Vertical history |
+| Exact durations and dependencies | {gantt-chart|Gantt chart} instead |
+
+## Choosing the events
+
+1. Write down everything that happened or will happen.
+2. Cross out what would not be missed by the audience.
+3. Give each event a verb: "First shop opens" rather than "Shop".
+4. Keep the distances true to time if they are part of the message. If not, space them evenly and write the year in bold.
+5. Mark today on it. Everyone looks for it first.
+
+## Roadmaps that do not turn into promises
+
+| Column | How certain |
+|=|3|7|
+| Now | We are working on it |
+| Next | Decided, date may move by weeks |
+| Later | Direction, may still change |
+
+Say this aloud when you present it. Customers remember a date for years, but not the small print beneath it.
+
+## In class
+
+Pupils can place ten events from a chapter in the right order and give a reason for each gap. For a biography, let them choose five turning points and write what would have happened otherwise. The finished slide fits into the {school-presentation|school presentation}.
+--- de
+## Welche Folie wofür?
+
+| Du willst zeigen | Folie |
+|=|6|4|
+| Wie ein Projekt von Anfang bis Ende läuft | Waagerecht mit Meilensteinen |
+| Was in jedem Quartal geplant ist | Roadmap mit Bahnen |
+| Wie eine Firma oder Person wurde, was sie ist | Senkrechte Chronik |
+| Genaue Dauer und Abhängigkeiten | Besser das {gantt-chart|Gantt-Diagramm} |
+
+## Ereignisse auswählen
+
+1. Schreib alles auf, was war oder kommt.
+2. Streich, was niemand vermissen würde.
+3. Gib jedem Ereignis ein Verb: „Erster Laden öffnet“ statt „Laden“.
+4. Halte die Abstände maßstäblich, wenn sie etwas aussagen. Sonst verteil sie gleichmäßig und schreib das Jahr fett.
+5. Markiere heute. Danach suchen alle zuerst.
+
+## Roadmap ohne falsche Versprechen
+
+| Spalte | Wie sicher |
+|=|3|7|
+| Jetzt | Daran arbeiten wir |
+| Als Nächstes | Beschlossen, kann sich um Wochen verschieben |
+| Später | Richtung, kann sich noch ändern |
+
+Sag das beim Vorstellen laut dazu. Kunden merken sich ein Datum jahrelang, das Kleingedruckte nicht.
+
+## Im Unterricht
+
+Lass zehn Ereignisse aus einem Kapitel ordnen und jeden Abstand begründen. Bei einer Biografie wählen die Kinder fünf Wendepunkte und schreiben dazu, was sonst geschehen wäre. In Geschichte lohnt sich eine zweite Linie darunter: Was passierte zur selben Zeit anderswo? Die fertige Folie passt ins {school-presentation|Referat}.
+=== school-presentation
+--- en
+## From topic to question
+
+| Topic | Question for a talk |
+|=|4|6|
+| Volcanoes | Why do people live next to a volcano? |
+| The Romans | How did a letter get from Rome to London? |
+| Whales | How does a whale sleep without drowning? |
+| Recycling | What happens to a yoghurt pot after the bin? |
+
+A question gives you a beginning, a thread and an ending: the answer.
+
+## One week, a little every day
+
+1. **Day 1:** find the question, collect three sources.
+2. **Day 2:** read and note key words, not sentences.
+3. **Day 3:** decide on three points and cut the rest.
+4. **Day 4:** build the slides, one picture on each.
+5. **Day 5:** write cue cards, five words per slide.
+6. **Day 6:** practise aloud twice with a clock, once in front of someone.
+7. **Day 7:** pack a USB stick and also send the file to yourself.
+
+## If you are nervous
+
+Everyone is. Breathe out slowly before you begin. Look at three friendly faces in different corners. If you lose the thread, say: "I will look at my notes for a moment." Nobody minds. If you do not know the answer to a question, say so and promise to find out.
+
+## Pictures and sources
+
+Write the website under each picture. For school this is part of the mark. The order of arguments can be prepared with the {essay-outline|essay outline}, ideas with the {mind-map|mind map}, and a book is presented with the {book-review|book review}.
+--- de
+## Vom Thema zur Frage
+
+| Thema | Frage für das Referat |
+|=|4|6|
+| Vulkane | Warum wohnen Menschen neben einem Vulkan? |
+| Die Römer | Wie kam ein Brief von Rom nach Köln? |
+| Wale | Wie schläft ein Wal, ohne zu ertrinken? |
+| Recycling | Was passiert mit dem Joghurtbecher nach der Tonne? |
+
+Eine Frage gibt dir Anfang, roten Faden und Schluss, nämlich die Antwort.
+
+## Eine Woche, jeden Tag ein bisschen
+
+1. **Tag 1:** Frage finden, drei Quellen sammeln.
+2. **Tag 2:** lesen und Stichwörter notieren, keine Sätze.
+3. **Tag 3:** drei Punkte auswählen, den Rest streichen.
+4. **Tag 4:** Folien bauen, je ein Bild.
+5. **Tag 5:** Karteikarten schreiben, fünf Wörter pro Folie.
+6. **Tag 6:** zweimal laut mit Uhr üben, einmal vor jemandem.
+7. **Tag 7:** auf den USB-Stick und zusätzlich an dich selbst schicken.
+
+## Worauf Lehrkräfte meist achten
+
+- Ist die Frage beantwortet?
+- Sprichst du frei oder liest du ab?
+- Sind Fachwörter erklärt?
+- Passen Bilder und Text zusammen?
+- Sind die Quellen angegeben?
+
+Frag vorher nach dem Bewertungsbogen, viele teilen ihn aus.
+
+## Gegen das Lampenfieber
+
+Atme langsam aus, bevor du beginnst, und such drei freundliche Gesichter in verschiedenen Ecken. Verlierst du den Faden, sag: „Ich schaue kurz auf meine Karte.“ Das stört niemanden. Ideen sammelst du mit der {mind-map|Mindmap}, Argumente ordnest du mit der {essay-outline|Gliederung}, ein Buch stellst du mit der {book-review|Buchvorstellung} vor.
+=== lesson-plan
+--- en
+## Goals you can see
+
+| Cannot be checked | Can be checked in the last five minutes |
+|=|4|6|
+| Pupils understand fractions | Pupils put 1/2, 2/3 and 3/8 in order and explain why |
+| Pupils learn about the Vikings | Pupils name two reasons for the voyages, with a source for each |
+| Pupils practise the past tense | Pupils tell a partner five things about last weekend |
+
+## A lesson of 45 minutes
+
+| Minutes | Phase | What for |
+|=|2|3|5|
+| 0 to 5 | Start with a riddle or a picture | Everyone wants to know the answer |
+| 5 to 15 | New material | One idea, two examples |
+| 15 to 32 | Pupils work, alone or in pairs | This is where learning happens |
+| 32 to 40 | Compare, clear up mistakes | Good mistakes are gold |
+| 40 to 45 | Exit question on a slip of paper | You know where to start tomorrow |
+
+## Plan B
+
+Write down what you leave out if time runs short, and what follows if everyone is finished early. Do the same for the technology: what if the projector fails?
+
+## Three levels without three plans
+
+Give everyone the same task but different help. Some receive a worked example, some a hint card and some a harder last question. That takes ten minutes to prepare rather than an hour.
+
+Tools for the lesson: {venn-diagram|Venn diagram} for comparing, {comic-strip|comic strip} for retelling, {bingo|bingo} for vocabulary and the {gradebook|gradebook} for results.
+--- de
+## Lernziele, die man sehen kann
+
+| Nicht überprüfbar | In den letzten fünf Minuten überprüfbar |
+|=|4|6|
+| Die Kinder verstehen Brüche | Die Kinder ordnen 1/2, 2/3 und 3/8 und begründen die Reihenfolge |
+| Die Klasse lernt die Wikinger kennen | Alle nennen zwei Gründe für die Fahrten und je eine Quelle |
+| Wir üben das Perfekt | Jede Person erzählt fünf Dinge vom Wochenende |
+
+## Eine Stunde mit 45 Minuten
+
+| Minuten | Phase | Wozu |
+|=|2|3|5|
+| 0 bis 5 | Einstieg mit Rätsel oder Bild | Alle wollen die Antwort wissen |
+| 5 bis 15 | Erarbeitung | Ein Gedanke, zwei Beispiele |
+| 15 bis 32 | Üben, allein oder zu zweit | Hier wird gelernt |
+| 32 bis 40 | Sicherung | Fehler klären, Ergebnis festhalten |
+| 40 bis 45 | Frage auf einem Zettel | Du weißt, wo du morgen anfängst |
+
+## Für den Unterrichtsbesuch
+
+Zum Verlaufsplan kommen Lerngruppe, Sachanalyse, didaktische Begründung und Lernziele. Wie ausführlich, schreibt dein Studienseminar vor. Schreib zu jeder Phase einen Satz „Ich habe mich dafür entschieden, weil …“. Danach wird im Gespräch zuerst gefragt.
+
+## Drei Niveaus ohne drei Pläne
+
+Alle bekommen dieselbe Aufgabe, aber andere Hilfen: ein gelöstes Beispiel, eine Tippkarte oder eine schwerere letzte Frage. Notiere außerdem, was du weglässt, wenn die Zeit nicht reicht.
+
+Material für die Stunde: {venn-diagram|Venn-Diagramm} zum Vergleichen, {comic-strip|Comic} zum Nacherzählen, {bingo|Bingo} für Vokabeln, {gradebook|Notentabelle} für Ergebnisse.
+=== book-review
+--- en
+## From "I liked it" to a reason
+
+| Feeling | Look for | Sentence |
+|=|2|3|5|
+| Exciting | Where did you read on? | Each chapter ends with a door that opens |
+| Boring | Where did you put it down? | For 40 pages the hero only thinks |
+| Funny | Which line did you read aloud? | The parrot comments on every argument |
+| Sad | Which scene stayed with you? | He sets the table for two although she is gone |
+
+## A plan in five paragraphs
+
+1. One sentence that makes people curious, without the plot.
+2. Who, where, when, and the problem.
+3. What the author does well, with a short quotation and page number.
+4. What does not work so well, also with an example.
+5. For whom is the book right, and what does it resemble?
+
+## No spoilers
+
+A rule of thumb: you may reveal what the back cover reveals and what happens in the first third. If you have to write about the end for school, put a warning in front of it.
+
+## Reading so that writing is easy
+
+Stick a small note on a page whenever something surprises you. After the last page, write three sentences at once, before you look at what others say. By the next morning half of it is gone.
+
+A {bookmark|bookmark} with a reading log helps you keep track. If you present the book in front of the class, choose three slides from the {school-presentation|school presentation}. Longer texts grow from the {essay-outline|essay outline}.
+--- de
+## Von „hat mir gefallen“ zum Grund
+
+| Gefühl | Wonach du suchst | Satz |
+|=|2|3|5|
+| Spannend | Wo hast du weitergelesen? | Jedes Kapitel endet mit einer Tür, die aufgeht |
+| Langweilig | Wo hast du es weggelegt? | 40 Seiten lang denkt der Held nur nach |
+| Lustig | Welche Zeile hast du vorgelesen? | Der Papagei kommentiert jeden Streit |
+| Traurig | Welche Szene blieb hängen? | Er deckt für zwei, obwohl sie fort ist |
+
+## Buchvorstellung in zehn Minuten
+
+| Minute | Inhalt |
+|=|2|8|
+| 0 bis 1 | Buch zeigen, Satz oder Gegenstand, der neugierig macht |
+| 1 bis 2 | Titel, Autorin oder Autor, zwei Sätze zum Leben |
+| 2 bis 5 | Hauptfiguren und Handlung bis zum Wendepunkt |
+| 5 bis 8 | Vorlesen, etwa eine Seite, vorher geübt |
+| 8 bis 10 | Deine Meinung mit Begründung, Fragen |
+
+Such eine Stelle zum Vorlesen, die an einem spannenden Punkt aufhört. Markiere Pausen mit Bleistift und lies langsamer, als es sich richtig anfühlt.
+
+## Was du nicht verraten darfst
+
+Erlaubt ist, was auf dem Buchrücken steht und was im ersten Drittel passiert. Auf die Frage „Und wie geht es aus?“ antwortest du: „Lies es.“
+
+## Lesen, damit das Schreiben leicht wird
+
+Kleb einen Zettel auf jede Seite, die dich überrascht. Schreib nach der letzten Seite sofort drei Sätze auf. Ein {bookmark|Lesezeichen} mit Leseliste hilft dabei. Folien findest du beim {school-presentation|Referat}, die Ordnung für längere Texte bei der {essay-outline|Gliederung}.
+=== certificate
+--- en
+## Wording that people keep
+
+| Occasion | Line |
+|=|3|7|
+| Volunteer | For 112 hours at the food bank, always with the radio on |
+| Sports day | Third place in the long jump, 3.42 metres, in new shoes |
+| Course | Successfully completed the course "Bookkeeping basics", 24 hours, 4 to 20 May 2027 |
+| Colleague | For ten years in which no visitor left without a coffee |
+| Child | For learning to swim, although the water was cold |
+
+For courses, add content, length and date. Then it can be attached to an application. For everything else, the more specific the better.
+
+## Making it look valuable
+
+1. Use cream-coloured paper of 160 g/m² or more.
+2. Print one test page and check that the name sits in the middle.
+3. Long names need a smaller size, so test the longest one first.
+4. Sign with a fountain pen or fineliner in blue. It shows that it is the original.
+5. Add a seal from a stationery shop or an embossing stamp if you like.
+6. Hand it over in a folder or a frame, not in a plastic sleeve.
+
+## Many at once
+
+For thirty participants, connect a list of names in Word through Mailings, Start Mail Merge. Check the spelling with the {attendance-sheet|attendance sheet}. Hand them over one at a time and say one sentence about each person. That moment counts for more than the paper. A personal {thank-you-letter|thank-you letter} goes well with it, or a {gift-certificate|gift certificate}.
+--- de
+## Texte, die man aufhebt
+
+| Anlass | Zeile |
+|=|3|7|
+| Ehrenamt | Für 112 Stunden bei der Tafel, immer mit guter Laune |
+| Sportfest | Dritter Platz im Weitsprung, 3,42 Meter, in neuen Schuhen |
+| Kurs | Hat am Kurs „Buchführung für Einsteiger“ teilgenommen, 24 Stunden, 4. bis 20. Mai 2027 |
+| Kollegin | Für zehn Jahre, in denen kein Gast ohne Kaffee ging |
+| Kind | Fürs Schwimmenlernen, obwohl das Wasser kalt war |
+
+Bei Kursen gehören Inhalt, Umfang und Zeitraum dazu, dann taugt die Bescheinigung für eine Bewerbung.
+
+## Damit sie wertvoll aussieht
+
+1. Cremefarbenes Papier ab 160 g/m² nehmen.
+2. Eine Probe drucken und prüfen, ob der Name in der Mitte sitzt.
+3. Mit dem längsten Namen testen.
+4. Mit Füller oder Fineliner in Blau unterschreiben.
+5. In einer Mappe oder im Rahmen überreichen.
+
+## Vorsicht mit Titeln
+
+Schreib nur, was stimmt. Wörter wie „staatlich anerkannt“, „geprüft“ oder „Meister“ erwecken den Eindruck eines amtlichen Abschlusses und können Ärger bringen. Für private Kurse sind „Teilnahmebescheinigung“ oder „Zertifikat“ mit deinem Namen als Veranstalter richtig.
+
+## Viele auf einmal
+
+Bei dreißig Namen verbindest du in Word unter Sendungen eine Liste mit dem Dokument. Die Schreibweise prüfst du mit der {attendance-sheet|Anwesenheitsliste}. Sag beim Überreichen einen Satz zu jeder Person, das zählt mehr als das Papier. Dazu passen ein {thank-you-letter|Dankschreiben} oder ein {gift-certificate|Gutschein}.
+=== attendance-sheet
+--- en
+## Only the columns you need
+
+| Occasion | Columns |
+|=|3|7|
+| Course over several weeks | Name, one column per date, tick or initials |
+| Meeting | Name, organisation, signature |
+| Safety briefing | Name, signature, plus topic, date and instructor at the top |
+| Open event | Number of people, no names |
+| Volunteers | Name, arrived, left, for the hours |
+
+For an open day, a tally is often enough. Names you never collected cannot get lost.
+
+## A queue that moves
+
+1. Print the list in alphabetical order and in large type.
+2. For more than thirty people, split it: A to K, L to Z, with two signs.
+3. Leave five empty lines at the end for guests.
+4. Give one person the job of greeting people and pointing to the line.
+5. After fifteen minutes, collect the list and note late arrivals yourself.
+
+## After the event
+
+Count, note the number at the top and compare it with the registrations. If a quarter regularly stays away, you can invite more people next time or send a reminder the day before. Keep lists that prove something, such as training or funding, for as long as the rules say. Shred the others after a few weeks.
+
+To go with it, print the {name-tags|name tags} from the same list, and use it afterwards for the {certificate|certificates}. Decisions are recorded in the {meeting-minutes|minutes}.
+--- de
+## Nur die Spalten, die du brauchst
+
+| Anlass | Spalten |
+|=|3|7|
+| Kurs über mehrere Wochen | Name, je Termin eine Spalte mit Kürzel |
+| Besprechung | Name, Organisation, Unterschrift |
+| Unterweisung | Name, Unterschrift, oben Thema, Datum und unterweisende Person |
+| Mitgliederversammlung | Name, stimmberechtigt ja oder nein, Unterschrift |
+| Offene Veranstaltung | Nur die Anzahl, keine Namen |
+
+Namen, die du nie erhoben hast, können auch nicht verloren gehen.
+
+## Eine Schlange, die vorankommt
+
+1. Liste alphabetisch und groß drucken.
+2. Ab dreißig Leuten teilen: A bis K und L bis Z, mit zwei Schildern.
+3. Fünf leere Zeilen für spontane Gäste lassen.
+4. Eine Person begrüßt und zeigt auf die richtige Zeile.
+5. Nach fünfzehn Minuten einsammeln und Nachzügler selbst eintragen.
+
+## Wie lange aufheben?
+
+Solange der Zweck es verlangt. Fördergeber nennen die Frist im Bescheid, oft sind es mehrere Jahre. Nachweise über Unterweisungen behältst du mindestens bis zur nächsten, besser länger, weil sie nach einem Unfall gefragt sind. Bei Vereinen gehört die Liste zum {meeting-minutes|Protokoll}, weil sie die Beschlussfähigkeit belegt. Alles andere kommt nach ein paar Wochen in den Aktenvernichter.
+
+Aus derselben Liste druckst du {name-tags|Namensschilder} und später {certificate|Teilnahmebescheinigungen}.
+
+src: Art. 5 DSGVO: Grundsätze der Verarbeitung | https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32016R0679
+=== gradebook
+--- en
+## How weighting works, step by step
+
+Mia has tests 78, 84 and 90, homework 95 and 85, participation 80. The weights are 60, 25 and 15 percent.
+
+| Area | Average | Weight | Points |
+|=|3|2|2|2|
+| Tests | 84 | 60% | 50.4 |
+| Homework | 90 | 25% | 22.5 |
+| Participation | 80 | 15% | 12.0 |
+| **Result** | | | **84.9** |
+
+A common mistake is to average all six figures. That gives 85.3, and homework would suddenly count as much as tests.
+
+## Fair rules, made clear at the start
+
+1. Tell the class the weights before the first test.
+2. Decide how missed tests are handled: made up, left out or counted as zero?
+3. Say whether the weakest result may be dropped.
+4. Explain where the limit is when someone lies between two grades.
+5. Show every pupil their own row halfway through the term.
+
+## Reading more than the grade
+
+- A row that falls steadily: talk before the next test, not after it.
+- Good homework and weak tests: does someone help too much at home, or is it nerves?
+- One test in which everybody is weak: the test or the lesson was the problem. Teach it again.
+
+Never project the table in front of the class. Notes on lessons belong in the {lesson-plan|lesson plan}, attendance on the {attendance-sheet|attendance sheet}.
+--- de
+## So funktioniert die Gewichtung
+
+Mia hat in Klassenarbeiten 2, 3 und 2, mündlich 2 und 1 und in Tests eine 3. Gewichtet wird mit 50, 40 und 10 Prozent.
+
+| Bereich | Schnitt | Gewicht | Anteil |
+|=|3|2|2|2|
+| Klassenarbeiten | 2,33 | 50 % | 1,17 |
+| Mündlich | 1,50 | 40 % | 0,60 |
+| Tests | 3,00 | 10 % | 0,30 |
+| **Ergebnis** | | | **2,07** |
+
+Wer einfach alle sechs Noten mittelt, bekommt 2,17. Dann zählt ein kleiner Test so viel wie eine Klassenarbeit.
+
+## Rechnen ist nicht alles
+
+Zeugnisnoten sind in Deutschland eine pädagogische Entscheidung und kein reines Rechenergebnis. Du darfst Entwicklung und Lernfortschritt berücksichtigen, musst es aber begründen können. Welche Gewichte erlaubt sind, regeln Schulgesetz, Verordnung und Fachkonferenz. Sie gehen jeder Tabelle vor.
+
+## Klare Regeln am Anfang
+
+1. Nenn der Klasse die Gewichte vor der ersten Arbeit.
+2. Leg fest, was bei versäumten Arbeiten gilt.
+3. Notiere mündliche Noten regelmäßig, etwa alle zwei Wochen, mit Datum.
+4. Sag jedem Kind zur Halbzeit, wo es steht.
+
+## Mehr lesen als die Note
+
+Fällt eine Zeile stetig, sprich vor der nächsten Arbeit mit dem Kind. Sind alle in einer Arbeit schwach, lag es an der Arbeit oder am Unterricht. Zeig die Tabelle nie der ganzen Klasse. Zur Stunde gehört der {lesson-plan|Verlaufsplan}, zur Anwesenheit die {attendance-sheet|Liste}.
+=== lined-paper
+--- en
+## Which ruling for whom?
+
+| Ruling | Suits |
+|=|3|7|
+| Helper lines | First letters, from about five to seven years |
+| Wide, 8.7 mm | Primary school, large handwriting, brush pens |
+| Medium, 7.1 mm | Secondary school and college |
+| Narrow, 6.4 mm | Small handwriting, long lecture notes |
+
+If letters often touch the line above, move to a wider ruling. If there is a lot of empty space, take a narrower one.
+
+## More than a writing pad
+
+- **Letter with straight lines:** put a printed page under thin white paper. The lines shine through and nobody sees them later.
+- **Handwriting practice:** write a sentence in the first line and let the child copy it three times. Praise the best word, not the worst.
+- **Music in the car:** two people write a story in turns, one line each, with only the last line visible.
+- **Diary for a year:** one line per day. Twelve pages are enough.
+
+## Paper and printer
+
+Use at least 80 g/m², or 90 to 100 g/m² for fountain pens, so nothing shows through. Print the lines in "draft" quality to save ink. For a pad, stack fifty sheets, clamp them between two boards and brush the edge twice with bookbinding glue.
+
+For maths and drawings take {graph-paper|graph paper}, for lectures the {cornell-notes|Cornell notes}.
+--- de
+## Welche Lineatur für wen?
+
+| Lineatur | Passt zu |
+|=|3|7|
+| Hilfslinien | Erste Buchstaben, Vorschule und 1. Klasse |
+| Weit | Grundschule, große Handschrift, Pinselstifte |
+| Mittel | Ab etwa der 5. Klasse |
+| Eng | Kleine Schrift, lange Mitschriften |
+
+In Schulen heißen die Lineaturen nach der Klassenstufe 1, 2, 3 und 4. Verlangt die Lehrkraft eine bestimmte, richte dich danach, denn die Abstände sind genormt. Zum Üben zu Hause ist das nicht so wichtig.
+
+## Mehr als ein Schreibblock
+
+- **Gerade Zeilen auf blankem Papier:** Leg eine gedruckte Seite unter dünnes Briefpapier. Die Linien scheinen durch, und später sieht sie niemand.
+- **Schönschrift üben:** Schreib einen Satz vor, das Kind schreibt ihn dreimal nach. Lob das beste Wort, nicht das schlechteste.
+- **Geschichten zu zweit:** Abwechselnd je eine Zeile, nur die letzte ist sichtbar.
+- **Tagebuch in einem Jahr:** eine Zeile pro Tag, zwölf Seiten genügen.
+
+## Papier und Drucker
+
+Nimm mindestens 80 g/m², für Füller besser 90 bis 100. Die Druckqualität „Entwurf“ spart Tinte. Für einen Block stapelst du fünfzig Blatt, klemmst sie zwischen zwei Bretter und streichst die Kante zweimal mit Buchbinderleim.
+
+Für Mathe und Skizzen gibt es {graph-paper|kariertes Papier}, für Vorlesungen die {cornell-notes|Cornell-Methode}.
+=== storyboard
+--- en
+## Shot sizes at a glance
+
+| Shot | You see | Tells the viewer |
+|=|2|4|4|
+| Wide | The whole place, people small | Where are we? |
+| Medium | From the waist up | What are they doing? |
+| Close | Face or hands | What do they feel? |
+| Detail | One object | This will matter |
+
+A scene that goes wide, medium, close nearly always works. Change the size with every cut, or it looks like a mistake.
+
+## A 30-second clip in nine frames
+
+1. Wide: rainy street, empty bakery.
+2. Detail: the sign says "Open".
+3. Medium: the baker looks at the clock.
+4. Close: her sigh.
+5. Detail: a wet child's hand on the door handle.
+6. Medium: the child counts coins.
+7. Close: two coins too few.
+8. Medium: the baker wraps up two rolls.
+9. Wide: both eat at the window, rain outside.
+
+There is no dialogue at all, and yet the story is clear.
+
+## Checking before you shoot
+
+- Read the sound column on its own. Does it make sense with eyes closed?
+- Add up the seconds. Most first drafts are twice as long as planned.
+- Mark all frames in the same place and film them one after another, whatever their order in the story.
+- Does the person look to the right in one frame and to the left in the next? Then viewers think they have turned round.
+
+For drawn stories with speech bubbles, use the {comic-strip|comic strip}. A plan for posting the finished clip is the {content-calendar|content calendar}.
+--- de
+## Einstellungsgrößen auf einen Blick
+
+| Einstellung | Man sieht | Sagt den Zuschauern |
+|=|2|4|4|
+| Totale | Den ganzen Ort, Menschen klein | Wo sind wir? |
+| Halbnah | Ab der Hüfte | Was tun sie? |
+| Nah | Gesicht oder Hände | Was fühlen sie? |
+| Detail | Einen Gegenstand | Das wird wichtig |
+
+Totale, halbnah, nah: Diese Folge klappt fast immer. Wechsle bei jedem Schnitt die Größe, sonst wirkt er wie ein Fehler.
+
+## 30 Sekunden in neun Bildern
+
+1. Totale: verregnete Straße, leere Bäckerei.
+2. Detail: Auf dem Schild steht „Geöffnet“.
+3. Halbnah: Die Bäckerin sieht auf die Uhr.
+4. Nah: Sie seufzt.
+5. Detail: Eine nasse Kinderhand an der Klinke.
+6. Halbnah: Das Kind zählt Münzen.
+7. Nah: Zwei fehlen.
+8. Halbnah: Die Bäckerin packt zwei Brötchen ein.
+9. Totale: Beide essen am Fenster, draußen regnet es.
+
+Kein einziger Satz wird gesprochen, und trotzdem ist alles klar.
+
+## Prüfen, bevor gedreht wird
+
+- Lies nur die Tonspalte. Versteht man es mit geschlossenen Augen?
+- Zähl die Sekunden zusammen. Erste Entwürfe sind meist doppelt so lang wie geplant.
+- Markiere alle Bilder am selben Ort und dreh sie nacheinander.
+- Schaut jemand erst nach rechts und dann nach links, wirkt es, als hätte er sich umgedreht.
+- Hast du eine Erlaubnis für den Ort, die Musik und alle, die zu sehen sind?
+
+Für gezeichnete Geschichten gibt es den {comic-strip|Comicstrip}, für die Veröffentlichung den {content-calendar|Redaktionsplan}.
+=== bingo
+--- en
+## Ideas for the blank card
+
+| Occasion | What goes in the boxes |
+|=|3|7|
+| Vocabulary | Translations. The teacher calls out the foreign word. |
+| Times tables | Results. "Seven times eight" is called out. |
+| Car journey | Red lorry, windmill, horse, bridge, caravan |
+| Wedding | Someone cries, first song, spilt wine, a child under the table |
+| Getting to know people | "Has a dog", "plays an instrument". A signature in each box. |
+| Winter walk | Tracks, icicle, robin, smoke from a chimney |
+
+Prepare about 35 terms for 25 boxes, so that every card turns out differently.
+
+## Playing it with a group
+
+1. Each player gets one card and a handful of markers.
+2. Shuffle the numbers, draw one, read it twice and put it aside.
+3. Agree beforehand on what wins: a row, the four corners or the full card.
+4. When someone calls "Bingo!", compare the numbers with the caller's sheet.
+5. Carry on for second and third place, so nobody has to stop early.
+
+## Adjusting the length
+
+With twenty people, one row is complete after roughly ten to fifteen minutes. If you want it quicker, play for the four corners. For a whole afternoon, start with a row and end with the full card. For older people, print the cards at 140% on larger paper.
+
+Small prizes: a {gift-certificate|gift certificate} for doing the dishes, a {bookmark|bookmark}, or a {certificate|certificate} for the loudest shout. For school, note the game in the {lesson-plan|lesson plan}.
+--- de
+## Ideen für die leere Karte
+
+| Anlass | Was in die Felder kommt |
+|=|3|7|
+| Vokabeln | Übersetzungen. Gerufen wird das fremde Wort. |
+| Einmaleins | Ergebnisse. Gerufen wird „sieben mal acht“. |
+| Autofahrt | Roter Lkw, Windrad, Pferd, Brücke, Wohnwagen |
+| Hochzeit | Jemand weint, erster Tanz, verschütteter Wein, Kind unter dem Tisch |
+| Kennenlernen | „Hat einen Hund“, „spielt ein Instrument“. In jedes Feld kommt eine Unterschrift. |
+| Besprechung | „Da bin ich ganz bei dir“, „Kannst du mal stummschalten?“ |
+
+Bereite etwa 35 Begriffe für 25 Felder vor, dann wird jede Karte anders.
+
+## So spielt ihr in der Gruppe
+
+1. Jede Person bekommt eine Karte und eine Handvoll Bohnen.
+2. Zahlen mischen, ziehen, zweimal vorlesen, weglegen.
+3. Vorher klären, was gewinnt: eine Reihe, die vier Ecken oder die ganze Karte.
+4. Ruft jemand „Bingo!“, vergleicht ihr mit dem Blatt der Spielleitung.
+5. Weiterspielen um Platz zwei und drei.
+
+## Gut zu wissen
+
+Dieses Bingo hat 75 Zahlen und fünf Spalten wie in den USA. In Deutschland und Großbritannien ist auch die Fassung mit 90 Zahlen verbreitet. Spielt ihr öffentlich um Geld oder wertvolle Preise gegen Einsatz, gilt das als Glücksspiel und braucht eine Erlaubnis. Ein Nachmittag mit kleinen Preisen ohne Einsatz ist unproblematisch.
+
+Als Preis eignen sich ein {gift-certificate|Gutschein} fürs Abwaschen, ein {bookmark|Lesezeichen} oder eine {certificate|Urkunde} für den lautesten Ruf.
+=== comic-strip
+--- en
+## Which page for which story?
+
+| Page | Good for |
+|=|3|7|
+| Six even panels | First comics, instructions, jokes |
+| Panels of different sizes | Large picture for the place, small ones for quick action |
+| Slanted frames | Chases, falls, quarrels |
+| Bubbles to cut out | Trying things out before anything is glued down |
+
+## A joke in four steps
+
+1. Someone wants something: the cat wants the fish.
+2. Something is in the way: a glass bowl.
+3. The cat has an idea: it fetches a straw.
+4. Surprise: the fish has a straw too and drinks the milk.
+
+If you have no idea for step four, ask: what would the other one do?
+
+## The language of bubbles
+
+| Shape | Means |
+|=|3|7|
+| Round with a tail | Speaking |
+| Cloud with small circles | Thinking |
+| Jagged | Shouting or a loudspeaker |
+| Dashed line | Whispering |
+| Box at the top | The narrator: "Meanwhile …" |
+
+Put no more than fifteen words into one bubble. Write first, then draw the bubble around the words.
+
+## Faces from five lines
+
+Practise with just eyebrows and mouth. Eyebrows down and mouth straight is angry, eyebrows up and mouth round is surprised, one eyebrow up is suspicious. That is enough for a whole comic.
+
+For film, use the {storyboard|storyboard}. A villain deserves a {wanted-poster|wanted poster}.
+--- de
+## Welche Seite für welche Geschichte?
+
+| Seite | Geeignet für |
+|=|3|7|
+| Sechs gleiche Bilder | Erste Comics, Anleitungen, Witze |
+| Verschieden große Bilder | Groß für den Ort, klein für schnelle Handlung |
+| Schräge Rahmen | Verfolgung, Sturz, Streit |
+| Sprechblasen zum Ausschneiden | Ausprobieren, bevor geklebt wird |
+
+## Ein Witz in vier Schritten
+
+1. Jemand will etwas: Die Katze will den Fisch.
+2. Etwas ist im Weg: das Glas.
+3. Die Katze hat eine Idee: Sie holt einen Strohhalm.
+4. Überraschung: Der Fisch hat auch einen und trinkt die Milch.
+
+Fällt dir für Schritt vier nichts ein, frag dich: Was würde der andere tun?
+
+## Die Sprache der Blasen
+
+| Form | Bedeutet |
+|=|3|7|
+| Rund mit Zipfel | Sprechen |
+| Wolke mit kleinen Kreisen | Denken |
+| Gezackt | Schreien oder Lautsprecher |
+| Gestrichelt | Flüstern |
+| Kasten am oberen Rand | Erzähler: „Inzwischen …“ |
+
+Höchstens fünfzehn Wörter pro Blase. Schreib zuerst und zeichne die Blase dann um den Text. Geräusche dürfen groß ins Bild: KRACH, PLITSCH, SEUFZ.
+
+## Gesichter aus fünf Strichen
+
+Üb nur mit Augenbrauen und Mund. Brauen nach unten und Mund gerade ist wütend, Brauen hoch und Mund rund ist überrascht, eine Braue hoch ist misstrauisch. Das reicht für einen ganzen Comic.
+
+Für Filme gibt es das {storyboard|Storyboard}. Ein Bösewicht bekommt ein {wanted-poster|Wanted-Plakat}.
+=== all-about-me
+--- en
+## Games with the finished pages
+
+1. **Who is it?** Read out three answers, the class guesses.
+2. **Find someone who …** likes the same food, has the same number of siblings, was born in the same month.
+3. **Two truths and a lie.** Each child adds one invented line at the bottom.
+4. **Interview.** Pairs fill in the page for each other and introduce their partner.
+5. **Time capsule.** Collect the pages in an envelope and open it on the last day of school.
+
+## Questions that lead further than favourite colours
+
+| Instead of | Ask |
+|=|4|6|
+| Favourite animal? | Which animal would you like to talk to, and about what? |
+| Hobbies? | What can you do that you could teach someone? |
+| What do you want to be? | What do you want to try before you are grown up? |
+| Best friend? | What makes someone a good friend? |
+
+These answers can be written by children who have few hobbies or have only just arrived. Nobody has to compare holidays.
+
+## For other groups
+
+- **New colleagues:** first job, favourite tool, how to help you on a bad day.
+- **Grandparents:** the same questions for the year when they were ten. Pages like these end up in the {family-tree|family tree} folder.
+- **Friendship book:** print one page for each guest at a {birthday-invitation|birthday party} and bind them with ribbon.
+- **Language classes:** ideal for practising "I like" and "I have".
+--- de
+## Spiele mit den fertigen Seiten
+
+1. **Wer ist das?** Drei Antworten vorlesen, die Klasse rät.
+2. **Finde jemanden, der …** dasselbe Essen mag oder im selben Monat Geburtstag hat.
+3. **Zwei Wahrheiten, eine Lüge.** Jedes Kind ergänzt eine erfundene Zeile.
+4. **Interview.** Zu zweit füllt ihr die Seite füreinander aus und stellt euch gegenseitig vor.
+5. **Zeitkapsel.** Alle Seiten in einen Umschlag und am letzten Schultag öffnen.
+
+## Fragen, die weiter führen als Lieblingsfarben
+
+| Statt | Frag |
+|=|4|6|
+| Lieblingstier? | Mit welchem Tier würdest du gern reden und worüber? |
+| Hobbys? | Was kannst du so gut, dass du es jemandem beibringen könntest? |
+| Was willst du werden? | Was willst du ausprobieren, bevor du erwachsen bist? |
+| Bester Freund? | Was macht jemanden zu einem guten Freund? |
+
+Darauf können auch Kinder antworten, die neu im Land sind oder keine teuren Hobbys haben.
+
+## Steckbrief für Tiere und berühmte Personen
+
+Im Unterricht heißt Steckbrief oft: ein Tier, eine Pflanze oder eine Person kurz vorstellen. Nimm dafür dieselben Felder und ändere sie. Beim Tier sind es Größe, Lebensraum, Nahrung, Feinde und eine Besonderheit, bei Personen Geburtsjahr, Beruf, Leistung und ein Satz, den sie gesagt haben. Quelle nicht vergessen.
+
+## Für andere Gruppen
+
+Großeltern füllen die Seite für das Jahr aus, in dem sie zehn waren. Das passt in die Mappe zum {family-tree|Stammbaum}. Oder jeder Gast einer {birthday-invitation|Geburtstagsfeier} bekommt eine Seite, und ihr bindet sie mit Schleife zum Freundebuch.
+=== annotated-bibliography
+--- en
+## One entry, taken apart
+
+| Step | Sentence |
+|=|2|8|
+| What it says | Harper followed 240 pupils for two years and compared two ways of learning vocabulary. |
+| How far to trust it | The sample is large, but all schools are in one city, and the author sells a course on the subject. |
+| What it is for | I use the results on long-term memory in my second section. |
+
+Three sentences, about 60 words. If more is asked for, add the method and compare the source with another on your list.
+
+## Verbs that say more than "says"
+
+The author **argues** (has an opinion), **shows** (has evidence), **claims** (has none, or you doubt it), **describes** (does not judge), **questions** (contradicts others). The right verb is half the evaluation.
+
+## Checking a source in five minutes
+
+1. Who wrote it, and what else has this person written?
+2. Where was it published, and was it reviewed by experts?
+3. How old is it, and does age matter in this field?
+4. Who paid for the research?
+5. Who quotes it? A search engine for scholarly articles shows you.
+
+## Turning it into the paper
+
+Sort the entries by argument instead of by alphabet and see where two sources disagree. That is where your own thought begins. Then fill in the {essay-outline|essay outline} and write in the {apa-paper|APA paper template}, which has the same spacing and indents.
+
+src: Purdue OWL: Annotated bibliographies | https://owl.purdue.edu/owl/general_writing/common_writing_assignments/annotated_bibliographies/index.html
+=== essay-outline
+--- en
+## From topic to thesis
+
+| Step | Example |
+|=|2|8|
+| Topic | Homework |
+| Question | Should primary schools do without homework? |
+| Answer | Yes, up to year four |
+| Because | It widens the gap between children with and without help at home |
+| **Thesis** | Primary schools should do without homework, because it rewards help at home rather than learning. |
+
+If nobody could disagree, it is a fact and not a thesis.
+
+## One paragraph, four jobs
+
+1. **Claim:** one sentence that supports the thesis.
+2. **Evidence:** a figure, an example, a quotation.
+3. **Explanation:** why this evidence proves the claim. Most students leave this out.
+4. **Link:** what follows from it for the thesis or the next paragraph.
+
+## Dealing with the other side
+
+Choose the strongest objection, not the silliest. State it fairly, as its supporters would. Then either show its limit ("this is true for older pupils, but …") or admit it and explain why your thesis still stands. This paragraph often decides between a good and a very good mark.
+
+## How to divide your time
+
+| Exam of 90 minutes | |
+|=|4|6|
+| 15 minutes | Read the question twice, collect ideas, outline |
+| 60 minutes | Write |
+| 15 minutes | Check the thesis, topic sentences, spelling |
+
+Ideas come more easily with a {mind-map|mind map}, comparisons with the {venn-diagram|Venn diagram}. The finished text goes into the {apa-paper|APA template} if your school asks for it.
+--- de
+## Vom Thema zur These
+
+| Schritt | Beispiel |
+|=|2|8|
+| Thema | Hausaufgaben |
+| Frage | Sollten Grundschulen auf Hausaufgaben verzichten? |
+| Antwort | Ja |
+| Weil | Sie den Abstand zwischen Kindern mit und ohne Hilfe zu Hause vergrößern |
+| **These** | Grundschulen sollten auf Hausaufgaben verzichten, weil sie Hilfe daheim belohnen und nicht das Lernen. |
+
+Kann niemand widersprechen, ist es eine Tatsache und keine These.
+
+## Reihenfolge der Argumente
+
+| Form | Aufbau |
+|=|3|7|
+| Linear | Vom schwächsten zum stärksten Argument der eigenen Seite |
+| Dialektisch, Sanduhr | Erst die Gegenseite vom stärksten zum schwächsten, dann die eigene vom schwächsten zum stärksten |
+| Dialektisch, im Wechsel | Auf jedes Gegenargument folgt sofort die Antwort |
+
+Die Sanduhr ist leichter zu schreiben, der Wechsel liest sich spannender.
+
+## Übergänge, die mehr können als „außerdem“
+
+- **Steigern:** Noch schwerer wiegt, dass …
+- **Einschränken:** Das gilt allerdings nur, solange …
+- **Widersprechen:** Dem steht entgegen, dass …
+- **Folgern:** Daraus ergibt sich, dass …
+
+## Zeitplan für 90 Minuten
+
+Fünfzehn Minuten für Aufgabe, Stoffsammlung und Gliederung, sechzig zum Schreiben, fünfzehn zum Prüfen. Lies zum Schluss nur These und erste Sätze aller Absätze. Ergeben sie zusammen einen Sinn, stimmt der Aufbau.
+
+Ideen sammelst du mit der {mind-map|Mindmap}. Größere Texte schreibst du in der {hausarbeit|Vorlage für Hausarbeiten}.
+=== birthday-invitation
+--- en
+## A children's party that ends without tears
+
+| Time | What |
+|=|2|8|
+| 2:30 pm | Arrive, open presents, or save them for later |
+| 3:00 pm | Cake while everyone is still calm |
+| 3:20 pm | Active game: treasure hunt with clues |
+| 4:10 pm | Quiet game: {bingo|bingo} or crafts |
+| 4:40 pm | Something savoury |
+| 5:00 pm | Pick-up, everyone takes something they have made |
+
+Two and a half hours are enough for children up to about eight. Older ones manage more and need less programme.
+
+## Lines for the invitation
+
+*Pirates:* Captain Ben is looking for a crew. Meeting point is the harbour in Mill Lane.
+
+*Sleepover:* Bring a sleeping bag, toothbrush and your best ghost story.
+
+*Fortieth:* Forty years, one garden, far too much potato salad. Come round.
+
+*Seventieth:* No speeches, no presents, only you. That is all I want.
+
+## What parents want to know
+
+Whether siblings may come along, whether they should stay, what children should wear, whether there will be animals or a pool, and what you should know about allergies. Add your number for the day itself.
+
+## Themes with material from here
+
+Detectives with {wanted-poster|wanted posters}, artists with {butterfly|butterflies} to colour, bakers with {cupcake|cupcake toppers}. Send the {thank-you-letter|thank-you letters} within a week, and let the child draw a picture on each.
+--- de
+## Ein Kindergeburtstag ohne Tränen
+
+| Zeit | Was |
+|=|2|8|
+| 14:30 | Ankommen, Geschenke auspacken |
+| 15:00 | Kuchen, solange alle noch ruhig sind |
+| 15:20 | Bewegung: Schatzsuche mit Hinweisen |
+| 16:10 | Ruhiges Spiel: {bingo|Bingo} oder Basteln |
+| 16:40 | Etwas Herzhaftes |
+| 17:00 | Abholen, alle nehmen etwas Selbstgemachtes mit |
+
+Zweieinhalb Stunden reichen für Kinder bis etwa acht Jahre.
+
+## Zeilen für die Einladung
+
+*Piraten:* Kapitän Ben sucht eine Mannschaft. Treffpunkt ist der Hafen im Mühlweg.
+
+*Übernachtung:* Bring Schlafsack, Zahnbürste und deine beste Gruselgeschichte mit.
+
+*Zum Vierzigsten:* Vierzig Jahre, ein Garten, viel zu viel Kartoffelsalat. Kommt vorbei.
+
+*Zum Siebzigsten:* Keine Reden, keine Geschenke, nur ihr. Mehr wünsche ich mir nicht.
+
+## Was Eltern wissen wollen
+
+Dürfen Geschwister mit? Sollen wir bleiben? Was soll das Kind anziehen? Gibt es Tiere oder einen Pool? Frag selbst nach Allergien, und lass dir für den Tag eine Telefonnummer geben. Fahrt ihr irgendwohin, klär vorher die Kindersitze.
+
+## Mottos mit Material von hier
+
+Detektive mit {wanted-poster|Wanted-Plakaten}, Künstler mit {butterfly|Schmetterlingen} zum Ausmalen, Bäcker mit {cupcake|Cupcake-Toppern}. Die {thank-you-letter|Dankeskarten} gehen innerhalb einer Woche raus, am besten mit einer Zeichnung des Kindes.
+=== save-the-date
+--- en
+## What goes on it and what stays off
+
+| On the card | Not yet |
+|=|5|5|
+| Names | Exact address |
+| Date with weekday | Times |
+| Town or region | Dress code |
+| "Invitation to follow" | Wishes for presents |
+| Website, if there is one | Reply date |
+
+## Wording for different occasions
+
+*Wedding:* We are getting married. Keep Saturday, 12 June 2027 free. Lakeside near York. Invitation to follow.
+
+*Company party:* Twenty years, one evening. Thursday, 16 September 2027, Leeds.
+
+*Family reunion:* All four generations, one long table. First weekend in August 2027.
+
+*Conference:* Two days for people who plan towns. 4 and 5 November 2027. Registration opens in May.
+
+## Before you send anything
+
+1. The venue is booked, in writing.
+2. The people without whom you would not celebrate have agreed to the date.
+3. You have checked school holidays, long weekends and large events in town. Otherwise hotel rooms cost twice as much.
+4. The guest list is settled. You cannot take anyone off it afterwards.
+
+## Paper or message?
+
+A message is fine and arrives at once. For older relatives, print a few cards on postcard-size paper with the {postcard|postcard template}. For hotels, name a block of rooms early on.
+
+After that it goes on with the {wedding-invitation|wedding invitation}. Addresses and replies are collected in the {wedding-planner|guest list}.
+--- de
+## Was darauf steht und was noch nicht
+
+| Auf die Karte | Noch nicht |
+|=|5|5|
+| Namen | Genaue Adresse |
+| Datum mit Wochentag | Uhrzeiten |
+| Ort oder Region | Kleiderordnung |
+| „Einladung folgt“ | Wünsche für Geschenke |
+| Website, falls vorhanden | Antwortfrist |
+
+## Texte für verschiedene Anlässe
+
+*Hochzeit:* Wir heiraten. Haltet euch Samstag, den 12. Juni 2027, frei. Am See bei Lindau. Die Einladung folgt.
+
+*Firmenfest:* Zwanzig Jahre, ein Abend. Donnerstag, 16. September 2027, Leipzig.
+
+*Familientreffen:* Vier Generationen, ein langer Tisch. Erstes Wochenende im August 2027.
+
+*Tagung:* Zwei Tage für Leute, die Städte planen. 4. und 5. November 2027. Anmeldung ab Mai.
+
+## Bevor etwas rausgeht
+
+1. Der Ort ist schriftlich gebucht.
+2. Die Menschen, ohne die ihr nicht feiern würdet, können an dem Tag.
+3. Ihr habt Schulferien der beteiligten Bundesländer, Brückentage und große Messen geprüft. Sonst kosten Zimmer das Doppelte.
+4. Die Gästeliste steht. Streichen könnt ihr danach niemanden mehr.
+5. Beim Standesamt habt ihr nach dem Termin gefragt. Verbindlich anmelden könnt ihr die Eheschließung meist erst sechs Monate vorher.
+
+## Karte oder Nachricht?
+
+Eine Nachricht ist völlig in Ordnung. Für ältere Verwandte druckt ihr einige Karten mit der {postcard|Postkartenvorlage}. Bittet ein Hotel früh um ein Zimmerkontingent.
+
+Danach folgt die {wedding-invitation|Hochzeitseinladung}. Adressen und Antworten sammelt ihr in der {wedding-planner|Gästeliste}.
+=== gift-certificate
+--- en
+## Promises that get redeemed
+
+| Ends up in a drawer | Gets redeemed |
+|=|4|6|
+| A spa day sometime | Sauna on Sunday, 7 February, I will pick you up at two |
+| Help in the garden | Three Saturdays in April, with my own spade |
+| Dinner together | Your favourite curry, cooked by me, before the end of March |
+| Babysitting | Four evenings, one week's notice is enough |
+
+A date or a deadline and a clear amount: that is the whole secret.
+
+## Ideas by person
+
+- **Parents:** sort and print their digital photos, an afternoon of help with the phone.
+- **Children:** stay up an hour longer, choose dinner, a whole day without "in a minute".
+- **Friends:** a drive to the seaside, a repaired bicycle, a playlist with a story for each song.
+- **Colleagues:** one shift swapped, no questions asked.
+
+## For small businesses
+
+1. Number every voucher and record the value, date and who bought it.
+2. State whether the remaining value stays valid and whether it can be paid out.
+3. Check the minimum validity in your country. In the US, federal law sets five years for most gift cards sold by shops, and some states go further.
+4. Stamp or emboss each one so that a copy can be recognised.
+5. Money from vouchers belongs to a service you still owe, so do not spend it all at once.
+
+Wrap it in a {box|box} or an {envelope|envelope} with a {gift-tags|gift tag}. Something to hold makes a piece of paper into a present.
+
+src: 15 U.S. Code § 1693l-1: Gift cards | https://www.law.cornell.edu/uscode/text/15/1693l-1
+--- de
+## Versprechen, die eingelöst werden
+
+| Landet in der Schublade | Wird eingelöst |
+|=|4|6|
+| Irgendwann ein Wellnesstag | Sauna am Sonntag, 7. Februar, ich hole dich um zwei ab |
+| Hilfe im Garten | Drei Samstage im April, mit eigenem Spaten |
+| Zusammen essen | Dein Lieblingscurry, von mir gekocht, bis Ende März |
+| Babysitten | Vier Abende, eine Woche vorher Bescheid sagen genügt |
+
+Ein Datum oder eine Frist und eine klare Menge, das ist das ganze Geheimnis.
+
+## Ideen nach Person
+
+- **Eltern:** Fotos sortieren und drucken, ein Nachmittag Hilfe mit dem Handy.
+- **Kinder:** eine Stunde länger aufbleiben, Essen aussuchen, ein Tag ohne „gleich“.
+- **Freunde:** Fahrt ans Meer, repariertes Fahrrad, Playlist mit einer Geschichte zu jedem Lied.
+
+## Gutscheine im Laden
+
+Ohne Angabe gilt ein gekaufter Gutschein drei Jahre, gerechnet ab dem Ende des Jahres, in dem er gekauft wurde. Ein Kauf im März 2027 gilt also bis Ende 2030. Kürzere Fristen im Kleingedruckten sind oft unwirksam. Bargeld kann man in der Regel nicht verlangen.
+
+Für kleine Betriebe:
+
+1. Jeden Gutschein nummerieren und mit Wert und Datum notieren.
+2. Dazuschreiben, dass ein Restwert erhalten bleibt.
+3. Bei Wertgutscheinen für verschiedene Leistungen und Steuersätze fällt die Umsatzsteuer erst beim Einlösen an, bei festgelegter Leistung schon beim Verkauf.
+
+Verpackt wird er in einer {box|Schachtel} oder einem {envelope|Umschlag} mit {gift-tags|Geschenkanhänger}.
+
+src: § 195 BGB: Regelmäßige Verjährungsfrist | https://www.gesetze-im-internet.de/bgb/__195.html
+src: § 199 BGB: Beginn der Verjährung | https://www.gesetze-im-internet.de/bgb/__199.html
+src: § 3 UStG: Gutscheine (Abs. 13 bis 15) | https://www.gesetze-im-internet.de/ustg_1980/__3.html
+=== funeral-program
+--- en
+## Four pages, folded once
+
+| Page | Content |
+|=|2|8|
+| 1 | Photo, name, dates, place and time of the service |
+| 2 | Order of service with music, readings and who speaks |
+| 3 | A life in about 200 words, perhaps a second photo |
+| 4 | Thanks, where you meet afterwards, donations instead of flowers |
+
+## Questions that lead to a life story
+
+- What could you always smell or hear in the kitchen?
+- What did they say when something went wrong?
+- What were they proud of without mentioning it?
+- What will be missing on Sundays?
+- Which song did they turn up?
+
+You do not have to tell everything. Three such answers show a person better than a list of dates.
+
+## Order of service, as an example
+
+Music while people arrive. Welcome. A reading. Memories from one or two people, three minutes each. A song together or a moment of silence. Words of farewell. Music on the way out. Tell the musicians and speakers the running time beforehand, because many chapels are booked by the half hour.
+
+## In these days
+
+Let someone else handle the printing and give them this file. A copy shop needs a few hours at most. Children may help by drawing a picture for the last page. If you cannot find words, use a poem or a line from a letter. It does not have to be perfect, only true.
+
+For the newspaper, use the {obituary|obituary}. For the weeks afterwards, a few lines from the {thank-you-letter|thank-you letter} are enough.
+--- de
+## Vier Seiten, einmal gefaltet
+
+| Seite | Inhalt |
+|=|2|8|
+| 1 | Foto, Name, Lebensdaten, Ort und Zeit der Feier |
+| 2 | Ablauf mit Musik, Texten und wer spricht |
+| 3 | Ein Leben in etwa 200 Wörtern |
+| 4 | Dank, wo ihr euch danach trefft, Spenden statt Blumen |
+
+## Fragen, die zu einer Lebensgeschichte führen
+
+- Wonach roch es in der Küche?
+- Was sagte sie oder er, wenn etwas schiefging?
+- Worauf war dieser Mensch stolz, ohne es zu erwähnen?
+- Was wird sonntags fehlen?
+- Welches Lied wurde lauter gedreht?
+
+Drei solche Antworten zeigen einen Menschen besser als eine Liste von Daten.
+
+## Kirchlich, weltlich oder beides?
+
+| | Kirchlich | Weltlich |
+|=|2|4|4|
+| **Leitung** | Pfarrerin oder Pfarrer | Trauerrednerin, Redner oder Familie |
+| **Texte** | Bibel, Gebete, Lieder aus dem Gesangbuch | Gedichte, Briefe, eigene Worte |
+| **Musik** | Mit der Gemeinde abstimmen | Frei wählbar |
+
+Fragt nach der Dauer. Viele Friedhofskapellen sind nur für etwa 30 Minuten gebucht. Zwei Erinnerungen von je drei Minuten passen hinein, vier nicht.
+
+## In diesen Tagen
+
+Lasst jemanden aus dem Freundeskreis drucken und gebt die Datei weiter. Kinder können ein Bild für die letzte Seite malen. Wenn die Worte fehlen, nehmt eine Zeile aus einem Brief. Es muss nicht perfekt sein, nur wahr.
+
+Für die Zeitung gibt es die {obituary|Traueranzeige}. Für die Wochen danach genügen wenige Zeilen aus dem {thank-you-letter|Dankschreiben}.
+=== obituary
+--- en
+## From facts to a life
+
+| Fact | Sentence with life in it |
+|=|3|7|
+| Worked as a teacher | For 34 years she taught half the town to read, and corrected the other half |
+| Loved gardening | His tomatoes were famous, and so were his complaints about the slugs |
+| Left three children | She leaves Ana, Tom and Mia, who all still fold towels the way she did |
+
+One sentence of this kind is enough. Humour is allowed if it suited the person.
+
+## Finding the right length
+
+| Where | Words | Costs |
+|=|3|2|5|
+| Newspaper, short notice | 40 to 80 | By line or by word, sometimes several hundred |
+| Newspaper, full obituary | 200 to 400 | Considerably more, ask first |
+| Website of the funeral home | Any length | Usually included |
+| Printed programme | About 200 | Only the paper |
+
+Many families print the short version and add the address of a memorial page.
+
+## Before it goes out
+
+1. Everyone mentioned has agreed, and nobody has been forgotten.
+2. Two people have checked date, time and place of the service.
+3. The home address is missing on purpose. Burglars read the papers as well.
+4. Donations: name of the organisation, purpose and how to give.
+5. The newspaper's deadline is known, usually one or two days before.
+
+## If the relationship was difficult
+
+You may leave things out. "He was not an easy man, and we will miss him" can be truer than a hymn of praise. The {funeral-program|funeral program} leads you through the service. Those who want to find ancestors later will thank you for full names in the {family-tree|family tree}.
+--- de
+## Von Tatsachen zu einem Leben
+
+| Tatsache | Satz, in dem Leben steckt |
+|=|3|7|
+| War Lehrerin | 34 Jahre lang hat sie der halben Stadt das Lesen beigebracht |
+| Liebte den Garten | Seine Tomaten waren berühmt, sein Ärger über die Schnecken auch |
+| Hinterlässt drei Kinder | Wir falten die Handtücher noch immer so wie sie |
+
+Ein solcher Satz genügt. Humor ist erlaubt, wenn er zu dem Menschen passte.
+
+## Sprüche oder eigene Worte?
+
+Ein Zitat gibt Halt, ein eigener Satz bleibt. Möglich ist beides: oben zwei Zeilen aus einem Lied oder Gedicht, unten ein eigener Gedanke. Achte bei Liedtexten lebender Künstler auf das Urheberrecht, eine kurze Zeile mit Namen ist meist unproblematisch.
+
+## Was es kostet
+
+Zeitungen rechnen nach Millimeterhöhe und Spalten oder nach festen Größen. Je nach Auflage können es einige Dutzend oder viele hundert Euro sein. Frag nach dem Preis, bevor du kürzt oder ergänzt. Ein Online-Gedenkportal ist oft dabei.
+
+## Bevor sie erscheint
+
+1. Alle Genannten sind einverstanden, niemand fehlt.
+2. Zwei Personen haben Datum, Uhrzeit und Ort geprüft.
+3. Die Wohnadresse fehlt mit Absicht, Einbrecher lesen mit. Nimm die Anschrift des Bestattungshauses.
+4. Bei Spenden: Organisation, Kontoverbindung und Kennwort.
+5. Der Anzeigenschluss ist bekannt, meist ein bis zwei Tage vorher.
+
+Sollen Gäste keine Beileidsbekundungen am Grab machen, schreib es freundlich dazu. Durch die Feier führt der {funeral-program|Ablaufplan}, die Danksagung entsteht mit dem {thank-you-letter|Dankschreiben}.
+=== menu
+--- en
+## Names that make people hungry
+
+| Plain | Better |
+|=|4|6|
+| Soup of the day | Pumpkin soup with roasted seeds |
+| Vegetarian option | Lentil bake with walnuts and thyme (v) |
+| Dessert | Warm apple cake, vanilla cream |
+| Symphony of the forest | Mushrooms on toast |
+
+Say what is on the plate and how it was cooked. The last example shows that less can be more, too.
+
+## A set menu without stress in the kitchen
+
+1. Cold starter that can stand ready an hour before.
+2. Main course from the oven, one large dish for everyone.
+3. Dessert made the day before.
+4. For vegetarians, not a poorer version but a dish everyone would like to try.
+5. Reckon with about 500 g of food per adult in total, a little less in summer.
+
+## Menu with prices for a café or a stall
+
+- Ten to twelve items on one page. If you want to add something, take something off.
+- Write prices without leader dots and not in a column of their own. Otherwise people read from cheap to expensive.
+- Mark the dish you earn most with by leaving space around it.
+- Reprint whenever something is crossed out. Two crossings-out look like bankruptcy.
+
+## Allergens
+
+Ask your suppliers for the data sheets and keep a list for every recipe. Do not guess, not even if a guest is in a hurry.
+
+It goes with the {wedding-invitation|wedding invitation} in the same style. For services rather than dishes, there is the {price-list|price list}. For labels at a buffet, cut up the {name-tags|name tags}.
+--- de
+## Namen, die hungrig machen
+
+| Trocken | Besser |
+|=|4|6|
+| Tagessuppe | Kürbissuppe mit gerösteten Kernen |
+| Vegetarisches Gericht | Linsenbraten mit Walnuss und Thymian (v) |
+| Dessert | Warmer Apfelkuchen mit Vanillesahne |
+| Symphonie des Waldes | Pilze auf Röstbrot |
+
+Sag, was auf dem Teller liegt und wie es zubereitet ist.
+
+## Ein Menü ohne Stress in der Küche
+
+1. Kalte Vorspeise, die eine Stunde vorher fertig steht.
+2. Hauptgang aus dem Ofen, eine große Form für alle.
+3. Nachtisch vom Vortag.
+4. Für Vegetarier ein Gericht, das alle probieren wollen.
+5. Rechne insgesamt mit etwa 500 g Essen pro Erwachsenem.
+
+## Speisekarte mit Preisen
+
+- Zehn bis zwölf Positionen auf einer Seite. Kommt etwas dazu, geht etwas weg.
+- Preise mit Umsatzsteuer und Bedienung angeben. Ein Verzeichnis mit den wesentlichen Speisen und Getränken gehört auch an den Eingang.
+- Bei Getränken steht die Menge dabei, zum Beispiel „0,3 l“.
+- Zusatzstoffe wie Farbstoff, Koffein oder Süßungsmittel kennzeichnest du mit Fußnoten.
+- Mindestens ein alkoholfreies Getränk darf nicht teurer sein als das billigste alkoholische, gerechnet auf dieselbe Menge.
+
+Allergene klärst du mit den Datenblättern deiner Lieferanten und nie nach Gefühl.
+
+Zur Hochzeit passt die Karte im Stil der {wedding-invitation|Einladung}. Für Dienstleistungen gibt es die {price-list|Preisliste}, für Schilder am Buffet schneidest du {name-tags|Namensschilder} zu.
+
+src: § 13 PAngV: Gaststätten | https://www.gesetze-im-internet.de/pangv_2022/__13.html
+src: § 6 GastG: Ausschank alkoholfreier Getränke | https://www.gesetze-im-internet.de/gastg/__6.html
+src: § 4 LMIDV: Kennzeichnung von Allergenen | https://www.gesetze-im-internet.de/lmidv/__4.html
+=== name-tags
+--- en
+## What goes on it for which event?
+
+| Event | Line 1 | Line 2 |
+|=|3|3|4|
+| Conference | Ana | Reyes, City of Leeds |
+| Class reunion | Kim | was called Lowe, sat by the window |
+| Workshop | Sam | would like to learn: sharpening knives |
+| Wedding | Grandpa Joe | taught the groom to swim |
+| Children's camp | Mia | group Fox (no surname outside the site) |
+
+The second line starts conversations. Think of a question that suits the occasion and print it in small letters: "Ask me about …".
+
+## Readable from two steps away
+
+1. First name at least 28 points, better 36.
+2. Dark letters on a light background.
+3. Capitals and small letters rather than capitals only.
+4. No more than two lines and a small logo.
+5. For lanyards, print both sides. They always turn round.
+
+## The registration table
+
+Set out the tags in alphabetical order by surname, in rows of ten. Have blank ones and a marker ready. Collect the holders in a basket at the exit, they can be used for years.
+
+## Also useful as
+
+Place cards for tables if you fold a strip along the top, signs for the buffet, luggage tags in a plastic sleeve, or labels for boxes when moving. For smaller things, the {address-labels|address labels} are the right size.
+
+Tick arrivals on the {attendance-sheet|attendance sheet}. Speakers will be pleased if the text matches their {professional-bio|short bio}.
+--- de
+## Was steht bei welchem Anlass darauf?
+
+| Anlass | Zeile 1 | Zeile 2 |
+|=|3|3|4|
+| Tagung | Ana | Reyes, Stadt Leipzig |
+| Klassentreffen | Kim | hieß früher Lohmann, saß am Fenster |
+| Workshop | Sam | möchte lernen: Messer schärfen |
+| Hochzeit | Opa Jochen | hat dem Bräutigam das Schwimmen beigebracht |
+| Ferienlager | Mia | Gruppe Fuchs (ohne Nachnamen unterwegs) |
+
+Die zweite Zeile bringt Menschen ins Gespräch. Überleg dir eine passende Frage und druck sie klein dazu: „Frag mich nach …“.
+
+## Lesbar aus zwei Schritten
+
+1. Vorname mindestens 28 Punkt, besser 36.
+2. Dunkle Schrift auf hellem Grund.
+3. Groß- und Kleinbuchstaben, nicht alles groß.
+4. Höchstens zwei Zeilen und ein kleines Logo.
+5. Bei Umhängebändern beide Seiten bedrucken, sie drehen sich immer um.
+
+## Du oder Sie?
+
+Druckst du nur Vornamen, duzen sich alle. Das passt zum Barcamp, nicht zu jeder Fachtagung. Akademische Titel gehören auf das Schild, wenn die Gäste sich so angemeldet haben. Bei öffentlichen Veranstaltungen lohnt der Hinweis, das Schild draußen abzunehmen.
+
+## Auch nützlich als
+
+Tischkarten, Schilder am Buffet, Kofferanhänger in einer Hülle oder Beschriftung für Umzugskisten. Für Kleineres passen die {address-labels|Adressetiketten}.
+
+Wer da ist, hakst du auf der {attendance-sheet|Anwesenheitsliste} ab. Für Vortragende übernimmst du den Text aus der {professional-bio|Kurzbiografie}.
+=== wanted-poster
+--- en
+## Reasons that make people laugh
+
+| Occasion | Wanted for |
+|=|3|7|
+| Birthday | Forty years of stealing the last biscuit |
+| Hen or stag party | Theft of a heart, in broad daylight |
+| Colleague leaving | Attempted escape after eleven years |
+| Children's party | Laughing during siesta |
+| Pet | Repeated disappearance of socks |
+
+Rewards that fit: one slice of cake, three hugs, unlimited coffee. Tease people about something they laugh at themselves. Weight, age and failed relationships are better left out.
+
+## A treasure hunt with five posters
+
+1. Hang the first poster at the front door. It shows a pirate and a riddle.
+2. On the back of each poster is the next clue.
+3. The children collect one letter at each station.
+4. Together they make a word that opens the treasure chest, for example a padlock with letters.
+5. At the end, take everyone's picture as a bandit. The print is their present to take home.
+
+## The right picture
+
+Stand the person in front of a light wall, light from the side, hat on, no smile. Turn the picture brown or black and white on the computer. If it is too dark when printed, raise the brightness by a fifth and try again.
+
+Only use photos of people who agree, and do not hang them up in public. It is meant to be fun, so please do not make posters about real accusations. If a pet has really disappeared, take the {missing-poster|missing poster}. More for the party: the {birthday-invitation|invitation} and the {bingo|bingo cards}.
+--- de
+## Gründe, über die alle lachen
+
+| Anlass | Gesucht wegen |
+|=|3|7|
+| Geburtstag | Vierzig Jahre Diebstahl des letzten Kekses |
+| Junggesellenabschied | Herzensraub am helllichten Tag |
+| Abschied aus der Firma | Fluchtversuch nach elf Jahren |
+| Kinderfest | Lachen während der Mittagsruhe |
+| Haustier | Wiederholtes Verschwindenlassen von Socken |
+
+Belohnungen, die passen: ein Stück Kuchen, drei Umarmungen, Kaffee ohne Ende. Neck Leute mit etwas, über das sie selbst lachen. Gewicht, Alter und gescheiterte Beziehungen lässt du weg.
+
+## Schatzsuche mit fünf Plakaten
+
+1. Das erste hängt an der Haustür, mit einem Piraten und einem Rätsel.
+2. Auf jeder Rückseite steht der nächste Hinweis.
+3. An jeder Station gibt es einen Buchstaben.
+4. Zusammen ergeben sie ein Wort, das die Truhe öffnet.
+5. Zum Schluss wird jedes Kind als Bandit fotografiert. Der Ausdruck ist das Mitgebsel.
+
+## Das richtige Bild
+
+Stell die Person vor eine helle Wand, Licht von der Seite, Hut auf, kein Lächeln. Färb das Bild am Computer braun oder schwarz-weiß. Wird der Druck zu dunkel, heb die Helligkeit um ein Fünftel an.
+
+Nimm nur Fotos von Leuten, die einverstanden sind, und häng sie nicht öffentlich auf. Plakate mit echten Vorwürfen gegen echte Menschen können strafbar sein, das ist Sache der Polizei. Ist wirklich ein Tier verschwunden, nimm das {missing-poster|Suchplakat}. Fürs Fest gibt es die {birthday-invitation|Einladung} und {bingo|Bingo}.
+=== christmas-wish-list
+--- en
+## Four boxes instead of an endless list
+
+| Box | Example |
+|=|4|6|
+| Something I want | A microscope |
+| Something I need | Warm gloves |
+| Something to wear or read | The next volume of the series |
+| Something we do together | A night in a tent, even in winter |
+
+Many families swear by this. Children learn to choose, and the last box is what they remember years later.
+
+## Keeping an overview as an adult
+
+1. Set a total, then divide it by people. Write it down in November.
+2. Collect ideas in a note on your phone all year round, with the size and the shop.
+3. Tick off: idea, bought, wrapped. The middle column is the one that lies.
+4. Tell grandparents and godparents one item each, so nothing is bought twice.
+5. Plan to finish by 15 December. After that you only pay for nerves.
+
+## Presents without shopping
+
+Four jars with a baking mix, a photo from this year in a {photo-frame|frame}, a {gift-certificate|gift certificate} for an evening of babysitting, a mixtape with explanations, a repaired favourite object.
+
+## With a group
+
+Draw names, and each person gives only one present. Agree on an amount and a theme, such as "second-hand only" or "begins with S". Those who are absent are drawn by someone who can send parcels.
+
+Before it is sent off, the wish list gets an {envelope|envelope}, and perhaps {santa-letter|a letter from Santa} comes back. The {gift-tags|gift tags} are quickly printed.
+--- de
+## Vier Felder statt einer endlosen Liste
+
+| Feld | Beispiel |
+|=|4|6|
+| Etwas, das ich mir wünsche | Ein Mikroskop |
+| Etwas, das ich brauche | Warme Handschuhe |
+| Etwas zum Lesen oder Anziehen | Der nächste Band der Reihe |
+| Etwas, das wir zusammen machen | Eine Nacht im Zelt, auch im Winter |
+
+Viele Familien schwören darauf. Kinder lernen auszuwählen, und an das letzte Feld erinnern sie sich noch nach Jahren.
+
+## Wunschzettel verschicken
+
+Mehrere Orte haben ein Weihnachtspostamt, darunter Himmelpfort in Brandenburg und Engelskirchen für das Christkind. Schreibt Absender und Rückporto-Hinweise so, wie es auf der Seite der Post steht, und werft den Brief früh ein, am besten im November. Dann kommt die Antwort vor Heiligabend.
+
+## Überblick für Erwachsene
+
+1. Leg im November eine Gesamtsumme fest und teil sie auf.
+2. Sammle das ganze Jahr Ideen im Handy, mit Größe und Laden.
+3. Hak ab: Idee, gekauft, verpackt. Die mittlere Spalte schwindelt gern.
+4. Nenn Großeltern und Paten je einen Wunsch, dann kommt nichts doppelt.
+5. Plan so, dass am 15. Dezember alles da ist.
+
+## Wichteln
+
+Zieht Namen, dann schenkt jede Person nur einmal. Einigt euch auf einen Betrag und ein Motto, etwa „nur gebraucht“ oder „beginnt mit S“.
+
+Der Wunschzettel bekommt einen {envelope|Umschlag}, und vielleicht kommt ein {santa-letter|Brief vom Weihnachtsmann} zurück. {gift-tags|Geschenkanhänger} sind schnell gedruckt.
+=== missing-poster
+--- en
+## The first 24 hours
+
+| When | What |
+|=|2|8|
+| First hour | Search house, garage, shed and under parked cars. Call calmly and listen. |
+| Hours 2 to 4 | Print this poster, ring the bells of the ten nearest houses, ask people to look in their sheds |
+| Same day | Shelters, vets, animal control, microchip register, local groups online |
+| Evening | Put something that smells of home outside the door. Go out again when it is quiet. |
+| Next morning | Twenty more posters, further away and at crossings |
+
+## How animals behave
+
+- **Indoor cats** usually hide close by and do not answer, even when they hear you. Search with a torch: eyes reflect.
+- **Outdoor cats** may be locked in somewhere. Ask neighbours who have just been on holiday.
+- **Dogs** often run far, and return to where they lost you. Leave a blanket there and check regularly.
+- **Frightened animals** must not be chased. Sit down, speak softly, do not look straight at them.
+
+## When someone calls
+
+1. Ask: where, when, in which direction, collar, special features?
+2. Have them send a photo.
+3. Go straight away, and take food and a carrier.
+4. Note every sighting on a map. After three or four a pattern appears.
+
+Anyone who demands money in advance or a code from your phone is a fraud. Do not give up too soon: animals have come home after weeks and even months.
+
+If you put flyers through letterboxes too, two fit on one page. The {wanted-poster|wanted poster} looks similar but is a joke for parties.
+--- de
+## Die ersten 24 Stunden
+
+| Wann | Was |
+|=|2|8|
+| Erste Stunde | Haus, Keller, Garage und unter Autos suchen. Ruhig rufen und lauschen. |
+| Stunde 2 bis 4 | Plakat drucken, bei den zehn nächsten Häusern klingeln, um einen Blick in den Schuppen bitten |
+| Am selben Tag | Tierheim, Tierarztpraxen, Polizei, Haustierregister, Gruppen im Internet |
+| Abends | Etwas mit vertrautem Geruch vor die Tür legen und noch einmal losgehen, wenn es still ist |
+| Nächster Morgen | Zwanzig weitere Plakate, weiter weg und an Kreuzungen |
+
+Bei TASSO und beim Deutschen Haustierregister FINDEFIX kannst du dein Tier kostenlos registrieren und als vermisst melden. Dafür brauchst du die Nummer des Chips.
+
+## So verhalten sich Tiere
+
+- **Wohnungskatzen** verstecken sich meist ganz in der Nähe und antworten nicht. Such mit der Taschenlampe, Augen leuchten.
+- **Freigänger** sind oft irgendwo eingesperrt. Frag Nachbarn, die gerade verreist waren.
+- **Hunde** laufen weit und kehren dorthin zurück, wo sie dich verloren haben. Leg dort eine Decke hin.
+- **Verängstigten Tieren** nie hinterherlaufen. Setz dich hin und sprich leise.
+
+## Wenn jemand anruft
+
+1. Frag nach Ort, Uhrzeit, Richtung, Halsband und Besonderheiten.
+2. Bitte um ein Foto.
+3. Fahr sofort los, mit Futter und Transportbox.
+4. Trag jede Sichtung in eine Karte ein.
+
+Wer vorab Geld oder einen Code von deinem Handy verlangt, betrügt. Gib nicht zu früh auf, manche Tiere kommen nach Wochen zurück. Läuft ein Hund an Straße oder Bahn, ruf die Polizei.
+
+src: TASSO: Haustierzentralregister | https://www.tasso.net/
+src: FINDEFIX: Haustierregister des Deutschen Tierschutzbundes | https://www.findefix.com/
+=== wedding-planner
+--- en
+## Where the money goes
+
+| Part | Share, roughly | At 15,000 |
+|=|4|3|3|
+| Food, drinks, venue | 45 to 50% | about 7,000 |
+| Clothes and rings | 15% | about 2,250 |
+| Photos | 10% | about 1,500 |
+| Music | 8% | about 1,200 |
+| Flowers and decoration | 8% | about 1,200 |
+| Paper, travel, small things | 5% | about 750 |
+| Reserve | 5 to 10% | about 1,100 |
+
+These are guides from experience, not a standard. If photos matter more to you than flowers, move the money.
+
+## The guest question
+
+Work out the price per head: food, drinks, cake, chair, card. At 90 each, ten more guests cost 900. That makes the discussion about distant cousins more honest. Expect one in six to one in ten to decline, more if people have to travel far.
+
+## Three decisions first
+
+1. How many guests, roughly?
+2. Which month, and is a Friday possible? It is often cheaper.
+3. What will still matter to you in ten years? Put the money there.
+
+## The last week
+
+- Give one person all phone numbers and the timetable, and switch off your own phones.
+- Put cash for tips in labelled envelopes.
+- Pack an emergency box: safety pins, plasters, headache tablets, white chalk for stains.
+- Eat something at noon. Many couples forget.
+
+Invitations are here: {save-the-date|save the date} and {wedding-invitation|wedding invitation}. The {menu|menu} matches them, and you will need the gift column for the {thank-you-letter|thank-you letters}.
+--- de
+## Wohin das Geld geht
+
+| Posten | Anteil, grob | Bei 15.000 € |
+|=|4|3|3|
+| Essen, Getränke, Ort | 45 bis 50 % | etwa 7.000 € |
+| Kleidung und Ringe | 15 % | etwa 2.250 € |
+| Fotos | 10 % | etwa 1.500 € |
+| Musik | 8 % | etwa 1.200 € |
+| Blumen und Dekoration | 8 % | etwa 1.200 € |
+| Papier, Fahrten, Kleinkram | 5 % | etwa 750 € |
+| Reserve | 5 bis 10 % | etwa 1.100 € |
+
+Das sind Erfahrungswerte und keine Norm. Sind euch Fotos wichtiger als Blumen, verschiebt das Geld.
+
+## Was das Standesamt braucht
+
+Anmelden könnt ihr die Eheschließung beim Standesamt eines eurer Wohnorte, frühestens sechs Monate vorher. Meist verlangt werden Ausweise, erweiterte Meldebescheinigung und ein beglaubigter Ausdruck aus dem Geburtenregister. Wer schon verheiratet war oder aus dem Ausland kommt, braucht mehr und sollte Monate früher fragen. Heiraten dürft ihr danach in jedem Standesamt in Deutschland.
+
+Trauzeugen sind seit 1998 nicht mehr Pflicht, aber bis zu zwei sind erlaubt.
+
+## Die Gästefrage
+
+Rechnet den Preis pro Kopf aus: Essen, Getränke, Kuchen, Stuhl, Karte. Bei 90 € kosten zehn Gäste mehr 900 €. Rechnet damit, dass etwa jeder zehnte absagt, bei weiter Anreise mehr.
+
+## Die letzte Woche
+
+- Eine Person bekommt alle Nummern und den Ablauf, eure Handys bleiben aus.
+- Trinkgeld in beschriftete Umschläge legen.
+- Notfallkiste packen: Sicherheitsnadeln, Pflaster, Kopfschmerztabletten.
+- Mittags etwas essen.
+
+Weiter geht es mit {save-the-date|Save the Date}, {wedding-invitation|Einladung} und {menu|Menükarte}.
+
+src: § 12 PStG: Anmeldung der Eheschließung | https://www.gesetze-im-internet.de/pstg/__12.html
+src: § 1312 BGB: Trauung | https://www.gesetze-im-internet.de/bgb/__1312.html
