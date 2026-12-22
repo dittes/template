@@ -1,0 +1,597 @@
+=== delivery-note
+cat: business
+pop: 76
+style: modern
+--- en
+slug: delivery-note-template
+title: Delivery Note Template (Packing Slip)
+kw: packing slip, delivery slip, dispatch note, goods received note, shipping document, delivery receipt, packing list goods
+desc: Free delivery note template for Word and PDF. List goods and quantities, have the delivery signed for and match it with the invoice.
+intro: The sheet that travels with the goods. It lists what is in the parcel, without prices, and leaves room for the recipient to confirm quantity and condition.
+tips:
+- Leave prices off. The person who opens the box is often not the one who may see them.
+- Use the same item names and order number as on the order and the invoice.
+- Show part deliveries clearly: ordered 20, delivered 12, still to come 8.
+- Ask for the name in capitals next to the signature. Nobody can read signatures.
+faq:
+? What is the difference between a delivery note and an invoice?
+! The delivery note says what arrived. The invoice says what it costs and when to pay.
+? Is a delivery note required by law?
+! In general no, for ordinary goods within one country. Special goods such as chemicals, alcohol or exports need their own papers.
+? What if something is missing or broken?
+! Write it on the note before you sign, keep a copy and take a photo of the packaging.
+doc:
+# Delivery note
+
+|~|1|1|
+| **From** // [Your company] // [Your address] // [Your phone or email] | **Delivery note no.** [Delivery note number=D-2027-014] // **Date** [Delivery date=18 January 2027] // **Order no.** [Order number] // **Customer no.** [Customer number] |
+
+**Deliver to**
+[Customer]
+[Delivery address]
+
+| Item | Description | Ordered | Delivered | To follow |
+|=|2|6|2|2|2|
+| 1 | [Item 1=Oak shelf board, 80 × 25 cm] | [Ordered 1=20] | [Delivered 1=12] | [To follow 1=8] |
+| 2 | [Item 2=Wall bracket, black] | [Ordered 2=40] | [Delivered 2=40] | [To follow 2=0] |
+| 3 | [Item 3] | [Ordered 3] | [Delivered 3] | [To follow 3] |
+| 4 | [Item 4] | [Ordered 4] | [Delivered 4] | [To follow 4] |
+| 5 | [Item 5] | [Ordered 5] | [Delivered 5] | [To follow 5] |
+
+Number of parcels: [Number of parcels] · Carrier: [Carrier]
+
+Notes: [Notes=Please keep dry. The rest follows in week 5.]
+
+## Received
+
+[ ] Complete and undamaged
+[ ] With these remarks: [Remarks on delivery]
+
+sign: Date, name in capitals | Signature of recipient
+--- de
+slug: lieferschein-vorlage
+title: Lieferschein Vorlage
+kw: Lieferschein Word, Lieferschein Muster, Packzettel, Warenbegleitschein, Lieferschein ohne Preise, Empfangsbestätigung Ware, Lieferschein Kleinunternehmer
+desc: Kostenlose Lieferschein-Vorlage für Word und PDF. Ware und Mengen auflisten, Empfang bestätigen lassen und mit der Rechnung abgleichen.
+intro: Das Blatt, das mit der Ware reist. Es zeigt ohne Preise, was im Paket steckt, und lässt Platz, um Menge und Zustand zu bestätigen.
+tips:
+- Lass die Preise weg. Wer das Paket öffnet, soll sie oft gar nicht sehen.
+- Nutze dieselben Artikelnamen und die Bestellnummer aus Auftrag und Rechnung.
+- Weise Teillieferungen klar aus: bestellt 20, geliefert 12, offen 8.
+- Lass den Namen in Druckbuchstaben neben die Unterschrift setzen.
+faq:
+? Ist ein Lieferschein Pflicht?
+! Für gewöhnliche Waren im Inland nicht. Für Gefahrgut, Alkohol oder Exporte gelten eigene Papiere.
+? Wie lange muss ich Lieferscheine aufbewahren?
+! Ist der Lieferschein kein Buchungsbeleg, endet die Pflicht mit der Rechnung. Verweist die Rechnung für den Lieferumfang auf ihn, hebst du ihn wie die Rechnung auf.
+? Ersetzt der Lieferschein das Leistungsdatum auf der Rechnung?
+! Die Rechnung darf auf ihn verweisen, wenn das Datum dort steht. Einfacher ist es, das Lieferdatum gleich auf die Rechnung zu schreiben.
+doc:
+# Lieferschein
+
+|~|1|1|
+| **Von** // [Deine Firma] // [Deine Anschrift] // [Telefon oder E-Mail] | **Lieferschein-Nr.** [Lieferscheinnummer=L-2027-014] // **Datum** [Lieferdatum=18.01.2027] // **Bestell-Nr.** [Bestellnummer] // **Kunden-Nr.** [Kundennummer] |
+
+**Lieferung an**
+[Kunde]
+[Lieferanschrift]
+
+| Pos. | Bezeichnung | Bestellt | Geliefert | Offen |
+|=|2|6|2|2|2|
+| 1 | [Artikel 1=Regalboden Eiche, 80 × 25 cm] | [Bestellt 1=20] | [Geliefert 1=12] | [Offen 1=8] |
+| 2 | [Artikel 2=Wandhalter, schwarz] | [Bestellt 2=40] | [Geliefert 2=40] | [Offen 2=0] |
+| 3 | [Artikel 3] | [Bestellt 3] | [Geliefert 3] | [Offen 3] |
+| 4 | [Artikel 4] | [Bestellt 4] | [Geliefert 4] | [Offen 4] |
+| 5 | [Artikel 5] | [Bestellt 5] | [Geliefert 5] | [Offen 5] |
+
+Anzahl Pakete: [Anzahl Pakete] · Transport durch: [Transport]
+
+Hinweise: [Hinweise=Bitte trocken lagern. Der Rest folgt in KW 5.]
+
+## Empfang
+
+[ ] Vollständig und unbeschädigt erhalten
+[ ] Mit diesen Vorbehalten: [Vorbehalte]
+
+sign: Datum, Name in Druckbuchstaben | Unterschrift Empfänger/in
+=== warning-letter
+cat: work
+pop: 77
+style: plain
+--- en
+slug: employee-warning-letter-template
+title: Employee Warning Letter Template
+kw: written warning, disciplinary letter, employee write up form, warning notice employee, final written warning, late attendance warning
+desc: Free employee warning letter for Word and PDF. States facts, expected change, support and consequences, with space for a reply.
+intro: A written warning that stays with the facts: what happened, what has to change by when, what help there is and what follows if nothing changes.
+tips:
+- Talk first. A letter that comes out of nowhere damages more than it repairs.
+- Stick to dates and facts. "Late on 4, 7 and 11 January" works, "always unreliable" does not.
+- One warning deals with one kind of problem.
+- Let someone who was not involved read the draft.
+faq:
+? How many warnings does an employer have to give?
+! There is no general number. In the UK, Acas describes a first and a final written warning as usual steps, and serious misconduct can go straight to a final one.
+? Does the employee have to agree?
+! No. The signature only confirms that the letter was received. The employee should be able to add a statement or appeal.
+? How long does a warning count?
+! The letter should say so. Six or twelve months are common in workplace policies.
+doc:
+[Company]
+[Company address]
+
+[Employee name]
+[Employee address]
+
+[Date]
+
+**[Level of warning=First written warning]**
+
+Dear [Employee name],
+
+We met on [Date of the meeting] to talk about the following. [Who attended the meeting] took part.
+
+**What happened**
+[Facts with dates=On 4, 7 and 11 January 2027 you started work 25 to 40 minutes after your shift began, without letting us know.]
+
+**Which rule this breaks**
+[Rule or duty=Your contract says that the shift starts at 8.00. The handbook asks everybody to call before 7.45 if they will be late.]
+
+**What we expect from now on**
+[Expected change=Please start on time. If something comes up, call the shift lead before 7.45.]
+
+**How we will support you**
+[Support=We can move you to the 9.00 shift from February. Tell us by Friday if that would help.]
+
+This warning stays on your file until [End of the warning period]. If the problem continues, further action may follow, up to and including dismissal.
+
+You can add your own statement to this letter or appeal within [Days to appeal=10] days by writing to [Contact for an appeal].
+
+Yours sincerely,
+
+sign: [Manager name], [Manager position] | Received on, [Employee name]
+--- de
+slug: abmahnung-arbeitnehmer-vorlage
+title: Abmahnung Vorlage für Arbeitgeber
+kw: Abmahnung Muster, Abmahnung Arbeitnehmer, Abmahnung schreiben, Abmahnung Verspätung, Abmahnung unentschuldigtes Fehlen, arbeitsrechtliche Abmahnung
+desc: Kostenlose Vorlage für eine Abmahnung in Word und PDF: Vorfall, verletzte Pflicht, Aufforderung und angedrohte Folgen klar getrennt.
+intro: Eine Abmahnung muss vier Dinge klar sagen: was passiert ist, welche Pflicht verletzt wurde, was ab jetzt gilt und was sonst droht. Die Vorlage führt dich durch alle vier.
+tips:
+- Schreib nur Tatsachen mit Datum, Uhrzeit und Ort. „Ständig unpünktlich“ hält vor Gericht nicht.
+- Eine Abmahnung pro Pflichtverletzung. Stimmt bei mehreren ein Punkt nicht, kann das ganze Schreiben wackeln.
+- Sprich vorher mit der betroffenen Person. Manchmal klärt sich der Vorwurf.
+- Halte den Zugang fest, etwa durch Übergabe mit Unterschrift oder vor Zeugen.
+faq:
+? Wie viele Abmahnungen braucht es vor einer Kündigung?
+! Eine feste Zahl gibt es nicht. Oft genügt eine einschlägige Abmahnung, wenn sich dasselbe Verhalten wiederholt. Bei Kleinigkeiten braucht es eher mehr.
+? Muss eine Abmahnung schriftlich sein?
+! Vorgeschrieben ist das nicht. Ohne Schriftstück lässt sich der Inhalt aber kaum beweisen.
+? Was können Beschäftigte tun?
+! Sie können eine Gegendarstellung zur Personalakte geben und verlangen, dass eine unberechtigte Abmahnung entfernt wird.
+doc:
+[Firma]
+[Anschrift der Firma]
+
+[Name der beschäftigten Person]
+[Anschrift der beschäftigten Person]
+
+> [Ort], [Datum]
+
+**Abmahnung**
+
+[Anrede=Sehr geehrte Frau Reuter],
+
+leider müssen wir das folgende Verhalten abmahnen.
+
+**Was passiert ist**
+[Sachverhalt mit Datum und Uhrzeit=Am 4., 7. und 11. Januar 2027 haben Sie Ihre Arbeit erst zwischen 8.25 und 8.40 Uhr aufgenommen, ohne sich zu melden. Ihre Schicht begann jeweils um 8.00 Uhr.]
+
+**Welche Pflicht das verletzt**
+[Verletzte Pflicht=Nach Ihrem Arbeitsvertrag beginnt die Arbeitszeit um 8.00 Uhr. Verspätungen sind nach der Betriebsordnung vor Schichtbeginn telefonisch zu melden.]
+
+**Was wir ab sofort erwarten**
+[Aufforderung=Wir fordern Sie auf, Ihre Arbeit künftig pünktlich aufzunehmen und eine Verspätung vor Schichtbeginn bei der Schichtleitung zu melden.]
+
+**Folgen**
+Sollten Sie Ihre Pflichten erneut auf diese oder ähnliche Weise verletzen, müssen Sie mit weiteren arbeitsrechtlichen Schritten bis hin zur Kündigung rechnen.
+
+Eine Kopie dieses Schreibens nehmen wir in Ihre Personalakte auf. Sie können dazu schriftlich Stellung nehmen. Ihre Stellungnahme legen wir bei.
+
+Mit freundlichen Grüßen
+
+sign: [Unterschrift Arbeitgeber mit Funktion] | Erhalten am, [Name der beschäftigten Person]
+=== termination-letter
+cat: work
+pop: 78
+style: plain
+--- en
+slug: employment-termination-letter-template
+title: Employment Termination Letter Template
+kw: dismissal letter, letter of termination, employee termination, end of employment letter, letting someone go letter, termination notice employer, redundancy letter
+desc: Free employment termination letter for employers in Word and PDF. Covers the end date, notice, final pay, holiday and return of property.
+intro: A clear letter from the employer to the employee. It names the last working day and settles the practical points: notice, final pay, holiday, company property and reference.
+tips:
+- Tell the person face to face first and hand over the letter in the same meeting.
+- State the last day as a date, not as "in four weeks".
+- Keep the reason short and true. It may be read out at a tribunal.
+- Prepare the final pay before the meeting. In some places it is due on the last day.
+faq:
+? Do I have to give a reason?
+! It depends on the country and the length of service. In the UK, employees with enough service can ask for written reasons, and from 1 January 2027 protection against ordinary unfair dismissal starts after six months instead of two years.
+? How much notice is required?
+! Look at the contract first, then at the legal minimum. The longer of the two usually applies.
+? Is an email enough?
+! Not everywhere. Paper with a signature is the safe choice, and some countries accept nothing else.
+doc:
+[Company]
+[Company address]
+
+[Employee name]
+[Employee address]
+
+[Date]
+
+**End of your employment**
+
+Dear [Employee name],
+
+As we discussed on [Date of the meeting], we are ending your employment as [Job title]. Your last working day is **[Last working day]**. This includes your notice period of [Notice period].
+
+The reason is [Reason=the closure of our Leeds workshop at the end of March. We looked for another position with you and did not find a suitable one].
+
+**Pay and holiday**
+You will receive your salary up to the last working day. The final payment of [Final pay details] follows on [Date of final payment]. You have [Holiday days left] days of holiday left. [What happens to the holiday=Please take them before your last day.]
+
+**What we need back**
+Please return [Company property=laptop, phone, keys and access card] by [Return date].
+
+**What you get from us**
+[Documents and support=A reference, your tax papers and, if you like, a conversation with our recruitment partner.]
+
+You can appeal against this decision by writing to [Contact for an appeal] by [Appeal deadline].
+
+Thank you for [Years with the company] years of work with us. We wish you all the best.
+
+Yours sincerely,
+
+sign: [Manager name], [Manager position] | Received on, [Employee name]
+--- de
+slug: kuendigung-arbeitgeber-vorlage
+title: Kündigung durch Arbeitgeber Vorlage
+kw: Kündigungsschreiben Arbeitgeber, ordentliche Kündigung Muster, Kündigung Mitarbeiter, Kündigung Probezeit Arbeitgeber, betriebsbedingte Kündigung Schreiben
+desc: Kostenloses Kündigungsschreiben für Arbeitgeber in Word und PDF: ordentliche Kündigung mit Frist, Resturlaub und Rückgabe.
+intro: Ein ordentliches Kündigungsschreiben für Arbeitgeber, in der Probezeit und danach. Es ist kurz, denn der Brief muss vor allem in der Form stimmen.
+tips:
+- Druck den Brief aus und unterschreib ihn mit Stift. E-Mail, Scan und Messenger sind unwirksam.
+- Hör zuerst den Betriebsrat an, wenn es einen gibt. Ohne Anhörung ist die Kündigung unwirksam.
+- Prüf den besonderen Schutz, etwa bei Schwangerschaft, Elternzeit oder Schwerbehinderung. Dort ist oft vorher eine Zustimmung nötig.
+- Übergib das Original persönlich und lass den Empfang bestätigen. Wichtig ist der Tag, an dem der Brief ankommt.
+faq:
+? Muss der Grund im Schreiben stehen?
+! Bei einer ordentlichen Kündigung in der Regel nicht. Begründen können musst du sie trotzdem, wenn das Kündigungsschutzgesetz gilt.
+? Wann gilt das Kündigungsschutzgesetz?
+! Vereinfacht: wenn das Arbeitsverhältnis länger als sechs Monate besteht und der Betrieb mehr als zehn Beschäftigte hat.
+? Wer darf unterschreiben?
+! Die Geschäftsführung oder jemand mit entsprechender Vollmacht. Fehlt die Vollmacht im Original, kann die Kündigung zurückgewiesen werden.
+doc:
+[Firma]
+[Anschrift der Firma]
+
+[Name der beschäftigten Person]
+[Anschrift der beschäftigten Person]
+
+> [Ort], [Datum]
+
+**Kündigung Ihres Arbeitsverhältnisses**
+
+[Anrede=Sehr geehrter Herr Osei],
+
+hiermit kündigen wir das mit Ihnen seit dem [Beginn des Arbeitsverhältnisses] bestehende Arbeitsverhältnis ordentlich und fristgerecht zum **[Kündigungstermin]**, hilfsweise zum nächstmöglichen Zeitpunkt.
+
+[Satz zum Betriebsrat=Der Betriebsrat wurde vor Ausspruch der Kündigung angehört. (Satz streichen, wenn es keinen Betriebsrat gibt.)]
+
+Ihren Resturlaub von [Resturlaub in Tagen] Tagen gewähren wir Ihnen vom [Urlaub von] bis zum [Urlaub bis].
+
+Bitte geben Sie bis zum [Rückgabetermin] zurück: [Firmeneigentum=Laptop, Telefon, Schlüssel und Zugangskarte].
+
+Ihr Arbeitszeugnis und die Arbeitspapiere erhalten Sie zum Ende des Arbeitsverhältnisses.
+
+Bitte melden Sie sich innerhalb von drei Tagen nach Erhalt dieses Schreibens bei der Agentur für Arbeit arbeitsuchend. Endet das Arbeitsverhältnis erst in mehr als drei Monaten, genügt die Meldung drei Monate vor dem Ende. Sie sind außerdem verpflichtet, selbst aktiv nach einer Beschäftigung zu suchen.
+
+Mit freundlichen Grüßen
+
+sign: [Unterschrift Arbeitgeber mit Funktion] | Original erhalten am, [Name der beschäftigten Person]
+=== lab-report
+cat: school
+pop: 75
+style: plain
+--- en
+slug: lab-report-template
+title: Lab Report Template
+kw: science lab report, experiment report, chemistry lab report, physics lab report, biology practical write up, scientific report template, hypothesis
+desc: Free lab report template for Word and PDF with question, hypothesis, method, results table and discussion, filled with a small example.
+intro: The usual order of a school or first-year lab report, from the question to the conclusion. A small experiment with cooling tea shows how much to write in each part.
+tips:
+- Write the method while you work. The next day you will have forgotten the exact amounts.
+- Put a unit on every number and in every table heading.
+- Results say what you measured, the discussion says what it means. Keep them apart.
+- Report values that do not fit. An honest outlier is worth more than a perfect line.
+faq:
+? Which tense should I use?
+! Past tense for what you did and saw, present tense for what is generally true.
+? May I write "I" or "we"?
+! Ask your teacher. Many schools prefer the passive, while many universities now accept "we measured".
+? How long should it be?
+! For school one to three pages. If the method can be repeated from your text, it is long enough.
+doc:
+# [Title of the experiment=How fast does tea cool in different cups?]
+
+|=|2|4|2|3|
+| **Name** | [Your name] | **Date** | [Date of the experiment] |
+| **Course** | [Course and teacher] | **Partner** | [Lab partner] |
+
+## Question
+[Research question=Does the material of a cup change how fast hot water cools down?]
+
+## Hypothesis
+[Hypothesis=The water in the steel cup cools faster, because metal conducts heat better than ceramic.]
+
+## Materials
+[Materials=Two cups of the same size (steel, ceramic), kettle, 400 ml water, two thermometers, stopwatch]
+
+## Method
+1. [Step 1=Boil the water and pour 200 ml into each cup.]
+2. [Step 2=Put a thermometer in each cup and start the stopwatch.]
+3. [Step 3=Note the temperature every five minutes for 20 minutes. Do not stir.]
+
+What stayed the same: [Controlled variables=amount of water, room temperature, place on the table]
+
+## Results
+
+| Time (min) | Steel (°C) | Ceramic (°C) |
+|=|1|1|1|
+| 0 | [Steel at 0=90] | [Ceramic at 0=90] |
+| 5 | [Steel at 5=76] | [Ceramic at 5=80] |
+| 10 | [Steel at 10=65] | [Ceramic at 10=72] |
+| 15 | [Steel at 15=57] | [Ceramic at 15=65] |
+| 20 | [Steel at 20=50] | [Ceramic at 20=59] |
+
+[What the numbers show=After 20 minutes the water in the steel cup was 9 °C cooler.]
+
+## Discussion
+[Meaning of the results=The hypothesis fits these values. One run is not enough to be sure, though, and the steel cup was also thinner.]
+
+Possible errors: [Sources of error=The thermometers differed by 1 °C before we started.]
+
+## Conclusion
+[Answer to the question=In our test the water cooled faster in steel than in ceramic. Next we would repeat it three times with cups of equal wall thickness.]
+
+## Sources
+[Sources]
+--- de
+slug: versuchsprotokoll-vorlage
+title: Versuchsprotokoll Vorlage
+kw: Protokoll Chemie, Protokoll Physik, Laborprotokoll, Versuchsprotokoll Schule, Experiment Protokoll, Protokoll Biologie, Versuch Auswertung
+desc: Kostenloses Versuchsprotokoll für Word und PDF: Frage, Vermutung, Aufbau, Beobachtung und Auswertung, mit einem kleinen Beispiel.
+intro: Der übliche Aufbau für Chemie, Physik und Biologie, von der Frage bis zum Fazit. Ein kleiner Versuch mit abkühlendem Tee zeigt, wie viel in jeden Teil gehört.
+tips:
+- Schreib die Durchführung während des Versuchs mit. Am nächsten Tag fehlen die genauen Mengen.
+- Jede Zahl braucht eine Einheit, auch im Kopf der Tabelle.
+- Die Beobachtung sagt, was du gesehen hast, die Auswertung, was es bedeutet. Vermische beides nicht.
+- Lass Ausreißer stehen und erkläre sie. Das zählt mehr als eine perfekte Kurve.
+faq:
+? In welcher Zeitform schreibt man ein Versuchsprotokoll?
+! In der Schule meist im Präsens und unpersönlich: „200 ml Wasser werden erhitzt.“ Frag nach, was in deinem Kurs üblich ist.
+? Gehört eine Skizze dazu?
+! Ja, sobald ein Aufbau mehr als zwei Teile hat. Eine einfache, beschriftete Zeichnung mit Lineal genügt.
+? Was gehört in die Fehlerbetrachtung?
+! Was das Ergebnis verfälscht haben kann, etwa ungenaue Geräte oder Zugluft, und wie du es beim nächsten Mal vermeidest.
+doc:
+# [Titel des Versuchs=Wie schnell kühlt Tee in verschiedenen Bechern ab?]
+
+|=|2|4|2|3|
+| **Name** | [Dein Name] | **Datum** | [Datum des Versuchs] |
+| **Kurs** | [Kurs und Lehrkraft] | **Gruppe** | [Weitere Mitglieder] |
+
+## Fragestellung
+[Frage=Beeinflusst das Material eines Bechers, wie schnell heißes Wasser abkühlt?]
+
+## Vermutung
+[Vermutung=Im Stahlbecher kühlt das Wasser schneller ab, weil Metall Wärme besser leitet als Keramik.]
+
+## Material
+[Material=Zwei gleich große Becher (Stahl, Keramik), Wasserkocher, 400 ml Wasser, zwei Thermometer, Stoppuhr]
+
+## Aufbau
+[Skizze oder Beschreibung des Aufbaus]
+
+## Durchführung
+1. [Schritt 1=Wasser zum Kochen bringen und je 200 ml in die Becher füllen.]
+2. [Schritt 2=In jeden Becher ein Thermometer stellen und die Stoppuhr starten.]
+3. [Schritt 3=20 Minuten lang alle fünf Minuten die Temperatur ablesen. Nicht umrühren.]
+
+## Beobachtung
+
+| Zeit (min) | Stahl (°C) | Keramik (°C) |
+|=|1|1|1|
+| 0 | [Stahl 0=90] | [Keramik 0=90] |
+| 5 | [Stahl 5=76] | [Keramik 5=80] |
+| 10 | [Stahl 10=65] | [Keramik 10=72] |
+| 15 | [Stahl 15=57] | [Keramik 15=65] |
+| 20 | [Stahl 20=50] | [Keramik 20=59] |
+
+## Auswertung
+[Auswertung=Nach 20 Minuten ist das Wasser im Stahlbecher 9 °C kälter. Das passt zur Vermutung. Für einen sicheren Schluss reicht ein Durchgang aber nicht, denn der Stahlbecher war auch dünner.]
+
+## Fehlerbetrachtung
+[Mögliche Fehler=Die Thermometer wichen schon vor Beginn um 1 °C voneinander ab.]
+
+## Fazit
+[Fazit=Im Versuch kühlte Wasser in Stahl schneller ab als in Keramik. Als Nächstes würden wir ihn dreimal mit gleich dicken Bechern wiederholen.]
+
+## Quellen
+[Quellen]
+=== internship-report
+cat: school
+pop: 74
+style: plain
+--- en
+slug: internship-report-template
+title: Internship Report Template
+kw: internship report format, work experience report, placement report, internship final report, industrial training report, reflection internship
+desc: Free internship report template for Word and PDF: cover page, company, tasks, one project in detail and an honest reflection.
+intro: A complete outline for a school or university internship report, from the cover page to the reflection. Prompts in every chapter tell you what belongs there.
+tips:
+- Take five minutes every evening for notes. Three weeks later they are the report.
+- Describe one task in depth instead of twenty in a list.
+- Check with the company before you mention customers, figures or photos.
+- In the reflection, say what you expected, what happened and what you would do differently.
+faq:
+? How long is an internship report?
+! Your school or university decides. Five to ten pages are common at school, ten to twenty at university.
+? What if I did not like the internship?
+! Say so politely and explain why. Finding out that a job does not suit you is a proper result.
+? Do I have to include a daily log?
+! Many schools ask for one to three detailed days. Put a complete log in the appendix.
+doc:
+# Internship report
+
+**[Company]**, [Department]
+[Internship dates]
+
+|=|3|7|
+| **Name** | [Your name] |
+| **School or university** | [School or university] |
+| **Course, class** | [Course or class] |
+| **Supervisor at the company** | [Supervisor] |
+| **Handed in on** | [Submission date] |
+
+~~~
+
+## 1. Why I chose this internship
+[Your reasons=What did you want to find out? How did you find the place and apply?]
+
+## 2. The company
+[About the company=What does it make or offer, for whom, how many people work there and where does your department fit in?]
+
+## 3. My tasks
+- [Task 1]
+- [Task 2]
+- [Task 3]
+
+[A typical day=Describe one normal day from start to finish. What was the first thing you did, when did it get busy?]
+
+## 4. One task in detail
+**Aim:** [Aim of the task]
+
+**What I did:** [Steps you took]
+
+**What was difficult:** [Difficulty and how you solved it]
+
+**Result:** [Result of the task]
+
+## 5. The profession
+[The profession=Which training does it need, what are the working hours, which strengths help?]
+
+## 6. Looking back
+[What you expected]
+
+[What was different]
+
+[What you learned about yourself]
+
+[Your plans=Would you like to work in this field? What is your next step?]
+
+## Appendix
+[ ] Certificate of the internship
+[ ] Daily log
+[ ] Photos or work samples, with permission of the company
+
+I wrote this report myself and named all sources.
+
+sign: Place, date | [Your name]
+--- de
+slug: praktikumsbericht-vorlage
+title: Praktikumsbericht Vorlage
+kw: Praktikumsbericht Schule, Praktikumsbericht Muster, Praktikumsmappe, Tagesbericht Praktikum, Praktikumsbericht Deckblatt, Praktikumsbericht Uni, Schülerpraktikum
+desc: Kostenlose Vorlage für den Praktikumsbericht in Word und PDF: Deckblatt, Betrieb, Aufgaben, Tagesbericht und persönliches Fazit.
+intro: Eine komplette Gliederung für das Schülerpraktikum oder das Studium, vom Deckblatt bis zum Fazit. Hinweise in jedem Kapitel zeigen dir, was hineingehört.
+tips:
+- Mach dir jeden Abend fünf Minuten Notizen. Daraus wird später fast von allein der Bericht.
+- Beschreib eine Aufgabe gründlich statt zwanzig in einer Liste.
+- Frag im Betrieb nach, bevor du Kunden, Zahlen oder Fotos zeigst.
+- Schreib im Fazit, was du erwartet hast, was anders war und was du daraus machst.
+faq:
+? Wie lang muss ein Praktikumsbericht sein?
+! Das gibt deine Schule oder Hochschule vor. In der Schule sind fünf bis zehn Seiten üblich, im Studium zehn bis zwanzig.
+? Darf ich schreiben, dass es mir nicht gefallen hat?
+! Ja, sachlich und mit Begründung. Zu wissen, dass ein Beruf nicht passt, ist auch ein Ergebnis.
+? In welcher Zeitform schreibt man?
+! Erlebnisse und Tagesberichte im Präteritum, die Beschreibung von Betrieb und Beruf im Präsens.
+doc:
+# Praktikumsbericht
+
+**[Betrieb]**, [Abteilung]
+[Zeitraum des Praktikums]
+
+|=|3|7|
+| **Name** | [Dein Name] |
+| **Schule oder Hochschule** | [Schule oder Hochschule] |
+| **Klasse, Studiengang** | [Klasse oder Studiengang] |
+| **Betreuung im Betrieb** | [Betreuung im Betrieb] |
+| **Betreuung in der Schule** | [Betreuung in der Schule] |
+| **Abgabe am** | [Abgabedatum] |
+
+~~~
+
+## 1. Warum dieses Praktikum?
+[Deine Gründe=Was wolltest du herausfinden? Wie hast du den Platz gefunden und dich beworben?]
+
+## 2. Der Betrieb
+[Über den Betrieb=Was stellt er her oder bietet er an, für wen, wie viele Menschen arbeiten dort, und wo gehört deine Abteilung hin?]
+
+## 3. Meine Aufgaben
+- [Aufgabe 1]
+- [Aufgabe 2]
+- [Aufgabe 3]
+
+## 4. Tagesbericht vom [Datum des Tagesberichts]
+
+| Uhrzeit | Tätigkeit |
+|=|2|8|
+| [Zeit 1=8.00 bis 9.30] | [Tätigkeit 1] |
+| [Zeit 2=9.30 bis 12.00] | [Tätigkeit 2] |
+| [Zeit 3=12.45 bis 14.30] | [Tätigkeit 3] |
+| [Zeit 4=14.30 bis 15.30] | [Tätigkeit 4] |
+
+~~~
+
+## 5. Eine Aufgabe genau beschrieben
+**Ziel:** [Ziel der Aufgabe]
+
+**Mein Vorgehen:** [Schritte]
+
+**Das war schwierig:** [Schwierigkeit und Lösung]
+
+**Ergebnis:** [Ergebnis]
+
+## 6. Der Beruf
+[Der Beruf=Welche Ausbildung braucht man, wie sind die Arbeitszeiten, welche Stärken helfen?]
+
+## 7. Mein Fazit
+[Das hatte ich erwartet]
+
+[Das war anders]
+
+[Das habe ich über mich gelernt]
+
+[Wie es weitergeht=Kommt der Beruf für dich infrage? Was ist dein nächster Schritt?]
+
+## Anhang
+[ ] Praktikumsbescheinigung
+[ ] Weitere Tagesberichte
+[ ] Fotos oder Arbeitsproben, mit Erlaubnis des Betriebs
+
+Ich habe den Bericht selbst geschrieben und alle Quellen angegeben.
+
+sign: Ort, Datum | [Dein Name]

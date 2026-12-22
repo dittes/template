@@ -52,7 +52,7 @@ function show(v, f, lang) {
     case 'ds': { const d = D(); return lang === 'de' ? `${p2(d.getUTCDate())}.${p2(d.getUTCMonth() + 1)}.` : `${p2(d.getUTCDate())} ${MON.en[d.getUTCMonth()]}`; }
     case 'dd': return String(D().getUTCDate());
     case 'c': return nf(2) + (lang === 'de' ? ' €' : ''); case 'c0': return nf(0); case 'n2': return nf(2); case 'i': case 'y': return String(Math.round(v));
-    case 'p': return `${Math.round(v * 100)}%`; case 'p2': return `${nf(1, {}).length ? (v * 100).toLocaleString(lang === 'de' ? 'de-DE' : 'en-US', { minimumFractionDigits: 1 }) : ''}%`;
+    case 'p': return `${Math.round(v * 100)}%`; case 'p2': return `${nf(1, {}).length ? (v * 100).toLocaleString(lang === 'de' ? 'de-DE' : 'en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) : ''}%`;
     case 't': { const m = Math.round(v * 1440); return `${p2(Math.floor(m / 60))}:${p2(m % 60)}`; }
     default: return v.toLocaleString(lang === 'de' ? 'de-DE' : 'en-US', { maximumFractionDigits: 2, useGrouping: false });
   }

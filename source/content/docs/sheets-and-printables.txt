@@ -1,0 +1,520 @@
+=== mileage-log
+cat: finance
+pop: 79
+sheet: mileage
+--- en
+slug: mileage-log-template
+title: Mileage Log Template for Excel
+kw: mileage tracker, vehicle log, driving log, mileage reimbursement form, business mileage spreadsheet, car log book, odometer log
+desc: Free mileage log for Excel and Google Sheets. Odometer readings, business and private trips, business share and claim are worked out for you.
+intro: One line per trip. The sheet works out the distance, splits business, private and commuting miles and multiplies the business part by your rate. A gap between two readings turns red.
+tips:
+- Fill it in on the day of the trip. A log written from memory in December convinces nobody.
+- Write the odometer reading on 1 January and 31 December, even if the car did not move.
+- Name the customer and the reason. "Meeting" alone is too thin.
+- Change the rate in the yellow cell once a year.
+faq:
+? Which rate should I enter?
+! The one that applies to you. The IRS business rate for 2026 was 72.5 cents per mile until 30 June and 76 cents from 1 July. In the UK, employers may pay 55p per mile tax-free for the first 10,000 business miles since 6 April 2026.
+? Is the drive to work a business trip?
+! Usually not. The normal way between home and your regular workplace counts as commuting, so the sheet lists it separately.
+? Can I use kilometres?
+! Yes. The formulas do not care about the unit. Just use the same one everywhere.
+--- de
+slug: fahrtenbuch-vorlage
+title: Fahrtenbuch Vorlage für Excel
+kw: Fahrtenbuch Excel, Fahrtenbuch Muster, Kilometer Abrechnung, Fahrtkosten Tabelle, Dienstfahrten Liste, Kilometergeld, Firmenwagen Fahrten
+desc: Kostenlose Fahrtenbuch-Vorlage für Excel und Google Sheets: Kilometerstände, geschäftliche und private Fahrten, Anteil und Erstattung.
+intro: Eine Zeile pro Fahrt. Die Tabelle rechnet Strecken aus, trennt geschäftlich, privat und Arbeitsweg und multipliziert die Dienstfahrten mit deinem Satz. Passt ein Kilometerstand nicht zum vorigen, wird er rot.
+tips:
+- Trag jede Fahrt am selben Tag ein.
+- Schreib den Kilometerstand vom 1. Januar und 31. Dezember auf, auch wenn das Auto stand.
+- Nenn Kunde und Anlass. „Termin“ allein ist zu wenig.
+- Für Dienstreisen mit dem Privatauto genügt diese Liste. Für den Firmenwagen lies bitte die nächste Frage.
+faq:
+? Erkennt das Finanzamt ein Fahrtenbuch in Excel an?
+! Für die Fahrtenbuchmethode beim Firmenwagen nicht. Der Bundesfinanzhof verlangt eine geschlossene Form, in der Änderungen sichtbar bleiben. Nimm dafür ein gebundenes Buch oder eine Software, die Änderungen protokolliert.
+? Wofür ist die Tabelle dann gut?
+! Für Dienstfahrten mit dem eigenen Auto, für die Abrechnung mit dem Arbeitgeber und als Übersicht, ob sich ein echtes Fahrtenbuch lohnt.
+? Welcher Satz gilt?
+! Für Dienstreisen mit dem privaten Pkw sind pauschal 0,30 € pro gefahrenem Kilometer üblich. Der Weg zur Arbeit wird anders berechnet und steht deshalb getrennt.
+=== hourly-rate-calculator
+cat: finance
+pop: 74
+sheet: hourlyrate
+--- en
+slug: hourly-rate-calculator
+title: Freelance Hourly Rate Calculator Template
+kw: freelance rate calculator, day rate calculator, consultant rate, self-employed hourly rate, how much should I charge, freelancer pricing
+desc: Free hourly rate calculator for Excel and Google Sheets. From living costs, taxes and unpaid hours to a rate you can live on.
+intro: Work backwards from the life you want to pay for. Enter living costs, business costs and holidays, and the sheet shows how many hours you can really sell and what each one has to cost.
+tips:
+- Be honest about the billable share. Between 50 and 65 percent is normal for one person working alone.
+- Use your average tax rate from the last assessment, not the top rate.
+- Quote a project price if you can, and use the hourly rate only to calculate it.
+- Do the sums again every January.
+faq:
+? Why not divide my old salary by the hours?
+! Because an employee is also paid for holidays, sick days and meetings, and the employer shares insurance costs. As a freelancer you carry all of that yourself.
+? What if the rate looks far too high?
+! Check the billable share first, then the costs. If both are right, you need better-paying work, not a lower number.
+? Is VAT included?
+! No. All amounts are net. Add VAT on the invoice if you charge it.
+--- de
+slug: stundensatz-berechnen-vorlage
+title: Stundensatz berechnen: Excel-Vorlage
+kw: Stundensatz Rechner, Stundensatz Freelancer, Tagessatz berechnen, Stundensatz Selbstständige, Honorar kalkulieren, Stundenverrechnungssatz
+desc: Kostenloser Stundensatz-Rechner für Excel und Google Sheets: von Lebenshaltung, Steuern und unbezahlten Stunden zum tragfähigen Satz.
+intro: Rechne rückwärts: Was brauchst du zum Leben, was kostet der Betrieb, wie viel frei willst du haben? Die Tabelle zeigt, wie viele Stunden du wirklich verkaufen kannst und was jede davon kosten muss.
+tips:
+- Sei ehrlich beim abrechenbaren Anteil. Allein arbeitend sind 50 bis 65 Prozent normal.
+- Nimm den Durchschnittssteuersatz aus dem letzten Bescheid, nicht den Spitzensatz.
+- Biete lieber einen Projektpreis an und nutze den Stundensatz nur für die Rechnung dahinter.
+- Rechne jedes Jahr im Januar neu.
+faq:
+? Warum nicht einfach das alte Gehalt durch die Stunden teilen?
+! Weil Angestellte auch für Urlaub, Krankheit und Besprechungen bezahlt werden und der Arbeitgeber Sozialbeiträge mitträgt. Das alles zahlst du nun selbst.
+? Der Satz wirkt viel zu hoch. Was nun?
+! Prüf zuerst den abrechenbaren Anteil, dann die Kosten. Stimmt beides, brauchst du besser bezahlte Aufträge und keinen kleineren Satz.
+? Ist die Umsatzsteuer enthalten?
+! Nein, alle Beträge sind netto. Die Umsatzsteuer kommt auf der Rechnung dazu, falls du sie berechnest.
+=== break-even
+cat: finance
+pop: 75
+sheet: breakeven
+--- en
+slug: break-even-analysis-template
+title: Break-Even Analysis Template for Excel
+kw: break even calculator, break even point, contribution margin, profit calculation, cost volume profit, startup calculation, fixed and variable costs
+desc: Free break-even analysis for Excel and Google Sheets. Enter fixed costs, price and cost per unit and see from which sale you earn money.
+intro: How many coffees, shirts or tickets do you have to sell before you earn anything? Enter three kinds of numbers and read the answer per month and per open day, with a table of profit and loss.
+tips:
+- Use prices without VAT. It is not your money.
+- Put your own salary into the fixed costs, or the break-even point flatters you.
+- Test a lower price as well. The number of extra sales you need is often a surprise.
+- If you sell many things, use an average basket instead of one product.
+faq:
+? What is the formula?
+! Fixed costs divided by what is left of the price after variable costs. With 5,000 in fixed costs and 2.00 left per coffee you need 2,500 coffees.
+? What are variable costs?
+! Costs that only arise when you sell something, such as ingredients, packaging, shipping and card fees.
+? The sheet shows a dash. Why?
+! Then the variable costs are as high as the price. Every sale makes the loss bigger, and no quantity can fix that.
+--- de
+slug: break-even-rechner-vorlage
+title: Break-even-Analyse Vorlage für Excel
+kw: Break-even-Point berechnen, Gewinnschwelle, Deckungsbeitrag, Gewinnschwellenanalyse, Fixkosten variable Kosten, Kalkulation Gründung, Nutzenschwelle
+desc: Kostenlose Break-even-Analyse für Excel und Google Sheets: Fixkosten, Preis und Kosten pro Stück eintragen und die Gewinnschwelle ablesen.
+intro: Wie viele Kaffees, Shirts oder Karten musst du verkaufen, bevor du etwas verdienst? Trag drei Arten von Zahlen ein und lies die Antwort pro Monat und pro Öffnungstag ab.
+tips:
+- Rechne mit Preisen ohne Umsatzsteuer. Die gehört dir nicht.
+- Nimm deinen eigenen Lohn in die Fixkosten auf, sonst sieht die Gewinnschwelle zu schön aus.
+- Probier auch einen niedrigeren Preis aus. Wie viel mehr du dann verkaufen musst, überrascht oft.
+- Bei großem Sortiment rechnest du mit einem durchschnittlichen Einkauf statt mit einem Produkt.
+faq:
+? Wie lautet die Formel?
+! Fixkosten geteilt durch den Deckungsbeitrag pro Stück. Bei 5.000 € Fixkosten und 2 € Deckungsbeitrag brauchst du 2.500 Verkäufe.
+? Was sind variable Kosten?
+! Alles, was nur anfällt, wenn du etwas verkaufst: Zutaten, Verpackung, Versand, Kartengebühren.
+? In der Tabelle steht nur ein Strich. Warum?
+! Dann sind die variablen Kosten so hoch wie der Preis. Jeder Verkauf vergrößert den Verlust, und keine Menge gleicht das aus.
+=== decision-matrix
+cat: projects
+pop: 73
+sheet: decision
+--- en
+slug: decision-matrix-template
+title: Decision Matrix Template for Excel
+kw: weighted decision matrix, pugh matrix, scoring matrix, decision making template, comparison matrix, vendor comparison, prioritization matrix
+desc: Free weighted decision matrix for Excel and Google Sheets. Compare up to four options by twelve criteria and see the ranking at once.
+intro: Compare up to four options by what matters to you. Give every criterion a weight, score every option, and the sheet adds it all up. It opens with a small example about choosing a home.
+tips:
+- Write down criteria and weights before you score. Otherwise you bend them towards your favourite.
+- Use the whole scale. If everything gets a 3 or 4, the result says nothing.
+- Let two people score separately and talk about the gaps.
+- Sort out options that break a must-have first. No score can rescue them.
+faq:
+? What if two options are close?
+! Then they are equally good on paper. Change one weight by a point and see if the order flips. If it does, let your gut decide.
+? How many criteria make sense?
+! Five to eight. With more, small things start to outvote important ones.
+? What if I do not like the winner?
+! That is useful. It means a criterion is missing or its weight is wrong. Add it and look again.
+--- de
+slug: entscheidungsmatrix-vorlage
+title: Entscheidungsmatrix Vorlage für Excel
+kw: Nutzwertanalyse, Nutzwertanalyse Excel, gewichtete Entscheidungsmatrix, Bewertungsmatrix, Entscheidungshilfe, Anbietervergleich, Entscheidung treffen
+desc: Kostenlose Entscheidungsmatrix (Nutzwertanalyse) für Excel und Google Sheets: vier Optionen, zwölf Kriterien, Gewichtung und Rangfolge.
+intro: Vergleiche bis zu vier Möglichkeiten nach dem, was dir wichtig ist. Du gewichtest die Kriterien und vergibst Punkte, die Tabelle rechnet die Nutzwertanalyse aus. Ein Beispiel zur Wohnungssuche ist eingetragen.
+tips:
+- Leg Kriterien und Gewichte fest, bevor du Punkte vergibst. Sonst biegst du sie dir passend.
+- Nutz die ganze Skala. Wenn alles eine 3 oder 4 bekommt, sagt das Ergebnis nichts.
+- Lasst zwei Personen getrennt bewerten und redet über die Unterschiede.
+- Wirf zuerst raus, was eine Muss-Bedingung nicht erfüllt. Punkte retten das nicht.
+faq:
+? Was tun, wenn zwei Optionen fast gleichauf liegen?
+! Dann sind sie auf dem Papier gleich gut. Ändere ein Gewicht um einen Punkt. Kippt die Reihenfolge, darf das Bauchgefühl entscheiden.
+? Wie viele Kriterien sind sinnvoll?
+! Fünf bis acht. Bei mehr überstimmen viele Kleinigkeiten das Wichtige.
+? Und wenn mir der Sieger nicht gefällt?
+! Gut zu wissen. Dann fehlt ein Kriterium, oder ein Gewicht stimmt nicht. Ergänze es und rechne neu.
+=== blood-pressure-log
+cat: planner
+pop: 83
+print: bloodpressure
+--- en
+slug: blood-pressure-log-template
+title: Blood Pressure Log to Print
+kw: blood pressure chart, blood pressure tracker, bp log sheet, blood pressure record, home blood pressure monitoring, hypertension diary
+desc: Free printable blood pressure log: one week with two readings morning and evening, plus a sheet for a whole month. PDF for Letter and A4.
+intro: Two sheets for readings at home. The week sheet has room for two readings in the morning and two in the evening, the way many surgeries ask for them. The month sheet is for keeping an eye on things.
+tips:
+- Sit quietly for a few minutes first, back supported and feet on the floor.
+- Rest your arm on a table with the cuff at heart height and on bare skin.
+- Do not talk while the machine is working.
+- Write down every value, also the ones you do not like.
+faq:
+? Which values are too high at home?
+! The NHS counts 135/85 or higher at home as high blood pressure, and 140/90 or higher when a professional measures. One reading says little, the average counts. Your doctor decides what it means for you.
+? Which arm should I use?
+! Measure both once at the start and then stay with the arm that shows the higher value. Note it at the top of the sheet.
+? Do I measure before or after my tablets?
+! Usually before the morning dose. Ask your surgery if they want it differently.
+--- de
+slug: blutdrucktabelle-vorlage
+title: Blutdrucktabelle zum Ausdrucken
+kw: Blutdruckpass, Blutdruck Tabelle PDF, Blutdruckwerte Tabelle, Blutdruck Tagebuch, Blutdruckprotokoll, Blutdruck messen Liste, Bluthochdruck
+desc: Kostenlose Blutdrucktabelle zum Ausdrucken: eine Woche mit je zwei Messungen morgens und abends und ein Blatt für den ganzen Monat.
+intro: Zwei Blätter für das Messen zu Hause. Das Wochenblatt hat Platz für zwei Messungen morgens und zwei abends, wie es Arztpraxen oft wünschen. Das Monatsblatt ist für die laufende Kontrolle gedacht.
+tips:
+- Setz dich vor der Messung ein paar Minuten ruhig hin, angelehnt und mit beiden Füßen am Boden.
+- Leg den Arm auf den Tisch. Die Manschette sitzt auf der nackten Haut in Höhe des Herzens.
+- Sprich nicht, während das Gerät misst.
+- Schreib jeden Wert auf, auch den, der dir nicht gefällt.
+faq:
+? Welche Werte sind zu Hause zu hoch?
+! Laut Deutscher Herzstiftung liegt der Grenzwert beim Selbstmessen bei 135/85 mmHg, in der Praxis bei 140/90. Ein einzelner Wert sagt wenig, der Mittelwert zählt. Was er für dich bedeutet, klärt die Arztpraxis.
+? An welchem Arm messe ich?
+! Miss am Anfang einmal an beiden und bleib dann bei dem Arm mit dem höheren Wert. Notier ihn oben auf dem Blatt.
+? Vor oder nach den Tabletten?
+! In der Regel morgens vor der Einnahme. Frag in deiner Praxis, ob sie es anders haben möchte.
+=== medication-list
+cat: planner
+pop: 81
+print: medication
+--- en
+slug: medication-list-template
+title: Medication List Template to Print
+kw: medication chart, medicine schedule, pill tracker, medication log, daily medication checklist, medicine wallet card, emergency card
+desc: Free printable medication list with times of day, a weekly sheet to tick off doses and small emergency cards for your wallet. PDF.
+intro: Three sheets that belong together: a list of everything you take, a week to tick off doses, and small cards for the wallet that help strangers in an emergency.
+tips:
+- Take the list to every appointment, to the pharmacy and to hospital.
+- Copy names and strengths from the packet, not from memory.
+- Add what you buy without a prescription. Herbal products can interact as well.
+- Date the list and throw the old one away.
+faq:
+? Who should check the list?
+! Your pharmacist or doctor. Ask them to look at the complete list once a year and whenever something new is added.
+? What if I miss a dose?
+! Read the leaflet or call the pharmacy. Do not simply take double the next time.
+? Does the list replace medical advice?
+! No. It only records what your doctor has prescribed. Never change a dose because a box on paper is empty.
+--- de
+slug: medikamentenplan-vorlage
+title: Medikamentenplan Vorlage zum Ausdrucken
+kw: Medikationsplan, Medikamentenliste, Tablettenplan, Medikamente Tabelle, Einnahmeplan, Medikamentenplan PDF, Notfallkarte
+desc: Kostenloser Medikamentenplan zum Ausdrucken mit Tageszeiten, Wochenblatt zum Abhaken und Notfallkärtchen für den Geldbeutel. PDF.
+intro: Drei Blätter, die zusammengehören: die Liste aller Medikamente, eine Woche zum Abhaken und Kärtchen für den Geldbeutel, die im Notfall Fremden helfen.
+tips:
+- Nimm die Liste zu jedem Arzttermin, in die Apotheke und ins Krankenhaus mit.
+- Schreib Namen und Stärke von der Packung ab, nicht aus dem Kopf.
+- Trag auch ein, was du ohne Rezept kaufst. Pflanzliche Mittel können ebenfalls Wechselwirkungen haben.
+- Setz ein Datum auf die Liste und wirf die alte weg.
+faq:
+? Habe ich Anspruch auf einen Plan vom Arzt?
+! Gesetzlich Versicherte, die mindestens drei verordnete Arzneimittel gleichzeitig anwenden, haben Anspruch auf einen Medikationsplan der Praxis. Dieses Blatt ist für alles, was dort fehlt, und für den Alltag.
+? Was tun, wenn ich eine Einnahme vergessen habe?
+! Lies die Packungsbeilage oder ruf in der Apotheke an. Nimm nicht einfach die doppelte Menge.
+? Ersetzt der Plan den Rat der Praxis?
+! Nein. Er hält nur fest, was dir verordnet wurde. Ändere nie eine Dosis, weil auf dem Papier ein Feld frei ist.
+=== workout-plan
+cat: planner
+pop: 80
+print: workout
+--- en
+slug: workout-plan-template
+title: Workout Plan Template to Print
+kw: workout log, exercise planner, gym log sheet, weekly workout schedule, fitness planner, strength training log, training plan
+desc: Free printable workout plan: a week at a glance and a strength log with weights and reps for six sessions. PDF for Letter and A4.
+intro: A week sheet for everything that makes you move, and a log for strength training with room for weight and repetitions. Pin up the first, take the second to the gym.
+tips:
+- Plan three fixed days before you plan seven.
+- Write "Tuesday 7 pm, 30 minutes" and not "more sport".
+- Put a rest day after a hard session. Muscles grow while you rest.
+- Note how it felt. Three hard days in a row are a sign to slow down.
+faq:
+? How much exercise is recommended?
+! The NHS advises adults to do at least 150 minutes of moderate or 75 minutes of vigorous activity a week, spread over four to five days or every day, plus strengthening exercises.
+? How long until I notice something?
+! Most people sleep better and climb stairs more easily after a few weeks. Visible changes take a few months.
+? Should I see a doctor first?
+! Yes, if you have a heart condition, pain or a long-term illness, or have not exercised for years.
+--- de
+slug: trainingsplan-vorlage
+title: Trainingsplan Vorlage zum Ausdrucken
+kw: Trainingsplan PDF, Fitnessplan, Sportplan, Krafttraining Tabelle, Trainingstagebuch, Workout Plan, Trainingsplan leer
+desc: Kostenloser Trainingsplan zum Ausdrucken: Wochenplan auf einen Blick und Kraftprotokoll mit Gewicht und Wiederholungen. PDF in A4.
+intro: Ein Wochenblatt für alles, was dich in Bewegung bringt, und ein Protokoll fürs Krafttraining mit Gewicht und Wiederholungen. Das erste kommt an die Wand, das zweite mit ins Studio.
+tips:
+- Plane erst drei feste Tage, bevor du sieben planst.
+- Schreib „Dienstag 19 Uhr, 30 Minuten“ statt „mehr Sport“.
+- Leg nach einem harten Training einen Ruhetag ein. Muskeln wachsen in der Pause.
+- Notier, wie es sich angefühlt hat. Drei harte Tage nacheinander sind ein Zeichen, langsamer zu machen.
+faq:
+? Wie viel Bewegung wird empfohlen?
+! Für Erwachsene gelten mindestens 150 Minuten mäßige oder 75 Minuten anstrengende Bewegung pro Woche als Richtwert, dazu Übungen für die Kraft.
+? Wann merke ich etwas?
+! Viele schlafen nach einigen Wochen besser und kommen leichter die Treppe hoch. Sichtbar wird es nach ein paar Monaten.
+? Muss ich vorher zum Arzt?
+! Ja, wenn du herzkrank bist, Schmerzen oder eine chronische Krankheit hast oder jahrelang keinen Sport gemacht hast.
+=== tournament-bracket
+cat: events
+pop: 78
+print: bracket
+--- en
+slug: tournament-bracket-template
+title: Tournament Bracket Template to Print
+kw: blank bracket, 8 team bracket, 16 team bracket, round robin schedule, single elimination bracket, playoff bracket, tournament schedule
+desc: Free printable tournament brackets for 8 and 16 teams, plus a round-robin table for up to six teams with a ready order of play. PDF.
+intro: Two knockout brackets and one sheet on which everybody plays everybody. For football, table tennis, darts, board games or the office championship.
+tips:
+- Draw lots in front of everybody. It avoids every later discussion.
+- Put the two strongest teams on opposite sides, so they can only meet in the final.
+- Work out the time before you invite: matches × (playing time + break) ÷ number of pitches.
+- Hang the bracket at eye level and let the winners write their own names.
+faq:
+? What if we are not exactly 8 or 16?
+! Give free passes. With 13 teams, use the bracket for 16: three teams skip the first round and move on directly.
+? How many matches does a knockout have?
+! One less than the number of teams. 16 teams need 15 matches, plus one for third place.
+? When is everyone against everyone better?
+! With up to six teams, and whenever people came to play and not to go home after one match.
+--- de
+slug: turnierplan-vorlage
+title: Turnierplan Vorlage zum Ausdrucken
+kw: Turnierbaum, Turnierplan 8 Teams, Turnierplan 16 Mannschaften, K.-o.-System, Jeder gegen jeden Spielplan, Spielplan Vorlage, Turniertabelle
+desc: Kostenloser Turnierplan zum Ausdrucken: K.-o.-Baum für 8 und 16 Teams und Tabelle „Jeder gegen jeden“ für bis zu sechs Teams. PDF.
+intro: Zwei K.-o.-Bäume und ein Blatt, auf dem alle gegen alle spielen. Für Fußball, Tischtennis, Darts, Brettspiele oder die Büromeisterschaft.
+tips:
+- Lost vor allen Teams aus. Das erspart spätere Diskussionen.
+- Setz die zwei stärksten Teams auf verschiedene Seiten, dann treffen sie sich frühestens im Finale.
+- Rechne die Dauer vorher aus: Spiele × (Spielzeit + Pause) ÷ Anzahl der Felder.
+- Häng den Plan auf Augenhöhe auf und lass die Sieger ihren Namen selbst eintragen.
+faq:
+? Was tun, wenn es nicht genau 8 oder 16 Teams sind?
+! Freilose verteilen. Bei 13 Teams nimmst du den Baum für 16: Drei Teams überspringen die erste Runde.
+? Wie viele Spiele hat ein K.-o.-Turnier?
+! Eins weniger als Teams. 16 Teams brauchen 15 Spiele, dazu kommt das Spiel um Platz 3.
+? Wann ist „Jeder gegen jeden“ besser?
+! Bei bis zu sechs Teams und immer dann, wenn alle möglichst viel spielen wollen.
+=== letter-stencils
+cat: crafts
+pop: 82
+print: letters
+--- en
+slug: letter-template
+title: Alphabet Letter Templates to Print
+kw: printable letters, letter stencils, alphabet stencils, bubble letters cut out, large letters to print, number stencils, block letters
+desc: Free large alphabet letters and numbers to print, colour and cut out. A to Z, 0 to 9, about 7 cm tall, four per page. PDF and SVG.
+intro: Capital letters and numbers as clean outlines, about 7 cm tall. Colour them, cut them out for a banner or use them as stencils on wood and fabric. The dashed lines show where to cut the sheet into four cards.
+tips:
+- Print only the pages you need. Four letters are on each sheet, in alphabetical order.
+- For stencils, print on thick paper or stick the sheet to card first.
+- A, B, D, O, P, Q and R have islands. Leave two thin bridges, or the middle falls out.
+- Cut the inside with a craft knife before you cut the outline.
+faq:
+? How do I make the letters bigger or smaller?
+! Change the scale in the print dialog. 50% gives letters of about 3.5 cm for cards. For posters, scale the SVG file.
+? Do the files work with a cutting machine?
+! The SVG contains the letters as text in Arial. Turn the text into paths in your program before cutting.
+? How do I transfer them to fabric?
+! Trace with chalk or a washable pen. For iron-on film, mirror the page first.
+--- de
+slug: buchstaben-vorlage
+title: Buchstaben Vorlagen zum Ausdrucken
+kw: Buchstaben Schablone, Buchstaben zum Ausschneiden, ABC zum Ausdrucken, große Buchstaben, Zahlen Schablone, Buchstaben ausmalen, Alphabet Vorlage
+desc: Kostenlose große Buchstaben und Zahlen zum Ausdrucken, Ausmalen und Ausschneiden: A bis Z mit Ä, Ö, Ü, ß und 0 bis 9. PDF und SVG.
+intro: Großbuchstaben und Zahlen als klare Umrisse, etwa 7 cm hoch. Zum Ausmalen, Ausschneiden für eine Girlande oder als Schablone für Holz und Stoff. An den gestrichelten Linien teilst du das Blatt in vier Karten.
+tips:
+- Druck nur die Seiten, die du brauchst. Auf jedem Blatt stehen vier Zeichen in der Reihenfolge des Alphabets.
+- Für Schablonen nimm festes Papier oder kleb das Blatt vorher auf Karton.
+- A, B, D, O, P, Q und R haben eine Insel in der Mitte. Lass zwei schmale Stege stehen, sonst fällt sie heraus.
+- Schneide erst innen mit dem Cutter und dann den Umriss.
+faq:
+? Wie mache ich die Buchstaben größer oder kleiner?
+! Über die Skalierung im Druckfenster. Mit 50 % werden sie etwa 3,5 cm hoch und passen auf Karten. Für Plakate vergrößerst du die SVG-Datei.
+? Kann ich die Dateien mit einem Plotter schneiden?
+! In der SVG-Datei stehen die Buchstaben als Text in Arial. Wandle sie in deinem Programm vorher in Pfade um.
+? Wie kommen sie auf Stoff?
+! Mit Schneiderkreide oder einem auswaschbaren Stift nachziehen. Für Bügelfolie die Seite vorher spiegeln.
+=== bunting
+cat: crafts
+pop: 76
+print: bunting
+--- en
+slug: bunting-template
+title: Bunting Template to Print
+kw: pennant banner template, triangle banner, bunting flags printable, birthday banner, paper bunting, cake bunting, flag garland
+desc: Free printable bunting: patterned and blank triangle flags with a strip to fold over the cord, plus mini bunting for cakes. PDF and SVG.
+intro: Three sheets of flags: four with patterns, four blank ones to colour and a set of tiny ones for a cake. Every large flag has a strip at the top that you simply fold over the cord.
+tips:
+- Four flags fit on a sheet. Three sheets make about 1.2 m of bunting with small gaps.
+- Glue the strip around the cord loosely, so you can still move the flags.
+- Use baker's twine or a strong thread. Thin wool sags.
+- For outdoors, print on heavier paper and bring it in before the dew falls.
+faq:
+? How do I put a name on it?
+! Print the blank flags and glue on letters from our alphabet templates, scaled to about 60%.
+? Which paper is best?
+! 120 to 160 g/m² hangs straight and still goes through most home printers.
+? Can children help?
+! Yes. Colouring and threading work from about four years, cutting straight lines from about five.
+--- de
+slug: wimpelkette-vorlage
+title: Wimpelkette Vorlage zum Ausdrucken
+kw: Wimpel Vorlage, Girlande basteln, Wimpelkette basteln, Wimpelkette Geburtstag, Wimpelkette Papier, Dreieck Wimpel, Mini Wimpelkette Kuchen
+desc: Kostenlose Wimpelkette zum Ausdrucken: bunte und leere Wimpel mit Streifen zum Umklappen und eine Mini-Girlande für den Kuchen. PDF.
+intro: Drei Blätter mit Wimpeln: vier mit Muster, vier leere zum Bemalen und viele kleine für den Kuchen. Jeder große Wimpel hat oben einen Streifen, den du nur über die Schnur klappst.
+tips:
+- Auf ein Blatt passen vier Wimpel. Drei Blätter ergeben mit kleinen Lücken etwa 1,2 m Kette.
+- Kleb den Streifen locker um die Schnur, dann kannst du die Wimpel noch verschieben.
+- Nimm Küchengarn oder festen Zwirn. Dünne Wolle hängt durch.
+- Für draußen eignet sich dickeres Papier. Hol die Kette rein, bevor es feucht wird.
+faq:
+? Wie kommt ein Name auf die Kette?
+! Druck die leeren Wimpel und kleb Buchstaben aus unserer Buchstaben-Vorlage auf, verkleinert auf etwa 60 %.
+? Welches Papier passt?
+! Mit 120 bis 160 g/m² hängen die Wimpel gerade, und die meisten Drucker schaffen das noch.
+? Können Kinder mitmachen?
+! Ja. Ausmalen und Auffädeln klappt ab etwa vier Jahren, gerade Linien schneiden ab etwa fünf.
+=== recipe-card
+cat: planner
+pop: 80
+print: recipecard
+--- en
+slug: recipe-card-template
+title: Recipe Card Template to Print
+kw: printable recipe cards, 4x6 recipe card, blank recipe template, recipe page, family cookbook template, recipe book page
+desc: Free printable recipe cards in 6 × 4 inches with a back side, plus a full recipe page with room for a photo. PDF for Letter and A4.
+intro: Two cards per sheet in the classic box size, with a matching back for longer recipes, and a full page for a family cookbook with space for a photo.
+tips:
+- Cook the recipe once from your card. You will notice straight away what is missing.
+- List ingredients in the order in which they are used.
+- Write "bake 25 minutes until golden" and not only the time. Ovens differ.
+- Note who the recipe comes from. In twenty years that is the best part.
+faq:
+? How do I print both sides?
+! Print page 1, put the sheet back in the tray and print page 2. Try it on plain paper first, because printers turn sheets in different ways.
+? Which paper should I use?
+! Card stock of 160 to 200 g/m². A clear sleeve protects the card from splashes.
+? May I copy recipes from a book?
+! For your own kitchen that is fine in most countries. If you want to publish them, write the method in your own words and name the source.
+--- de
+slug: rezeptkarten-vorlage
+title: Rezept Vorlage und Rezeptkarten
+kw: Rezeptkarten zum Ausdrucken, Rezeptvorlage, Rezeptblatt, Kochbuch selbst gestalten, Rezeptbuch Vorlage, Rezept Vorlage leer, Backrezept
+desc: Kostenlose Rezeptkarten in 15 × 10 cm mit Rückseite und eine ganze Rezeptseite mit Platz für ein Foto. PDF zum Ausdrucken in A4.
+intro: Zwei Karten pro Blatt im klassischen Format für den Karteikasten, dazu die passende Rückseite für lange Rezepte und eine ganze Seite fürs Familienkochbuch.
+tips:
+- Koch das Rezept einmal nach deiner Karte. Dann merkst du sofort, was fehlt.
+- Liste die Zutaten in der Reihenfolge auf, in der du sie brauchst.
+- Schreib „25 Minuten, bis er goldbraun ist“ und nicht nur die Zeit. Jeder Ofen backt anders.
+- Notier, von wem das Rezept ist. In zwanzig Jahren ist das das Schönste daran.
+faq:
+? Wie drucke ich Vorder- und Rückseite?
+! Druck Seite 1, leg das Blatt wieder ein und druck Seite 2. Probier es zuerst mit normalem Papier, denn jeder Drucker wendet anders.
+? Welches Papier eignet sich?
+! Karton mit 160 bis 200 g/m². Eine durchsichtige Hülle schützt vor Spritzern.
+? Darf ich Rezepte aus Büchern übernehmen?
+! Für die eigene Küche ja. Willst du sie veröffentlichen, schreib die Zubereitung mit eigenen Worten und nenn die Quelle.
+=== reward-chart
+cat: planner
+pop: 77
+print: reward
+--- en
+slug: reward-chart-template
+title: Reward Chart Template for Kids
+kw: sticker chart, behaviour chart, chore chart, star chart, potty training chart, kids routine chart, printable reward chart
+desc: Free printable reward charts for children: a path with 20 steps and a weekly star chart for six small jobs. PDF for Letter and A4.
+intro: A path with 20 steps for one thing your child is practising, and a week with stars for up to six small jobs. Colour a field or stick something on it, then celebrate together at the finish.
+tips:
+- Choose one thing that your child can manage on most days.
+- Say it positively: "I put my shoes on the shelf" and not "no mess".
+- Agree on the reward beforehand. Time together works better than toys.
+- Never take a star away. What has been earned stays.
+faq:
+? From what age does a reward chart make sense?
+! From about three or four, when a child can wait until the evening. Before that, praise on the spot works better.
+? What if my child loses interest?
+! Then the goal is too big or the way too long. Agree on a small treat at every star, on fields 5, 10 and 15.
+? Will my child only do things for a reward?
+! Use the chart for a few weeks to start a habit, praise the effort and then let it end. The habit should stay, not the chart.
+--- de
+slug: belohnungsplan-kinder-vorlage
+title: Belohnungsplan für Kinder Vorlage
+kw: Belohnungstafel, Belohnungssystem Kinder, Sternchenplan, Verstärkerplan, Aufgabenplan Kinder, Töpfchen Belohnungsplan, Haushaltsplan Kinder
+desc: Kostenloser Belohnungsplan für Kinder zum Ausdrucken: ein Weg mit 20 Schritten und ein Wochenplan mit Sternen für sechs Aufgaben.
+intro: Ein Weg mit 20 Schritten für eine Sache, die dein Kind gerade übt, und eine Woche mit Sternen für bis zu sechs kleine Aufgaben. Feld ausmalen oder bekleben und am Ziel zusammen feiern.
+tips:
+- Wähl eine Sache, die dein Kind an den meisten Tagen schaffen kann.
+- Sag, was es tun soll: „Ich stelle meine Schuhe ins Regal“ statt „kein Chaos“.
+- Macht die Belohnung vorher aus. Gemeinsame Zeit wirkt besser als Spielzeug.
+- Nimm nie einen Stern weg. Was verdient ist, bleibt.
+faq:
+? Ab welchem Alter passt ein Belohnungsplan?
+! Ab etwa drei oder vier Jahren, wenn ein Kind bis zum Abend warten kann. Vorher hilft Lob im selben Moment mehr.
+? Was tun, wenn das Interesse nachlässt?
+! Dann ist das Ziel zu groß oder der Weg zu lang. Macht bei den Sternen auf Feld 5, 10 und 15 schon etwas Kleines aus.
+? Macht mein Kind dann alles nur noch für Belohnungen?
+! Nutzt den Plan einige Wochen als Starthilfe, lobt die Mühe und lasst ihn dann auslaufen. Bleiben soll die Gewohnheit, nicht der Plan.
+=== crown
+cat: crafts
+pop: 77
+print: crown
+--- en
+slug: crown-template
+title: Paper Crown Template to Print
+kw: printable crown, birthday crown template, king crown cut out, princess crown, crown outline, crown to colour, epiphany crown
+desc: Free paper crown templates to print: two coloured crowns and two blank ones to decorate, with a strip to fit any head. PDF and SVG.
+intro: Four crowns to cut out: gold with jewels, light blue with a tall middle point, a blank zigzag crown and one with round tips. Each sheet holds two halves and a strip, so it fits children and adults.
+tips:
+- Print on card, or glue the paper to the back of an old calendar sheet.
+- Decorate while the crown is still flat. Glue on jewels only after it is dry.
+- Measure around the head just above the ears and add 1 cm.
+- Stick clear tape along the inside of the lower edge. It tears less.
+faq:
+? How big is the crown?
+! Both halves together measure about 36 cm. With the strip it reaches about 52 cm. For a bigger head, print a second strip.
+? Is it suitable for Epiphany or a school play?
+! Yes. The gold one suits kings, and the blank one can be any character.
+? What do I need?
+! Scissors, a glue stick or stapler and something to decorate with. If you staple, cover the ends with tape on the inside.
+--- de
+slug: krone-vorlage
+title: Krone basteln: Vorlage zum Ausdrucken
+kw: Krone basteln, Krone Bastelvorlage, Geburtstagskrone Vorlage, Papierkrone, Königskrone, Prinzessin Krone, Heilige Drei Könige Krone
+desc: Kostenlose Vorlage für Papierkronen: zwei farbige und zwei leere Kronen zum Verzieren, mit Streifen für jede Kopfgröße. PDF und SVG.
+intro: Vier Kronen zum Ausschneiden: gold mit Edelsteinen, hellblau mit hoher Mittelzacke, eine leere Zackenkrone und eine mit runden Spitzen. Auf jedem Blatt liegen zwei Hälften und ein Streifen, damit sie Kindern und Erwachsenen passt.
+tips:
+- Druck auf Karton oder kleb das Papier auf die Rückseite eines alten Kalenderblatts.
+- Verzier die Krone, solange sie flach liegt. Glitzersteine kommen erst drauf, wenn alles trocken ist.
+- Miss den Kopfumfang knapp über den Ohren und gib 1 cm dazu.
+- Ein Klebestreifen innen am unteren Rand verhindert, dass die Krone einreißt.
+faq:
+? Wie groß ist die Krone?
+! Beide Hälften ergeben zusammen etwa 36 cm, mit dem Streifen etwa 52 cm. Für größere Köpfe druckst du einen zweiten Streifen.
+? Passt sie für Dreikönig oder ein Theaterstück?
+! Ja. Die goldene passt zu Königinnen und Königen, die leere zu jeder Figur.
+? Was brauche ich dafür?
+! Schere, Klebestift oder Tacker und etwas zum Verzieren. Kleb Heftklammern innen mit Klebeband ab.

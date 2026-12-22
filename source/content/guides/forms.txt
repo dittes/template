@@ -1,0 +1,1371 @@
+=== handover-protocol
+--- en
+## An hour well spent
+
+1. Read the meters first, before anybody moves boxes in front of them. Photograph each one with its number visible.
+2. Walk clockwise through every room: ceiling, walls, floor, windows, doors, sockets.
+3. Turn things on. Lights, taps, heating, cooker, extractor fan, doorbell.
+4. Open every window and every built-in cupboard once.
+5. Count the keys on the table and hand them over last.
+
+## Damage or just life?
+
+| Usually wear and tear | Usually damage |
+|=|5|5|
+| Paint that has faded behind a picture | A wall painted black |
+| A few filled nail holes | A broken tile or a hole from a door handle |
+| Walking marks on carpet | Burns, wine stains, pet scratches |
+| A worn tap washer | A cracked washbasin |
+
+Local law and the lease decide in the end. The report only has to describe what is there so clearly that a stranger could find it.
+
+## Why the move-in report matters more
+
+When you leave, the question is always the same: was that already there? A careful list from day one answers it. If you discover something in the first week, send it in writing with a photo and ask for it to be added to the report.
+
+Moving out? The {lease-termination|termination letter} comes first, and the {moving-checklist|moving checklist} covers the weeks before. If something breaks while you live there, use the {repair-request|repair request}.
+--- de
+## So läuft die Übergabe ab
+
+1. Zuerst die Zähler ablesen, bevor Kartons davorstehen. Jeden Zähler mit Nummer fotografieren.
+2. Im Uhrzeigersinn durch jeden Raum: Decke, Wände, Boden, Fenster, Türen, Steckdosen.
+3. Alles einmal einschalten: Licht, Wasserhähne, Heizung, Herd, Lüftung, Klingel.
+4. Jedes Fenster und jeden Einbauschrank öffnen.
+5. Schlüssel auf dem Tisch zählen und ganz zum Schluss übergeben.
+
+## Abnutzung oder Schaden?
+
+| Meist normale Abnutzung | Meist ein Schaden |
+|=|5|5|
+| Helle Stelle hinter einem Bild | Schwarz gestrichene Wand |
+| Einige verschlossene Dübellöcher | Gesprungene Fliese |
+| Laufspuren auf dem Teppich | Brandloch, Rotweinfleck, Kratzer vom Hund |
+| Verkalkte Dichtung | Riss im Waschbecken |
+
+Für Veränderungen durch vertragsgemäßen Gebrauch müssen Mieterinnen und Mieter nicht aufkommen, das steht in § 538 BGB.
+
+## Was nach der Übergabe zählt
+
+Ansprüche des Vermieters wegen Schäden verjähren sechs Monate, nachdem die Wohnung zurückgegeben wurde (§ 548 BGB). Heb Protokoll und Fotos mindestens so lange auf, am besten bis die Kaution vollständig zurück ist und die letzte Nebenkostenabrechnung bezahlt wurde.
+
+Fällt dir nach dem Einzug noch etwas auf, melde es in den ersten Tagen schriftlich mit Foto. Beim Auszug beginnt alles mit der {lease-termination|Kündigung}, und die {moving-checklist|Umzugscheckliste} hilft in den Wochen davor.
+
+src: § 538 BGB: Abnutzung durch vertragsgemäßen Gebrauch | https://www.gesetze-im-internet.de/bgb/__538.html
+src: § 548 BGB: Verjährung der Ersatzansprüche | https://www.gesetze-im-internet.de/bgb/__548.html
+=== rental-application
+--- en
+## Which information belongs to which moment
+
+| Moment | Reasonable | Too early |
+|=|3|5|4|
+| Before the viewing | Name, phone or email, preferred time | Income, employer |
+| You want the home | Number of people, job, net income | Pay slips, bank statements |
+| You have been chosen | Proof of income, ID check | Complete account history |
+
+## What makes an application stand out
+
+Landlords read many forms in one evening. Three things help more than a glossy folder: the form is complete, the income fits the rent, and there is a person behind it. Add three friendly sentences about who you are, when you can move in and why this home. The {formal-email|formal email} shows how to keep it short.
+
+## Protect yourself
+
+- Never pay a deposit for a home you have not seen from the inside.
+- Do not send a photo of your passport to a private email address before you have met. If a copy is needed later, write "for rental application, date" across it.
+- Be careful when the rent is far below the area and the owner is abroad. That is the oldest trick in the book.
+
+Once you have agreed, continue with the {lease-agreement|room rental agreement} for a room, and fill in the {handover-protocol|inspection checklist} on the day you get the keys.
+--- de
+## Was wann gefragt werden darf
+
+Die Datenschutzkonferenz unterscheidet drei Zeitpunkte. Danach richtet sich auch diese Vorlage.
+
+| Zeitpunkt | Erlaubt | Noch nicht |
+|=|3|5|4|
+| Besichtigung | Name und Kontakt, bei Sozialwohnungen der Wohnberechtigungsschein | Einkommen, Beruf |
+| Du willst die Wohnung | Zahl der Personen, Beruf, Nettoeinkommen, laufende Insolvenz, Räumungstitel wegen Mietschulden | Gehaltszettel, Kontoauszug |
+| Die Wahl fällt auf dich | Einkommensnachweis, geschwärzt | Vollständige Datenkopie einer Auskunftei |
+
+Unzulässig sind Fragen nach Religion, ethnischer Herkunft, Staatsangehörigkeit, Vorstrafen, Schwangerschaft, Kinderwunsch und Heiratsabsichten.
+
+## So fällt deine Bewerbung auf
+
+Vermieter lesen an einem Abend viele Bögen. Mehr als eine Hochglanzmappe helfen drei Dinge: Der Bogen ist vollständig, die Miete passt zum Einkommen, und man merkt, wer dahintersteht. Drei freundliche Sätze genügen: wer ihr seid, ab wann ihr einziehen könnt und warum diese Wohnung.
+
+## Schütz deine Daten
+
+- Überweise nie eine Kaution für eine Wohnung, die du nicht von innen gesehen hast.
+- Schwärze im Gehaltsnachweis alles, was nicht zum Einkommen gehört, etwa Steuerklasse oder Konfession.
+- Verschick keine Ausweiskopien vor dem ersten Treffen.
+
+Für ein Zimmer geht es mit dem {lease-agreement|Untermietvertrag} weiter. Am Tag der Schlüssel brauchst du das {handover-protocol|Übergabeprotokoll}.
+
+src: Datenschutzkonferenz: Orientierungshilfe Selbstauskünfte von Mietinteressenten, Januar 2026 (PDF) | https://www.datenschutzkonferenz-online.de/media/oh/OH_Einholung_von_Selbstauskuenften_Mietinteressenten_V2.pdf
+src: Datenschutzkonferenz: Musterfragebogen (PDF) | https://www.datenschutzkonferenz-online.de/media/oh/OH_Einholung_von_Selbstauskuenften_Mietinteressenten_V2_Anhang.pdf
+=== travel-consent
+--- en
+## Who signs in which case
+
+| The child travels with | Who signs |
+|=|5|5|
+| one parent | the other parent |
+| grandparents, friends, a coach | both parents |
+| nobody | both parents, and ask the airline about its own form |
+| one parent with sole custody | nobody else, but carry proof of custody |
+
+## What goes in the folder
+
+1. The signed letter, on paper
+2. The child's own passport or ID
+3. Copies of the parents' ID
+4. A copy of the birth certificate, above all if surnames differ
+5. Health insurance details and a list of medicines
+
+## Timing
+
+Start four weeks ahead. The embassy may need a few days to answer, a notary needs an appointment, and a translation takes time. For a group trip, the {packing-list|packing list} and the {travel-itinerary|itinerary} fit into the same folder.
+
+A letter helps at the border, but it does not guarantee entry. The officers of the country decide, and airlines have rules of their own for children who fly alone.
+
+src: USAGov: Travel documents for children | https://www.usa.gov/travel-documents-children
+src: GOV.UK: Get permission to take a child abroad | https://www.gov.uk/permission-take-child-abroad
+--- de
+## Wer unterschreibt wann?
+
+| Das Kind reist mit | Es unterschreiben |
+|=|5|5|
+| einem Elternteil | der andere sorgeberechtigte Elternteil |
+| Großeltern, Freunden, Trainerin | alle Sorgeberechtigten |
+| niemandem | alle Sorgeberechtigten, dazu das Formular der Fluglinie |
+| einem allein sorgeberechtigten Elternteil | niemand sonst, aber nimm einen Nachweis über das Sorgerecht mit |
+
+## Das gehört in die Mappe
+
+1. Die unterschriebene Vollmacht auf Papier
+2. Das eigene Ausweisdokument des Kindes
+3. Kopien der Ausweise der Eltern
+4. Kopie der Geburtsurkunde, vor allem bei verschiedenen Nachnamen
+5. Versicherungskarte und Liste der Medikamente
+
+## Rechtzeitig anfangen
+
+Plane vier Wochen ein. Die Botschaft antwortet nicht am selben Tag, eine Beglaubigung braucht einen Termin und eine Übersetzung ihre Zeit. Ob eine deutsche Beglaubigung anerkannt wird, richtet sich nach dem Recht des Ziellandes.
+
+Die Vollmacht hilft an der Grenze, garantiert die Einreise aber nicht. Darüber entscheidet immer das Zielland. Für die Reise selbst gibt es hier noch den {travel-itinerary|Reiseplan} und die {packing-list|Packliste}. Soll jemand zu Hause etwas für dich erledigen, passt die einfache {authorization-letter|Vollmacht}.
+
+src: Auswärtiges Amt: Einverständniserklärung für Minderjährige | https://www.auswaertiges-amt.de/de/service/fragenkatalog-node/11-kindohneeltern-606308
+=== photo-consent
+--- en
+## Four situations
+
+| Situation | Sensible approach |
+|=|4|6|
+| Portraits for the website | Written consent from each person |
+| Children at a school or club party | Form to the parents a week before, ask the child on the day |
+| A concert with 300 visitors | A sign at the entrance, and no close-ups without asking |
+| Advertising, packaging, stock photos | A full model release with payment, checked by a lawyer |
+
+## Making a no easy
+
+People feel watched when saying no takes courage. Give those who do not want pictures a coloured sticker or wristband, tell the photographer what it means and choose a corner where nobody takes photos. Then the rest will smile more freely.
+
+## After the event
+
+1. Sort out the pictures of everybody who said no or did not answer.
+2. Upload small versions, without location data.
+3. Use first names at most for children.
+4. Set a reminder for the deletion date on the form.
+
+You can collect the forms together with the {attendance-sheet|attendance sheet}. If you plan to ask guests what they thought, the {survey|survey} is a good place to mention the photos.
+--- de
+## Vier typische Fälle
+
+| Situation | So machst du es richtig |
+|=|4|6|
+| Porträts für die Website | Schriftliche Einwilligung jeder Person |
+| Kinder beim Schul- oder Vereinsfest | Formular eine Woche vorher an die Eltern, am Tag selbst auch das Kind fragen |
+| Konzert mit 300 Leuten | Hinweis am Eingang, keine Nahaufnahmen ohne Nachfrage |
+| Werbung, Verpackung, Bildagentur | Ausführlicher Vertrag mit Honorar, rechtlich geprüft |
+
+## Was das Gesetz sagt
+
+Bilder von Menschen dürfen nach § 22 Kunsturhebergesetz nur mit Einwilligung verbreitet oder öffentlich gezeigt werden. § 23 nennt Ausnahmen, etwa wenn Personen nur Beiwerk einer Landschaft sind oder an einer Versammlung teilnehmen. Schon das Fotografieren verarbeitet außerdem personenbezogene Daten, deshalb gilt zusätzlich die DSGVO.
+
+## Ein Nein leicht machen
+
+Gib allen, die nicht aufs Bild wollen, einen farbigen Punkt oder ein Armband und sag der Person an der Kamera, was das heißt. Dann muss niemand diskutieren, und die anderen lachen entspannter.
+
+Danach sortierst du die Bilder aus, lädst kleine Fassungen ohne Standortdaten hoch, nennst bei Kindern höchstens den Vornamen und trägst dir das Löschdatum ein. Die Erklärungen kannst du zusammen mit der {attendance-sheet|Anwesenheitsliste} einsammeln.
+
+src: § 22 KunstUrhG: Recht am eigenen Bild | https://www.gesetze-im-internet.de/kunsturhg/__22.html
+src: § 23 KunstUrhG: Ausnahmen | https://www.gesetze-im-internet.de/kunsturhg/__23.html
+=== repair-request
+--- en
+## How urgent is it?
+
+| Problem | First step | Fair deadline |
+|=|4|4|3|
+| Smell of gas, burst pipe, sparks | Emergency number, then the landlord by phone | At once |
+| No heating or hot water in winter | Phone, letter the same day | A few days |
+| Mould, leaking window, broken cooker | Letter with photos | One to two weeks |
+| Dripping tap, squeaking door | Letter or email | Two to four weeks |
+
+## Describe it so that the right person comes
+
+"The heating is broken" can mean twenty things. Write which room, since when, what you see, hear or smell, and what you have already tried. With that, the plumber brings the right part and you do not have to stay at home twice.
+
+## Keep a small file
+
+1. Photos with a date, at the start and again if it gets worse
+2. A copy of each letter
+3. Notes of phone calls: when, with whom, what was promised
+4. Receipts for anything you had to buy, such as a fan heater
+
+Withholding rent on your own can cost you the home. In England, GOV.UK tells tenants to keep paying and to contact the environmental health department at the council if repairs are not done. Ask a tenants' organisation where you live.
+
+Check your {handover-protocol|move-in report} as well: was the damage already there? For problems with a shop, take the {complaint-letter|complaint letter} instead.
+
+src: GOV.UK: Private renting, repairs | https://www.gov.uk/private-renting/repairs
+--- de
+## Wie eilig ist es?
+
+| Mangel | Erster Schritt | Faire Frist |
+|=|4|4|3|
+| Gasgeruch, Rohrbruch, Funken | Notdienst rufen, dann Vermieter anrufen | Sofort |
+| Heizung oder Warmwasser im Winter aus | Anrufen, am selben Tag schreiben | Wenige Tage |
+| Schimmel, undichtes Fenster, defekter Herd | Brief mit Fotos | Ein bis zwei Wochen |
+| Tropfender Hahn, klemmende Tür | Brief oder E-Mail | Zwei bis vier Wochen |
+
+## Deine Pflicht und deine Rechte
+
+Einen Mangel musst du unverzüglich melden (§ 536c BGB). Wer schweigt, muss für Schäden einstehen, die dadurch entstehen, und kann für diese Zeit die Miete nicht mindern.
+
+Ist die Wohnung durch den Mangel spürbar schlechter nutzbar, schuldest du nach § 536 BGB nur eine angemessen herabgesetzte Miete. Unerhebliche Mängel zählen nicht. Und bei einer energetischen Modernisierung ist die Minderung für drei Monate ausgeschlossen.
+
+Zieh nicht einfach einen Betrag ab, den du im Internet gefunden hast. Der Satz „unter Vorbehalt“ in dieser Vorlage hält dir die Rückforderung offen, bis geklärt ist, wie viel angemessen ist.
+
+## Beweise sammeln
+
+1. Fotos mit Datum, am Anfang und wenn es schlimmer wird
+2. Kopie jedes Schreibens und ein Nachweis, dass es ankam
+3. Notizen zu Telefonaten: wann, mit wem, was wurde zugesagt
+4. Bei Kälte oder Schimmel eine Liste mit Temperaturen
+
+War der Mangel beim Einzug schon da? Das steht im {handover-protocol|Übergabeprotokoll}. Für defekte Ware aus dem Laden nimmst du die {complaint-letter|Reklamation}.
+
+src: § 536 BGB: Mietminderung | https://www.gesetze-im-internet.de/bgb/__536.html
+src: § 536c BGB: Mängelanzeige | https://www.gesetze-im-internet.de/bgb/__536c.html
+=== condolence-letter
+--- en
+## Four sentences are enough
+
+1. **Say it plainly.** "I was so sad to hear that Tom has died."
+2. **One memory or quality.** Something only you could write.
+3. **A clear offer or a quiet thought.** "I will walk the dog on Saturday."
+4. **A warm ending.** No advice, no big questions.
+
+## Finding the right tone
+
+| To | Instead of | Better |
+|=|3|4|4|
+| A friend | Please accept my condolences | I am so sorry. I miss her too |
+| A colleague | Hope you are back soon | Take the time you need, your work is covered |
+| Someone you hardly know | A page about your own loss | Two sincere sentences |
+| Parents who lost a child | Everything happens for a reason | The child's name, and that you think of them |
+
+## Religious or not?
+
+Mention heaven or prayer only if you know that the family believes in it. "I am thinking of you" is right for everybody.
+
+## Later matters as well
+
+Most letters arrive in the first week, and then it gets quiet. A short note after three months or on the birthday of the person who died is remembered for years.
+
+If you are part of the family and have to tell others, the {obituary|obituary} and the {funeral-program|funeral programme} help. For the replies later on, take the {thank-you-letter|thank you letter}.
+--- de
+## Vier Sätze genügen
+
+1. **Sprich es aus.** „Es macht mich sehr traurig, dass Thomas gestorben ist.“
+2. **Eine Erinnerung oder Eigenschaft**, die nur du schreiben kannst.
+3. **Ein klares Angebot oder ein stiller Gedanke.** „Am Samstag gehe ich mit dem Hund.“
+4. **Ein warmer Schluss** ohne Ratschläge.
+
+## Der richtige Ton
+
+| An | Statt | Besser |
+|=|3|4|4|
+| Freundin oder Freund | Mein aufrichtiges Beileid | Es tut mir so leid. Mir fehlt sie auch |
+| Kollegin oder Kollege | Hoffentlich bist du bald zurück | Nimm dir Zeit, deine Arbeit ist verteilt |
+| Flüchtige Bekannte | Eine Seite über den eigenen Verlust | Zwei ehrliche Sätze |
+| Eltern, die ein Kind verloren haben | Alles hat seinen Sinn | Der Name des Kindes und dass du an sie denkst |
+
+## Mit oder ohne Glauben?
+
+Schreib nur dann vom Himmel oder vom Gebet, wenn du weißt, dass die Familie daran glaubt. „Ich denke an euch“ passt immer. Ein Zitat darf sein, ersetzt aber keinen eigenen Satz.
+
+## Karte und Umschlag
+
+Schreib mit dunkler Tinte und von Hand. Es muss keine schwarze Karte sein, eine schlichte weiße genügt. Auf den Umschlag kommt die ganze Familie oder die Person, die dir am nächsten steht.
+
+## Später zählt es auch
+
+Die meisten Briefe kommen in der ersten Woche, dann wird es still. Ein kurzer Gruß nach drei Monaten bleibt lange in Erinnerung.
+
+Musst du selbst eine Nachricht verfassen, helfen {obituary|Todesanzeige} und {funeral-program|Trauerprogramm}. Für die Antworten danach gibt es das {thank-you-letter|Dankschreiben}.
+=== delivery-note
+--- en
+## The papers of one order
+
+| Step | Paper | Prices? |
+|=|3|4|2|
+| Customer orders | {purchase-order|Purchase order} | Yes |
+| Goods leave | Delivery note, one copy in the parcel | No |
+| Goods arrive | Signed delivery note comes back | No |
+| Payment | {invoice|Invoice} with the delivery note number | Yes |
+
+If all three use the same order number, a missing box is found in minutes and not in days.
+
+## Checking goods in two minutes
+
+1. Count the parcels before the driver leaves.
+2. Write damage to the packaging on the driver's paper as well.
+3. Compare the quantity with the delivery note, then the note with your order.
+4. Put the goods into the {inventory|inventory list} before they go on the shelf.
+
+## Part deliveries
+
+Give each delivery its own number and repeat what is still open. The column "to follow" on this template does that. Bill only what has arrived, unless you agreed something else.
+
+For exports, customs wants more than a delivery note. A {proforma-invoice|proforma invoice} is often the first paper they ask for.
+--- de
+## Die Papiere eines Auftrags
+
+| Schritt | Papier | Preise? |
+|=|3|4|2|
+| Kunde bestellt | {purchase-order|Bestellung} | Ja |
+| Ware geht raus | Lieferschein, ein Exemplar im Paket | Nein |
+| Ware kommt an | Unterschriebener Lieferschein kommt zurück | Nein |
+| Bezahlung | {invoice|Rechnung} mit Lieferscheinnummer | Ja |
+
+Steht überall dieselbe Bestellnummer, findest du ein fehlendes Paket in Minuten statt in Tagen.
+
+## Wareneingang prüfen
+
+1. Pakete zählen, bevor der Fahrer weg ist.
+2. Schäden an der Verpackung auch auf seinem Papier vermerken.
+3. Menge mit dem Lieferschein vergleichen, dann den Lieferschein mit der Bestellung.
+4. Ware in die {inventory|Inventarliste} eintragen und erst danach einräumen.
+
+Zwischen Unternehmen ist das mehr als gute Ordnung. Nach § 377 HGB muss der Käufer die Ware unverzüglich untersuchen und Mängel unverzüglich melden. Sonst gilt sie als genehmigt, außer der Mangel war nicht erkennbar.
+
+## Aufbewahren oder wegwerfen?
+
+| Lieferschein | Aufbewahren |
+|=|6|4|
+| Kein Buchungsbeleg, Rechnung ist da | Pflicht endet mit Erhalt oder Versand der Rechnung |
+| Die Rechnung verweist auf ihn, er ergänzt sie | So lange wie die Rechnung, acht Jahre |
+
+src: § 377 HGB: Untersuchungs- und Rügepflicht | https://www.gesetze-im-internet.de/hgb/__377.html
+src: § 147 AO: Aufbewahrungsfristen | https://www.gesetze-im-internet.de/ao_1977/__147.html
+=== warning-letter
+--- en
+## Before you write
+
+1. Collect facts: dates, times, messages, the rule in the contract or handbook.
+2. Hear the employee. There may be a sick child, a wrong shift plan or a misunderstanding.
+3. Compare with earlier cases. What was a talk last year cannot be a final warning today.
+4. Decide on the step: a conversation, a first warning or, for serious cases, a final one.
+
+## Facts instead of labels
+
+| Too vague | Usable |
+|=|4|7|
+| You are unreliable | You were absent on 14 January without calling in |
+| Your tone is bad | On 9 January you shouted "Get out of here" at a customer in the shop |
+| Your work is sloppy | Four of ten invoices in December had the wrong address |
+
+## What belongs in a written warning
+
+According to Acas, the UK workplace advice service, a warning should state the problem, the change that is needed with a timescale, what may follow, how long the warning stays in place and, for performance issues, which support or training there will be. The template has a place for each of them.
+
+Follow up on the date you named. If things have improved, say so. A warning that ends with "this is settled" does more for a team than a threatening silence.
+
+A regular {performance-review|performance review} makes many warnings unnecessary. If the job has to end, see the {termination-letter|termination letter}.
+
+src: Acas: Deciding on the disciplinary outcome | https://www.acas.org.uk/disciplinary-procedure-step-by-step/step-5-deciding-on-the-disciplinary-outcome
+--- de
+## Drei Aufgaben hat eine Abmahnung
+
+| Aufgabe | Satz in der Vorlage |
+|=|3|7|
+| Hinweisen | Was genau passiert ist und welche Pflicht verletzt wurde |
+| Rügen | Dass du dieses Verhalten nicht hinnimmst und was ab jetzt gilt |
+| Warnen | Dass bei Wiederholung die Kündigung droht |
+
+Fehlt die Warnung, ist es nur eine Ermahnung. Sie zählt vor Gericht deutlich weniger.
+
+## Tatsachen statt Etiketten
+
+| Zu vage | Brauchbar |
+|=|4|7|
+| Sie sind unzuverlässig | Am 14. Januar 2027 fehlten Sie ganztägig, ohne sich zu melden |
+| Ihr Ton ist unmöglich | Am 9. Januar gegen 15 Uhr riefen Sie einer Kundin im Laden zu: „Raus hier“ |
+| Sie arbeiten schlampig | Vier von zehn Rechnungen im Dezember hatten eine falsche Anschrift |
+
+## Warum sie vor der Kündigung kommt
+
+Bei einer Pflichtverletzung verlangt § 314 BGB in der Regel erst eine Abmahnung, bevor ein Dauervertrag aus wichtigem Grund endet. Im Arbeitsrecht gilt derselbe Gedanke: Beschäftigte sollen eine Chance bekommen, ihr Verhalten zu ändern. Entbehrlich ist die Abmahnung nur in besonders schweren Fällen.
+
+Bei Krankheit oder fehlender Eignung hilft sie nicht, denn dort geht es nicht um steuerbares Verhalten.
+
+## Danach
+
+Schau nach vier Wochen noch einmal hin und sag es, wenn es besser läuft. Regelmäßige {performance-review|Mitarbeitergespräche} machen viele Abmahnungen überflüssig. Wenn es trotzdem nicht geht, folgt das {termination-letter|Kündigungsschreiben}. Hol dir vorher rechtlichen Rat, denn Fehler lassen sich kaum reparieren.
+
+src: § 314 BGB: Kündigung aus wichtigem Grund und Abmahnung | https://www.gesetze-im-internet.de/bgb/__314.html
+=== termination-letter
+--- en
+## Checklist before the meeting
+
+1. Is there a fair reason, and is it documented?
+2. Did you follow your own procedure, including any {warning-letter|written warnings}?
+3. Is the person specially protected, for example because of pregnancy or parental leave?
+4. What do the contract and the law say about notice?
+5. Are the final pay, holiday balance and reference ready?
+
+## The conversation
+
+Keep it to ten or fifteen minutes, in a private room, with a second person from the company. Say it in the second sentence, not after a long introduction. Do not argue about the reason. Then explain what happens next: last day, pay, handover, what the team will hear and who will tell them.
+
+## Rules differ a lot
+
+| Place | Worth checking |
+|=|3|7|
+| United Kingdom | Statutory notice and unfair dismissal. From 1 January 2027 the qualifying period falls from two years to six months |
+| United States | Often "at will", but state rules on final pay and federal rules against discrimination apply |
+| Most of the EU | Written form, notice periods and a reason. In Germany only paper with an original signature counts |
+
+This letter is a starting point and does not replace advice from an employment lawyer. An hour of advice costs less than a lost case.
+
+Afterwards, write an {employment-certificate|employment certificate} or a {recommendation-letter|recommendation}. Employees who want to leave themselves need the {resignation-letter|resignation letter}.
+
+src: GOV.UK: Dismissing staff | https://www.gov.uk/dismiss-staff
+src: Acas: Changes to dismissal law | https://www.acas.org.uk/dismissals/law-changes
+--- de
+## Fristen für Arbeitgeber
+
+Für beide Seiten gilt als Grundfrist vier Wochen zum 15. oder zum Monatsende. Für den Arbeitgeber wird sie mit den Jahren länger (§ 622 BGB). In der Probezeit, höchstens sechs Monate, sind es zwei Wochen.
+
+| Dauer des Arbeitsverhältnisses | Frist zum Monatsende |
+|=|5|4|
+| ab 2 Jahren | 1 Monat |
+| ab 5 Jahren | 2 Monate |
+| ab 8 Jahren | 3 Monate |
+| ab 10 Jahren | 4 Monate |
+| ab 12 Jahren | 5 Monate |
+| ab 15 Jahren | 6 Monate |
+| ab 20 Jahren | 7 Monate |
+
+Tarif- und Arbeitsverträge können andere Fristen enthalten. Schau dort zuerst nach.
+
+## Prüfliste vor dem Unterschreiben
+
+1. Gilt das Kündigungsschutzgesetz? Dann brauchst du einen Grund in der Person, im Verhalten oder im Betrieb.
+2. Gab es bei Fehlverhalten vorher eine {warning-letter|Abmahnung}?
+3. Wurde der Betriebsrat angehört? Ohne Anhörung ist die Kündigung unwirksam (§ 102 BetrVG).
+4. Besteht besonderer Schutz, etwa durch Schwangerschaft, Elternzeit oder Schwerbehinderung?
+5. Unterschreibt die richtige Person, mit Stift auf Papier? § 623 BGB schließt die elektronische Form aus.
+
+## Drei Wochen, die zählen
+
+Wer sich gegen eine Kündigung wehren will, muss innerhalb von drei Wochen nach Zugang des Schreibens beim Arbeitsgericht klagen (§ 4 KSchG). Deshalb ist es für beide Seiten wichtig, den Tag der Übergabe festzuhalten.
+
+Die Vorlage ersetzt keine Rechtsberatung. Bei Betrieben mit Kündigungsschutz lohnt sich ein Gespräch mit einer Fachanwältin oder einem Fachanwalt fast immer. Zum Abschied gehört das {arbeitszeugnis|Arbeitszeugnis}. Wer selbst gehen will, nimmt die {resignation-letter|Kündigung für Arbeitnehmer}.
+
+src: § 622 BGB: Kündigungsfristen | https://www.gesetze-im-internet.de/bgb/__622.html
+src: § 623 BGB: Schriftform | https://www.gesetze-im-internet.de/bgb/__623.html
+src: § 4 KSchG: Klagefrist | https://www.gesetze-im-internet.de/kschg/__4.html
+src: § 23 KSchG: Kleinbetriebe | https://www.gesetze-im-internet.de/kschg/__23.html
+src: § 102 BetrVG: Anhörung des Betriebsrats | https://www.gesetze-im-internet.de/betrvg/__102.html
+src: § 38 SGB III: Arbeitsuchendmeldung | https://www.gesetze-im-internet.de/sgb_3/__38.html
+=== lab-report
+--- en
+## What goes where
+
+| Sentence | Section |
+|=|7|3|
+| The water had cooled to 50 °C after 20 minutes | Results |
+| Metal conducts heat better than ceramic | Discussion |
+| We poured 200 ml into each cup | Method |
+| The steel cup will cool faster | Hypothesis |
+| The thermometers differed by 1 °C | Possible errors |
+
+If you are unsure, ask: did I measure it, or did I conclude it?
+
+## Tables and graphs
+
+1. Give each one a number and a title.
+2. Put what you changed on the x axis and what you measured on the y axis.
+3. Label the axes with quantity and unit.
+4. Draw points first, then a smooth line through the middle of them. Do not join the dots.
+
+{graph-paper|Graph paper} in millimetres makes this easier by hand.
+
+## A good hypothesis
+
+It can turn out to be wrong, and it gives a reason. "The tea will cool" is always true and therefore useless. "The tea cools faster in steel, because metal conducts heat better" can be tested. A hypothesis that turns out wrong costs no marks if you explain the result.
+
+At university, sources follow a fixed style, often {apa-paper|APA}. For reading before the experiment, the {cornell-notes|Cornell notes} are handy.
+--- de
+## Was gehört wohin?
+
+| Satz | Abschnitt |
+|=|7|3|
+| Nach 20 Minuten hat das Wasser 50 °C | Beobachtung |
+| Metall leitet Wärme besser als Keramik | Auswertung |
+| Je 200 ml werden eingefüllt | Durchführung |
+| Der Stahlbecher kühlt schneller ab | Vermutung |
+| Die Thermometer wichen um 1 °C ab | Fehlerbetrachtung |
+
+Im Zweifel hilft die Frage: Habe ich das gemessen oder daraus geschlossen?
+
+## Diagramme, die Punkte bringen
+
+1. Auf die x-Achse kommt, was du verändert hast, auf die y-Achse, was du gemessen hast.
+2. Beide Achsen brauchen Größe und Einheit.
+3. Erst die Messpunkte als kleine Kreuze, dann eine glatte Linie durch ihre Mitte. Nicht von Punkt zu Punkt verbinden.
+4. Jedes Diagramm bekommt eine Überschrift.
+
+Von Hand geht das am besten auf {graph-paper|Millimeterpapier}.
+
+## Eine gute Vermutung
+
+Sie kann falsch sein, und sie nennt einen Grund. „Der Tee wird kalt“ stimmt immer und hilft deshalb nicht. „Der Tee kühlt in Stahl schneller ab, weil Metall Wärme besser leitet“ lässt sich prüfen. Trifft die Vermutung nicht zu, kostet das keine Punkte, solange du das Ergebnis erklärst.
+
+## Gefahren und Entsorgung
+
+In Chemie verlangen viele Lehrkräfte zusätzlich die Gefahrensymbole der Stoffe, die Schutzmaßnahmen und wohin die Reste kommen. Füg dafür unter „Material“ zwei Zeilen ein.
+
+Wird aus dem Versuch eine größere Arbeit, geht es mit der {hausarbeit|Hausarbeit} weiter. Zum Lernen davor eignen sich {cornell-notes|Cornell-Notizen}.
+=== internship-report
+--- en
+## Notes that write the report for you
+
+Answer three questions every evening, in one line each:
+
+- What did I do today?
+- What did I not understand at first?
+- What surprised me?
+
+After three weeks you have about 45 lines, and the best of them are your chapters.
+
+## From list to story
+
+| Thin | Better |
+|=|4|7|
+| I helped in the warehouse | I checked incoming parcels against the delivery notes and found two wrong items on my third day |
+| I went to meetings | In the Monday meeting I took the minutes and learned how the team decides what comes first |
+| It was interesting | I had not expected how much of a designer's day is talking to customers |
+
+## What the company does not want to read
+
+Names of customers, sales figures, photos of screens or people, and complaints about colleagues. Ask your supervisor to read the draft. It takes ten minutes and often adds a good detail.
+
+## Before you hand it in
+
+1. Is the page order the one your school asks for?
+2. Are pages numbered and pictures labelled?
+3. Is the certificate from the company in the appendix?
+4. Has somebody else read it?
+
+A {thank-you-letter|thank you letter} to the company costs five minutes and keeps the door open. Then add the internship to your {student-resume|student resume} while the details are fresh.
+--- de
+## Notizen, aus denen der Bericht entsteht
+
+Beantworte jeden Abend drei Fragen mit je einer Zeile:
+
+- Was habe ich heute gemacht?
+- Was habe ich zuerst nicht verstanden?
+- Was hat mich überrascht?
+
+Nach drei Wochen hast du etwa 45 Zeilen, und die besten davon sind deine Kapitel.
+
+## Von der Liste zum Text
+
+| Zu dünn | Besser |
+|=|4|7|
+| Ich habe im Lager geholfen | Ich habe Pakete mit dem Lieferschein verglichen und am dritten Tag zwei falsche Artikel gefunden |
+| Ich war in Besprechungen | Montags habe ich mitgeschrieben und gesehen, wie das Team entscheidet, was zuerst drankommt |
+| Es war interessant | Mich hat überrascht, wie viel in der Gestaltung mit Kunden geredet wird |
+
+## Das hat im Bericht nichts verloren
+
+Namen von Kunden, Umsätze, Fotos von Bildschirmen oder Personen ohne Erlaubnis und Klagen über Kollegen. Gib den Entwurf deiner Betreuung im Betrieb zu lesen. Das dauert zehn Minuten und bringt oft noch ein gutes Detail.
+
+## Vor der Abgabe
+
+1. Stimmt die Reihenfolge mit den Vorgaben deiner Schule überein?
+2. Sind Seiten nummeriert und Bilder beschriftet?
+3. Liegt die Praktikumsbescheinigung im Anhang?
+4. Hat noch jemand Korrektur gelesen?
+
+Ein {thank-you-letter|Dankschreiben} an den Betrieb kostet fünf Minuten und hält die Tür offen. Trag das Praktikum gleich in deinen {student-resume|Lebenslauf} ein. Für die Hochschule gelten strengere Regeln beim Zitieren, die findest du bei der {hausarbeit|Hausarbeit}.
+=== mileage-log
+--- en
+## What a trip needs
+
+| Field | Good | Not enough |
+|=|3|5|3|
+| Date | 4 January 2027 | January |
+| Destination | Harbour Street 12, Leeds | Leeds |
+| Purpose | First meeting, Lindqvist Boats | Client |
+| Odometer | 48210 to 48256 | about 45 |
+| Detour | Road closed, 3 miles longer | nothing |
+
+The IRS sample log asks for the same things: date, destination, business purpose, odometer at start and stop, and miles for the trip.
+
+## Rates to check once a year
+
+| Country | Rate for business trips by car |
+|=|3|7|
+| United States | 72.5 cents per mile from January to June 2026, 76 cents from July to December 2026. Look up the 2027 rate on irs.gov |
+| United Kingdom | 55p for the first 10,000 miles in the tax year, then 25p, since 6 April 2026 |
+
+The amount in the sheet is a claim, not tax advice. Your employer or tax office may use other rules.
+
+## Five minutes on Friday
+
+1. Fill in missing trips from your calendar while you still remember them.
+2. Look for red cells. They mean that a trip is missing between two readings.
+3. Compare the last reading with the car.
+
+Parking, trains and hotels go into the {expense-report|expense report}. Self-employed people can carry the business share over to the {profit-loss|profit and loss statement}.
+
+src: IRS: Standard mileage rates | https://www.irs.gov/tax-professionals/standard-mileage-rates
+src: IRS Publication 463: Travel, gift and car expenses | https://www.irs.gov/publications/p463
+src: GOV.UK: Business travel mileage, rules for tax | https://www.gov.uk/expenses-and-benefits-business-travel-mileage/rules-for-tax
+--- de
+## Welche Liste brauchst du?
+
+| Deine Lage | Das passt |
+|=|5|6|
+| Privates Auto, einzelne Dienstreisen | Diese Tabelle |
+| Privates Auto, Abrechnung mit dem Arbeitgeber | Diese Tabelle, monatlich ausgedruckt und unterschrieben |
+| Firmenwagen mit Ein-Prozent-Regel | Kein Fahrtenbuch nötig |
+| Firmenwagen, Versteuerung nach Fahrtenbuch | Gebundenes Fahrtenbuch oder Software, die Änderungen protokolliert |
+
+Der Bundesfinanzhof hat 2005 entschieden, dass eine Computerdatei, die sich nachträglich unbemerkt ändern lässt, kein ordnungsgemäßes Fahrtenbuch ist (VI R 64/04). Lose ausgedruckte Blätter helfen aus demselben Grund nicht weiter.
+
+## Was zu jeder Fahrt gehört
+
+| Angabe | Gut | Zu wenig |
+|=|3|5|3|
+| Datum | 04.01.2027 | Januar |
+| Ziel | Hafenstraße 12, Bremen | Bremen |
+| Zweck | Erstgespräch, Bootsbau Lindqvist | Kunde |
+| Kilometerstand | 48210 bis 48256 | etwa 45 km |
+| Umweg | Sperrung, 3 km länger | nichts |
+
+## Lohnt sich ein echtes Fahrtenbuch?
+
+Führ diese Tabelle drei Monate zur Probe. Liegt der private Anteil niedrig und war der Wagen günstig, kann das Fahrtenbuch besser sein als die Ein-Prozent-Regel. Rechne es mit deiner Steuerberatung durch. Wechseln kannst du beim selben Fahrzeug normalerweise nur zum Jahresbeginn.
+
+Parken, Bahn und Hotel gehören in die {expense-report|Reisekostenabrechnung}. Selbstständige übernehmen den Betrag in die {profit-loss|Gewinn- und Verlustrechnung}.
+
+src: BFH, Urteil vom 16.11.2005, VI R 64/04 | https://lexetius.com/2005,3467
+=== hourly-rate-calculator
+--- en
+## Why 40 hours are not 40 hours
+
+| A normal week | Hours | Paid? |
+|=|5|2|2|
+| Work for customers | 24 | Yes |
+| Quotes, calls, emails | 7 | No |
+| Bookkeeping, admin | 3 | No |
+| Marketing, website | 3 | No |
+| Learning | 3 | No |
+
+That is 60 percent, the value in the sheet. Track two weeks with the {timesheet|timesheet} and enter your own.
+
+## Hour, day or project?
+
+- **By the hour** when nobody knows how much work it will be.
+- **By the day** for workshops and work at the customer's office.
+- **By the project** when the result is clear. If you work faster, you earn more, and the customer knows the price.
+
+Multiply your estimate by the hourly rate and add a buffer of 15 to 25 percent for a project price. Name it in the {quote|quote} together with what is not included.
+
+## Raising the rate
+
+1. Start with new customers. They do not know the old price.
+2. Tell regular customers two months ahead, in one friendly sentence, without apologising.
+3. Never raise it in the middle of a project.
+
+Losing one customer in five and earning more is no loss: you get a day a week back. Put the rate into your {freelance-contract|freelance contract}, and check with the {cash-flow|cash flow forecast} if slow months are covered.
+--- de
+## Warum 40 Stunden keine 40 Stunden sind
+
+| Eine normale Woche | Stunden | Bezahlt? |
+|=|5|2|2|
+| Arbeit für Kunden | 24 | Ja |
+| Angebote, Telefonate, E-Mails | 7 | Nein |
+| Buchhaltung, Organisation | 3 | Nein |
+| Werbung, Website | 3 | Nein |
+| Weiterbildung | 3 | Nein |
+
+Das sind 60 Prozent, der Wert in der Tabelle. Miss zwei Wochen lang mit dem {timesheet|Stundenzettel} nach und trag deinen eigenen ein.
+
+## Diese Posten werden gern vergessen
+
+- Kranken- und Pflegeversicherung ohne Zuschuss vom Arbeitgeber
+- Altersvorsorge, auch wenn niemand dazu verpflichtet
+- Berufshaftpflicht und Rechtsschutz
+- Tage ohne Einkommen bei Krankheit
+- Ein neuer Laptop alle drei bis vier Jahre
+
+## Stunde, Tag oder Projekt?
+
+- **Nach Stunden**, wenn niemand weiß, wie viel Arbeit es wird.
+- **Nach Tagen** für Workshops und Arbeit beim Kunden.
+- **Als Festpreis**, wenn das Ergebnis klar ist. Schlag auf deine Schätzung 15 bis 25 Prozent Puffer auf.
+
+Schreib ins {quote|Angebot}, was nicht enthalten ist, und in den {freelance-contract|Werkvertrag}, wie viele Korrekturrunden der Preis abdeckt.
+
+## Den Satz erhöhen
+
+Fang bei neuen Kunden an. Stammkunden sagst du zwei Monate vorher Bescheid, in einem freundlichen Satz und ohne dich zu entschuldigen. Mitten im Projekt erhöhst du nie. Ob schwache Monate gedeckt sind, zeigt der {cash-flow|Liquiditätsplan}.
+=== break-even
+--- en
+## The coffee bar, step by step
+
+1. Rent, wages, insurance and so on come to 5,000 a month.
+2. A coffee sells for 3.40 without VAT. Beans, milk, cup and card fee cost 1.40.
+3. So 2.00 of each coffee is left to pay the fixed costs.
+4. 5,000 ÷ 2.00 = 2,500 coffees a month, or 97 on each of 26 open days.
+
+From coffee number 2,501 on, each one earns 2.00.
+
+## What happens when you change the price
+
+| Price | Left per coffee | Break-even |
+|=|3|3|3|
+| 3.10 | 1.70 | 2,942 |
+| 3.40 | 2.00 | 2,500 |
+| 3.70 | 2.30 | 2,174 |
+
+Thirty cents less means 442 more coffees just to stand still. Thirty cents more means you could lose 326 sales and still be even.
+
+## Three ways to get there sooner
+
+- Lower fixed costs, for example by sharing the space in the evening.
+- Better margin: a smaller cup range, a second supplier, a biscuit with the coffee.
+- More sales per customer. It is cheaper than finding new ones.
+
+## Where the model ends
+
+Fixed costs jump when you need a second employee, and discounts for large orders change the cost per unit. Work out each level on its own. The result says nothing about when the money arrives either. That is what the {cash-flow|cash flow forecast} is for. Both belong in the {business-plan|business plan}.
+--- de
+## Die Kaffeebar Schritt für Schritt
+
+1. Miete, Löhne, Versicherungen und so weiter machen 5.000 € im Monat.
+2. Ein Kaffee bringt 3,40 € ohne Umsatzsteuer. Bohnen, Milch, Becher und Kartengebühr kosten 1,40 €.
+3. Von jedem Kaffee bleiben 2,00 €, um die Fixkosten zu bezahlen. Das ist der Deckungsbeitrag.
+4. 5.000 ÷ 2,00 = 2.500 Kaffees im Monat, also 97 an jedem von 26 Öffnungstagen.
+
+Ab Kaffee Nummer 2.501 verdienst du an jedem 2 €.
+
+## Was ein anderer Preis bewirkt
+
+| Preis | Deckungsbeitrag | Break-even |
+|=|3|3|3|
+| 3,10 € | 1,70 € | 2.942 |
+| 3,40 € | 2,00 € | 2.500 |
+| 3,70 € | 2,30 € | 2.174 |
+
+30 Cent weniger heißt: 442 Kaffees mehr, nur um auf null zu kommen. 30 Cent mehr heißt: Du kannst 326 Verkäufe verlieren und stehst gleich da.
+
+## Schneller in die Gewinnzone
+
+- Fixkosten senken, etwa den Raum abends mit jemandem teilen.
+- Mehr Spanne: weniger Bechergrößen, zweiter Lieferant, ein Keks zum Kaffee.
+- Mehr Umsatz pro Gast. Das ist günstiger, als neue Gäste zu finden.
+
+## Wo die Rechnung endet
+
+Brauchst du eine zweite Kraft, springen die Fixkosten nach oben. Rechne jede Stufe einzeln. Und die Gewinnschwelle sagt nicht, wann das Geld auf dem Konto ist. Dafür gibt es den {cash-flow|Liquiditätsplan}. Beides gehört in den {business-plan|Businessplan}.
+=== decision-matrix
+--- en
+## The example, line by line
+
+Three homes, six criteria. Monthly cost has the weight 5 because it hurts every month, shops nearby only 2. The flat by the park gets 70 of 100 possible points, the house 66 and the flat in the centre 61.
+
+Nobody has to move into the winner. But now the talk is about a real question: is quiet worth more to us than a short way to work?
+
+## Setting weights without cheating
+
+1. List all criteria on separate slips of paper.
+2. Compare them in pairs: if you could only have one, which would it be?
+3. The slip that wins most often gets a 5, the one that wins least gets a 1.
+4. Do all this before you look at the options again.
+
+## Must-haves are not criteria
+
+| Must-have, yes or no | Criterion, more or less |
+|=|5|5|
+| Dog allowed | Close to a park |
+| Under 1,200 a month | As cheap as possible |
+| Runs on our computers | Easy to use |
+
+Cross out every option that fails a must-have. Score only the rest.
+
+## Which tool for which question
+
+To collect arguments for one idea, a {swot|SWOT analysis} is enough. To find causes, use the {root-cause-analysis|root cause analysis}. For ideas that do not exist yet, start with a {mind-map|mind map}. The matrix comes in when real options are on the table.
+--- de
+## Das Beispiel Zeile für Zeile
+
+Drei Wohnungen, sechs Kriterien. Die Kosten haben das Gewicht 5, weil sie jeden Monat wehtun, Einkaufen in der Nähe nur 2. Die Wohnung am Park kommt auf 70 von 100 möglichen Punkten, das Haus auf 66, die Wohnung im Zentrum auf 61.
+
+Niemand muss in den Sieger einziehen. Aber jetzt redet ihr über eine echte Frage: Ist uns Ruhe mehr wert als ein kurzer Arbeitsweg?
+
+## Gewichte festlegen, ohne zu schummeln
+
+1. Schreib jedes Kriterium auf einen eigenen Zettel.
+2. Vergleich immer zwei: Wenn du nur eines haben könntest, welches?
+3. Der Zettel, der am häufigsten gewinnt, bekommt eine 5, der seltenste eine 1.
+4. Mach das alles, bevor du dir die Optionen noch einmal ansiehst.
+
+## Muss-Bedingungen sind keine Kriterien
+
+| Muss, ja oder nein | Kriterium, mehr oder weniger |
+|=|5|5|
+| Hund erlaubt | Park in der Nähe |
+| Unter 1.200 € im Monat | So günstig wie möglich |
+| Läuft auf unseren Computern | Einfach zu bedienen |
+
+Streich alles, was ein Muss nicht erfüllt. Punkte gibt es nur für den Rest.
+
+## Nutzwertanalyse in Studium und Beruf
+
+Dort heißt die Tabelle meist Nutzwertanalyse, und die Gewichte ergeben zusammen oft 100 Prozent. Am Ergebnis ändert das nichts. Trag die Prozentzahlen einfach als Gewicht ein, die Rangfolge bleibt gleich.
+
+Zum Sammeln von Argumenten genügt eine {swot|SWOT-Analyse}, für die Suche nach Ursachen nimmst du die {root-cause-analysis|Ursachenanalyse}. Die Matrix kommt dran, wenn echte Optionen auf dem Tisch liegen.
+=== blood-pressure-log
+--- en
+## A reading you can trust
+
+1. No coffee, cigarette or sport in the half hour before.
+2. Sit down, back supported, feet flat, legs not crossed. Wait a few minutes.
+3. Bare upper arm on the table, cuff at the height of your heart.
+4. Measure, write down all three numbers, wait one minute, measure again.
+5. Do it at about the same time every day.
+
+## Working out the average
+
+Add up the upper values of the week and divide by the number of readings. Do the same with the lower ones. Some doctors leave out the first day, because everybody is a little nervous then. Ask how your surgery does it.
+
+| Where | Counts as high from |
+|=|5|4|
+| Measured by a professional | 140/90 mmHg |
+| Measured at home | 135/85 mmHg |
+
+These are the values used by the NHS. Other countries may use slightly different ones, and your doctor may set you a personal target.
+
+## When not to wait
+
+Very high values together with chest pain, shortness of breath, trouble speaking, weakness on one side or a sudden severe headache are an emergency. Call the emergency number and do not wait for the next reading.
+
+This sheet records values. It does not diagnose anything and does not replace your doctor. Keep it together with the {medication-list|medication list}, and note exercise in the {workout-plan|workout plan} if you want to see what helps.
+
+src: NHS: Blood pressure test | https://www.nhs.uk/tests-and-treatments/blood-pressure-test/
+src: NHS: High blood pressure | https://www.nhs.uk/conditions/high-blood-pressure/
+--- de
+## So stimmt der Wert
+
+1. Eine halbe Stunde vorher kein Kaffee, keine Zigarette, kein Sport.
+2. Hinsetzen, anlehnen, beide Füße auf den Boden, Beine nicht überschlagen. Ein paar Minuten warten.
+3. Nackter Oberarm auf dem Tisch, Manschette auf Höhe des Herzens.
+4. Messen, alle drei Zahlen notieren, eine Minute warten, noch einmal messen.
+5. Jeden Tag ungefähr zur selben Zeit.
+
+## Was bedeuten die drei Zahlen?
+
+| Zahl | Bedeutung |
+|=|3|7|
+| Oben (systolisch) | Druck, wenn sich das Herz zusammenzieht |
+| Unten (diastolisch) | Druck, wenn das Herz sich entspannt |
+| Puls | Herzschläge pro Minute |
+
+Für den Mittelwert zählst du alle oberen Werte der Woche zusammen und teilst durch die Anzahl der Messungen, ebenso bei den unteren. Zu Hause gilt 135/85 mmHg als Grenze, in der Praxis 140/90. Der Unterschied kommt daher, dass man zu Hause meist entspannter ist.
+
+## Wann du nicht warten darfst
+
+Sehr hohe Werte zusammen mit Brustschmerzen, Atemnot, Sprachstörungen, Lähmungen auf einer Seite oder plötzlich starken Kopfschmerzen sind ein Notfall. Ruf die 112 und miss nicht erst noch einmal.
+
+Die Tabelle hält Werte fest. Sie stellt keine Diagnose und ersetzt keinen Arztbesuch. Ändere Medikamente nie selbst. Am besten liegt sie zusammen mit dem {medication-list|Medikamentenplan} in einer Mappe. Wie viel du dich bewegst, zeigt der {workout-plan|Trainingsplan}.
+
+src: Deutsche Herzstiftung: Checkliste für Bluthochdruckpatienten (PDF) | https://herzstiftung.de/system/files/2023-12/checkliste-blutdruck.pdf
+=== medication-list
+--- en
+## How to fill in a line
+
+| Field | Example |
+|=|4|6|
+| Medicine and strength | Name on the packet, 5 mg |
+| For what | Blood pressure |
+| Morning, noon, evening, night | 1, 0, 0, 0 |
+| How to take it | With water, before breakfast |
+| Since | March 2026 |
+
+Write numbers and not ticks, so that "half a tablet" fits as well. For medicines you only take when needed, write "if needed" and the maximum per day as your doctor told you.
+
+## Who should have a copy
+
+1. You, in your wallet or as a photo on your phone
+2. One person you trust
+3. Your surgery and your pharmacy
+4. The folder for the hospital, next to your insurance details
+
+## A quiet hour once a year
+
+Put everything from the bathroom cupboard on the table. Compare it with the list, check the dates and take what has expired to where your area collects old medicines. In many places the pharmacy takes it back. Then ask: do I still know what each one is for? Every "no" is a question for your next appointment.
+
+Caring for someone else? The {weekly-planner|weekly planner} helps to divide up the visits. Blood pressure values go into the {blood-pressure-log|blood pressure log}.
+--- de
+## So füllst du eine Zeile aus
+
+| Feld | Beispiel |
+|=|4|6|
+| Medikament und Stärke | Name auf der Packung, 5 mg |
+| Wofür | Blutdruck |
+| Morgens, mittags, abends, nachts | 1, 0, 0, 0 |
+| Hinweis zur Einnahme | Mit Wasser, vor dem Frühstück |
+| Seit | März 2026 |
+
+Schreib Zahlen statt Kreuze, dann passt auch eine halbe Tablette hinein. Bei Mitteln für den Bedarf notierst du „bei Bedarf“ und die Höchstmenge pro Tag, die dir die Praxis genannt hat.
+
+## Der offizielle Plan und dieses Blatt
+
+Wer gesetzlich versichert ist und mindestens drei verordnete Arzneimittel gleichzeitig anwendet, hat nach § 31a SGB V Anspruch auf einen Medikationsplan der Arztpraxis, auf Papier und elektronisch. Frag danach, falls dir niemand einen angeboten hat. Diese Vorlage passt, wenn du weniger Mittel nimmst, für Angehörige sorgst oder zu Hause abhaken willst.
+
+## Wer eine Kopie haben sollte
+
+1. Du selbst, im Geldbeutel oder als Foto auf dem Handy
+2. Eine Person, der du vertraust
+3. Praxis und Apotheke
+4. Die Mappe fürs Krankenhaus
+
+## Einmal im Jahr aufräumen
+
+Stell alles aus dem Medizinschrank auf den Tisch, vergleich es mit der Liste und sortiere Abgelaufenes aus. Weißt du bei jedem Mittel noch, wofür es ist? Jedes Nein ist eine Frage für den nächsten Termin.
+
+Blutdruckwerte kommen in die {blood-pressure-log|Blutdrucktabelle}, Besuche und Hilfe verteilt ihr mit dem {weekly-planner|Wochenplaner}.
+
+src: § 31a SGB V: Medikationsplan | https://www.gesetze-im-internet.de/sgb_5/__31a.html
+=== workout-plan
+--- en
+## A week for beginners
+
+| Day | What | Minutes |
+|=|2|6|2|
+| Monday | Brisk walk | 30 |
+| Tuesday | Strength at home: squats, press-ups against the wall, bridge, plank | 25 |
+| Thursday | Bike or swimming | 40 |
+| Friday | Strength, same exercises | 25 |
+| Sunday | Long walk with somebody | 60 |
+
+That makes 130 minutes of endurance and two rounds of strength. With one more short walk you reach the 150 minutes the NHS recommends.
+
+## How hard is right?
+
+- **Moderate:** you can talk but not sing.
+- **Vigorous:** only a few words at a time.
+- **Too hard:** you feel dizzy, or something hurts. Stop.
+
+## Reading the strength log
+
+Pick a weight with which the last two repetitions are hard but still clean. Write weight and repetitions for every session. If you manage all sets twice in a row, add the smallest step. If the numbers go down for two weeks, you probably need sleep and not more training.
+
+## When life gets in the way
+
+Do the ten-minute version instead of nothing. Two missed weeks are no reason to start from zero: go back to about two thirds of the last weights.
+
+To keep going, link the training to a day and a place with the {habit-tracker|habit tracker}. A target with a date belongs in the {smart-goals|SMART goals}. The {meal-planner|meal planner} takes care of dinner afterwards.
+
+src: NHS: Physical activity guidelines for adults | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
+--- de
+## Eine Woche für den Anfang
+
+| Tag | Was | Minuten |
+|=|2|6|2|
+| Montag | Zügig spazieren | 30 |
+| Dienstag | Kraft zu Hause: Kniebeugen, Liegestütze an der Wand, Brücke, Unterarmstütz | 25 |
+| Donnerstag | Radfahren oder Schwimmen | 40 |
+| Freitag | Kraft, dieselben Übungen | 25 |
+| Sonntag | Langer Spaziergang zu zweit | 60 |
+
+Das sind 130 Minuten Ausdauer und zweimal Kraft. Mit einem kurzen Weg mehr erreichst du die empfohlenen 150 Minuten.
+
+## Wie anstrengend ist richtig?
+
+- **Mäßig:** Du kannst reden, aber nicht singen.
+- **Anstrengend:** Es reicht nur noch für wenige Wörter.
+- **Zu viel:** Dir wird schwindelig, oder etwas tut weh. Hör auf.
+
+## Das Kraftprotokoll nutzen
+
+Nimm ein Gewicht, bei dem die letzten zwei Wiederholungen schwer, aber noch sauber sind. Schreib bei jedem Training Gewicht und Wiederholungen auf. Schaffst du alle Sätze zweimal nacheinander, geh um die kleinste Stufe hoch. Sinken die Zahlen zwei Wochen lang, brauchst du eher Schlaf als mehr Training.
+
+## Wenn etwas dazwischenkommt
+
+Zehn Minuten sind besser als nichts. Nach zwei Wochen Pause fängst du nicht bei null an, sondern mit etwa zwei Dritteln der letzten Gewichte.
+
+Damit du dranbleibst, koppelst du das Training im {habit-tracker|Habit Tracker} an einen festen Tag. Ein Ziel mit Datum formulierst du als {smart-goals|SMART-Ziel}, und um das Essen danach kümmert sich der {meal-planner|Essensplan}.
+
+src: NHS: Bewegungsempfehlungen für Erwachsene (englisch) | https://www.nhs.uk/live-well/exercise/physical-activity-guidelines-for-adults-aged-19-to-64/
+=== tournament-bracket
+--- en
+## Which format fits?
+
+| Teams | Format | Matches |
+|=|2|5|2|
+| 4 | Everyone plays everyone | 6 |
+| 5 | Everyone plays everyone | 10 |
+| 6 | Everyone plays everyone | 15 |
+| 8 | Two groups of 4, then semi-finals and final | 15 |
+| 8 | Knockout | 7 |
+| 16 | Knockout | 15 |
+
+A match for third place adds one more. If people come from far away, choose groups. Nobody likes to drive for an hour and lose after ten minutes.
+
+## How long will it take?
+
+Example: 15 matches of 10 minutes with 3 minutes to change over on one pitch take 195 minutes, or 3 hours and 15 minutes. With two pitches it is about 1 hour and 45 minutes. Add half an hour for the welcome, late teams and the prize-giving.
+
+## Rules to settle before the first match
+
+1. How many points for a win and a draw? Usually three and one.
+2. What decides if two teams have the same points? For example goal difference, then the direct match.
+3. What happens after a draw in the knockout? Extra time, or straight to penalties.
+4. How long do you wait for a late team?
+5. Who is the referee when no one is free? Usually a team that is not playing.
+
+Write the answers on the back of the bracket. Prepare a {certificate|certificate} for the winners and one for the fairest team, and let the {name-tags|name tags} show who belongs to whom. The {gift-certificate|gift certificate} makes a quick prize.
+--- de
+## Welcher Modus passt?
+
+| Teams | Modus | Spiele |
+|=|2|5|2|
+| 4 | Jeder gegen jeden | 6 |
+| 5 | Jeder gegen jeden | 10 |
+| 6 | Jeder gegen jeden | 15 |
+| 8 | Zwei Vierergruppen, dann Halbfinale und Finale | 15 |
+| 8 | K.-o.-System | 7 |
+| 16 | K.-o.-System | 15 |
+
+Das Spiel um Platz 3 kommt jeweils dazu. Reisen die Teams von weit an, nimm Gruppen. Niemand fährt gern eine Stunde und ist nach zehn Minuten fertig.
+
+## Wie lange dauert das Turnier?
+
+Beispiel: 15 Spiele zu 10 Minuten mit 3 Minuten Wechsel dauern auf einem Feld 195 Minuten, also 3 Stunden und 15 Minuten. Mit zwei Feldern sind es rund 1 Stunde und 45 Minuten. Rechne eine halbe Stunde für Begrüßung, Verspätungen und Siegerehrung dazu.
+
+## Das klärst du vor dem ersten Spiel
+
+1. Punkte für Sieg und Unentschieden, üblich sind drei und einer
+2. Was bei Punktgleichheit zählt, etwa die Tordifferenz und dann der direkte Vergleich
+3. Verlängerung oder gleich Elfmeterschießen im K.-o.-Spiel
+4. Wie lange ihr auf ein verspätetes Team wartet
+5. Wer pfeift, wenn niemand frei ist, meist ein Team in der Pause
+
+Schreib die Antworten auf die Rückseite des Plans. Für die Siegerehrung druckst du eine {certificate|Urkunde}, gern auch eine für das fairste Team. {name-tags|Namensschilder} helfen, wenn sich noch nicht alle kennen, und ein {gift-certificate|Gutschein} ist schnell als Preis gemacht.
+=== letter-stencils
+--- en
+## What people make with them
+
+| Project | Size in the print dialog | Material |
+|=|4|3|4|
+| Name on a bedroom door | 100% | Coloured card |
+| Banner for a party | 100%, one letter per card | Card, cord, small pegs |
+| Letters for our bunting | 60% | Paper, glue stick |
+| Card or scrapbook | 50% | Patterned paper |
+| Stencil for a wooden sign | 100% | Overhead film or thin plastic |
+
+## Stencils without tears
+
+1. Print and tape the sheet under a piece of clear film.
+2. Draw bridges about 4 mm wide across the islands in A, B, D, O, P, Q, R and the numbers 0, 4, 6, 8, 9.
+3. Cut with a sharp craft knife and a metal ruler, always away from your fingers.
+4. Dab on paint with a nearly dry sponge. Too much paint creeps under the edge.
+
+## For small children
+
+Let them trace the letters with a finger first, then fill them with lentils, wool or stickers. Their own name is always the best start. In class, one letter each makes an alphabet for the wall in a single lesson.
+
+Hang the letters on {bunting|bunting}, put them on a {gift-tags|gift tag} or add {star|stars} and a {heart|heart} between the words. For writing practice, take {lined-paper|lined paper}.
+--- de
+## Was du daraus machen kannst
+
+| Projekt | Skalierung beim Drucken | Material |
+|=|4|3|4|
+| Name an der Kinderzimmertür | 100 % | Bunter Karton |
+| Schriftzug fürs Fest | 100 %, ein Buchstabe pro Karte | Karton, Schnur, kleine Klammern |
+| Buchstaben für die Wimpelkette | 60 % | Papier, Klebestift |
+| Karte oder Fotoalbum | 50 % | Gemustertes Papier |
+| Schablone für ein Holzschild | 100 % | Folie oder dünner Kunststoff |
+
+## Schablonen, die halten
+
+1. Druck das Blatt und kleb es unter eine klare Folie.
+2. Zeichne etwa 4 mm breite Stege bei A, B, D, O, P, Q, R und bei 0, 4, 6, 8, 9 ein.
+3. Schneide mit scharfem Cutter und Metalllineal, immer von den Fingern weg.
+4. Tupf die Farbe mit einem fast trockenen Schwamm auf. Zu viel Farbe läuft unter den Rand.
+
+## Für Kinder
+
+Erst mit dem Finger nachfahren, dann mit Linsen, Wolle oder Aufklebern füllen. Der eigene Name ist immer der beste Anfang. In der Klasse gestaltet jedes Kind einen Buchstaben, und nach einer Stunde hängt ein ganzes Alphabet an der Wand. Auch für die Schultüte passen die Buchstaben, verkleinert auf 50 bis 60 %.
+
+Häng sie an die {bunting|Wimpelkette}, kleb sie auf {gift-tags|Geschenkanhänger} oder setz {star|Sterne} und ein {heart|Herz} dazwischen. Zum Schreibenüben gibt es {lined-paper|Linienpapier}.
+=== bunting
+--- en
+## How many flags do you need?
+
+One flag is 8.8 cm wide. With a gap of about 1 cm you need roughly ten flags per metre.
+
+| Length | Flags | Sheets |
+|=|3|3|3|
+| 1 m, chair or shelf | 10 | 3 |
+| 2 m, window | 20 | 5 |
+| 4 m, wall | 41 | 11 |
+
+Add 30 cm of cord at each end for tying.
+
+## Putting it together
+
+1. Print the sheets and cut along the solid lines.
+2. Fold the strip at the top backwards along the dashed line.
+3. Lay the cord into the fold and glue the strip down.
+4. Start in the middle and work outwards. Then the pattern is even on both sides.
+
+## Ideas
+
+- **Birthday:** the name on blank flags, patterns to the left and right
+- **Class party:** every child designs one flag
+- **Wedding:** old maps or sheet music, with the flag as a stencil
+- **Cake:** the mini bunting between two straws, not touching candles
+
+Paper burns easily, so keep the garland away from candles and lamps.
+
+The letters come from the {letter-stencils|alphabet templates}. To go with it there is the {birthday-invitation|birthday invitation}, the {cupcake|cupcake wrapper} and the {crown|paper crown}.
+--- de
+## Wie viele Wimpel brauchst du?
+
+Ein Wimpel ist 8,8 cm breit. Mit etwa 1 cm Abstand brauchst du rund zehn pro Meter.
+
+| Länge | Wimpel | Blätter |
+|=|3|3|3|
+| 1 m, Stuhl oder Regal | 10 | 3 |
+| 2 m, Fenster | 20 | 5 |
+| 4 m, Wand | 41 | 11 |
+
+Lass an beiden Enden 30 cm Schnur zum Festbinden stehen.
+
+## So geht es
+
+1. Blätter drucken und an den durchgezogenen Linien ausschneiden.
+2. Den Streifen oben an der gestrichelten Linie nach hinten falten.
+3. Schnur in den Falz legen und den Streifen festkleben.
+4. In der Mitte anfangen und nach außen arbeiten, dann wird das Muster gleichmäßig.
+
+## Ideen
+
+- **Geburtstag:** Name auf die leeren Wimpel, Muster links und rechts
+- **Klassenfest oder Einschulung:** Jedes Kind gestaltet einen Wimpel
+- **Hochzeit:** Alte Landkarten oder Notenblätter, der Wimpel dient als Schablone
+- **Kuchen:** Mini-Girlande zwischen zwei Strohhalme, weit weg von den Kerzen
+
+Papier brennt leicht. Häng die Kette nicht in die Nähe von Kerzen oder heißen Lampen.
+
+Die Buchstaben dazu findest du in der {letter-stencils|Buchstaben-Vorlage}. Außerdem passen die {birthday-invitation|Einladung zum Geburtstag}, die {cupcake|Cupcake-Banderole} und die {crown|Papierkrone}.
+=== recipe-card
+--- en
+## Writing a recipe others can cook
+
+1. Name the dish as your family calls it. "Aunt Ilse's plum cake" beats "Plum cake II".
+2. Give amounts by weight, or in cups, but not mixed.
+3. One step per line, starting with a verb: chop, heat, stir.
+4. Say how it should look: "until the onions are glassy".
+5. Add what can go wrong and what to use instead.
+
+## Handy numbers
+
+| Measure | Millilitres | Water in grams |
+|=|4|3|3|
+| 1 teaspoon | 5 | 5 |
+| 1 tablespoon | 15 | 15 |
+| 1 US cup | 237 | 237 |
+
+A cup of flour weighs far less than a cup of water, about 120 to 130 g. That is why bakers prefer scales.
+
+| Oven | °C | °F |
+|=|4|3|3|
+| Low | 150 | 300 |
+| Medium | 180 | 350 |
+| Hot | 220 | 425 |
+
+## A family cookbook as a present
+
+Send the blank full page to everybody in the family three months ahead and ask for one recipe with a photo or a story. Collect the pages in a ring binder with dividers. Copy the book for everyone, and you have the best present of the year.
+
+Plan the week with the {meal-planner|meal planner}, and take the {shopping-list|shopping list} to the shop. For a dinner with friends, there is a {menu|menu} for the table.
+--- de
+## So schreibst du ein Rezept, das andere nachkochen können
+
+1. Nenn das Gericht so, wie es bei euch heißt. „Tante Ilses Zwetschgenkuchen“ ist schöner als „Zwetschgenkuchen II“.
+2. Mengen in Gramm und Milliliter angeben. Eine Tasse ist überall anders groß.
+3. Ein Schritt pro Zeile, mit klarem Verb: hacken, erhitzen, unterheben.
+4. Beschreib, wie es aussehen soll: „bis die Zwiebeln glasig sind“.
+5. Ergänze, was schiefgehen kann und was sich ersetzen lässt.
+
+## Praktische Zahlen
+
+| Maß | Milliliter | Wasser in Gramm |
+|=|4|3|3|
+| 1 Teelöffel | 5 | 5 |
+| 1 Esslöffel | 15 | 15 |
+| 1 US-Cup | 237 | 237 |
+
+Mehl ist viel leichter als Wasser: Ein Cup wiegt nur etwa 120 bis 130 g.
+
+| Umluft | Ober- und Unterhitze |
+|=|5|5|
+| 140 °C | 160 °C |
+| 160 °C | 180 °C |
+| 180 °C | 200 °C |
+
+Das ist eine Faustregel. Dein Ofen hat das letzte Wort.
+
+## Familienkochbuch als Geschenk
+
+Schick die leere Rezeptseite drei Monate vorher an alle in der Familie und bitte um ein Rezept mit Foto oder Geschichte. Sammle die Seiten in einem Ringbuch mit Registern und kopier es für alle. Es wird das Geschenk des Jahres.
+
+Für die Woche gibt es den {meal-planner|Essensplan} und die {shopping-list|Einkaufsliste}, für den Abend mit Gästen die {menu|Speisekarte}.
+=== reward-chart
+--- en
+## Goals that work
+
+| Too big | Just right |
+|=|4|6|
+| Be good | I say hello when we arrive |
+| Tidy your room | All the bricks go into the box before dinner |
+| No more nappies | I sit on the potty after breakfast |
+| Sleep in your own bed | I start the night in my own bed |
+
+Reward the attempt and not only the result, above all with potty training and sleep. A child cannot control those on purpose.
+
+## Path or week?
+
+- **The path** suits one single goal. It does not matter how many days it takes, and a bad day costs nothing.
+- **The week** suits several small jobs, such as brushing teeth, feeding the cat and laying the table. Agree on a number that is possible, for example 25 stars out of 42.
+
+## Rewards that cost little
+
+1. Choose the film for Friday
+2. Pancakes for dinner
+3. Stay up half an hour longer
+4. An hour alone with Mum, Dad or Grandpa
+5. Have a friend stay the night
+
+## Brothers and sisters
+
+Give each child a chart of their own with a goal that fits their age. Do not compare in front of them. A shared chart for the whole family works when everybody puts their stars into one row.
+
+If a problem lasts for weeks, or your child suffers from it, talk to the doctor or nursery instead of printing a second chart. For older children the {habit-tracker|habit tracker} is a better fit, and the {cleaning-schedule|cleaning schedule} shares out the housework.
+--- de
+## Ziele, die funktionieren
+
+| Zu groß | Genau richtig |
+|=|4|6|
+| Lieb sein | Ich sage Hallo, wenn wir ankommen |
+| Zimmer aufräumen | Vor dem Abendessen sind alle Bausteine in der Kiste |
+| Keine Windel mehr | Nach dem Frühstück setze ich mich aufs Töpfchen |
+| Im eigenen Bett schlafen | Ich schlafe in meinem Bett ein |
+
+Belohne den Versuch und nicht nur das Ergebnis, vor allem beim Töpfchen und beim Schlafen. Beides kann ein Kind nicht willentlich steuern.
+
+## Weg oder Woche?
+
+- **Der Weg** passt zu einem einzigen Ziel. Es ist egal, wie viele Tage er dauert, und ein schlechter Tag kostet nichts.
+- **Die Woche** passt zu mehreren kleinen Aufgaben wie Zähneputzen, Katze füttern und Tisch decken. Macht eine erreichbare Zahl aus, etwa 25 von 42 Sternen.
+
+## Belohnungen, die wenig kosten
+
+1. Den Film am Freitag aussuchen
+2. Pfannkuchen zum Abendessen
+3. Eine halbe Stunde länger aufbleiben
+4. Eine Stunde allein mit Mama, Papa oder Opa
+5. Ein Freund oder eine Freundin darf übernachten
+
+## Geschwister
+
+Jedes Kind bekommt einen eigenen Plan mit einem Ziel, das zum Alter passt. Vergleicht nicht vor den Kindern. Ein Plan für die ganze Familie klappt, wenn alle ihre Sterne in eine gemeinsame Reihe setzen.
+
+Dauert ein Problem viele Wochen oder leidet dein Kind darunter, sprich mit Kinderarztpraxis oder Kita, statt einen zweiten Plan zu drucken. Für Größere passt der {habit-tracker|Habit Tracker}, und den Haushalt verteilt der {cleaning-schedule|Putzplan}.
+=== crown
+--- en
+## From sheet to crown
+
+1. Cut out both halves and the strip.
+2. Colour and decorate them while they lie flat.
+3. Glue the second half onto the flap of the first. The dashed line shows how far it goes.
+4. Add the strip to one end only.
+5. Lay the crown around the head, mark the length, cut off what is too much and glue it.
+
+## Which size?
+
+| Who | Head | Strip |
+|=|3|3|4|
+| Toddler | 47 to 50 cm | Shorten a little |
+| School child | 50 to 54 cm | Use it all, or add a bit |
+| Adult | 54 to 60 cm | Add part of a second strip |
+
+These are rough values. A piece of wool around the head tells you exactly.
+
+## Decorating without a mess
+
+- Aluminium foil, glued on with the matt side up, looks like silver.
+- Buttons, sequins and dried pasta hold best with craft glue.
+- A strip of cotton wool with black dots along the lower edge turns it into royal ermine.
+- For a party, set out blank crowns, pens and stickers. The first twenty minutes take care of themselves.
+
+Under three, leave out small parts, because children put them in their mouths.
+
+A {bunting|bunting}, the {birthday-invitation|invitation} and the letters from our {letter-stencils|alphabet} go well with it. For cards, there is the {heart|heart} and the {star|star}.
+--- de
+## Vom Blatt zur Krone
+
+1. Beide Hälften und den Streifen ausschneiden.
+2. Bemalen und verzieren, solange alles flach liegt.
+3. Die zweite Hälfte auf die Klebelasche der ersten kleben. Die gestrichelte Linie zeigt, wie weit.
+4. Den Streifen nur an einem Ende ankleben.
+5. Krone um den Kopf legen, Länge markieren, kürzen und zusammenkleben.
+
+## Welche Größe?
+
+| Für | Kopfumfang | Streifen |
+|=|3|3|4|
+| Kleinkind | 47 bis 50 cm | Etwas kürzen |
+| Schulkind | 50 bis 54 cm | Ganz nutzen oder etwas verlängern |
+| Erwachsene | 54 bis 60 cm | Mit einem Stück vom zweiten Streifen verlängern |
+
+Das sind grobe Werte. Ein Wollfaden um den Kopf sagt es dir genau.
+
+## Verzieren ohne Chaos
+
+- Alufolie mit der matten Seite nach oben sieht aus wie Silber.
+- Knöpfe, Pailletten und Nudeln halten am besten mit Bastelkleber.
+- Ein Streifen Watte mit schwarzen Punkten am unteren Rand wird zum Hermelin.
+- Leg beim Kindergeburtstag leere Kronen, Stifte und Aufkleber bereit. Die ersten zwanzig Minuten laufen dann von allein.
+
+## Für die Sternsinger
+
+Druck die goldene Krone und zwei leere, damit jede anders aussieht. Mit breitem Klebeband innen hält sie auch im Januarregen einen Nachmittag durch.
+
+Für Kinder unter drei lässt du Kleinteile weg, weil sie leicht im Mund landen. Dazu passen die {bunting|Wimpelkette}, die {birthday-invitation|Einladung zum Geburtstag} und die {letter-stencils|Buchstaben} für den Namen.

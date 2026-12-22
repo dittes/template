@@ -8,6 +8,7 @@ Most paperwork in a small company follows one sale from first contact to money i
 |=|4|3|5|
 | tell a customer what it will cost | {quote|Quote} | Set an expiry date, or the price stays open |
 | order goods from a supplier | {purchase-order|Purchase order} | Its number goes on the supplier's invoice |
+| send the goods | {delivery-note|Delivery note} | Quantities, no prices |
 | ask for payment in advance or clear customs | {proforma-invoice|Proforma invoice} | Not a tax invoice |
 | get paid for work done | {invoice|Invoice} | Consecutive number, date and payment term |
 | confirm that you have been paid | {receipt|Receipt} | Needed above all for cash |
@@ -29,6 +30,7 @@ Der meiste Papierkram folgt einem Verkauf vom ersten Kontakt bis zum Geldeingang
 |=|4|3|5|
 | sagen, was es kostet | {quote|Angebot} | Ohne Ablaufdatum bist du länger gebunden, als dir lieb ist |
 | beim Lieferanten bestellen | {purchase-order|Bestellung} | Die Bestellnummer gehört später auf die Rechnung |
+| Ware verschicken | {delivery-note|Lieferschein} | Mengen, keine Preise |
 | Vorkasse oder Zollpapiere | {proforma-invoice|Proformarechnung} | Ist keine Rechnung im Sinne der Umsatzsteuer |
 | für deine Leistung bezahlt werden | {invoice|Rechnung} | Pflichtangaben stehen in § 14 UStG |
 | eine Barzahlung bestätigen | {receipt|Quittung} | Unterschrift und Betrag in Worten |
@@ -98,7 +100,9 @@ Anschreiben, Lebenslauf, Zeugnisse, alles zusammen in einer PDF-Datei. Die {appl
 | First day | {employment-contract|Employment contract}, {onboarding-plan|onboarding plan} | Rights, duties and who helps with what |
 | Everyday work | {work-schedule|Work schedule}, {timesheet|timesheet}, {vacation-request|leave request} | Who is here and which hours count |
 | Once or twice a year | {performance-review|Performance review} | What went well and what comes next |
+| Something goes wrong | {warning-letter|Written warning} | Facts, expected change, date |
 | Leaving | {resignation-letter|Resignation letter}, {employment-certificate|employment certificate} | Last day, handover and proof of the job |
+| Letting someone go | {termination-letter|Termination letter} | Notice, final pay, return of property |
 
 ## Two rules worth knowing
 
@@ -118,7 +122,9 @@ src: GOV.UK: Giving notice | https://www.gov.uk/handing-in-your-notice/giving-no
 | Erster Tag | {employment-contract|Arbeitsvertrag}, {onboarding-plan|Einarbeitungsplan} | Rechte, Pflichten und wer wobei hilft |
 | Alltag | {work-schedule|Dienstplan}, {timesheet|Stundenzettel}, {vacation-request|Urlaubsantrag} | Wer da ist und welche Stunden zählen |
 | Ein- bis zweimal im Jahr | {performance-review|Mitarbeitergespräch} | Was gut lief und was als Nächstes kommt |
+| Es läuft etwas schief | {warning-letter|Abmahnung} | Vorfall, Pflicht, Folgen |
 | Abschied | {resignation-letter|Kündigung}, {arbeitszeugnis|Arbeitszeugnis} | Letzter Tag, Übergabe und Beurteilung |
+| Arbeitgeber kündigt | {termination-letter|Kündigungsschreiben} | Frist, Form und Übergabe |
 
 ## Welche Schriftform gilt?
 
@@ -138,9 +144,11 @@ Send an email when speed matters and nobody will argue about it later. Send a le
 |=|4|4|3|
 | End a contract | {cancellation-letter|Cancellation letter} | Letter with proof of delivery |
 | Something is broken or late | {complaint-letter|Complaint letter} | Email first, letter if ignored |
+| Something at home needs repair | {repair-request|Repair request to the landlord} | Letter with photos and a date |
 | Someone collects something for you | {authorization-letter|Authorization letter} | Paper with signature |
 | Writing to an authority or school | {formal-letter|Formal letter}, {school-absence|absence note} | As they ask for it |
 | Everyday business | {formal-email|Formal email} | Email |
+| Someone has died | {condolence-letter|Condolence letter} | By hand, a few sentences |
 | You are away | {out-of-office|Out-of-office message} | Automatic reply |
 
 ## The pattern behind every good letter
@@ -161,9 +169,11 @@ Eine E-Mail reicht, wenn es schnell gehen soll und später niemand darüber stre
 | Vertrag beenden | {cancellation-letter|Kündigung} | Brief mit Nachweis, bei Online-Verträgen über den Kündigungsbutton |
 | Online-Kauf rückgängig machen | {withdrawal-letter|Widerruf} | E-Mail oder Widerrufsbutton, Datum sichern |
 | Ware defekt | {complaint-letter|Reklamation} | E-Mail, dann Einschreiben |
+| Mangel in der Mietwohnung | {repair-request|Mängelanzeige} | Brief mit Fotos und Frist |
 | Jemand holt etwas für dich ab | {authorization-letter|Vollmacht} | Papier mit Unterschrift |
 | Kind ist krank | {school-absence|Entschuldigung} | Wie es die Schule verlangt |
 | Alltag im Büro | {formal-email|Formelle E-Mail} | E-Mail |
+| Jemand ist gestorben | {condolence-letter|Kondolenzschreiben} | Von Hand, wenige Sätze |
 
 ## Zwei Buttons, die Briefe ersparen
 
@@ -190,7 +200,11 @@ src: § 355 BGB: Widerrufsrecht | https://www.gesetze-im-internet.de/bgb/__355.h
 | lend money to someone you know | {loan-agreement|Loan agreement} | Repayment plan and what happens if it stops |
 | only record a debt | {promissory-note|Promissory note} | Signed by the borrower, original with the lender |
 | rent out a room | {lease-agreement|Room rental agreement} | Permission from the main landlord |
+| choose a tenant | {rental-application|Rental application} | Only the questions you need |
 | move out | {lease-termination|Lease termination letter} | Notice period in your lease |
+| hand over the keys | {handover-protocol|Inspection checklist} | Meters, keys, defects, two signatures |
+| let a child travel without you | {travel-consent|Travel consent} | Rules of the destination |
+| publish photos of people | {photo-consent|Photo consent} | Each use ticked separately |
 | share an idea safely | {nda|NDA} | Who may see what, and for how long |
 | work as a freelancer | {freelance-contract|Freelance contract} | Rounds of changes and who owns the result |
 | let someone act for you | {power-of-attorney|Power of attorney} | Limits and end date |
@@ -214,7 +228,11 @@ These are general samples in plain language, and no lawyer has adapted them to y
 | Geld verleihen | {loan-agreement|Darlehensvertrag} | Raten und was bei Verzug gilt |
 | nur eine Schuld festhalten | {promissory-note|Schuldschein} | Unterschrift auf Papier |
 | ein Zimmer untervermieten | {lease-agreement|Untermietvertrag} | Erlaubnis des Vermieters |
+| dich um eine Wohnung bewerben | {rental-application|Mieterselbstauskunft} | Nur zulässige Fragen |
 | deine Wohnung kündigen | {lease-termination|Kündigung Mietvertrag} | Zugang bis zum dritten Werktag |
+| die Schlüssel übergeben | {handover-protocol|Übergabeprotokoll} | Zähler, Schlüssel, Mängel, zwei Unterschriften |
+| ein Kind ohne dich reisen lassen | {travel-consent|Reisevollmacht} | Regeln des Ziellandes |
+| Fotos von Menschen zeigen | {photo-consent|Fotoeinwilligung} | Jede Verwendung einzeln ankreuzen |
 | Vertrauliches teilen | {nda|Geheimhaltungsvereinbarung} | Was geheim ist und wie lange |
 | für jemanden handeln lassen | {power-of-attorney|Vollmacht} | Umfang und Ende |
 
@@ -246,6 +264,9 @@ src: § 2247 BGB: Eigenhändiges Testament | https://www.gesetze-im-internet.de/
 | What do we own and owe? | {balance-sheet|Balance sheet} | One day |
 | What does this loan really cost? | {loan-calculator|Loan calculator} | Until paid off |
 | What do I get back from work? | {expense-report|Expense report} | Trip or month |
+| How much did I drive for work? | {mileage-log|Mileage log} | Every trip |
+| What must I charge? | {hourly-rate-calculator|Hourly rate calculator} | One year |
+| When do I start to earn? | {break-even|Break-even analysis} | One month |
 
 Profit and cash are different things. A business can earn well on paper and still be unable to pay the rent, because customers pay late. If you run a business, use the first two together.
 
@@ -269,6 +290,9 @@ src: IRS: What kind of records should I keep? | https://www.irs.gov/businesses/s
 | Was gehört uns, was schulden wir? | {balance-sheet|Bilanz} | Ein Stichtag |
 | Was kostet der Kredit wirklich? | {loan-calculator|Kreditrechner} | Bis zur letzten Rate |
 | Was bekomme ich erstattet? | {expense-report|Reisekostenabrechnung} | Reise oder Monat |
+| Wie viel fahre ich beruflich? | {mileage-log|Fahrtenbuch} | Jede Fahrt |
+| Was muss ich verlangen? | {hourly-rate-calculator|Stundensatz-Rechner} | Ein Jahr |
+| Ab wann verdiene ich etwas? | {break-even|Break-even-Analyse} | Ein Monat |
 
 Gewinn und Geld auf dem Konto sind zweierlei. Eine Firma kann auf dem Papier gut verdienen und trotzdem die Miete nicht zahlen, weil Kunden spät überweisen. Selbstständige nutzen GuV und Liquiditätsplan deshalb am besten zusammen.
 
@@ -292,6 +316,7 @@ src: § 241a HGB: Befreiung von der Buchführung | https://www.gesetze-im-intern
 |=|3|5|5|
 | Idea | Is it worth doing? | {swot|SWOT analysis}, {mind-map|mind map} |
 | Goal | How will we know we are done? | {smart-goals|SMART goals}, {prd|product requirements} |
+| Choice | Which option is best? | {decision-matrix|Decision matrix} |
 | Plan | Who does what, and when? | {project-plan|Project plan}, {gantt-chart|Gantt chart}, {raci|RACI matrix} |
 | Risks | What could go wrong? | {risk-register|Risk register} |
 | Work | Where do we stand? | {status-report|Status report}, {user-story|user stories} |
@@ -313,6 +338,7 @@ For two people and two weeks, a list with names and dates will do. Take the proj
 |=|3|5|5|
 | Idee | Lohnt es sich? | {swot|SWOT-Analyse}, {mind-map|Mindmap} |
 | Ziel | Woran merken wir, dass wir fertig sind? | {smart-goals|SMARTe Ziele}, {prd|Lastenheft} |
+| Auswahl | Welche Möglichkeit ist die beste? | {decision-matrix|Entscheidungsmatrix} |
 | Plan | Wer macht was bis wann? | {project-plan|Projektplan}, {gantt-chart|Gantt-Diagramm}, {raci|RACI-Matrix} |
 | Risiken | Was kann schiefgehen? | {risk-register|Risikobewertung} |
 | Umsetzung | Wo stehen wir? | {status-report|Statusbericht}, {user-story|User Storys} |
@@ -340,6 +366,10 @@ Für zwei Leute und zwei Wochen reicht eine Liste mit Namen und Terminen. Projek
 | want to build a habit | {habit-tracker|Habit tracker} | Every month |
 | wonder every day what to cook | {meal-planner|Meal planner} with {shopping-list|shopping list} | Every week |
 | share a household | {cleaning-schedule|Cleaning schedule} | Every month |
+| want to encourage your child | {reward-chart|Reward chart} | For a few weeks |
+| want to move more | {workout-plan|Workout plan} | Every week |
+| need to watch your health | {blood-pressure-log|Blood pressure log}, {medication-list|medication list} | As your doctor advises |
+| keep recipes on loose notes | {recipe-card|Recipe cards} | Whenever something tastes good |
 
 Begin with one page. People who start with five planners usually drop all of them by the second week.
 
@@ -362,6 +392,10 @@ Choose the PDF in your paper size, Letter or A4, and print at 100%. Pages you wa
 | eine Gewohnheit aufbauen willst | {habit-tracker|Habit Tracker} | Jeden Monat |
 | täglich überlegst, was es zu essen gibt | {meal-planner|Essensplan} mit {shopping-list|Einkaufsliste} | Jede Woche |
 | mit anderen wohnst | {cleaning-schedule|Putzplan} | Jeden Monat |
+| dein Kind ermutigen willst | {reward-chart|Belohnungsplan} | Einige Wochen lang |
+| dich mehr bewegen willst | {workout-plan|Trainingsplan} | Jede Woche |
+| auf deine Gesundheit achten musst | {blood-pressure-log|Blutdrucktabelle}, {medication-list|Medikamentenplan} | Wie mit der Praxis besprochen |
+| Rezepte auf losen Zetteln hast | {recipe-card|Rezeptkarten} | Wenn etwas gut geschmeckt hat |
 
 Fang mit einem Blatt an. Wer mit fünf Planern startet, legt meist in der zweiten Woche alle weg.
 
@@ -432,6 +466,8 @@ Lade die .pptx-Datei in Google Drive hoch und öffne sie mit Google Präsentatio
 | Writing an essay | {essay-outline|Essay outline} |
 | Writing a paper in APA style | {apa-paper|APA format template}, {annotated-bibliography|annotated bibliography} |
 | Reading | {book-review|Book review} |
+| Doing an experiment | {lab-report|Lab report} |
+| Coming back from an internship | {internship-report|Internship report} |
 | Comparing and planning stories | {venn-diagram|Venn diagram}, {storyboard|storyboard}, {comic-strip|comic strip} |
 
 ## For teachers
@@ -451,6 +487,8 @@ All files may be printed and copied for lessons, in any number and without askin
 | Eine Erörterung schreiben | {essay-outline|Gliederung} |
 | Eine Hausarbeit schreiben | {hausarbeit|Hausarbeit mit Deckblatt und Erklärung} |
 | Ein Buch vorstellen | {book-review|Buchvorstellung} |
+| Einen Versuch auswerten | {lab-report|Versuchsprotokoll} |
+| Ein Praktikum abschließen | {internship-report|Praktikumsbericht} |
 | Vergleichen und Geschichten planen | {venn-diagram|Venn-Diagramm}, {storyboard|Storyboard}, {comic-strip|Comic} |
 
 ## Zum Unterrichten
@@ -475,7 +513,7 @@ The planner keeps guests, budget and tasks in one file, so you only enter the na
 
 ## Birthdays and small parties
 
-A {birthday-invitation|birthday invitation} needs five things: who, when, where, until when and a phone number for replies. The {wanted-poster|wanted poster} goes well with a treasure hunt. Short of a present? A {gift-certificate|gift certificate} for your time is often the best one.
+A {birthday-invitation|birthday invitation} needs five things: who, when, where, until when and a phone number for replies. The {wanted-poster|wanted poster} goes well with a treasure hunt, and a {tournament-bracket|tournament bracket} turns table football into an event. Short of a present? A {gift-certificate|gift certificate} for your time is often the best one.
 
 ## Family
 
@@ -498,7 +536,7 @@ Im Planer stehen Gäste, Budget und Aufgaben in einer Datei. Die Namen trägst d
 
 ## Geburtstage und kleine Feste
 
-In eine {birthday-invitation|Geburtstagseinladung} gehören fünf Dinge: wer, wann, wo, bis wann und eine Nummer für die Antwort. Zur Schatzsuche passt das {wanted-poster|Gesucht-Plakat}. Kein Geschenk gefunden? Ein {gift-certificate|Gutschein} über gemeinsame Zeit ist oft das beste.
+In eine {birthday-invitation|Geburtstagseinladung} gehören fünf Dinge: wer, wann, wo, bis wann und eine Nummer für die Antwort. Zur Schatzsuche passt das {wanted-poster|Gesucht-Plakat}, und mit einem {tournament-bracket|Turnierplan} wird aus dem Kickern ein Turnier. Kein Geschenk gefunden? Ein {gift-certificate|Gutschein} über gemeinsame Zeit ist oft das beste.
 
 ## Familie
 
@@ -517,7 +555,7 @@ Papier mit 200 bis 300 g/m² wirkt wertig. Schau vorher nach, was dein Drucker s
 | Summer | {postcard|Postcard}, {photo-frame|photo frame}, {t-shirt|T-shirt} |
 | Autumn | {leaf|Leaves}, {pumpkin|pumpkin} |
 | Winter | {snowflake|Snowflake}, {star|star}, {christmas-tree|Christmas tree}, {gingerbread-house|gingerbread house} |
-| All year | {heart|Heart}, {circles|circles}, {box|box}, {envelope|envelope}, {gift-tags|gift tags}, {bookmark|bookmark}, {cupcake|cupcake wrapper} |
+| All year | {heart|Heart}, {circles|circles}, {box|box}, {envelope|envelope}, {gift-tags|gift tags}, {bookmark|bookmark}, {cupcake|cupcake wrapper}, {letter-stencils|letters}, {bunting|bunting}, {crown|crown} |
 
 ## Which paper for what?
 
@@ -541,7 +579,7 @@ Take the PDF if you cut with scissors. It prints at true size when scaling is se
 | Sommer | {postcard|Postkarte}, {photo-frame|Fotorahmen}, {t-shirt|T-Shirt} |
 | Herbst | {leaf|Blätter}, {pumpkin|Kürbis} |
 | Winter | {snowflake|Schneeflocke}, {star|Stern}, {christmas-tree|Tannenbaum}, {gingerbread-house|Lebkuchenhaus} |
-| Das ganze Jahr | {heart|Herz}, {circles|Kreise}, {box|Schachtel}, {envelope|Briefumschlag}, {gift-tags|Geschenkanhänger}, {bookmark|Lesezeichen}, {cupcake|Cupcake-Banderole} |
+| Das ganze Jahr | {heart|Herz}, {circles|Kreise}, {box|Schachtel}, {envelope|Briefumschlag}, {gift-tags|Geschenkanhänger}, {bookmark|Lesezeichen}, {cupcake|Cupcake-Banderole}, {letter-stencils|Buchstaben}, {bunting|Wimpelkette}, {crown|Krone} |
 
 ## Welches Papier wofür?
 

@@ -1,0 +1,666 @@
+=== handover-protocol
+cat: contracts
+pop: 84
+style: modern
+--- en
+slug: rental-inspection-checklist
+title: Rental Inspection Checklist (Move-In and Move-Out)
+kw: move in checklist, move out inspection, apartment condition report, inventory check, rental walkthrough, handover report, tenancy inventory
+desc: Free move-in and move-out inspection checklist for Word and PDF. Record rooms, meter readings, keys and defects, signed by both sides.
+intro: One report for the day you get the keys and the day you give them back. Room by room, with meter readings, keys and a clear list of who fixes what.
+tips:
+- Do the walk-through in daylight and with the lights on. Scratches hide in the evening.
+- Write what you see, not who is to blame: "burn mark, 2 cm, left of the hob".
+- Photograph every defect and the meters. Take one wide picture and one close-up.
+- Both sides sign and both sides take a copy home the same day.
+faq:
+? What if the landlord does not turn up?
+! Fill in the report with a witness, take dated photos and send both to the landlord the same day. Ask for a reply if they disagree.
+? Do I have to sign if I disagree with an entry?
+! No. You can sign with a note such as "I do not agree with point 3", or refuse to sign that point. Never sign a promise to pay on the spot if you are unsure.
+? Does normal wear count as damage?
+! Usually not. Faded paint, small nail holes and worn carpet are part of living somewhere. Burns, broken tiles and pet damage are not.
+doc:
+# Rental inspection report
+
+|=|2|4|2|3|
+| **Address** | [Address of the home] | **Date, time** | [Date and time] |
+| **Landlord** | [Landlord] | **Tenant** | [Tenant] |
+| **Occasion** | [Move-in or move-out] | **Also present** | [Witnesses] |
+
+## Meters
+
+| Meter | Number | Reading |
+|=|3|4|3|
+| Electricity | [Electricity meter no.] | [Electricity reading] |
+| Gas or heating | [Heating meter no.] | [Heating reading] |
+| Water | [Water meter no.] | [Water reading] |
+
+## Rooms
+
+| Room | In order | What we noticed |
+|=|3|2|7|
+| Hall | ☐ | [Hall notes] |
+| Kitchen | ☐ | [Kitchen notes=Burn mark, 2 cm, worktop left of the hob] |
+| Bathroom | ☐ | [Bathroom notes] |
+| Living room | ☐ | [Living room notes] |
+| Bedrooms | ☐ | [Bedroom notes] |
+| Balcony, cellar, garage | ☐ | [Outside notes] |
+
+## Keys
+
+Front door: [Front door keys=2] · Flat: [Flat keys=3] · Letterbox: [Letterbox keys=1] · Other: [Other keys]
+
+## Agreed
+
+| What has to be done | By whom | Until |
+|=|6|3|2|
+| [Task 1] | [Person 1] | [Deadline 1] |
+| [Task 2] | [Person 2] | [Deadline 2] |
+
+Tenant's new address: [New address]
+Remarks or points where we disagree: [Remarks]
+
+sign: Landlord | Tenant
+--- de
+slug: wohnungsuebergabeprotokoll-vorlage
+title: Wohnungsübergabeprotokoll Vorlage
+kw: Übergabeprotokoll Wohnung, Wohnungsübergabe, Übergabeprotokoll Mietwohnung, Auszug Protokoll, Einzug Protokoll, Zählerstände, Schlüsselübergabe
+desc: Kostenloses Wohnungsübergabeprotokoll für Word und PDF: Räume, Zählerstände, Schlüssel und Mängel, von beiden Seiten unterschrieben.
+intro: Ein Protokoll für Einzug und Auszug. Ihr geht Raum für Raum durch, notiert Zählerstände und Schlüssel und haltet fest, wer was bis wann erledigt.
+tips:
+- Macht den Rundgang bei Tageslicht und schaltet trotzdem jede Lampe ein.
+- Beschreibt, was zu sehen ist, und nicht, wer schuld ist: „Brandfleck, 2 cm, links vom Herd“.
+- Fotografiert jeden Mangel und alle Zähler, einmal von Weitem und einmal nah.
+- Beide unterschreiben, beide nehmen am selben Tag eine Ausfertigung mit.
+faq:
+? Ist ein Übergabeprotokoll Pflicht?
+! Nein, das Mietrecht schreibt keines vor. Ohne Protokoll wird es aber schwer zu beweisen, in welchem Zustand die Wohnung war.
+? Muss ich unterschreiben, wenn ich etwas anders sehe?
+! Nein. Du kannst mit dem Zusatz „mit Punkt 3 nicht einverstanden“ unterschreiben. Unterschreib keine Zusage über Renovierung oder Geld, die du nicht geprüft hast.
+? Was tun, wenn die andere Seite nicht kommt?
+! Füll das Protokoll mit einer Person als Zeugin oder Zeugen aus, mach Fotos und schick beides noch am selben Tag zu.
+doc:
+# Wohnungsübergabeprotokoll
+
+|=|2|4|2|3|
+| **Wohnung** | [Adresse der Wohnung] | **Datum, Uhrzeit** | [Datum und Uhrzeit] |
+| **Vermieter/in** | [Vermieterseite] | **Mieter/in** | [Mieterseite] |
+| **Anlass** | [Einzug oder Auszug] | **Außerdem dabei** | [Zeugen] |
+
+## Zählerstände
+
+| Zähler | Nummer | Stand |
+|=|3|4|3|
+| Strom | [Stromzähler Nr.] | [Stand Strom] |
+| Gas oder Heizung | [Heizung Nr.] | [Stand Heizung] |
+| Wasser | [Wasserzähler Nr.] | [Stand Wasser] |
+
+## Räume
+
+| Raum | In Ordnung | Das ist uns aufgefallen |
+|=|3|2|7|
+| Flur | ☐ | [Notiz Flur] |
+| Küche | ☐ | [Notiz Küche=Brandfleck, 2 cm, Arbeitsplatte links vom Herd] |
+| Bad | ☐ | [Notiz Bad] |
+| Wohnzimmer | ☐ | [Notiz Wohnzimmer] |
+| Schlafzimmer | ☐ | [Notiz Schlafzimmer] |
+| Weiteres Zimmer | ☐ | [Notiz weiteres Zimmer] |
+| Balkon, Keller, Garage | ☐ | [Notiz außen] |
+
+## Schlüssel
+
+Haustür: [Schlüssel Haustür=2] · Wohnung: [Schlüssel Wohnung=3] · Briefkasten: [Schlüssel Briefkasten=1] · Weitere: [Weitere Schlüssel]
+
+## Vereinbart
+
+| Was noch zu tun ist | Wer | Bis wann |
+|=|6|3|2|
+| [Aufgabe 1] | [Wer 1] | [Frist 1] |
+| [Aufgabe 2] | [Wer 2] | [Frist 2] |
+
+Neue Anschrift der Mieterseite: [Neue Anschrift]
+
+Bemerkungen und Punkte, die wir verschieden sehen: [Bemerkungen]
+
+sign: Vermieter/in | Mieter/in
+=== rental-application
+cat: contracts
+pop: 80
+style: modern
+--- en
+slug: rental-application-form
+title: Rental Application Form Template
+kw: tenant application, apartment application, tenant information form, renter application, landlord form, lease application
+desc: Free rental application form for Word and PDF. Contact details, household, income and references on one page, without questions that go too far.
+intro: One page that tells a landlord what they need to decide: who wants to move in, when, and whether the rent fits the income. Questions about private life are left out on purpose.
+tips:
+- Ask only for what the decision needs. Every extra question is data you have to protect.
+- Applicants: send pay slips only when you are on the shortlist, and black out anything that is not about income.
+- Landlords: use the same form for everybody. It is fairer and easier to compare.
+- Never put a bank password, card number or full account history on a rental form.
+faq:
+? Which questions should a landlord avoid?
+! Religion, origin, health, pregnancy, family plans and similar topics. In many countries anti-discrimination law forbids choosing tenants by them.
+? Should I pay a fee to apply?
+! Check the rules where you live first. Some places ban application fees or cap them. Do not send money before you have seen the home and know who owns it.
+? How long may the form be kept?
+! Only as long as there is a reason. Forms from people who did not get the home should be deleted once the decision can no longer be disputed.
+doc:
+# Rental application
+
+|=|3|7|
+| **Home** | [Address of the home] |
+| **Wanted from** | [Move-in date] |
+| **Rent per month** | [Monthly rent] |
+
+## About you
+
+|=|3|7|
+| **Name** | [Your name] |
+| **Current address** | [Your address] |
+| **Phone, email** | [Phone and email] |
+
+## Who will live there
+
+Adults: [Number of adults] · Children: [Number of children]
+
+Pets: [Pets=none]
+
+## Work and income
+
+|=|3|7|
+| **Job** | [Job title] |
+| **Employer, since** | [Employer and start date] |
+| **Net income per month** | [Net income] |
+| **Other regular income** | [Other income] |
+
+## References
+
+Current or last landlord: [Landlord reference, name and phone]
+
+Reason for moving: [Reason for moving=new job in the city]
+
+[ ] I can show proof of income once you have chosen me.
+[ ] I have no rent arrears.
+
+These details are correct. They may be used only to decide on this home and must be deleted afterwards if we do not sign a lease.
+
+sign: Place, date | [Your name]
+--- de
+slug: mieterselbstauskunft-vorlage
+title: Mieterselbstauskunft Vorlage
+kw: Selbstauskunft Mieter, Selbstauskunft Wohnung, Mieterauskunft, Mieterselbstauskunft Formular, Wohnungsbewerbung, Bewerbung Wohnung
+desc: Kostenlose Mieterselbstauskunft für Word und PDF, eine Seite. Nur Fragen, die laut Datenschutzkonferenz vor einem Mietvertrag erlaubt sind.
+intro: Eine Seite mit dem, was für die Entscheidung zählt: Wer zieht ein, ab wann, und passt die Miete zum Einkommen? Die Fragen folgen der Orientierungshilfe der Datenschutzkonferenz vom Januar 2026.
+tips:
+- Gib die Selbstauskunft erst ab, wenn du die Wohnung wirklich willst. Zur Besichtigung genügen Name und Kontakt.
+- Gehaltsnachweise sind erst dran, wenn die Wahl auf dich gefallen ist. Schwärze alles, was nichts mit dem Einkommen zu tun hat.
+- Bleib bei zulässigen Fragen ehrlich. Falsche Angaben zum Einkommen können später den Mietvertrag kosten.
+- Ziehen zwei Personen als Mietparteien ein, füllt jede einen eigenen Bogen aus.
+faq:
+? Bin ich verpflichtet, das auszufüllen?
+! Nein. Ohne Angaben zum Einkommen wirst du die Wohnung aber meist nicht bekommen.
+? Welche Fragen sind nicht erlaubt?
+! Zum Beispiel nach Religion, Herkunft, Staatsangehörigkeit, Vorstrafen, Schwangerschaft, Kinderwunsch oder Heiratsplänen.
+? Muss ich eine SCHUFA-Auskunft beilegen?
+! Nicht zur Bewerbung. Lass dir die vollständige Datenkopie nicht abverlangen, sie enthält weit mehr, als für die Miete wichtig ist.
+doc:
+# Mieterselbstauskunft
+
+|=|3|7|
+| **Wohnung** | [Adresse der Wohnung] |
+| **Einzug ab** | [Einzugstermin] |
+| **Miete im Monat** | [Monatsmiete] |
+
+## Zur Person
+
+|=|3|7|
+| **Name, Vorname** | [Dein Name] |
+| **Aktuelle Anschrift** | [Deine Anschrift] |
+| **Telefon oder E-Mail** | [Telefon oder E-Mail] |
+
+## Wer zieht ein?
+
+Erwachsene: [Anzahl Erwachsene] · Kinder: [Anzahl Kinder]
+
+## Beruf und Einkommen
+
+|=|3|7|
+| **Beruf** | [Beruf] |
+| **Arbeitgeber** | [Arbeitgeber] |
+| **Nettoeinkommen im Monat** | [Nettoeinkommen] |
+
+## Zahlungsfähigkeit
+
+[ ] Über mein Vermögen läuft kein Insolvenzverfahren.
+[ ] In den letzten fünf Jahren gab es gegen mich keinen Räumungstitel wegen Mietrückständen.
+[ ] Einen Einkommensnachweis lege ich vor, sobald die Wahl auf mich gefallen ist.
+
+Freiwillige Angaben: [Freiwillige Angaben]
+
+Die Angaben sind richtig. Sie dürfen nur für die Entscheidung über diese Wohnung genutzt werden. Kommt kein Mietvertrag zustande, sind sie zu löschen, sobald sie nicht mehr gebraucht werden.
+
+sign: Ort, Datum | [Dein Name]
+=== travel-consent
+cat: contracts
+pop: 79
+style: plain
+--- en
+slug: child-travel-consent-form
+title: Child Travel Consent Form Template
+kw: travel consent letter for minor, permission letter for child to travel, parental consent travel, minor travel form, notarized travel consent, child travelling with grandparents
+desc: Free child travel consent letter for Word and PDF, for trips with one parent, grandparents or a group. With trip details and contacts.
+intro: A letter for children who travel without one or both parents. It names the child, the trip and the adult in charge, and tells border staff whom to call.
+tips:
+- Ask the embassy of the destination and the airline what they want to see. Rules differ from country to country.
+- Every parent with custody who stays at home signs.
+- Add copies of the parents' ID and, if surnames differ, a copy of the birth certificate.
+- Give the original to the accompanying adult and keep a photo of it on your phone.
+faq:
+? Does the letter have to be notarized?
+! Some countries demand it. The US government recommends a letter in English that has been notarized, so ask before you travel.
+? Do I need it if I travel alone with my own child?
+! Often yes. Border staff may ask for the other parent's permission, especially if your surnames differ.
+? How long is it valid?
+! For the trip it describes. Write a new one for each journey instead of leaving the dates open.
+doc:
+# Consent for a child to travel
+
+I/we, the parent(s) or legal guardian(s) named below, give permission for our child to travel as described here.
+
+## The child
+
+|=|3|7|
+| **Full name** | [Child's full name] |
+| **Date and place of birth** | [Child's birth details] |
+| **Passport or ID number** | [Child's passport number] |
+
+## The trip
+
+|=|3|7|
+| **Destination** | [Countries and places] |
+| **From, until** | [Travel dates] |
+| **Flight, train or car** | [Transport details] |
+| **Address during the stay** | [Address at destination] |
+
+## Accompanied by
+
+|=|3|7|
+| **Full name** | [Accompanying adult=nobody, the child travels alone] |
+| **Relationship to the child** | [Relationship] |
+| **Passport or ID number** | [Adult's passport number] |
+
+I acknowledge that my child is travelling outside the country with the person named above with my permission. In an emergency this person may agree to necessary medical treatment if we cannot be reached.
+
+Allergies, medicines: [Allergies and medicines]
+
+## Parents or guardians
+
+| Name | Phone, day and night | ID number |
+|=|4|4|3|
+| [Parent 1] | [Phone parent 1] | [ID parent 1] |
+| [Parent 2] | [Phone parent 2] | [ID parent 2] |
+
+sign: Place, date, [Parent 1] | Place, date, [Parent 2]
+
+^ Space for a notary or official certification, if the destination requires one:
+--- de
+slug: reisevollmacht-kind-vorlage
+title: Reisevollmacht für Kinder Vorlage
+kw: Einverständniserklärung Reise Kind, Reisevollmacht Kind Großeltern, Kind reist allein, Auslandsreise Minderjährige, Reiseerlaubnis Kind, Vollmacht Urlaub Kind
+desc: Kostenlose Reisevollmacht für Kinder in Word und PDF, für Reisen mit einem Elternteil, Großeltern oder allein. Mit Reisedaten und Kontakten.
+intro: Die Erklärung für Kinder, die ohne beide Eltern verreisen. Sie nennt Kind, Reise und Begleitung und sagt dem Grenzpersonal, wen es anrufen kann.
+tips:
+- Lies vorher die Reisehinweise des Auswärtigen Amts und frag im Zweifel die Botschaft des Ziellandes.
+- Alle Sorgeberechtigten unterschreiben, die nicht mitreisen.
+- Leg Kopien der Ausweise bei. Bei verschiedenen Nachnamen hilft eine Kopie der Geburtsurkunde.
+- Das Original reist mit, ein Foto davon bleibt auf deinem Handy.
+faq:
+? Muss die Vollmacht beglaubigt werden?
+! Das hängt vom Zielland ab. Manche Staaten verlangen eine Beglaubigung oder eine Übersetzung.
+? Brauche ich sie auch für Reisen mit nur einem Elternteil?
+! Sie ist empfehlenswert, wenn beide das Sorgerecht haben. Einige Länder lassen ein Kind sonst nicht einreisen.
+? Reicht die Vollmacht als Ausweis?
+! Nein. Das Kind braucht immer ein eigenes gültiges Ausweisdokument.
+doc:
+# Reisevollmacht für ein minderjähriges Kind
+
+Ich/wir, die unten genannten Sorgeberechtigten, sind damit einverstanden, dass unser Kind die folgende Reise unternimmt.
+
+## Das Kind
+
+|=|3|7|
+| **Vor- und Nachname** | [Name des Kindes] |
+| **Geboren am, in** | [Geburtsdatum und Geburtsort] |
+| **Nummer des Ausweises** | [Ausweisnummer Kind] |
+
+## Die Reise
+
+|=|3|7|
+| **Ziel** | [Länder und Orte] |
+| **Von, bis** | [Reisedaten] |
+| **Flug, Bahn oder Auto** | [Verkehrsmittel] |
+| **Adresse vor Ort** | [Adresse am Reiseziel] |
+
+## Begleitung
+
+|=|3|7|
+| **Vor- und Nachname** | [Begleitperson=niemand, das Kind reist allein] |
+| **Beziehung zum Kind** | [Beziehung zum Kind] |
+| **Nummer des Ausweises** | [Ausweisnummer Begleitung] |
+
+Die Begleitperson darf unser Kind während der Reise betreuen. Sind wir im Notfall nicht erreichbar, darf sie einer nötigen ärztlichen Behandlung zustimmen.
+
+Allergien, Medikamente: [Allergien und Medikamente]
+
+## Sorgeberechtigte
+
+| Name | Telefon, Tag und Nacht | Ausweisnummer |
+|=|4|4|3|
+| [Elternteil 1] | [Telefon Elternteil 1] | [Ausweis Elternteil 1] |
+| [Elternteil 2] | [Telefon Elternteil 2] | [Ausweis Elternteil 2] |
+
+sign: Ort, Datum, [Elternteil 1] | Ort, Datum, [Elternteil 2]
+
+^ Platz für eine Beglaubigung, falls das Zielland sie verlangt:
+=== photo-consent
+cat: contracts
+pop: 74
+style: plain
+--- en
+slug: photo-consent-form
+title: Photo Consent Form Template
+kw: photo release form, model release, image consent, media release form, photography permission, school photo consent, social media consent
+desc: Free photo consent form for Word and PDF. Tick which pictures may be used where, for adults and children, with a clear way to withdraw.
+intro: A consent form for clubs, schools, companies and photographers. People tick each use separately, so a yes to the newsletter is not a yes to social media.
+tips:
+- Name the places where pictures will appear. "For all purposes" is no real choice.
+- Ask before the event, not while the camera is already running.
+- For children, get a parent's signature and ask the child as well.
+- Keep the signed forms in the same folder as the pictures, so you know who said yes.
+faq:
+? Can someone change their mind?
+! Yes. Take the picture down from places you control and do not use it again. Printed copies that are already out cannot be called back.
+? Is it the same as a model release?
+! Similar, but a model release for commercial shoots usually covers payment and wide rights of use. For advertising, have the text checked.
+? Do I need it for a crowd at a street party?
+! That depends on the country. A picture of a crowd is judged differently from a portrait, but asking is always the safer way.
+doc:
+# Consent to photos and videos
+
+|=|3|7|
+| **Organiser** | [Club, school or company] |
+| **Occasion** | [Event and date] |
+| **Person in the pictures** | [Name of the person] |
+
+I agree that the organiser takes photos and videos of the person named above at this occasion and uses them as follows. I have ticked only what I agree to:
+
+[ ] Notice board, printed programme, member magazine
+[ ] Website: [Website address]
+[ ] Social media: [Names of the channels]
+[ ] Local press
+[ ] Other: [Other use]
+
+The name of the person may be mentioned:
+
+☐ no   ☐ first name only   ☐ full name
+
+Consent is voluntary. A no has no disadvantages. I can withdraw it at any time for the future by writing to [Contact for withdrawal]. Pictures on the internet can be copied by others, and the organiser cannot control such copies.
+
+The pictures are deleted when they are no longer needed for these purposes, at the latest on [Deletion date].
+
+sign: Place, date, signature | Parent or guardian, if under 18
+--- de
+slug: einverstaendniserklaerung-fotos-vorlage
+title: Einverständniserklärung Fotos Vorlage
+kw: Fotoerlaubnis, Fotoeinwilligung, Einwilligung Foto DSGVO, Recht am eigenen Bild, Einverständniserklärung Kinder Fotos, Fotofreigabe, Model Release
+desc: Kostenlose Einverständniserklärung für Fotos und Videos in Word und PDF. Jede Verwendung einzeln ankreuzen, für Erwachsene und Kinder.
+intro: Eine Einwilligung für Vereine, Schulen, Betriebe und Fotografen. Jede Verwendung wird einzeln angekreuzt, denn ein Ja zur Vereinszeitung ist noch kein Ja zu Instagram.
+tips:
+- Nenn die Kanäle beim Namen. „Für alle Zwecke“ lässt niemandem eine echte Wahl.
+- Frag vor der Veranstaltung und nicht erst, wenn die Kamera läuft.
+- Bei Kindern unterschreiben die Sorgeberechtigten. Ältere Kinder sollten zusätzlich selbst zustimmen.
+- Bewahr die Erklärungen zusammen mit den Bildern auf, damit klar ist, wer Ja gesagt hat.
+faq:
+? Kann die Einwilligung widerrufen werden?
+! Nach der DSGVO jederzeit für die Zukunft. Dann entfernst du die Bilder überall dort, wo du Zugriff hast.
+? Brauche ich sie auch bei großen Festen?
+! Für Übersichtsbilder einer öffentlichen Veranstaltung gibt es eine Ausnahme im Kunsturhebergesetz. Für Porträts und kleine Gruppen gilt sie nicht.
+? Reicht ein Hinweisschild am Eingang?
+! Ein Schild informiert, ersetzt aber keine Einwilligung für einzelne Porträts im Internet.
+doc:
+# Einwilligung in Foto- und Videoaufnahmen
+
+|=|3|7|
+| **Verantwortlich** | [Verein, Schule oder Betrieb mit Anschrift] |
+| **Anlass** | [Veranstaltung und Datum] |
+| **Abgebildete Person** | [Name der Person] |
+
+Ich bin damit einverstanden, dass bei diesem Anlass Fotos und Videos der genannten Person gemacht und so verwendet werden. Angekreuzt ist nur, womit ich einverstanden bin:
+
+[ ] Aushang, gedrucktes Programm, Vereinszeitung
+[ ] Website: [Adresse der Website]
+[ ] Soziale Medien: [Namen der Kanäle]
+[ ] Lokale Presse
+[ ] Anderes: [Andere Verwendung]
+
+Der Name darf genannt werden:
+
+☐ nein   ☐ nur Vorname   ☐ Vor- und Nachname
+
+Die Einwilligung ist freiwillig. Ein Nein hat keine Nachteile. Ich kann sie jederzeit mit Wirkung für die Zukunft widerrufen, am einfachsten bei [Kontakt für den Widerruf]. Bilder im Internet können von anderen kopiert werden, darauf hat die verantwortliche Stelle keinen Einfluss.
+
+Die Aufnahmen werden gelöscht, sobald sie für diese Zwecke nicht mehr gebraucht werden, spätestens am [Löschdatum]. Ich habe das Recht auf Auskunft, Berichtigung und Löschung und kann mich bei einer Datenschutzaufsicht beschweren.
+
+sign: Ort, Datum, Unterschrift | Sorgeberechtigte, falls unter 18
+=== repair-request
+cat: letters
+pop: 73
+style: plain
+--- en
+slug: repair-request-letter-to-landlord
+title: Repair Request Letter to Landlord
+kw: maintenance request letter, letter to landlord for repairs, tenant repair letter, mould letter landlord, notice of defects rental, broken heating letter
+desc: Free repair request letter to a landlord for Word and PDF. Describes the problem, sets a date and offers times for access.
+intro: A short, firm letter for a broken heater, a leak or mould. It says what is wrong since when, sets a date for the repair and offers two times when someone can come in.
+tips:
+- Report the problem as soon as you see it. Waiting can make the damage worse and weaken your position.
+- For gas, water or power emergencies, phone first and send the letter afterwards.
+- Attach dated photos. For cold rooms, note the temperature morning and evening for a few days.
+- Keep a copy and proof that you sent it.
+faq:
+? Can I stop paying rent until it is fixed?
+! Be careful. In England, GOV.UK advises tenants to carry on paying while they wait. Rules differ elsewhere, so get local advice first.
+? How long is a reasonable deadline?
+! It depends on the problem. A dead heater in winter needs days, a dripping tap can wait two or three weeks.
+? What if nothing happens?
+! Send one reminder with a new date. After that, contact your local council, housing authority or a tenants' organisation.
+doc:
+[Your name]
+[Your address]
+
+[Landlord or agency]
+[Address of the landlord]
+
+[Date]
+
+**Repair needed at [Address of the home]**
+
+Dear [Landlord or agency],
+
+I am writing to report a problem in my home. Since [First noticed=4 January 2027] [Description of the problem=the radiator in the bedroom has stayed cold. The room does not get warmer than 14 °C].
+
+I have already tried this: [What you have tried=I bled the radiator and checked the thermostat. It made no difference].
+
+Please have it repaired by **[Repair deadline]**. Someone can come in at these times: [Two possible times]. You can reach me on [Phone or email].
+
+Please confirm by [Reply deadline] who will come and when. I have attached photos so that the right parts can be brought along.
+
+Yours sincerely,
+
+sign: [Your name]
+
+^ Enclosed: [Attachments=3 photos, temperature list]
+--- de
+slug: maengelanzeige-mietwohnung-vorlage
+title: Mängelanzeige an den Vermieter Vorlage
+kw: Mängelanzeige Mietwohnung, Mangel melden Vermieter, Mietminderung Schreiben, Schimmel Vermieter Brief, Heizung defekt Musterbrief, Reparatur Vermieter
+desc: Kostenlose Mängelanzeige an den Vermieter für Word und PDF. Beschreibt den Schaden, setzt eine Frist und behält die Mietminderung vor.
+intro: Ein kurzes, bestimmtes Schreiben bei defekter Heizung, Wasserschaden oder Schimmel. Es nennt Mangel und Beginn, setzt eine Frist und hält dir die Mietminderung offen.
+tips:
+- Melde den Mangel sofort. Wer wartet, kann Rechte verlieren und für Folgeschäden haften.
+- Bei Rohrbruch, Gasgeruch oder Stromausfall zuerst anrufen, dann schreiben.
+- Fotos mit Datum beilegen. Bei kalten Räumen hilft eine Liste mit Temperaturen von morgens und abends.
+- Verschick den Brief so, dass du den Zugang beweisen kannst, etwa per Einwurf mit Zeugen.
+faq:
+? Muss ich die Mietminderung beantragen?
+! Nein. Bei einem erheblichen Mangel sinkt die geschuldete Miete kraft Gesetzes, solange er besteht. Der Vermieter muss den Mangel aber kennen.
+? Wie viel darf ich mindern?
+! Das hängt vom Einzelfall ab, feste Sätze gibt es nicht. Wer zu viel einbehält, riskiert die Kündigung. Sicherer ist es, unter Vorbehalt weiterzuzahlen und Rat beim Mieterverein zu holen.
+? Welche Frist ist angemessen?
+! Bei ausgefallener Heizung im Winter wenige Tage, bei kleineren Mängeln etwa zwei Wochen.
+doc:
+[Dein Name]
+[Deine Anschrift]
+
+[Vermieter oder Hausverwaltung]
+[Anschrift Vermieter]
+
+> [Ort], [Datum]
+
+**Mängelanzeige für die Wohnung [Adresse und Lage der Wohnung]**
+
+Sehr geehrte Damen und Herren,
+
+in meiner Wohnung ist ein Mangel aufgetreten. Seit dem [Beginn des Mangels=4. Januar 2027] [Beschreibung des Mangels=bleibt der Heizkörper im Schlafzimmer kalt. Der Raum wird nicht wärmer als 14 °C].
+
+Das habe ich schon versucht: [Eigene Versuche=Ich habe den Heizkörper entlüftet und das Thermostat geprüft, ohne Erfolg].
+
+Bitte lassen Sie den Mangel bis zum **[Frist]** beseitigen. Diese Termine passen mir für den Zugang: [Zwei mögliche Termine]. Sie erreichen mich unter [Telefon oder E-Mail].
+
+Bis der Mangel behoben ist, zahle ich die Miete unter dem Vorbehalt, zu viel gezahlte Beträge wegen der Mietminderung nach § 536 BGB zurückzufordern.
+
+Bitte bestätigen Sie mir kurz, wer wann kommt. Fotos liegen bei.
+
+Mit freundlichen Grüßen
+
+sign: [Dein Name]
+
+^ Anlagen: [Anlagen=3 Fotos, Temperaturliste]
+=== condolence-letter
+cat: letters
+pop: 72
+style: plain
+--- en
+slug: condolence-letter-template
+title: Condolence Letter Template
+kw: sympathy letter, condolence message, letter of condolence, sympathy card wording, condolences coworker, what to write in a sympathy card
+desc: Three free condolence letters for Word and PDF: to a friend, to a colleague and from a company. With gentle wording to adapt.
+intro: Three short letters for a moment when words are hard: one for someone close, one for a colleague and one from a company. Change the memory in the middle, and the letter is yours.
+tips:
+- Write by hand if you can. Two honest sentences are enough.
+- Use the name of the person who died. Many people avoid it, and families notice.
+- Share one small memory instead of praising a whole life.
+- Offer something specific: "I will bring dinner on Thursday" is easier to accept than "let me know".
+faq:
+? How soon should I write?
+! In the first two weeks if possible. A later letter is still welcome, often more so, because by then the others have stopped.
+? Which phrases are better left out?
+! "At least he had a long life", "time heals" and "I know how you feel". They are meant well and still hurt.
+? Is a text message enough?
+! As a first sign, yes. A card or letter can be kept and read again.
+doc:
+## To a friend
+
+Dear [Friend's name],
+
+I was so sad to hear that [Name of the person who died] has died. I keep thinking of [A shared memory=the summer evening when your dad showed us how to fix the old boat and we all ended up in the water].
+
+There is nothing I can say to make it easier. But I am here, and I will ring you on [Day you will call]. You do not have to pick up.
+
+With love,
+[Your name]
+
+~~~
+
+## To a colleague
+
+Dear [Colleague's name],
+
+I am very sorry for the loss of your [Relationship=mother]. Please take all the time you need. [Who takes over the work] will look after your work until you are back, so there is nothing here that you need to think about.
+
+The whole team is thinking of you.
+
+With sincere sympathy,
+[Your name]
+
+~~~
+
+## From a company
+
+Dear [Family name of the relatives],
+
+We were deeply saddened to learn of the death of [Name of the person who died]. For [Number of years] years we knew [Name of the person who died] as [What the person was like=a colleague who had an open door and a dry joke for everybody].
+
+We will miss a good colleague and send you our heartfelt sympathy.
+
+[Company], on behalf of everyone who worked with [Name of the person who died]
+
+sign: [Your name], [Position]
+--- de
+slug: kondolenzschreiben-vorlage
+title: Kondolenzschreiben Vorlage
+kw: Beileidsbekundung, Kondolenzbrief, Beileidskarte Text, Trauerkarte schreiben, Beileid Kollege, Kondolenz Firma, Trauersprüche
+desc: Drei kostenlose Kondolenzschreiben für Word und PDF: an Freunde, an Kollegen und von einer Firma. Mit ruhigen Worten zum Anpassen.
+intro: Drei kurze Briefe für einen Moment, in dem Worte fehlen: an einen nahen Menschen, an jemanden aus dem Team und von einem Betrieb. Tausche die Erinnerung in der Mitte aus, dann ist es dein Brief.
+tips:
+- Schreib mit der Hand, wenn es geht. Zwei ehrliche Sätze genügen.
+- Nenn den Namen des verstorbenen Menschen. Viele vermeiden ihn, und die Familie merkt das.
+- Erzähl eine kleine Erinnerung, statt ein ganzes Leben zu loben.
+- Biete etwas Bestimmtes an. „Ich bringe am Donnerstag Essen vorbei“ hilft mehr als „Melde dich“.
+faq:
+? Wann sollte der Brief ankommen?
+! Am besten in den ersten zwei Wochen. Auch später ist er willkommen, denn dann schreibt sonst kaum noch jemand.
+? Was lässt man besser weg?
+! „Er hatte ja ein langes Leben“, „Die Zeit heilt alle Wunden“ und „Ich weiß, wie du dich fühlst“. Das ist gut gemeint und tut trotzdem weh.
+? Darf Geld in den Umschlag?
+! In manchen Gegenden ist das üblich, etwa für Blumen oder Grabpflege. Bittet die Familie um Spenden, folge dieser Bitte.
+doc:
+## An einen nahen Menschen
+
+[Anrede=Liebe Nora],
+
+es macht mich sehr traurig, dass [Name der verstorbenen Person] gestorben ist. Ich denke immer wieder an [Gemeinsame Erinnerung=den Sommerabend, an dem dein Vater uns das alte Boot erklärt hat und wir am Ende alle im Wasser lagen].
+
+Nichts, was ich schreibe, macht es leichter. Aber ich bin da, und ich rufe dich am [Tag deines Anrufs] an. Du musst nicht rangehen.
+
+In Gedanken bei dir
+[Dein Name]
+
+~~~
+
+## An jemanden aus dem Team
+
+[Anrede im Team=Lieber Karim],
+
+zum Tod [Verhältnis=deiner Mutter] möchte ich dir mein herzliches Beileid aussprechen. Nimm dir die Zeit, die du brauchst. [Vertretung] kümmert sich um deine Aufgaben, bis du wieder da bist. Hier wartet nichts auf dich, worüber du nachdenken musst.
+
+Das ganze Team denkt an dich.
+
+Mit herzlicher Anteilnahme
+[Dein Name]
+
+~~~
+
+## Von einem Betrieb
+
+[Anrede der Angehörigen=Sehr geehrte Familie Brandner],
+
+die Nachricht vom Tod von [Name der verstorbenen Person] hat uns tief getroffen. [Anzahl Jahre] Jahre lang haben wir zusammengearbeitet und dabei [So war die Person=einen Menschen mit offener Tür und trockenem Humor] kennengelernt.
+
+Wir verlieren jemanden, der uns fehlen wird, und sprechen Ihnen unser aufrichtiges Mitgefühl aus.
+
+Im Namen aller, die mit [Name der verstorbenen Person] gearbeitet haben
+
+sign: [Dein Name], [Funktion und Firma]

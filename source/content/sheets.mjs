@@ -112,6 +112,79 @@ export const SHEETS = {
     return [{ name: L('Cash flow', 'Liquidität'), cols: [28, ...Array(12).fill(10)], rows, land: 1, cf: [{ ref: 'B23:M23', formula: 'B23<0', color: 'f3b7ab' }, { ref: 'B25', formula: 'B25<0', color: 'f3b7ab' }] }];
   },
 
+  mileage(L, lang) {
+    const B = L('Business', 'Geschäftlich'); const P = L('Private', 'Privat'); const C = L('Commute', 'Arbeitsweg'); const n = 200; const a = 11; const e = a + n - 1;
+    const rows = [T(L('Mileage log', 'Fahrtenbuch'), 8), [],
+      [L('Driver', 'Fahrer/in'), inp(null), null, L('Vehicle, plate', 'Fahrzeug, Kennzeichen'), inp(null), null, L('Business', 'Geschäftlich'), c(`=SUMIF(I${a}:I${e},"${B}",H${a}:H${e})`, null, 'n')],
+      [L('Year', 'Jahr'), inp(2027, 'y'), null, L('Rate per mile or km', 'Satz pro km'), inp(lang === 'de' ? 0.3 : 0.55, 'c'), null, P, c(`=SUMIF(I${a}:I${e},"${P}",H${a}:H${e})`, null, 'n')],
+      [null, null, null, null, null, null, C, c(`=SUMIF(I${a}:I${e},"${C}",H${a}:H${e})`, null, 'n')],
+      [null, null, null, null, null, null, tot(L('Total', 'Gesamt')), tot('=SUM(H3:H5)', 'n')],
+      [null, null, null, null, null, null, L('Business share', 'Anteil geschäftlich'), c('=IF(H6=0,0,H3/H6)', null, 'p2')],
+      [null, null, null, null, null, null, tot(L('Claim', 'Erstattung')), tot('=ROUND(H3*E4,2)', 'c')], [],
+      H(L('Date', 'Datum'), L('From', 'Start'), L('To', 'Ziel'), L('Purpose', 'Zweck'), L('Customer, contact', 'Kunde, Kontakt'), L('Odometer start', 'km-Stand Beginn'), L('Odometer end', 'km-Stand Ende'), L('Distance', 'Strecke'), L('Type', 'Art'), L('Detour, note', 'Umweg, Notiz'))];
+    const d = (k) => serial(2027, 1, k);
+    const ex = [[d(4), L('Office', 'Büro'), L('Harbour Street 12', 'Hafenstraße 12, Bremen'), L('First meeting', 'Erstgespräch'), L('Lindqvist Boats', 'Bootsbau Lindqvist'), 48210, 48256, B, null], [d(4), L('Harbour Street 12', 'Hafenstraße 12, Bremen'), L('Office', 'Büro'), L('Way back', 'Rückfahrt'), null, 48256, 48305, B, L('Road closed, 3 longer', 'Sperrung, 3 km länger')], [d(5), L('Home', 'Wohnung'), L('Office', 'Büro'), null, null, 48305, 48317, C, null], [d(9), null, null, null, null, 48317, 48402, P, null]];
+    for (let i = 0; i < n; i++) { const r = a + i; const x = ex[i] || Array(9).fill(null); rows.push([inp(x[0], 'd'), inp(x[1]), inp(x[2]), inp(x[3]), inp(x[4]), inp(x[5], 'i'), inp(x[6], 'i'), c(`=IF(OR(F${r}="",G${r}=""),"",G${r}-F${r})`, null, 'n'), inp(x[7]), inp(x[8])]); }
+    return [{ name: L('Mileage', 'Fahrten'), cols: [16, 22, 24, 20, 22, 14, 18, 12, 14, 22], rows, land: 1, preview: 26, cf: [{ ref: `F${a + 1}:F${e}`, formula: `AND(F${a + 1}<>"",G${a}<>"",F${a + 1}<>G${a})`, color: 'f6d5cf' }], list: { ref: `I${a}:I${e}`, src: `"${B},${P},${C}"` } }];
+  },
+
+  hourlyrate(L) {
+    const cost = [[L('Rent, workspace', 'Miete, Arbeitsplatz'), 2400], [L('Software and devices', 'Software und Geräte'), 1500], [L('Phone, internet', 'Telefon, Internet'), 600], [L('Business insurance', 'Betriebliche Versicherungen'), 500], [L('Accountant, bank', 'Steuerberatung, Konto'), 1200], [L('Marketing, website', 'Werbung, Website'), 600], [L('Travel', 'Reisen'), 900], [L('Training', 'Weiterbildung'), 700], [L('Other', 'Sonstiges'), 600]];
+    const rows = [T(L('Hourly rate calculator', 'Stundensatz-Rechner'), 3), S(L('Change the yellow cells. All amounts are per year and before VAT.', 'Ändere die gelben Felder. Alle Beträge gelten pro Jahr und ohne Umsatzsteuer.'), 4), [],
+      H(L('1. What you need', '1. Was du brauchst'), L('Amount', 'Betrag'), L('Note', 'Hinweis')),
+      [L('Private living costs', 'Private Lebenshaltung'), inp(26400, 'c'), L('12 × your normal month', '12 × ein normaler Monat')],
+      [L('Health insurance and pension', 'Krankenversicherung und Altersvorsorge'), inp(10800, 'c'), L('What an employer would share', 'Zahlst du als Selbstständige/r allein')],
+      [L('Savings for bad months', 'Rücklage für schwache Monate'), inp(3000, 'c')],
+      [L('Income tax, share of profit', 'Einkommensteuer, Anteil am Gewinn'), inp(0.18, 'p'), L('Your average rate, not the top rate', 'Durchschnittssatz, nicht Spitzensatz')],
+      [tot(L('Profit you need', 'Nötiger Gewinn')), tot('=ROUND((B5+B6+B7)/(1-B8),2)', 'c')], [],
+      H(L('2. Running the business', '2. Was der Betrieb kostet'), L('Amount', 'Betrag'), L('Note', 'Hinweis')), ...cost.map(([k, v]) => [k, inp(v, 'c')]),
+      [tot(L('Business costs', 'Betriebskosten')), tot('=SUM(B12:B20)', 'c')], [],
+      H(L('3. Hours you can sell', '3. Stunden, die du verkaufen kannst'), L('Value', 'Wert'), L('Note', 'Hinweis')),
+      [L('Working days per week', 'Arbeitstage pro Woche'), inp(5, 'n')], [L('Weeks of holiday', 'Wochen Urlaub'), inp(5, 'n')], [L('Public holidays, sick days, training (days)', 'Feiertage, Krankheit, Weiterbildung (Tage)'), inp(22, 'n')],
+      [L('Hours per day', 'Stunden pro Tag'), inp(8, 'n')], [L('Share you can bill', 'Anteil, den du abrechnen kannst'), inp(0.6, 'p'), L('Quotes, emails and bookkeeping are unpaid', 'Angebote, E-Mails und Buchhaltung zahlt niemand')],
+      [L('Working days per year', 'Arbeitstage pro Jahr'), c('=MAX(0,(52-B25)*B24-B26)', null, 'n')], [tot(L('Billable hours per year', 'Abrechenbare Stunden pro Jahr')), tot('=ROUND(B29*B27*B28,0)', 'n')], [],
+      H(L('4. Your rate', '4. Dein Satz'), L('Amount', 'Betrag'), L('Note', 'Hinweis')),
+      [L('Break-even rate per hour', 'Mindestsatz pro Stunde'), c('=IF(B30=0,0,ROUND((B9+B21)/B30,2))', 'bold', 'c'), L('Below this you pay to work', 'Darunter zahlst du drauf')], [L('Margin for risk and growth', 'Aufschlag für Risiko und Wachstum'), inp(0.15, 'p')],
+      [tot(L('Your hourly rate', 'Dein Stundensatz')), tot('=ROUND(B33*(1+B34),2)', 'c')], [tot(L('Your day rate', 'Dein Tagessatz')), tot('=ROUND(B35*B27,2)', 'c')], [L('Revenue per month at this rate', 'Umsatz pro Monat mit diesem Satz'), c('=ROUND(B35*B30/12,2)', null, 'c')]];
+    return [{ name: L('Hourly rate', 'Stundensatz'), cols: [44, 16, 44, 12], rows, preview: 37 }];
+  },
+
+  breakeven(L) {
+    const fix = [[L('Rent and energy', 'Miete und Energie'), 1450], [L('Wages, fixed', 'Löhne, fest'), 2600], [L('Insurance', 'Versicherungen'), 180], [L('Loan interest, leasing', 'Zinsen, Leasing'), 240], [L('Marketing', 'Werbung'), 300], [L('Other', 'Sonstiges'), 230]];
+    const va = [[L('Ingredients or material', 'Material oder Zutaten'), 1.1], [L('Packaging', 'Verpackung'), 0.2], [L('Payment and sales fees', 'Zahlungs- und Verkaufsgebühren'), 0.1], [L('Shipping, other', 'Versand, Sonstiges'), 0]];
+    const rows = [T(L('Break-even calculator', 'Break-even-Rechner'), 4), S(L('Example: a small coffee bar, one month. Change the yellow cells.', 'Beispiel: eine kleine Kaffeebar, ein Monat. Ändere die gelben Felder.'), 5), [],
+      [c(L('Fixed costs per month', 'Fixkosten pro Monat'), 'head'), c(null, 'head'), null, c(L('Per unit sold', 'Pro verkauftem Stück'), 'head'), c(null, 'head')]];
+    for (let i = 0; i < 6; i++) rows.push([fix[i][0], inp(fix[i][1], 'c'), null, ...(i === 0 ? [L('Price without VAT', 'Preis ohne Umsatzsteuer'), inp(3.4, 'c')] : i <= 4 ? [va[i - 1][0], inp(va[i - 1][1], 'c')] : [tot(L('Left over per unit', 'Deckungsbeitrag pro Stück')), tot('=E5-SUM(E6:E9)', 'c')])]);
+    rows.push([tot(L('Fixed costs', 'Fixkosten')), tot('=SUM(B5:B10)', 'c'), null, L('Share of the price', 'Anteil am Preis'), c('=IF(E5=0,0,E10/E5)', null, 'p2')], [],
+      H(L('Result', 'Ergebnis'), L('Value', 'Wert')).concat([null, c(L('Goal', 'Ziel'), 'head'), c(null, 'head')]),
+      [tot(L('Break-even, units', 'Break-even in Stück')), tot('=IF(E10<=0,"–",ROUNDUP(ROUND(B11/E10,6),0))', 'c0'), null, L('Profit you want per month', 'Gewünschter Gewinn im Monat'), inp(2000, 'c')],
+      [L('Break-even, revenue', 'Break-even als Umsatz'), c('=IF(E10<=0,"–",B14*E5)', null, 'c'), null, tot(L('Units for this profit', 'Stück für diesen Gewinn')), tot('=IF(E10<=0,"–",ROUNDUP(ROUND((B11+E14)/E10,6),0))', 'c0')],
+      [L('Open days per month', 'Öffnungstage im Monat'), inp(26, 'n'), null, L('Units per day for this profit', 'Stück pro Tag für diesen Gewinn'), c('=IF(OR(E10<=0,B16=0),"–",ROUNDUP(ROUND(E15/B16,6),0))', null, 'c0')],
+      [L('Break-even, units per day', 'Break-even, Stück pro Tag'), c('=IF(OR(E10<=0,B16=0),"–",ROUNDUP(ROUND(B14/B16,6),0))', null, 'c0')], [],
+      H(L('Units sold', 'Verkaufte Stück'), L('Revenue', 'Umsatz'), L('Variable costs', 'Variable Kosten'), L('Fixed costs', 'Fixkosten'), L('Profit or loss', 'Gewinn oder Verlust')));
+    for (let i = 0; i <= 10; i++) { const r = 20 + i; rows.push([i ? c(`=A${r - 1}+A$32`, null, 'c0') : c(0, null, 'c0'), c(`=A${r}*E$5`, null, 'c'), c(`=A${r}*SUM(E$6:E$9)`, null, 'c'), c('=B$11', null, 'c'), c(`=B${r}-C${r}-D${r}`, 'bold', 'c')]); }
+    rows.push([], [inp(500, 'c0'), L('Step between the rows', 'Schritt zwischen den Zeilen')]);
+    rows.splice(30, 1); // the step sits right below the table
+    return [{ name: 'Break-even', cols: [30, 17, 17, 33, 18], rows: rows.map((r) => r.map((x) => (x && typeof x.v === 'string' ? { ...x, v: x.v.replaceAll('A$32', 'A$31') } : x))), preview: 31, cf: [{ ref: 'E20:E30', formula: 'E20<0', color: 'f6d5cf' }, { ref: 'E20:E30', formula: 'E20>=0', color: 'd5ebe2' }] }];
+  },
+
+  decision(L) {
+    const opt = L(['Flat by the park', 'Flat in the centre', 'House outside'], ['Wohnung am Park', 'Wohnung im Zentrum', 'Haus am Stadtrand']);
+    const crit = [[L('Monthly cost', 'Kosten im Monat'), 5, 3, 2, 4], [L('Way to work', 'Arbeitsweg'), 4, 4, 5, 2], [L('Space', 'Platz'), 3, 3, 2, 5], [L('Quiet', 'Ruhe'), 3, 4, 2, 5], [L('Shops nearby', 'Einkaufen in der Nähe'), 2, 3, 5, 1], [L('Condition', 'Zustand'), 3, 4, 3, 2]];
+    const rows = [T(L('Decision matrix', 'Entscheidungsmatrix'), 8), S(L('Weight: 1 (nice) to 5 (essential). Score: 1 (poor) to 5 (excellent).', 'Gewicht: 1 (nett) bis 5 (entscheidend). Punkte: 1 (schlecht) bis 5 (sehr gut).'), 9), [],
+      [c(L('Decision', 'Entscheidung'), 'bold'), c(L('Where do we want to live?', 'Wo wollen wir wohnen?'), 'in', null, 5)], [],
+      [null, null, ...[0, 1, 2, 3].map((i) => c(opt[i] ?? `Option ${i + 1}`, 'in', null, 2)).flatMap((x) => [x, null])],
+      H(L('Criterion', 'Kriterium'), L('Weight', 'Gewicht'), ...[0, 1, 2, 3].flatMap(() => [L('Score', 'Punkte'), L('Weighted', 'Gewichtet')]))];
+    const col2 = ['C', 'E', 'G', 'I'];
+    for (let i = 0; i < 12; i++) { const r = 8 + i; const x = crit[i] || []; rows.push([inp(x[0] ?? null), inp(x[1] ?? null, 'n'), ...col2.flatMap((k, j) => [inp(x[2 + j] ?? null, 'n'), c(`=IF(OR($B${r}="",${k}${r}=""),"",$B${r}*${k}${r})`, null, 'n')])]); }
+    const w = ['D', 'F', 'H', 'J'];
+    rows.push([tot(L('Total', 'Summe')), tot('=SUM(B8:B19)', 'n'), ...w.flatMap((k) => [tot(null), tot(`=SUM(${k}8:${k}19)`, 'n')])],
+      [L('Share of the maximum', 'Anteil am Maximum'), null, ...w.flatMap((k) => [null, c(`=IF($B20=0,0,${k}20/($B20*5))`, null, 'p')])],
+      [L('Rank', 'Rang'), null, ...w.flatMap((k) => [null, c(`=IF(${k}20=0,"",1+COUNTIF($D20,">"&${k}20)+COUNTIF($F20,">"&${k}20)+COUNTIF($H20,">"&${k}20)+COUNTIF($J20,">"&${k}20))`, 'bold', 'i')])], [],
+      [c(L('Our decision and why', 'Unsere Entscheidung und warum'), 'bold')], [c(null, 'in', null, 9)], [c(null, 'in', null, 9)]);
+    return [{ name: L('Matrix', 'Matrix'), cols: [32, 11, 10, 13, 10, 13, 10, 13, 10, 15], rows, land: 1, preview: 26, cf: [{ ref: 'C22:J22', formula: 'AND(C22<>"",C22=1)', color: 'd5ebe2' }] }];
+  },
+
   loan(L) {
     const rows = [T(L('Loan amortization schedule', 'Tilgungsplan'), 6), [], [L('Loan amount', 'Kreditbetrag'), inp(18000, 'c'), null, L('Monthly payment', 'Monatsrate'), c('=IF(B4=0,B3/(B5*12),ROUND(PMT(B4/12,B5*12,-B3),2))', 'total', 'c')], [L('Interest rate per year', 'Sollzins pro Jahr'), inp(0.045, 'p2'), null, L('Total interest', 'Zinsen gesamt'), c('=SUM(D9:D368)', 'total', 'c')], [L('Term in years', 'Laufzeit in Jahren'), inp(5, 'n'), null, L('Number of payments', 'Anzahl Raten'), c('=COUNTIF(C9:C368,">0")', 'total', 'i')], [L('First payment', 'Erste Rate'), inp(serial(2027, 2, 1), 'd')], [],
       H(L('No.', 'Nr.'), L('Date', 'Datum'), L('Payment', 'Rate'), L('Interest', 'Zinsen'), L('Repaid', 'Tilgung'), L('Extra payment', 'Sondertilgung'), L('Balance', 'Restschuld'))];
