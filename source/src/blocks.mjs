@@ -87,7 +87,7 @@ export function toHtml(blocks) {
   return blocks.map((b) => {
     switch (b.t) {
       case 'h': return `<p class="h${b.l}">${inline(b.x)}</p>`;
-      case 'grid': { const u = (mm) => `${(mm / b.pw * 100).toFixed(3)}cqw`; return `<div class="cardgrid" style="grid-template-columns:repeat(${b.c},${u(b.w)});grid-auto-rows:${u(b.h)};gap:${u(b.gy)} ${u(b.gx)};padding-top:${u((b.ph - b.r * b.h - (b.r - 1) * b.gy) / 2)};height:${u(b.ph)}">${gridCells(b).map((c) => `<div>${c.map(([k, x]) => `<p class="${k}">${inline(x) || '&nbsp;'}</p>`).join('')}</div>`).join('')}</div>`; }
+      case 'grid': { const u = (mm) => `${(mm / b.pw * 100).toFixed(3)}cqw`; return `<div class="cardgrid" style="grid-template-columns:repeat(${b.c},${u(b.w)});grid-auto-rows:${u(b.h)};gap:${u(b.gy)} ${u(b.gx)};padding-top:${u((b.ph - b.r * b.h - (b.r - 1) * b.gy) / 2)};height:${u(b.ph)}">${gridCells(b).map((c) => `<div>${c.map(([k, x]) => `<p class="${k}">${inline(x) || '&nbsp;'}</p>`).join('')}</div>`).join('')}<span class="mark">template.cool</span></div>`; }
       case 'hr': return '<hr>';
       case 'pb': return '<div class="pb"></div>';
       case 'note': return `<p class="note">${inline(b.x)}</p>`;

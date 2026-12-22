@@ -6,6 +6,12 @@ const colIdx = (s) => [...s].reduce((a, c) => a * 26 + c.charCodeAt(0) - 64, 0) 
 const norm = (c) => (c && typeof c === 'object' ? c : { v: c ?? null });
 const fmt = (f, lang) => ({ d: lang === 'de' ? 'dd.mm.yyyy' : 'dd mmm yyyy', ds: lang === 'de' ? 'dd.mm.' : 'dd mmm', dd: 'd', c: lang === 'de' ? '#,##0.00 "€"' : '#,##0.00', c0: '#,##0', n2: '0.00', i: '0', y: '0', p: '0%', p2: '0.0%', t: 'hh:mm' }[f]);
 
+// The small address in the last cell of the first row, on every sheet.
+export function address(sheets) {
+  for (const s of sheets) { const r = s.rows[0]; const x = s.cols.length - 1; if (r[x] !== null && r[x] !== undefined) throw new Error(`${s.name}: no room for the address`); while (r.length < x) r.push(null); r[x] = { v: 'template.cool', s: 'url' }; r.forEach((c, i) => { if (c?.span && i + c.span > x) c.span = x - i; }); }
+  return sheets;
+}
+
 export function compute(sheets) {
   const hf = HyperFormula.buildFromSheets(Object.fromEntries(sheets.map((s) => [s.name, s.rows.map((r) => r.map((c) => norm(c).v))])), { licenseKey: 'gpl-v3', useArrayArithmetic: false });
   const val = sheets.map((s) => { const id = hf.getSheetId(s.name); return s.rows.map((r, y) => r.map((_, x) => { const v = hf.getCellValue({ sheet: id, row: y, col: x }); if (v && typeof v === 'object') throw new Error(`${s.name}!${colName(x)}${y + 1}: ${v.value} in ${norm(r[x]).v}`); return v; })); });
@@ -23,10 +29,10 @@ export async function toXlsx(sheets, val, { lang, title }) {
       const c = norm(raw); const cell = ws.getCell(y + 1, x + 1);
       if (typeof c.v === 'string' && c.v.startsWith('=')) cell.value = { formula: c.v.slice(1), result: val[si][y][x] ?? '' }; else if (c.v !== null && c.v !== undefined) cell.value = c.v;
       const f = fmt(c.f, lang); if (f) cell.numFmt = f;
-      const big = c.s === 'title'; cell.font = { name: 'Arial', size: big ? 18 : 10, bold: ['title', 'head', 'total', 'bold'].includes(c.s), color: argb(big ? '0B5A49' : c.s === 'head' ? 'FFFFFF' : c.s === 'sub' ? '5F6B66' : '1C2321') };
-      if (c.s === 'head') cell.fill = solid('0B5A49'); if (c.s === 'total') cell.fill = solid('E3EFEA'); if (c.s === 'in') cell.fill = solid('FFFBE6');
-      const num = c.f && c.f !== 'dd'; cell.alignment = { vertical: 'middle', horizontal: num ? 'right' : c.f === 'dd' ? 'center' : 'left', wrapText: c.s === 'head' || (c.s === 'in' && !num && s.cols[x] > 25) };
-      if (raw !== null && raw !== undefined && !['title', 'sub'].includes(c.s)) { const b = { style: 'thin', color: argb('DDE4E0') }; cell.border = { top: b, left: b, bottom: b, right: b }; }
+      const big = c.s === 'title'; cell.font = { name: 'Arial', size: big ? 18 : c.s === 'url' ? 7 : 10, bold: ['title', 'head', 'total', 'bold'].includes(c.s), color: argb(big ? '3056D3' : c.s === 'head' ? 'FFFFFF' : c.s === 'sub' ? '5E677B' : c.s === 'url' ? '747D91' : '1B2130') };
+      if (c.s === 'head') cell.fill = solid('3056D3'); if (c.s === 'total') cell.fill = solid('E2E9FA'); if (c.s === 'in') cell.fill = solid('FFFBE6');
+      const num = c.f && c.f !== 'dd'; cell.alignment = { vertical: 'middle', horizontal: num || c.s === 'url' ? 'right' : c.f === 'dd' ? 'center' : 'left', wrapText: c.s === 'head' || (c.s === 'in' && !num && s.cols[x] > 25) };
+      if (raw !== null && raw !== undefined && !['title', 'sub', 'url'].includes(c.s)) { const b = { style: 'thin', color: argb('DDE2EC') }; cell.border = { top: b, left: b, bottom: b, right: b }; }
       if (big) ws.getRow(y + 1).height = 28;
     }));
     (s.cf || []).forEach((c, i) => ws.addConditionalFormatting({ ref: c.ref, rules: [{ type: 'expression', priority: i + 1, stopIfTrue: true, formulae: [c.formula], style: { fill: { type: 'pattern', pattern: 'solid', bgColor: argb(c.color.toUpperCase()) } } }] }));

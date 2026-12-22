@@ -1,6 +1,6 @@
 // Printables, drawn in millimetres. Each entry returns pages { w, h, svg } for the paper it is given.
 import { isoWeek } from './sheets.mjs';
-const G = '#0b5a49'; const Y = '#f2c230'; const INK = '#1c2321'; const GREY = '#7b8782'; const HAIR = '#b9c4bf'; const SOFT = '#eaf2ee';
+const G = '#3056d3'; const Y = '#f2c230'; const INK = '#1b2130'; const GREY = '#747d91'; const HAIR = '#b9c1d2'; const SOFT = '#ebeffb';
 const FIVE = ['#d5ebe2', '#fdf0b8', '#f9d9c4', '#d3e0f3', '#e6d9ee'];
 const r2 = (n) => Math.round(n * 100) / 100;
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;');
@@ -19,7 +19,7 @@ class Page {
   title(s, x = 14, y = 21) { return this.text(x, y, s, 8, { bold: true, fill: G }); }
   field(x, y, w, label) { this.text(x, y, label, 3.2, { fill: GREY }); const o = label.length * 1.75 + 2; return this.line(x + o, y + 0.6, x + w, y + 0.6); }
   lines(x, y, w, n, gap) { for (let i = 0; i < n; i++) this.line(x, y + i * gap, x + w, y + i * gap); return this; }
-  done() { return { w: this.w, h: this.h, svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${this.w}mm" height="${this.h}mm" viewBox="0 0 ${this.w} ${this.h}" font-family="Arial, Helvetica, sans-serif">${this.o.join('')}</svg>` }; }
+  done(side) { if (side) this.text(this.w - 4.4, this.h / 2, 'template.cool', 2.4, { al: 'middle', fill: GREY, rot: -90 }); else this.text(this.w - 8, this.h - 4.2, 'template.cool', 2.4, { al: 'end', fill: GREY }); return { w: this.w, h: this.h, svg: `<svg xmlns="http://www.w3.org/2000/svg" width="${this.w}mm" height="${this.h}mm" viewBox="0 0 ${this.w} ${this.h}" font-family="Arial, Helvetica, sans-serif">${this.o.join('')}</svg>` }; }
 }
 const poly = (pts) => `M${pts.map((p) => `${r2(p[0])} ${r2(p[1])}`).join('L')}Z`;
 const polar = (cx, cy, r, deg) => [cx + r * Math.sin(deg * Math.PI / 180), cy - r * Math.cos(deg * Math.PI / 180)];
@@ -69,7 +69,7 @@ export const PRINTS = {
       const x0 = 14 + (m % 3) * (cw + 6); const y0 = 38 + Math.floor(m / 3) * ch; const { first, n } = info(m); const c = cw / 8;
       y.text(x0, y0, name, 4.6, { bold: true }); y.line(x0, y0 + 2, x0 + cw, y0 + 2, { stroke: G, sw: 0.5 });
       DAYS[lang].forEach((d, i) => y.text(x0 + c * (i + 1.5), y0 + 7, d.slice(0, lang === 'de' ? 2 : 1), 2.7, { al: 'middle', fill: GREY }));
-      for (let d = 1; d <= n; d++) { const k = first + d - 1; const yy = y0 + 12.4 + Math.floor(k / 7) * 5.6; const h = hol[`${m + 1}-${d}`]; if (h) y.circle(x0 + c * (k % 7 + 1.5), yy - 1.15, 2.4, { fill: Y, stroke: null }); if (d === 1 || k % 7 === 0) y.text(x0 + c * 0.5, yy, isoWeek(2027, m, d), 2.3, { al: 'middle', fill: '#93a09a' }); y.text(x0 + c * (k % 7 + 1.5), yy, d, 3.2, { al: 'middle', bold: k % 7 > 4, fill: k % 7 > 4 ? G : INK }); }
+      for (let d = 1; d <= n; d++) { const k = first + d - 1; const yy = y0 + 12.4 + Math.floor(k / 7) * 5.6; const h = hol[`${m + 1}-${d}`]; if (h) y.circle(x0 + c * (k % 7 + 1.5), yy - 1.15, 2.4, { fill: Y, stroke: null }); if (d === 1 || k % 7 === 0) y.text(x0 + c * 0.5, yy, isoWeek(2027, m, d), 2.3, { al: 'middle', fill: '#939bac' }); y.text(x0 + c * (k % 7 + 1.5), yy, d, 3.2, { al: 'middle', bold: k % 7 > 4, fill: k % 7 > 4 ? G : INK }); }
     });
     pages.push(y.done());
     MONTHS[lang].forEach((name, m) => {
@@ -77,7 +77,7 @@ export const PRINTS = {
       p.text(14, 22, name, 11, { bold: true, fill: G }); p.text(p.w - 14, 22, '2027', 11, { al: 'end', fill: GREY });
       const x0 = 22; const c = (p.w - 14 - x0) / 7; const top = 34; const rh = (p.h - top - 12) / rows;
       DAYS[lang].forEach((d, i) => p.text(x0 + c * i + 2, top - 3, d, 3.4, { bold: true, fill: i > 4 ? G : INK }));
-      for (let k = 0; k < rows * 7; k++) { const d = k - first + 1; const x = x0 + (k % 7) * c; const yy = top + Math.floor(k / 7) * rh; const ok = d >= 1 && d <= n; p.rect(x, yy, c, rh, { fill: !ok ? '#f6f8f7' : k % 7 > 4 ? SOFT : '#fff' }); if (k % 7 === 0) p.text(18, yy + 6, isoWeek(2027, m, d), 3, { al: 'middle', fill: GREY }); if (ok) { p.text(x + 2, yy + 6.2, d, 5, { bold: true }); const h = hol[`${m + 1}-${d}`]; if (h) { p.rect(x, yy + rh - 6, c, 6, { fill: Y, stroke: null }); p.text(x + 2, yy + rh - 1.9, h, 3); } } }
+      for (let k = 0; k < rows * 7; k++) { const d = k - first + 1; const x = x0 + (k % 7) * c; const yy = top + Math.floor(k / 7) * rh; const ok = d >= 1 && d <= n; p.rect(x, yy, c, rh, { fill: !ok ? '#f6f7fb' : k % 7 > 4 ? SOFT : '#fff' }); if (k % 7 === 0) p.text(18, yy + 6, isoWeek(2027, m, d), 3, { al: 'middle', fill: GREY }); if (ok) { p.text(x + 2, yy + 6.2, d, 5, { bold: true }); const h = hol[`${m + 1}-${d}`]; if (h) { p.rect(x, yy + rh - 6, c, 6, { fill: Y, stroke: null }); p.text(x + 2, yy + rh - 1.9, h, 3); } } }
       p.text(18, top - 3, L('Wk', 'KW'), 2.8, { al: 'middle', fill: GREY });
       pages.push(p.done());
     });
@@ -88,7 +88,7 @@ export const PRINTS = {
     const W = p.w - 28;
     [1, 2, 3].forEach((n, i) => { const x = 14 + i * (W / 3); p.circle(x + 3.2, 32, 3.2, { fill: Y, stroke: null }); p.text(x + 3.2, 33.3, n, 3.6, { al: 'middle', bold: true }); p.line(x + 9, 34, x + W / 3 - 5, 34); });
     const c = W / 7; const top = 42; const hh = p.h - top - 56;
-    DAYS[lang].forEach((d, i) => { p.rect(14 + i * c, top, c, 9, { fill: i > 4 ? '#d5ebe2' : G, stroke: '#fff' }); p.text(14 + i * c + 2.5, top + 6, d, 3.6, { bold: true, fill: i > 4 ? G : '#fff' }); p.rect(14 + i * c, top + 9, c, hh); p.lines(14 + i * c + 2.5, top + 18, c - 5, Math.floor((hh - 6) / 8), 8); });
+    DAYS[lang].forEach((d, i) => { p.rect(14 + i * c, top, c, 9, { fill: i > 4 ? '#d9e1f8' : G, stroke: '#fff' }); p.text(14 + i * c + 2.5, top + 6, d, 3.6, { bold: true, fill: i > 4 ? G : '#fff' }); p.rect(14 + i * c, top + 9, c, hh); p.lines(14 + i * c + 2.5, top + 18, c - 5, Math.floor((hh - 6) / 8), 8); });
     const b = top + hh + 17; const half = W / 2 - 3;
     p.text(14, b, L('No day yet', 'Noch ohne Tag'), 3.8, { bold: true, fill: G }); p.text(14 + half + 6, b, L('Notes', 'Notizen'), 3.8, { bold: true, fill: G });
     for (let i = 0; i < 8; i++) { const x = 14 + (i % 2) * (half / 2 + 1); const yy = b + 9 + Math.floor(i / 2) * 7; p.rect(x, yy - 3.4, 3.4, 3.4, { r: 0.6, stroke: GREY }); p.line(x + 5.5, yy, x + half / 2 - 2, yy); }
@@ -98,7 +98,7 @@ export const PRINTS = {
   daily(L, lang, S) {
     const p = new Page(S); p.title(L('Daily planner', 'Tagesplaner')); p.field(p.w - 84, 20, 70, L('Date', 'Datum'));
     const top = 32; const rh = (p.h - top - 14) / 17; const lw = (p.w - 28) * 0.52;
-    for (let i = 0; i < 17; i++) { const y = top + i * rh; p.rect(14, y, lw, rh, { fill: i % 2 ? '#fff' : '#f6f9f7' }); p.text(16.5, y + 6, lang === 'de' ? `${6 + i} Uhr` : `${((5 + i) % 12) + 1} ${6 + i < 12 ? 'am' : 'pm'}`, 3.4, { bold: true, fill: G }); p.line(32, y + rh / 2, 14 + lw, y + rh / 2, { dash: '0.6 1' }); p.line(32, y, 32, y + rh); }
+    for (let i = 0; i < 17; i++) { const y = top + i * rh; p.rect(14, y, lw, rh, { fill: i % 2 ? '#fff' : '#f6f8fc' }); p.text(16.5, y + 6, lang === 'de' ? `${6 + i} Uhr` : `${((5 + i) % 12) + 1} ${6 + i < 12 ? 'am' : 'pm'}`, 3.4, { bold: true, fill: G }); p.line(32, y + rh / 2, 14 + lw, y + rh / 2, { dash: '0.6 1' }); p.line(32, y, 32, y + rh); }
     const x = 14 + lw + 7; const w = p.w - 14 - x; let y = top + 4; const hd = (t) => { p.text(x, y, t, 4, { bold: true, fill: G }); y += 9; };
     hd(L('Three main tasks', 'Drei Hauptaufgaben')); for (let i = 1; i < 4; i++) { p.circle(x + 3, y, 3, { fill: Y, stroke: null }); p.text(x + 3, y + 1.3, i, 3.6, { al: 'middle', bold: true }); p.line(x + 8.5, y + 2, x + w, y + 2); y += 10; }
     y += 4; hd(L('Small tasks', 'Kleinkram')); const small = Math.floor((p.h - 14 - y - 120) / 7.5) + 2; for (let i = 0; i < small; i++) { p.rect(x, y - 3.2, 3.6, 3.6, { r: 0.6, stroke: GREY }); p.line(x + 6, y + 0.4, x + w, y + 0.4); y += 7.5; }
@@ -120,7 +120,7 @@ export const PRINTS = {
     const lw = 54; const c = (p.w - 28 - lw) / 31; const top = 40; const rh = (p.h - top - 32) / 12;
     p.text(14, top - 3, L('Habit', 'Gewohnheit'), 3.6, { bold: true, fill: G });
     for (let d = 0; d < 31; d++) p.text(14 + lw + c * (d + 0.5), top - 3, d + 1, 2.9, { al: 'middle', fill: GREY });
-    for (let i = 0; i < 12; i++) { const y = top + i * rh; p.line(14, y + rh, p.w - 14, y + rh, { stroke: '#dbe3df' }); p.text(14, y + rh - 3, i + 1, 3.2, { fill: GREY }); for (let d = 0; d < 31; d++) p.rect(14 + lw + c * d + 0.5, y + (rh - c) / 2 + 0.5, c - 1, c - 1, { r: 1, stroke: G, fill: FIVE[i % 5], sw: 0.2 }); }
+    for (let i = 0; i < 12; i++) { const y = top + i * rh; p.line(14, y + rh, p.w - 14, y + rh, { stroke: '#dbe0eb' }); p.text(14, y + rh - 3, i + 1, 3.2, { fill: GREY }); for (let d = 0; d < 31; d++) p.rect(14 + lw + c * d + 0.5, y + (rh - c) / 2 + 0.5, c - 1, c - 1, { r: 1, stroke: G, fill: FIVE[i % 5], sw: 0.2 }); }
     p.field(14, p.h - 16, p.w - 28, L('My reward', 'Meine Belohnung'));
     return [p.done()];
   },
@@ -146,7 +146,7 @@ export const PRINTS = {
     const a = new Page(S); grid(a, 5, '#b7c3cc', 0.18);
     const b = new Page(S); grid(b, 1, '#efc9b8', 0.08); grid(b, 5, '#e5ab92', 0.14); grid(b, 10, '#d98a6a', 0.24);
     const c = new Page(S); { const nx = Math.floor((c.w - 10) / 10) * 10; const ny = Math.floor((c.h - 10) / 10) * 10; const x0 = (c.w - nx) / 2; const y0 = (c.h - ny) / 2; let d = ''; for (let y = 0; y <= ny; y += 5) for (let x = 0; x <= nx; x += 5) d += `M${r2(x0 + x)} ${r2(y0 + y)}h0`; c.path(d, { stroke: '#8d9aa3', sw: 0.45, cap: true }); }
-    const e = new Page(S); { const s = 5; const h = s * Math.sqrt(3) / 2; const nx = Math.floor((e.w - 12) / (2 * h)) * 2; const x0 = (e.w - nx * h) / 2; const y0 = 6; const y1 = y0 + Math.floor((e.h - 12) / s) * s; let d = ''; for (let i = 0; i <= nx; i++) d += `M${r2(x0 + i * h)} ${y0}V${y1}`;
+    const e = new Page(S); { const s = 5; const h = s * Math.sqrt(3) / 2; const nx = Math.floor((e.w - 12) / (2 * h)) * 2; const x0 = (e.w - nx * h) / 2; const y0 = 6; const y1 = y0 + Math.floor((e.h - 14) / s) * s; let d = ''; for (let i = 0; i <= nx; i++) d += `M${r2(x0 + i * h)} ${y0}V${y1}`;
       const t = 1 / Math.sqrt(3); const w = nx * h; for (let k = -nx / 2 * s; k <= y1 - y0; k += s) for (const sg of [1, -1]) { const ya = sg > 0 ? y0 + k : y0 + k + w * t; const X = (y) => (y - ya) / (sg * t); let xa = 0; let xb = w; const lo = Math.min(X(y0), X(y1)); const hi = Math.max(X(y0), X(y1)); xa = Math.max(xa, lo); xb = Math.min(xb, hi); if (xb > xa) d += `M${r2(x0 + xa)} ${r2(ya + sg * t * xa)}L${r2(x0 + xb)} ${r2(ya + sg * t * xb)}`; }
       e.path(d, { stroke: '#b7c3cc', sw: 0.16 }); }
     return [a, b, c, e].map((p) => p.done());
@@ -175,7 +175,7 @@ export const PRINTS = {
   },
   venn(L, lang, S) {
     const a = new Page(S, true); a.title(L('Venn diagram', 'Venn-Diagramm')); const r = 68; const cy = a.h / 2 + 12; const cx = a.w / 2;
-    a.circle(cx - 42, cy, r, { stroke: G, sw: 0.8, fill: 'rgba(140,199,180,.22)' }).circle(cx + 42, cy, r, { stroke: '#c79a10', sw: 0.8, fill: 'rgba(242,194,48,.18)' });
+    a.circle(cx - 42, cy, r, { stroke: G, sw: 0.8, fill: 'rgba(130,158,240,.22)' }).circle(cx + 42, cy, r, { stroke: '#c79a10', sw: 0.8, fill: 'rgba(242,194,48,.18)' });
     a.text(cx, cy - 36, L('Both', 'Beides'), 4, { al: 'middle', bold: true }); [-1, 1].forEach((s) => a.line(cx + s * 78 - 20, cy - 38, cx + s * 78 + 20, cy - 38, { stroke: GREY }));
     const b = new Page(S); b.title(L('Venn diagram', 'Venn-Diagramm')); const R = 56; const y = b.h / 2 + 6; const x = b.w / 2; const d = 38;
     [[0, -d, '140,199,180', G], [-d * 0.95, d * 0.66, '242,194,48', '#c79a10'], [d * 0.95, d * 0.66, '224,122,95', '#c0573b']].forEach(([dx, dy, c, st]) => b.circle(x + dx, y + dy, R, { stroke: st, sw: 0.8, fill: `rgba(${c},.18)` }));
@@ -258,7 +258,7 @@ export const PRINTS = {
   snowflake(L, lang, S) {
     const a = new Page(S); a.title(L('Cutting patterns', 'Schnittmuster')); a.text(14, 29, L('Lay the wedge on the folded paper, tip on the folded centre. Cut away the grey parts.', 'Keil auf das gefaltete Papier legen, Spitze auf die gefaltete Mitte. Die grauen Teile wegschneiden.'), 3.5, { fill: GREY });
     const names = [L('Easy', 'Einfach'), L('Medium', 'Mittel'), L('Delicate', 'Filigran')];
-    FLAKES.forEach((f, i) => { const cx = a.w / 2 + (i - 1) * 62; const cy = 146; const q = ([r, g]) => polar(cx, cy, r * 1.08, g - 15); const E = f.edge.map(q); a.path(poly([[cx, cy], ...E]), { fill: '#fff', ...CUT }); a.path(poly([q([99, 0]), ...E, q([99, 30])]), { fill: '#dfe5e2', stroke: GREY, sw: 0.2 }); f.cuts.forEach(([, pts]) => a.path(poly(pts.map(q)), { fill: '#dfe5e2', stroke: INK, sw: 0.4 })); a.line(cx, cy, ...q([99, 0]), FOLD); a.line(cx, cy, ...q([99, 30]), FOLD); a.text(cx, cy + 8, names[i], 4, { al: 'middle', bold: true, fill: G }); flake(a, f, cx, 200, 0.31, { fill: SOFT, stroke: G, sw: 0.3 }); });
+    FLAKES.forEach((f, i) => { const cx = a.w / 2 + (i - 1) * 62; const cy = 146; const q = ([r, g]) => polar(cx, cy, r * 1.08, g - 15); const E = f.edge.map(q); a.path(poly([[cx, cy], ...E]), { fill: '#fff', ...CUT }); a.path(poly([q([99, 0]), ...E, q([99, 30])]), { fill: '#dfe3ec', stroke: GREY, sw: 0.2 }); f.cuts.forEach(([, pts]) => a.path(poly(pts.map(q)), { fill: '#dfe3ec', stroke: INK, sw: 0.4 })); a.line(cx, cy, ...q([99, 0]), FOLD); a.line(cx, cy, ...q([99, 30]), FOLD); a.text(cx, cy + 8, names[i], 4, { al: 'middle', bold: true, fill: G }); flake(a, f, cx, 200, 0.31, { fill: SOFT, stroke: G, sw: 0.3 }); });
     const b = new Page(S); b.title(L('How to fold', 'So wird gefaltet')); const T = L(['1. Cut a square, about 20 × 20 cm.', '2. Fold it into a triangle.', '3. Fold in half. The corner at the bottom is the centre.', '4. Fold into thirds, one side to the front, one to the back or over it.', '5. Cut off the ends, lay on the pattern, cut.', '6. Unfold carefully.'], ['1. Ein Quadrat zuschneiden, etwa 20 × 20 cm.', '2. Zum Dreieck falten.', '3. Halbieren. Die Ecke unten ist die Mitte.', '4. In Drittel falten, beide Seiten liegen übereinander.', '5. Enden abschneiden, Muster auflegen, schneiden.', '6. Vorsichtig aufklappen.']);
     if (lang === 'en') T[3] = '4. Fold into thirds so both sides overlap.';
     const cw = (b.w - 28) / 2; const ch = (b.h - 42) / 3; const Lh = 46; const hh = Lh * Math.SQRT1_2; const P = { fill: SOFT, stroke: G, sw: 0.5 };
@@ -267,7 +267,7 @@ export const PRINTS = {
       if (i === 0) { b.rect(cx - 25, y + 10, 50, 50, P); b.line(cx - 25, y + 60, cx + 25, y + 10, FOLD); }
       if (i === 1) { b.path(poly([[cx - 36, y + 54], [cx + 36, y + 54], [cx, y + 18]]), P); b.line(cx, y + 54, cx, y + 18, FOLD); b.circle(cx, y + 54, 1.2, { fill: '#c0573b', stroke: null }); }
       if (i === 2) { b.path(poly([v(0, 0), v(Lh, -45), v(Lh, 45)]), P); [-15, 15].forEach((g) => b.line(cx, by, ...v(hh / Math.cos(Math.PI / 12), g), FOLD)); b.circle(cx, by, 1.2, { fill: '#c0573b', stroke: null }); }
-      if (i === 3 || i === 4) { b.path(poly([v(0, 0), v(hh / Math.cos(Math.PI / 12), -15), v(Lh, 15)]), P); b.path(poly([v(0, 0), v(hh / Math.cos(Math.PI / 12), 15), v(Lh, -15)]), P); b.circle(cx, by, 1.2, { fill: '#c0573b', stroke: null }); if (i === 4) { b.path(poly([v(0, 0), ...FLAKES[0].edge.map(([r, g]) => v(r * 0.35, g - 15))]), { fill: '#fff', stroke: INK, sw: 0.5 }); FLAKES[0].cuts.forEach(([, pts]) => b.path(poly(pts.map(([r, g]) => v(r * 0.35, g - 15))), { fill: '#c9d3ce', stroke: INK, sw: 0.4 })); b.line(cx - 16, by - hh * 1.0, cx + 16, by - hh * 1.0, { stroke: '#c0573b', sw: 0.6, dash: '2 1.2' }); } }
+      if (i === 3 || i === 4) { b.path(poly([v(0, 0), v(hh / Math.cos(Math.PI / 12), -15), v(Lh, 15)]), P); b.path(poly([v(0, 0), v(hh / Math.cos(Math.PI / 12), 15), v(Lh, -15)]), P); b.circle(cx, by, 1.2, { fill: '#c0573b', stroke: null }); if (i === 4) { b.path(poly([v(0, 0), ...FLAKES[0].edge.map(([r, g]) => v(r * 0.35, g - 15))]), { fill: '#fff', stroke: INK, sw: 0.5 }); FLAKES[0].cuts.forEach(([, pts]) => b.path(poly(pts.map(([r, g]) => v(r * 0.35, g - 15))), { fill: '#c9cfdd', stroke: INK, sw: 0.4 })); b.line(cx - 16, by - hh * 1.0, cx + 16, by - hh * 1.0, { stroke: '#c0573b', sw: 0.6, dash: '2 1.2' }); } }
       if (i === 5) flake(b, FLAKES[0], cx, y + 37, 0.34, P); });
     const c = new Page(S); flake(c, FLAKES[1], c.w / 2, 72, 0.7, CUT); flake(c, FLAKES[0], c.w / 2 - 47, 186, 0.5, CUT); flake(c, FLAKES[2], c.w / 2 + 47, 186, 0.5, CUT); [0, 1, 2, 0].forEach((k, i) => flake(c, FLAKES[k], c.w / 2 + (i - 1.5) * 46, 252, 0.21, CUT));
     return [a, b, c].map((p) => p.done());
@@ -290,7 +290,7 @@ export const PRINTS = {
     return [a.done(), b.done()];
   },
   pumpkin(L, lang, S) {
-    return FACES.map((f) => { const p = new Page(S); const s = 0.92; const x = p.w / 2 - 100 * s; const y = p.h / 2 - 82 * s; p.path(...at(PUMPKIN, x, y, s, { stroke: HAIR, sw: 0.5, dash: '3 2' })); p.path(...at('M92 10C90 -4 96 -16 110 -20L118 -10C110 -8 108 0 110 10', x, y, s, { stroke: HAIR, sw: 0.5, dash: '3 2' })); f.forEach((d) => p.path(...at(d, x, y, s, { fill: '#dfe5e2', stroke: INK, sw: 0.6 }))); p.text(p.w / 2, p.h - 14, L('Cut out the grey areas', 'Graue Flächen ausschneiden'), 3.4, { al: 'middle', fill: GREY }); return p.done(); });
+    return FACES.map((f) => { const p = new Page(S); const s = 0.92; const x = p.w / 2 - 100 * s; const y = p.h / 2 - 82 * s; p.path(...at(PUMPKIN, x, y, s, { stroke: HAIR, sw: 0.5, dash: '3 2' })); p.path(...at('M92 10C90 -4 96 -16 110 -20L118 -10C110 -8 108 0 110 10', x, y, s, { stroke: HAIR, sw: 0.5, dash: '3 2' })); f.forEach((d) => p.path(...at(d, x, y, s, { fill: '#dfe3ec', stroke: INK, sw: 0.6 }))); p.text(p.w / 2, p.h - 14, L('Cut out the grey areas', 'Graue Flächen ausschneiden'), 3.4, { al: 'middle', fill: GREY }); return p.done(); });
   },
   tree(L, lang, S) {
     const a = new Page(S); const cx = a.w / 2; a.path(poly(treePts(cx, 34, 178, 224)), { ...CUT, sw: 0.6 }); a.path(poly(starPts(cx, 26, 14, 5, 0.42)), { fill: '#fff', ...CUT, sw: 0.6 });
@@ -403,7 +403,7 @@ export const PRINTS = {
     const a = new Page(S); const w = 88; const h = 107; const gx = (a.w - 2 * w) / 3; const gy = (a.h - 2 * h - 8) / 3; for (let r = 0; r < 2; r++) for (let c = 0; c < 2; c++) { const x = gx + c * (w + gx); const y = 8 + gy + r * (h + gy); a.rect(x, y, w, h, CUT); a.rect(x + 4.5, y + 5, 79, 79, { fill: SOFT, stroke: GREY, sw: 0.25 }); a.text(x + w / 2, y + 46, L('Photo 79 × 79 mm', 'Foto 79 × 79 mm'), 3.4, { al: 'middle', fill: GREY }); a.line(x + 14, y + 98, x + w - 14, y + 98); }
     const b = new Page(S); const n = 9; const sw = 54; const sh = 66; const hx = (b.w - 3 * sw) / 4; const hy = (b.h - 4 * sh) / 5; for (let i = 0; i < n + 3; i++) { const x = hx + (i % 3) * (sw + hx); const y = hy + Math.floor(i / 3) * (sh + hy); b.rect(x, y, sw, sh, CUT); b.rect(x + 3, y + 3.5, 48, 48, { fill: SOFT, stroke: GREY, sw: 0.25 }); }
     const c = new Page(S); { const x = c.w / 2 - 88; const y = c.h / 2 - 113; const W = 176; const H = 226; c.rect(x, y, W, H, CUT); c.rect(x + 36.5, y + 37, 103, 152, CUT); c.text(c.w / 2, y + 108, L('Cut out for a 4 × 6 in photo', 'Ausschneiden für ein Foto 10 × 15 cm'), 3.8, { al: 'middle', fill: GREY }); for (let i = 0; i < 9; i++) for (const yy of [y + 18, y + H - 18]) c.path(poly(starPts(x + 12 + i * 19, yy, 6.5, i % 2 ? 5 : 8, i % 2 ? 0.45 : 0.7)), { sw: 0.4 }); for (let i = 0; i < 7; i++) for (const xx of [x + 18, x + W - 18]) c.path(poly(starPts(xx, y + 43 + i * 23.4, 6.5, i % 2 ? 8 : 5, i % 2 ? 0.7 : 0.45)), { sw: 0.4 }); }
-    return [a, b, c].map((p) => p.done());
+    return [a.done(), b.done(true), c.done()];
   },
   shopping(L, lang, S) {
     const cats = L(['Fruit and vegetables', 'Bread', 'Dairy and eggs', 'Meat, fish, plant-based', 'Pantry', 'Frozen', 'Drinks', 'Household'], ['Obst und Gemüse', 'Brot', 'Milch und Eier', 'Fleisch, Fisch, Pflanzliches', 'Vorrat', 'Tiefkühl', 'Getränke', 'Haushalt']);

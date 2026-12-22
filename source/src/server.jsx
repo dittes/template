@@ -26,7 +26,7 @@ const Card = ({ t, lang, m, eager, H = 'h3' }) => (
 const Grid = ({ list, lang, man, eager = 0, id, H }) => <div className="cards" id={id}>{list.map((t, i) => <Card key={t.id} t={t} lang={lang} m={man[`${t.id}.${lang}`]} eager={i < eager} H={H} />)}</div>;
 const Crumbs = ({ items }) => <Breadcrumb items={items.map(([x, href]) => ({ title: href ? <a href={href}>{x}</a> : <span aria-current="page">{x}</span> }))} />;
 const crumbLd = (items, self) => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + (href || self) })) });
-const Footer = ({ lang }) => { const t = T[lang]; const b = LANGS[lang].base; return <footer><nav aria-label="Footer">{['guide', 'about', 'imprint', 'privacy'].map((k) => <a key={k} href={`${b}${PAGES[k][lang]}/`}>{t[k]}</a>)}</nav><p>{t.free} {t.footer}</p></footer>; };
+const Footer = ({ lang }) => { const t = T[lang]; const b = LANGS[lang].base; return <footer><nav aria-label="Footer">{['guide', 'about', 'imprint', 'privacy'].map((k) => <a key={k} href={`${b}${PAGES[k][lang]}/`}>{t[k]}</a>)}</nav></footer>; };
 
 function page({ lang, path, alt, title, desc, body, active, ld = [], og, data = {}, index, noindex, assets }) {
   const html = renderToStaticMarkup(<Theme>{body}<Footer lang={lang} /></Theme>)
@@ -40,7 +40,7 @@ function page({ lang, path, alt, title, desc, body, active, ld = [], og, data = 
   return `<!doctype html>
 <html lang="${lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(full)}</title><meta name="description" content="${e(desc)}">${noindex ? '<meta name="robots" content="noindex">' : `<link rel="canonical" href="${self}"><meta name="robots" content="max-image-preview:large">`}${langs}
 <meta property="og:type" content="website"><meta property="og:site_name" content="template.cool"><meta property="og:locale" content="${LANGS[lang].locale}"><meta property="og:title" content="${e(title)}"><meta property="og:description" content="${e(desc)}"><meta property="og:url" content="${self}"><meta property="og:image" content="${image}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0b5a49"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="theme-color" content="#3056d3"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.png" sizes="96x96" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preload" href="${assets.font}" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="${assets.css}"><script type="module" src="${assets.js}"></script>${ld.length ? `<script type="application/ld+json">${json({ '@context': 'https://schema.org', '@graph': ld })}</script>` : ''}</head>
 <body><a class="skip" href="#main">${lang === 'de' ? 'Zum Inhalt' : 'Skip to content'}</a><div id="app">${app}</div><script type="application/json" id="data">${json({ shell, ...data })}</script></body></html>`;
 }
@@ -91,7 +91,7 @@ export function render({ templates, man, assets, guides }) {
           <Crumbs items={cr} /><h1>{c.title}</h1><p className="lead">{c.intro}</p>
           <div className="dl"><div className="dl-b">{buttons}</div>
             {svgs.length > 0 && <p className="svgs">{t.single}: {svgs.map((f) => <a key={f.name} href={`/files/${f.name}`} download aria-label={`SVG ${f.note}`}>{f.note}</a>)}</p>}
-            <p className="free">{count && <Tag>{count}</Tag>}{t.free} <a href={`${b}${PAGES.about[lang]}/`}>{t.terms}</a></p></div>
+            {count && <p className="free"><Tag>{count}</Tag></p>}</div>
           <div className={editor ? 'work' : 'work solo'}>
             <section className="desk mat" aria-label={t.preview}>
               {editor ? <div className={`paper ${editor.style}${editor.land ? ' land' : ''}`} lang={lang} id="paper" dangerouslySetInnerHTML={{ __html: toPages(parse(c.doc), editor.style) }} />

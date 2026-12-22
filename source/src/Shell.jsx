@@ -8,7 +8,7 @@ import { theme } from './theme.mjs';
 const IC = { business: BankOutlined, application: IdcardOutlined, work: TeamOutlined, letters: MailOutlined, contracts: SafetyCertificateOutlined, finance: PieChartOutlined, projects: ProjectOutlined, planner: CalendarOutlined, slides: FundProjectionScreenOutlined, school: BookOutlined, events: GiftOutlined, crafts: ScissorOutlined, docx: FileWordOutlined, xlsx: FileExcelOutlined, pptx: FilePptOutlined, print: FilePdfOutlined };
 
 export const Theme = ({ children }) => <ConfigProvider theme={theme} button={{ autoInsertSpace: false }} wave={{ disabled: true }}>{children}</ConfigProvider>;
-export const Logo = ({ href, label }) => <a className="logo" href={href} aria-label={label}><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#f2c230" /><path d="M8 7h11l5 5v13H8Z" fill="#fff" stroke="#1c2321" strokeWidth="1.6" strokeLinejoin="round" /><path d="M12 14h8M16 14v7.5" stroke="#1c2321" strokeWidth="2.4" fill="none" /></svg><span>template<b>.cool</b></span></a>;
+export const Logo = ({ href, label }) => <a className="logo" href={href} aria-label={label}><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="5" fill="#f2c230" /><path d="M8 7h11l5 5v13H8Z" fill="#fff" stroke="#1b2130" strokeWidth="1.6" strokeLinejoin="round" /><path d="M12 14h8M16 14v7.5" stroke="#1b2130" strokeWidth="2.4" fill="none" /></svg><span>template<b>.cool</b></span></a>;
 
 function Nav({ lang, active, id }) {
   const t = T[lang]; const base = LANGS[lang].base;

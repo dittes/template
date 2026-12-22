@@ -4,12 +4,12 @@
    {
     "name": "adressetiketten-vorlage.docx",
     "kind": "docx",
-    "size": 10360
+    "size": 10400
    },
    {
     "name": "adressetiketten-vorlage.pdf",
     "kind": "pdf",
-    "size": 45681
+    "size": 56878
    }
   ],
   "pics": [],
@@ -24,12 +24,12 @@
    {
     "name": "address-label-template.docx",
     "kind": "docx",
-    "size": 10557
+    "size": 11411
    },
    {
     "name": "address-label-template.pdf",
     "kind": "pdf",
-    "size": 51092
+    "size": 62307
    }
   ],
   "pics": [],
@@ -45,7 +45,7 @@
     "name": "steckbrief-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 112336
+    "size": 123766
    }
   ],
   "pics": [
@@ -72,13 +72,13 @@
     "name": "all-about-me-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 109823
+    "size": 121245
    },
    {
     "name": "all-about-me-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 109491
+    "size": 120916
    }
   ],
   "pics": [
@@ -104,12 +104,12 @@
    {
     "name": "annotated-bibliography-template.docx",
     "kind": "docx",
-    "size": 11448
+    "size": 12246
    },
    {
     "name": "annotated-bibliography-template.pdf",
     "kind": "pdf",
-    "size": 55881
+    "size": 66778
    }
   ],
   "pics": [],
@@ -124,12 +124,12 @@
    {
     "name": "apa-format-template.docx",
     "kind": "docx",
-    "size": 11925
+    "size": 12722
    },
    {
     "name": "apa-format-template.pdf",
     "kind": "pdf",
-    "size": 69214
+    "size": 80449
    }
   ],
   "pics": [],
@@ -144,12 +144,12 @@
    {
     "name": "bewerbung-email-vorlage.docx",
     "kind": "docx",
-    "size": 10649
+    "size": 11470
    },
    {
     "name": "bewerbung-email-vorlage.pdf",
     "kind": "pdf",
-    "size": 64073
+    "size": 74978
    }
   ],
   "pics": [],
@@ -164,12 +164,12 @@
    {
     "name": "job-application-email-template.docx",
     "kind": "docx",
-    "size": 10594
+    "size": 11411
    },
    {
     "name": "job-application-email-template.pdf",
     "kind": "pdf",
-    "size": 62003
+    "size": 72904
    }
   ],
   "pics": [],
@@ -184,12 +184,12 @@
    {
     "name": "arbeitszeugnis-vorlage.docx",
     "kind": "docx",
-    "size": 11638
+    "size": 12459
    },
    {
     "name": "arbeitszeugnis-vorlage.pdf",
     "kind": "pdf",
-    "size": 104201
+    "size": 115228
    }
   ],
   "pics": [],
@@ -204,12 +204,12 @@
    {
     "name": "anwesenheitsliste-vorlage.docx",
     "kind": "docx",
-    "size": 10915
+    "size": 11735
    },
    {
     "name": "anwesenheitsliste-vorlage.pdf",
     "kind": "pdf",
-    "size": 94055
+    "size": 104955
    }
   ],
   "pics": [],
@@ -224,12 +224,12 @@
    {
     "name": "attendance-sheet-template.docx",
     "kind": "docx",
-    "size": 10885
+    "size": 11704
    },
    {
     "name": "attendance-sheet-template.pdf",
     "kind": "pdf",
-    "size": 91936
+    "size": 102835
    }
   ],
   "pics": [],
@@ -244,12 +244,12 @@
    {
     "name": "vollmacht-vorlage.docx",
     "kind": "docx",
-    "size": 10827
+    "size": 11645
    },
    {
     "name": "vollmacht-vorlage.pdf",
     "kind": "pdf",
-    "size": 88021
+    "size": 98912
    }
   ],
   "pics": [],
@@ -264,12 +264,12 @@
    {
     "name": "authorization-letter-template.docx",
     "kind": "docx",
-    "size": 10656
+    "size": 11470
    },
    {
     "name": "authorization-letter-template.pdf",
     "kind": "pdf",
-    "size": 57654
+    "size": 68535
    }
   ],
   "pics": [],
@@ -285,7 +285,7 @@
     "name": "bilanz-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8286
+    "size": 8328
    }
   ],
   "pics": [
@@ -308,7 +308,7 @@
     "name": "balance-sheet-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8241
+    "size": 8284
    }
   ],
   "pics": [
@@ -331,7 +331,7 @@
     "name": "bingo-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 167130
+    "size": 179240
    }
   ],
   "pics": [
@@ -368,13 +368,13 @@
     "name": "bingo-card-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 166538
+    "size": 178659
    },
    {
     "name": "bingo-card-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 166327
+    "size": 178435
    }
   ],
   "pics": [
@@ -410,12 +410,12 @@
    {
     "name": "marriage-biodata-template.docx",
     "kind": "docx",
-    "size": 10853
+    "size": 11669
    },
    {
     "name": "marriage-biodata-template.pdf",
     "kind": "pdf",
-    "size": 67188
+    "size": 78088
    }
   ],
   "pics": [],
@@ -430,12 +430,12 @@
    {
     "name": "geburtsplan-vorlage.docx",
     "kind": "docx",
-    "size": 10973
+    "size": 11791
    },
    {
     "name": "geburtsplan-vorlage.pdf",
     "kind": "pdf",
-    "size": 70325
+    "size": 81232
    }
   ],
   "pics": [],
@@ -450,12 +450,12 @@
    {
     "name": "birth-plan-template.docx",
     "kind": "docx",
-    "size": 10920
+    "size": 11735
    },
    {
     "name": "birth-plan-template.pdf",
     "kind": "pdf",
-    "size": 66951
+    "size": 77852
    }
   ],
   "pics": [],
@@ -470,12 +470,12 @@
    {
     "name": "einladung-geburtstag-vorlage.docx",
     "kind": "docx",
-    "size": 10520
+    "size": 11340
    },
    {
     "name": "einladung-geburtstag-vorlage.pdf",
     "kind": "pdf",
-    "size": 48831
+    "size": 60084
    }
   ],
   "pics": [],
@@ -490,12 +490,12 @@
    {
     "name": "birthday-invitation-template.docx",
     "kind": "docx",
-    "size": 10499
+    "size": 11320
    },
    {
     "name": "birthday-invitation-template.pdf",
     "kind": "pdf",
-    "size": 47404
+    "size": 58659
    }
   ],
   "pics": [],
@@ -510,12 +510,12 @@
    {
     "name": "buchvorstellung-vorlage.docx",
     "kind": "docx",
-    "size": 10789
+    "size": 11611
    },
    {
     "name": "buchvorstellung-vorlage.pdf",
     "kind": "pdf",
-    "size": 83588
+    "size": 94489
    }
   ],
   "pics": [],
@@ -530,12 +530,12 @@
    {
     "name": "book-review-template.docx",
     "kind": "docx",
-    "size": 10729
+    "size": 11545
    },
    {
     "name": "book-review-template.pdf",
     "kind": "pdf",
-    "size": 79252
+    "size": 90150
    }
   ],
   "pics": [],
@@ -551,13 +551,13 @@
     "name": "lesezeichen-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 161457
+    "size": 172544
    },
    {
     "name": "lesezeichen-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 61354
+    "size": 61447
    }
   ],
   "pics": [
@@ -579,19 +579,19 @@
     "name": "bookmark-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 165200
+    "size": 176288
    },
    {
     "name": "bookmark-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 63030
+    "size": 63125
    },
    {
     "name": "bookmark-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 161804
+    "size": 172891
    }
   ],
   "pics": [
@@ -613,19 +613,19 @@
     "name": "schachtel-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 46279
+    "size": 57681
    },
    {
     "name": "schachtel-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1157
+    "size": 1250
    },
    {
     "name": "schachtel-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1338
+    "size": 1431
    }
   ],
   "pics": [
@@ -652,25 +652,25 @@
     "name": "box-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 44279
+    "size": 55685
    },
    {
     "name": "box-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1377
+    "size": 1472
    },
    {
     "name": "box-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1569
+    "size": 1664
    },
    {
     "name": "box-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 44201
+    "size": 55613
    }
   ],
   "pics": [
@@ -696,12 +696,12 @@
    {
     "name": "faltblatt-flyer-vorlage.docx",
     "kind": "docx",
-    "size": 10696
+    "size": 10737
    },
    {
     "name": "faltblatt-flyer-vorlage.pdf",
     "kind": "pdf",
-    "size": 66434
+    "size": 76218
    }
   ],
   "pics": [],
@@ -716,12 +716,12 @@
    {
     "name": "tri-fold-brochure-template.docx",
     "kind": "docx",
-    "size": 10613
+    "size": 10659
    },
    {
     "name": "tri-fold-brochure-template.pdf",
     "kind": "pdf",
-    "size": 63471
+    "size": 74351
    }
   ],
   "pics": [],
@@ -736,12 +736,12 @@
    {
     "name": "visitenkarten-vorlage.docx",
     "kind": "docx",
-    "size": 10405
+    "size": 11258
    },
    {
     "name": "visitenkarten-vorlage.pdf",
     "kind": "pdf",
-    "size": 82024
+    "size": 93168
    }
   ],
   "pics": [],
@@ -756,12 +756,12 @@
    {
     "name": "business-card-template.docx",
     "kind": "docx",
-    "size": 10393
+    "size": 11247
    },
    {
     "name": "business-card-template.pdf",
     "kind": "pdf",
-    "size": 81231
+    "size": 92379
    }
   ],
   "pics": [],
@@ -777,13 +777,13 @@
     "name": "business-model-canvas-vorlage.pptx",
     "kind": "pptx",
     "note": 1,
-    "size": 66363
+    "size": 71342
    },
    {
     "name": "business-model-canvas-vorlage.pdf",
     "kind": "pdf",
     "note": 1,
-    "size": 89721
+    "size": 100770
    }
   ],
   "pics": [
@@ -805,13 +805,13 @@
     "name": "business-model-canvas-template.pptx",
     "kind": "pptx",
     "note": 1,
-    "size": 66362
+    "size": 71341
    },
    {
     "name": "business-model-canvas-template.pdf",
     "kind": "pdf",
     "note": 1,
-    "size": 85293
+    "size": 96338
    }
   ],
   "pics": [
@@ -832,12 +832,12 @@
    {
     "name": "businessplan-vorlage.docx",
     "kind": "docx",
-    "size": 12363
+    "size": 13183
    },
    {
     "name": "businessplan-vorlage.pdf",
     "kind": "pdf",
-    "size": 125541
+    "size": 136628
    }
   ],
   "pics": [],
@@ -852,12 +852,12 @@
    {
     "name": "business-plan-template.docx",
     "kind": "docx",
-    "size": 12235
+    "size": 13059
    },
    {
     "name": "business-plan-template.pdf",
     "kind": "pdf",
-    "size": 119587
+    "size": 130671
    }
   ],
   "pics": [],
@@ -873,13 +873,13 @@
     "name": "praesentation-vorlage.pptx",
     "kind": "pptx",
     "note": 8,
-    "size": 154729
+    "size": 159708
    },
    {
     "name": "praesentation-vorlage.pdf",
     "kind": "pdf",
     "note": 8,
-    "size": 217863
+    "size": 230838
    }
   ],
   "pics": [
@@ -936,13 +936,13 @@
     "name": "business-presentation-template.pptx",
     "kind": "pptx",
     "note": 8,
-    "size": 154657
+    "size": 159636
    },
    {
     "name": "business-presentation-template.pdf",
     "kind": "pdf",
     "note": 8,
-    "size": 205772
+    "size": 218760
    }
   ],
   "pics": [
@@ -999,19 +999,19 @@
     "name": "schmetterling-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 6788
+    "size": 19059
    },
    {
     "name": "schmetterling-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 3562
+    "size": 3655
    },
    {
     "name": "schmetterling-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 8082
+    "size": 8175
    }
   ],
   "pics": [
@@ -1038,25 +1038,25 @@
     "name": "butterfly-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 6755
+    "size": 19022
    },
    {
     "name": "butterfly-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 3627
+    "size": 3722
    },
    {
     "name": "butterfly-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 8216
+    "size": 8311
    },
    {
     "name": "butterfly-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 6788
+    "size": 19059
    }
   ],
   "pics": [
@@ -1083,13 +1083,13 @@
     "name": "kalender-2027-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 432415
+    "size": 447378
    },
    {
     "name": "kalender-2027-vorlage.xlsx",
     "kind": "xlsx",
     "note": 12,
-    "size": 23120
+    "size": 23348
    }
   ],
   "pics": [
@@ -1171,19 +1171,19 @@
     "name": "calendar-2027-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 408871
+    "size": 423915
    },
    {
     "name": "calendar-2027-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 408892
+    "size": 423899
    },
    {
     "name": "calendar-2027-template.xlsx",
     "kind": "xlsx",
     "note": 12,
-    "size": 22972
+    "size": 23211
    }
   ],
   "pics": [
@@ -1264,12 +1264,12 @@
    {
     "name": "kuendigungsschreiben-vertrag-vorlage.docx",
     "kind": "docx",
-    "size": 10579
+    "size": 11399
    },
    {
     "name": "kuendigungsschreiben-vertrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 54341
+    "size": 65228
    }
   ],
   "pics": [],
@@ -1284,12 +1284,12 @@
    {
     "name": "cancellation-letter-template.docx",
     "kind": "docx",
-    "size": 10454
+    "size": 11273
    },
    {
     "name": "cancellation-letter-template.pdf",
     "kind": "pdf",
-    "size": 51107
+    "size": 61996
    }
   ],
   "pics": [],
@@ -1304,12 +1304,12 @@
    {
     "name": "kaufvertrag-auto-vorlage.docx",
     "kind": "docx",
-    "size": 11439
+    "size": 12257
    },
    {
     "name": "kaufvertrag-auto-vorlage.pdf",
     "kind": "pdf",
-    "size": 101397
+    "size": 112301
    }
   ],
   "pics": [],
@@ -1324,12 +1324,12 @@
    {
     "name": "car-bill-of-sale-template.docx",
     "kind": "docx",
-    "size": 11101
+    "size": 11915
    },
    {
     "name": "car-bill-of-sale-template.pdf",
     "kind": "pdf",
-    "size": 91948
+    "size": 102851
    }
   ],
   "pics": [],
@@ -1345,7 +1345,7 @@
     "name": "liquiditaetsplan-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8672
+    "size": 8747
    }
   ],
   "pics": [
@@ -1368,7 +1368,7 @@
     "name": "cash-flow-forecast-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8630
+    "size": 8703
    }
   ],
   "pics": [
@@ -1390,12 +1390,12 @@
    {
     "name": "urkunde-vorlage.docx",
     "kind": "docx",
-    "size": 10426
+    "size": 11241
    },
    {
     "name": "urkunde-vorlage.pdf",
     "kind": "pdf",
-    "size": 38990
+    "size": 49979
    }
   ],
   "pics": [],
@@ -1410,12 +1410,12 @@
    {
     "name": "certificate-template.docx",
     "kind": "docx",
-    "size": 10414
+    "size": 11226
    },
    {
     "name": "certificate-template.pdf",
     "kind": "pdf",
-    "size": 38173
+    "size": 49161
    }
   ],
   "pics": [],
@@ -1431,25 +1431,25 @@
     "name": "tannenbaum-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 45231
+    "size": 57489
    },
    {
     "name": "tannenbaum-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 2878
+    "size": 2971
    },
    {
     "name": "tannenbaum-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1026
+    "size": 1119
    },
    {
     "name": "tannenbaum-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 2363
+    "size": 2456
    }
   ],
   "pics": [
@@ -1481,31 +1481,31 @@
     "name": "christmas-tree-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 46230
+    "size": 58493
    },
    {
     "name": "christmas-tree-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 2974
+    "size": 3069
    },
    {
     "name": "christmas-tree-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1079
+    "size": 1174
    },
    {
     "name": "christmas-tree-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 2509
+    "size": 2604
    },
    {
     "name": "christmas-tree-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 45325
+    "size": 57582
    }
   ],
   "pics": [
@@ -1537,7 +1537,7 @@
     "name": "wunschzettel-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 93694
+    "size": 105100
    }
   ],
   "pics": [
@@ -1564,13 +1564,13 @@
     "name": "christmas-list-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 90671
+    "size": 102067
    },
    {
     "name": "christmas-list-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 89886
+    "size": 101293
    }
   ],
   "pics": [
@@ -1597,43 +1597,43 @@
     "name": "kreis-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 169006
+    "size": 181735
    },
    {
     "name": "kreis-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 422
+    "size": 515
    },
    {
     "name": "kreis-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1231
+    "size": 1324
    },
    {
     "name": "kreis-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 3485
+    "size": 3578
    },
    {
     "name": "kreis-vorlage-4.svg",
     "kind": "svg",
     "note": 4,
-    "size": 5550
+    "size": 5643
    },
    {
     "name": "kreis-vorlage-5.svg",
     "kind": "svg",
     "note": 5,
-    "size": 14330
+    "size": 14423
    },
    {
     "name": "kreis-vorlage-6.svg",
     "kind": "svg",
     "note": 6,
-    "size": 2257
+    "size": 2350
    }
   ],
   "pics": [
@@ -1680,49 +1680,49 @@
     "name": "circle-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 171220
+    "size": 183952
    },
    {
     "name": "circle-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 447
+    "size": 542
    },
    {
     "name": "circle-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1279
+    "size": 1374
    },
    {
     "name": "circle-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 3593
+    "size": 3688
    },
    {
     "name": "circle-template-4.svg",
     "kind": "svg",
     "note": 4,
-    "size": 5858
+    "size": 5953
    },
    {
     "name": "circle-template-5.svg",
     "kind": "svg",
     "note": 5,
-    "size": 14338
+    "size": 14433
    },
    {
     "name": "circle-template-6.svg",
     "kind": "svg",
     "note": 6,
-    "size": 2377
+    "size": 2472
    },
    {
     "name": "circle-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 168183
+    "size": 180913
    }
   ],
   "pics": [
@@ -1768,12 +1768,12 @@
    {
     "name": "putzplan-vorlage.docx",
     "kind": "docx",
-    "size": 10966
+    "size": 11785
    },
    {
     "name": "putzplan-vorlage.pdf",
     "kind": "pdf",
-    "size": 85457
+    "size": 96349
    }
   ],
   "pics": [],
@@ -1788,12 +1788,12 @@
    {
     "name": "cleaning-schedule-template.docx",
     "kind": "docx",
-    "size": 10955
+    "size": 11783
    },
    {
     "name": "cleaning-schedule-template.pdf",
     "kind": "pdf",
-    "size": 87346
+    "size": 98236
    }
   ],
   "pics": [],
@@ -1809,31 +1809,31 @@
     "name": "comic-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 53212
+    "size": 65330
    },
    {
     "name": "comic-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1005
+    "size": 1098
    },
    {
     "name": "comic-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1270
+    "size": 1363
    },
    {
     "name": "comic-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 1310
+    "size": 1403
    },
    {
     "name": "comic-vorlage-4.svg",
     "kind": "svg",
     "note": 4,
-    "size": 2814
+    "size": 2907
    }
   ],
   "pics": [
@@ -1870,37 +1870,37 @@
     "name": "comic-strip-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 51643
+    "size": 63771
    },
    {
     "name": "comic-strip-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1054
+    "size": 1149
    },
    {
     "name": "comic-strip-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1292
+    "size": 1387
    },
    {
     "name": "comic-strip-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 1347
+    "size": 1442
    },
    {
     "name": "comic-strip-template-4.svg",
     "kind": "svg",
     "note": 4,
-    "size": 2872
+    "size": 2967
    },
    {
     "name": "comic-strip-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 51846
+    "size": 63968
    }
   ],
   "pics": [
@@ -1936,12 +1936,12 @@
    {
     "name": "reklamation-vorlage.docx",
     "kind": "docx",
-    "size": 10753
+    "size": 11577
    },
    {
     "name": "reklamation-vorlage.pdf",
     "kind": "pdf",
-    "size": 58520
+    "size": 69415
    }
   ],
   "pics": [],
@@ -1956,12 +1956,12 @@
    {
     "name": "complaint-letter-template.docx",
     "kind": "docx",
-    "size": 10601
+    "size": 11421
    },
    {
     "name": "complaint-letter-template.pdf",
     "kind": "pdf",
-    "size": 53651
+    "size": 64537
    }
   ],
   "pics": [],
@@ -1977,7 +1977,7 @@
     "name": "redaktionsplan-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 9958
+    "size": 10017
    }
   ],
   "pics": [
@@ -2000,7 +2000,7 @@
     "name": "content-calendar-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 9931
+    "size": 9993
    }
   ],
   "pics": [
@@ -2023,7 +2023,7 @@
     "name": "cornell-methode-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 30209
+    "size": 41282
    }
   ],
   "pics": [
@@ -2045,13 +2045,13 @@
     "name": "cornell-notes-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 29552
+    "size": 40626
    },
    {
     "name": "cornell-notes-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 29551
+    "size": 40627
    }
   ],
   "pics": [
@@ -2072,12 +2072,12 @@
    {
     "name": "bewerbungsschreiben-vorlage.docx",
     "kind": "docx",
-    "size": 10670
+    "size": 11495
    },
    {
     "name": "bewerbungsschreiben-vorlage.pdf",
     "kind": "pdf",
-    "size": 60590
+    "size": 71484
    }
   ],
   "pics": [],
@@ -2092,12 +2092,12 @@
    {
     "name": "cover-letter-template.docx",
     "kind": "docx",
-    "size": 10564
+    "size": 11386
    },
    {
     "name": "cover-letter-template.pdf",
     "kind": "pdf",
-    "size": 58947
+    "size": 69837
    }
   ],
   "pics": [],
@@ -2113,25 +2113,25 @@
     "name": "cupcake-topper-banderole-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 132386
+    "size": 144577
    },
    {
     "name": "cupcake-topper-banderole-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 5921
+    "size": 6014
    },
    {
     "name": "cupcake-topper-banderole-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 767
+    "size": 860
    },
    {
     "name": "cupcake-topper-banderole-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 6559
+    "size": 6652
    }
   ],
   "pics": [
@@ -2163,31 +2163,31 @@
     "name": "cupcake-wrapper-topper-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 135842
+    "size": 148015
    },
    {
     "name": "cupcake-wrapper-topper-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 5939
+    "size": 6034
    },
    {
     "name": "cupcake-wrapper-topper-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 775
+    "size": 870
    },
    {
     "name": "cupcake-wrapper-topper-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 6726
+    "size": 6821
    },
    {
     "name": "cupcake-wrapper-topper-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 131869
+    "size": 144066
    }
   ],
   "pics": [
@@ -2218,12 +2218,12 @@
    {
     "name": "moderner-lebenslauf-vorlage.docx",
     "kind": "docx",
-    "size": 11063
+    "size": 11884
    },
    {
     "name": "moderner-lebenslauf-vorlage.pdf",
     "kind": "pdf",
-    "size": 88362
+    "size": 99259
    }
   ],
   "pics": [],
@@ -2238,12 +2238,12 @@
    {
     "name": "cv-template.docx",
     "kind": "docx",
-    "size": 11129
+    "size": 11946
    },
    {
     "name": "cv-template.pdf",
     "kind": "pdf",
-    "size": 88397
+    "size": 99280
    }
   ],
   "pics": [],
@@ -2259,7 +2259,7 @@
     "name": "tagesplaner-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 88360
+    "size": 99449
    }
   ],
   "pics": [
@@ -2281,13 +2281,13 @@
     "name": "daily-planner-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 84238
+    "size": 95324
    },
    {
     "name": "daily-planner-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 84503
+    "size": 95587
    }
   ],
   "pics": [
@@ -2309,25 +2309,25 @@
     "name": "osterei-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 34459
+    "size": 47268
    },
    {
     "name": "osterei-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 350
+    "size": 443
    },
    {
     "name": "osterei-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 13853
+    "size": 13946
    },
    {
     "name": "osterei-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 2003
+    "size": 2096
    }
   ],
   "pics": [
@@ -2359,31 +2359,31 @@
     "name": "easter-egg-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 34874
+    "size": 47685
    },
    {
     "name": "easter-egg-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 359
+    "size": 454
    },
    {
     "name": "easter-egg-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 14281
+    "size": 14376
    },
    {
     "name": "easter-egg-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 2026
+    "size": 2121
    },
    {
     "name": "easter-egg-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 34459
+    "size": 47268
    }
   ],
   "pics": [
@@ -2414,12 +2414,12 @@
    {
     "name": "e-mail-signatur-vorlage.docx",
     "kind": "docx",
-    "size": 10316
+    "size": 11132
    },
    {
     "name": "e-mail-signatur-vorlage.pdf",
     "kind": "pdf",
-    "size": 52632
+    "size": 63531
    }
   ],
   "pics": [],
@@ -2434,12 +2434,12 @@
    {
     "name": "email-signature-template.docx",
     "kind": "docx",
-    "size": 10292
+    "size": 11110
    },
    {
     "name": "email-signature-template.pdf",
     "kind": "pdf",
-    "size": 48932
+    "size": 59822
    }
   ],
   "pics": [],
@@ -2454,12 +2454,12 @@
    {
     "name": "arbeitsbescheinigung-vorlage.docx",
     "kind": "docx",
-    "size": 10727
+    "size": 11548
    },
    {
     "name": "arbeitsbescheinigung-vorlage.pdf",
     "kind": "pdf",
-    "size": 61265
+    "size": 72155
    }
   ],
   "pics": [],
@@ -2474,12 +2474,12 @@
    {
     "name": "employment-verification-letter-template.docx",
     "kind": "docx",
-    "size": 10715
+    "size": 11536
    },
    {
     "name": "employment-verification-letter-template.pdf",
     "kind": "pdf",
-    "size": 60798
+    "size": 71690
    }
   ],
   "pics": [],
@@ -2494,12 +2494,12 @@
    {
     "name": "arbeitsvertrag-vorlage.docx",
     "kind": "docx",
-    "size": 11746
+    "size": 12563
    },
    {
     "name": "arbeitsvertrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 103104
+    "size": 114119
    }
   ],
   "pics": [],
@@ -2514,12 +2514,12 @@
    {
     "name": "employment-contract-template.docx",
     "kind": "docx",
-    "size": 11347
+    "size": 12162
    },
    {
     "name": "employment-contract-template.pdf",
     "kind": "pdf",
-    "size": 95344
+    "size": 106353
    }
   ],
   "pics": [],
@@ -2535,19 +2535,19 @@
     "name": "briefumschlag-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 20883
+    "size": 32257
    },
    {
     "name": "briefumschlag-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 811
+    "size": 904
    },
    {
     "name": "briefumschlag-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1393
+    "size": 1486
    }
   ],
   "pics": [
@@ -2574,25 +2574,25 @@
     "name": "envelope-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 20504
+    "size": 31874
    },
    {
     "name": "envelope-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 837
+    "size": 932
    },
    {
     "name": "envelope-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1527
+    "size": 1622
    },
    {
     "name": "envelope-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 20344
+    "size": 31722
    }
   ],
   "pics": [
@@ -2618,12 +2618,12 @@
    {
     "name": "eroerterung-gliederung-vorlage.docx",
     "kind": "docx",
-    "size": 11147
+    "size": 11963
    },
    {
     "name": "eroerterung-gliederung-vorlage.pdf",
     "kind": "pdf",
-    "size": 92772
+    "size": 103823
    }
   ],
   "pics": [],
@@ -2638,12 +2638,12 @@
    {
     "name": "essay-outline-template.docx",
     "kind": "docx",
-    "size": 11099
+    "size": 11915
    },
    {
     "name": "essay-outline-template.pdf",
     "kind": "pdf",
-    "size": 92722
+    "size": 103775
    }
   ],
   "pics": [],
@@ -2659,7 +2659,7 @@
     "name": "reisekostenabrechnung-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8550
+    "size": 8600
    }
   ],
   "pics": [
@@ -2682,7 +2682,7 @@
     "name": "expense-report-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8468
+    "size": 8510
    }
   ],
   "pics": [
@@ -2705,19 +2705,19 @@
     "name": "stammbaum-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 110867
+    "size": 122299
    },
    {
     "name": "stammbaum-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 10122
+    "size": 10215
    },
    {
     "name": "stammbaum-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 3158
+    "size": 3251
    }
   ],
   "pics": [
@@ -2744,25 +2744,25 @@
     "name": "family-tree-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 112307
+    "size": 123724
    },
    {
     "name": "family-tree-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 10106
+    "size": 10201
    },
    {
     "name": "family-tree-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 3366
+    "size": 3461
    },
    {
     "name": "family-tree-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 110393
+    "size": 121812
    }
   ],
   "pics": [
@@ -2789,7 +2789,7 @@
     "name": "ishikawa-diagramm-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 74836
+    "size": 86259
    }
   ],
   "pics": [
@@ -2816,13 +2816,13 @@
     "name": "fishbone-diagram-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 75096
+    "size": 86515
    },
    {
     "name": "fishbone-diagram-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 74882
+    "size": 86305
    }
   ],
   "pics": [
@@ -2849,13 +2849,13 @@
     "name": "flussdiagramm-vorlage.pptx",
     "kind": "pptx",
     "note": 2,
-    "size": 72814
+    "size": 77793
    },
    {
     "name": "flussdiagramm-vorlage.pdf",
     "kind": "pdf",
     "note": 2,
-    "size": 66891
+    "size": 78219
    }
   ],
   "pics": [
@@ -2882,13 +2882,13 @@
     "name": "flowchart-template.pptx",
     "kind": "pptx",
     "note": 2,
-    "size": 72786
+    "size": 77765
    },
    {
     "name": "flowchart-template.pdf",
     "kind": "pdf",
     "note": 2,
-    "size": 68354
+    "size": 79681
    }
   ],
   "pics": [
@@ -2915,25 +2915,25 @@
     "name": "blume-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 48222
+    "size": 60513
    },
    {
     "name": "blume-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 767
+    "size": 860
    },
    {
     "name": "blume-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 5738
+    "size": 5831
    },
    {
     "name": "blume-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 3003
+    "size": 3096
    }
   ],
   "pics": [
@@ -2965,31 +2965,31 @@
     "name": "flower-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 47877
+    "size": 60172
    },
    {
     "name": "flower-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 794
+    "size": 889
    },
    {
     "name": "flower-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 5791
+    "size": 5886
    },
    {
     "name": "flower-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 3044
+    "size": 3139
    },
    {
     "name": "flower-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 47565
+    "size": 59859
    }
   ],
   "pics": [
@@ -3020,12 +3020,12 @@
    {
     "name": "formelle-e-mail-vorlage.docx",
     "kind": "docx",
-    "size": 10973
+    "size": 11795
    },
    {
     "name": "formelle-e-mail-vorlage.pdf",
     "kind": "pdf",
-    "size": 60031
+    "size": 71047
    }
   ],
   "pics": [],
@@ -3040,12 +3040,12 @@
    {
     "name": "formal-email-template.docx",
     "kind": "docx",
-    "size": 10933
+    "size": 11752
    },
    {
     "name": "formal-email-template.pdf",
     "kind": "pdf",
-    "size": 60514
+    "size": 71523
    }
   ],
   "pics": [],
@@ -3060,12 +3060,12 @@
    {
     "name": "brief-vorlage.docx",
     "kind": "docx",
-    "size": 10542
+    "size": 11361
    },
    {
     "name": "brief-vorlage.pdf",
     "kind": "pdf",
-    "size": 66887
+    "size": 77775
    }
   ],
   "pics": [],
@@ -3080,12 +3080,12 @@
    {
     "name": "formal-letter-template.docx",
     "kind": "docx",
-    "size": 10462
+    "size": 11280
    },
    {
     "name": "formal-letter-template.pdf",
     "kind": "pdf",
-    "size": 65582
+    "size": 76474
    }
   ],
   "pics": [],
@@ -3100,12 +3100,12 @@
    {
     "name": "freelancer-vertrag-vorlage.docx",
     "kind": "docx",
-    "size": 11627
+    "size": 12442
    },
    {
     "name": "freelancer-vertrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 103050
+    "size": 114068
    }
   ],
   "pics": [],
@@ -3120,12 +3120,12 @@
    {
     "name": "freelance-contract-template.docx",
     "kind": "docx",
-    "size": 11389
+    "size": 12201
    },
    {
     "name": "freelance-contract-template.pdf",
     "kind": "pdf",
-    "size": 95038
+    "size": 106053
    }
   ],
   "pics": [],
@@ -3140,12 +3140,12 @@
    {
     "name": "trauerfeier-ablauf-vorlage.docx",
     "kind": "docx",
-    "size": 10598
+    "size": 11418
    },
    {
     "name": "trauerfeier-ablauf-vorlage.pdf",
     "kind": "pdf",
-    "size": 46669
+    "size": 57904
    }
   ],
   "pics": [],
@@ -3160,12 +3160,12 @@
    {
     "name": "funeral-program-template.docx",
     "kind": "docx",
-    "size": 10527
+    "size": 11344
    },
    {
     "name": "funeral-program-template.pdf",
     "kind": "pdf",
-    "size": 44805
+    "size": 56044
    }
   ],
   "pics": [],
@@ -3181,7 +3181,7 @@
     "name": "gantt-diagramm-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 11263
+    "size": 11232
    }
   ],
   "pics": [
@@ -3204,7 +3204,7 @@
     "name": "gantt-chart-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 11242
+    "size": 11210
    }
   ],
   "pics": [
@@ -3226,12 +3226,12 @@
    {
     "name": "gutschein-vorlage.docx",
     "kind": "docx",
-    "size": 10151
+    "size": 10971
    },
    {
     "name": "gutschein-vorlage.pdf",
     "kind": "pdf",
-    "size": 39894
+    "size": 50883
    }
   ],
   "pics": [],
@@ -3246,12 +3246,12 @@
    {
     "name": "gift-certificate-template.docx",
     "kind": "docx",
-    "size": 10149
+    "size": 10967
    },
    {
     "name": "gift-certificate-template.pdf",
     "kind": "pdf",
-    "size": 38266
+    "size": 49256
    }
   ],
   "pics": [],
@@ -3267,19 +3267,19 @@
     "name": "geschenkanhaenger-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 31526
+    "size": 43184
    },
    {
     "name": "geschenkanhaenger-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 13968
+    "size": 14061
    },
    {
     "name": "geschenkanhaenger-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2423
+    "size": 2516
    }
   ],
   "pics": [
@@ -3306,25 +3306,25 @@
     "name": "gift-tag-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 31059
+    "size": 42712
    },
    {
     "name": "gift-tag-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 14485
+    "size": 14580
    },
    {
     "name": "gift-tag-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2537
+    "size": 2632
    },
    {
     "name": "gift-tag-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 30551
+    "size": 42209
    }
   ],
   "pics": [
@@ -3351,25 +3351,25 @@
     "name": "lebkuchenhaus-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 113026
+    "size": 124742
    },
    {
     "name": "lebkuchenhaus-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1876
+    "size": 1969
    },
    {
     "name": "lebkuchenhaus-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2702
+    "size": 2795
    },
    {
     "name": "lebkuchenhaus-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 1600
+    "size": 1693
    }
   ],
   "pics": [
@@ -3401,31 +3401,31 @@
     "name": "gingerbread-house-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 110438
+    "size": 122147
    },
    {
     "name": "gingerbread-house-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1901
+    "size": 1996
    },
    {
     "name": "gingerbread-house-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2718
+    "size": 2813
    },
    {
     "name": "gingerbread-house-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 1647
+    "size": 1742
    },
    {
     "name": "gingerbread-house-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 110278
+    "size": 121993
    }
   ],
   "pics": [
@@ -3457,7 +3457,7 @@
     "name": "notentabelle-lehrer-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 9915
+    "size": 9960
    }
   ],
   "pics": [
@@ -3480,7 +3480,7 @@
     "name": "gradebook-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 10413
+    "size": 10475
    }
   ],
   "pics": [
@@ -3503,7 +3503,7 @@
     "name": "kariertes-papier-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 15943
+    "size": 29423
    }
   ],
   "pics": [
@@ -3540,13 +3540,13 @@
     "name": "graph-paper-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 17356
+    "size": 30864
    },
    {
     "name": "graph-paper-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 15943
+    "size": 29423
    }
   ],
   "pics": [
@@ -3583,7 +3583,7 @@
     "name": "habit-tracker-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 168034
+    "size": 179116
    }
   ],
   "pics": [
@@ -3605,13 +3605,13 @@
     "name": "habit-tracker-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 167763
+    "size": 178861
    },
    {
     "name": "habit-tracker-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 167385
+    "size": 178467
    }
   ],
   "pics": [
@@ -3632,12 +3632,12 @@
    {
     "name": "hausarbeit-vorlage.docx",
     "kind": "docx",
-    "size": 12697
+    "size": 13496
    },
    {
     "name": "hausarbeit-vorlage.pdf",
     "kind": "pdf",
-    "size": 114311
+    "size": 125618
    }
   ],
   "pics": [],
@@ -3653,25 +3653,25 @@
     "name": "herz-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 3053
+    "size": 15841
    },
    {
     "name": "herz-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 372
+    "size": 465
    },
    {
     "name": "herz-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1547
+    "size": 1640
    },
    {
     "name": "herz-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 5726
+    "size": 5819
    }
   ],
   "pics": [
@@ -3703,31 +3703,31 @@
     "name": "heart-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 3000
+    "size": 15791
    },
    {
     "name": "heart-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 385
+    "size": 480
    },
    {
     "name": "heart-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1557
+    "size": 1652
    },
    {
     "name": "heart-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 5806
+    "size": 5901
    },
    {
     "name": "heart-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 3053
+    "size": 15841
    }
   ],
   "pics": [
@@ -3758,12 +3758,12 @@
    {
     "name": "unfallbericht-vorfallbericht-vorlage.docx",
     "kind": "docx",
-    "size": 11321
+    "size": 12142
    },
    {
     "name": "unfallbericht-vorfallbericht-vorlage.pdf",
     "kind": "pdf",
-    "size": 112719
+    "size": 123619
    }
   ],
   "pics": [],
@@ -3778,12 +3778,12 @@
    {
     "name": "incident-report-template.docx",
     "kind": "docx",
-    "size": 11219
+    "size": 12042
    },
    {
     "name": "incident-report-template.pdf",
     "kind": "pdf",
-    "size": 101990
+    "size": 112995
    }
   ],
   "pics": [],
@@ -3799,13 +3799,13 @@
     "name": "infografik-vorlage.pptx",
     "kind": "pptx",
     "note": 5,
-    "size": 121073
+    "size": 126052
    },
    {
     "name": "infografik-vorlage.pdf",
     "kind": "pdf",
     "note": 5,
-    "size": 186290
+    "size": 198499
    }
   ],
   "pics": [
@@ -3847,13 +3847,13 @@
     "name": "infographic-template.pptx",
     "kind": "pptx",
     "note": 5,
-    "size": 121049
+    "size": 126028
    },
    {
     "name": "infographic-template.pdf",
     "kind": "pdf",
     "note": 5,
-    "size": 182761
+    "size": 194961
    }
   ],
   "pics": [
@@ -3895,7 +3895,7 @@
     "name": "inventarliste-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 12493
+    "size": 12551
    }
   ],
   "pics": [
@@ -3918,7 +3918,7 @@
     "name": "inventory-list-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 12409
+    "size": 12467
    }
   ],
   "pics": [
@@ -3940,18 +3940,18 @@
    {
     "name": "rechnung-vorlage.docx",
     "kind": "docx",
-    "size": 11031
+    "size": 11854
    },
    {
     "name": "rechnung-vorlage.pdf",
     "kind": "pdf",
-    "size": 77793
+    "size": 88687
    },
    {
     "name": "rechnung-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8091
+    "size": 8140
    }
   ],
   "pics": [
@@ -3973,18 +3973,18 @@
    {
     "name": "invoice-template.docx",
     "kind": "docx",
-    "size": 10961
+    "size": 11786
    },
    {
     "name": "invoice-template.pdf",
     "kind": "pdf",
-    "size": 74008
+    "size": 84908
    },
    {
     "name": "invoice-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 7917
+    "size": 7961
    }
   ],
   "pics": [
@@ -4006,12 +4006,12 @@
    {
     "name": "stellenbeschreibung-vorlage.docx",
     "kind": "docx",
-    "size": 10944
+    "size": 11768
    },
    {
     "name": "stellenbeschreibung-vorlage.pdf",
     "kind": "pdf",
-    "size": 89814
+    "size": 100705
    }
   ],
   "pics": [],
@@ -4026,12 +4026,12 @@
    {
     "name": "job-description-template.docx",
     "kind": "docx",
-    "size": 10882
+    "size": 11703
    },
    {
     "name": "job-description-template.pdf",
     "kind": "pdf",
-    "size": 87063
+    "size": 97952
    }
   ],
   "pics": [],
@@ -4046,12 +4046,12 @@
    {
     "name": "jobangebot-zusage-vorlage.docx",
     "kind": "docx",
-    "size": 10851
+    "size": 11673
    },
    {
     "name": "jobangebot-zusage-vorlage.pdf",
     "kind": "pdf",
-    "size": 53327
+    "size": 64246
    }
   ],
   "pics": [],
@@ -4066,12 +4066,12 @@
    {
     "name": "job-offer-letter-template.docx",
     "kind": "docx",
-    "size": 10884
+    "size": 11700
    },
    {
     "name": "job-offer-letter-template.pdf",
     "kind": "pdf",
-    "size": 64781
+    "size": 75686
    }
   ],
   "pics": [],
@@ -4086,12 +4086,12 @@
    {
     "name": "testament-vorlage.docx",
     "kind": "docx",
-    "size": 10792
+    "size": 11612
    },
    {
     "name": "testament-vorlage.pdf",
     "kind": "pdf",
-    "size": 87827
+    "size": 98707
    }
   ],
   "pics": [],
@@ -4106,12 +4106,12 @@
    {
     "name": "last-will-template.docx",
     "kind": "docx",
-    "size": 11093
+    "size": 11912
    },
    {
     "name": "last-will-template.pdf",
     "kind": "pdf",
-    "size": 95028
+    "size": 105929
    }
   ],
   "pics": [],
@@ -4127,25 +4127,25 @@
     "name": "blatt-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 17652
+    "size": 29844
    },
    {
     "name": "blatt-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 813
+    "size": 906
    },
    {
     "name": "blatt-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2892
+    "size": 2985
    },
    {
     "name": "blatt-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 4998
+    "size": 5091
    }
   ],
   "pics": [
@@ -4177,31 +4177,31 @@
     "name": "leaf-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 18071
+    "size": 30268
    },
    {
     "name": "leaf-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 830
+    "size": 925
    },
    {
     "name": "leaf-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2922
+    "size": 3017
    },
    {
     "name": "leaf-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 5006
+    "size": 5101
    },
    {
     "name": "leaf-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 18128
+    "size": 30322
    }
   ],
   "pics": [
@@ -4232,12 +4232,12 @@
    {
     "name": "untermietvertrag-vorlage.docx",
     "kind": "docx",
-    "size": 11678
+    "size": 12499
    },
    {
     "name": "untermietvertrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 102809
+    "size": 113821
    }
   ],
   "pics": [],
@@ -4252,12 +4252,12 @@
    {
     "name": "room-rental-agreement-template.docx",
     "kind": "docx",
-    "size": 11508
+    "size": 12324
    },
    {
     "name": "room-rental-agreement-template.pdf",
     "kind": "pdf",
-    "size": 97319
+    "size": 108327
    }
   ],
   "pics": [],
@@ -4272,12 +4272,12 @@
    {
     "name": "kuendigung-mietvertrag-vorlage.docx",
     "kind": "docx",
-    "size": 10740
+    "size": 11562
    },
    {
     "name": "kuendigung-mietvertrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 60118
+    "size": 71005
    }
   ],
   "pics": [],
@@ -4292,12 +4292,12 @@
    {
     "name": "lease-termination-letter-template.docx",
     "kind": "docx",
-    "size": 10590
+    "size": 11412
    },
    {
     "name": "lease-termination-letter-template.pdf",
     "kind": "pdf",
-    "size": 53814
+    "size": 64702
    }
   ],
   "pics": [],
@@ -4312,12 +4312,12 @@
    {
     "name": "unterrichtsentwurf-vorlage.docx",
     "kind": "docx",
-    "size": 11122
+    "size": 11940
    },
    {
     "name": "unterrichtsentwurf-vorlage.pdf",
     "kind": "pdf",
-    "size": 86255
+    "size": 97150
    }
   ],
   "pics": [],
@@ -4332,12 +4332,12 @@
    {
     "name": "lesson-plan-template.docx",
     "kind": "docx",
-    "size": 11048
+    "size": 11869
    },
    {
     "name": "lesson-plan-template.pdf",
     "kind": "pdf",
-    "size": 85931
+    "size": 96822
    }
   ],
   "pics": [],
@@ -4352,12 +4352,12 @@
    {
     "name": "briefkopf-vorlage.docx",
     "kind": "docx",
-    "size": 10664
+    "size": 11484
    },
    {
     "name": "briefkopf-vorlage.pdf",
     "kind": "pdf",
-    "size": 78666
+    "size": 89552
    }
   ],
   "pics": [],
@@ -4372,12 +4372,12 @@
    {
     "name": "letterhead-template.docx",
     "kind": "docx",
-    "size": 10562
+    "size": 11378
    },
    {
     "name": "letterhead-template.pdf",
     "kind": "pdf",
-    "size": 78493
+    "size": 89382
    }
   ],
   "pics": [],
@@ -4393,7 +4393,7 @@
     "name": "liniertes-papier-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 11280
+    "size": 24678
    }
   ],
   "pics": [
@@ -4430,13 +4430,13 @@
     "name": "lined-paper-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 11854
+    "size": 25242
    },
    {
     "name": "lined-paper-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 11593
+    "size": 24980
    }
   ],
   "pics": [
@@ -4472,12 +4472,12 @@
    {
     "name": "darlehensvertrag-privat-vorlage.docx",
     "kind": "docx",
-    "size": 11003
+    "size": 11822
    },
    {
     "name": "darlehensvertrag-privat-vorlage.pdf",
     "kind": "pdf",
-    "size": 94097
+    "size": 104990
    }
   ],
   "pics": [],
@@ -4492,12 +4492,12 @@
    {
     "name": "loan-agreement-template.docx",
     "kind": "docx",
-    "size": 10914
+    "size": 11731
    },
    {
     "name": "loan-agreement-template.pdf",
     "kind": "pdf",
-    "size": 87393
+    "size": 98284
    }
   ],
   "pics": [],
@@ -4513,7 +4513,7 @@
     "name": "tilgungsplan-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 34965
+    "size": 35010
    }
   ],
   "pics": [
@@ -4536,7 +4536,7 @@
     "name": "loan-amortization-schedule-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 34925
+    "size": 34973
    }
   ],
   "pics": [
@@ -4559,7 +4559,7 @@
     "name": "essensplan-einkaufsliste-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 67036
+    "size": 78434
    }
   ],
   "pics": [
@@ -4586,13 +4586,13 @@
     "name": "meal-planner-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 66497
+    "size": 77897
    },
    {
     "name": "meal-planner-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 66188
+    "size": 77592
    }
   ],
   "pics": [
@@ -4618,12 +4618,12 @@
    {
     "name": "tagesordnung-vorlage.docx",
     "kind": "docx",
-    "size": 10781
+    "size": 11599
    },
    {
     "name": "tagesordnung-vorlage.pdf",
     "kind": "pdf",
-    "size": 79615
+    "size": 90507
    }
   ],
   "pics": [],
@@ -4638,12 +4638,12 @@
    {
     "name": "meeting-agenda-template.docx",
     "kind": "docx",
-    "size": 10743
+    "size": 11560
    },
    {
     "name": "meeting-agenda-template.pdf",
     "kind": "pdf",
-    "size": 75993
+    "size": 86892
    }
   ],
   "pics": [],
@@ -4658,12 +4658,12 @@
    {
     "name": "protokoll-vorlage.docx",
     "kind": "docx",
-    "size": 10857
+    "size": 11680
    },
    {
     "name": "protokoll-vorlage.pdf",
     "kind": "pdf",
-    "size": 84923
+    "size": 95815
    }
   ],
   "pics": [],
@@ -4678,12 +4678,12 @@
    {
     "name": "meeting-minutes-template.docx",
     "kind": "docx",
-    "size": 10794
+    "size": 11619
    },
    {
     "name": "meeting-minutes-template.pdf",
     "kind": "pdf",
-    "size": 84001
+    "size": 94890
    }
   ],
   "pics": [],
@@ -4698,12 +4698,12 @@
    {
     "name": "aktennotiz-memo-vorlage.docx",
     "kind": "docx",
-    "size": 10719
+    "size": 11539
    },
    {
     "name": "aktennotiz-memo-vorlage.pdf",
     "kind": "pdf",
-    "size": 76880
+    "size": 87777
    }
   ],
   "pics": [],
@@ -4718,12 +4718,12 @@
    {
     "name": "memo-template.docx",
     "kind": "docx",
-    "size": 10543
+    "size": 11356
    },
    {
     "name": "memo-template.pdf",
     "kind": "pdf",
-    "size": 68709
+    "size": 79595
    }
   ],
   "pics": [],
@@ -4738,12 +4738,12 @@
    {
     "name": "speisekarte-menuekarte-vorlage.docx",
     "kind": "docx",
-    "size": 10873
+    "size": 11684
    },
    {
     "name": "speisekarte-menuekarte-vorlage.pdf",
     "kind": "pdf",
-    "size": 67747
+    "size": 79003
    }
   ],
   "pics": [],
@@ -4758,12 +4758,12 @@
    {
     "name": "menu-template.docx",
     "kind": "docx",
-    "size": 10787
+    "size": 11603
    },
    {
     "name": "menu-template.pdf",
     "kind": "pdf",
-    "size": 59736
+    "size": 71000
    }
   ],
   "pics": [],
@@ -4779,13 +4779,13 @@
     "name": "mindmap-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 15481
+    "size": 26559
    },
    {
     "name": "mindmap-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 3901
+    "size": 3994
    }
   ],
   "pics": [
@@ -4807,19 +4807,19 @@
     "name": "mind-map-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 15260
+    "size": 26339
    },
    {
     "name": "mind-map-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 4465
+    "size": 4560
    },
    {
     "name": "mind-map-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 15096
+    "size": 26176
    }
   ],
   "pics": [
@@ -4840,12 +4840,12 @@
    {
     "name": "suchplakat-vermisst-vorlage.docx",
     "kind": "docx",
-    "size": 10288
+    "size": 11105
    },
    {
     "name": "suchplakat-vermisst-vorlage.pdf",
     "kind": "pdf",
-    "size": 50279
+    "size": 61269
    }
   ],
   "pics": [],
@@ -4860,12 +4860,12 @@
    {
     "name": "missing-poster-template.docx",
     "kind": "docx",
-    "size": 10224
+    "size": 11043
    },
    {
     "name": "missing-poster-template.pdf",
     "kind": "pdf",
-    "size": 46982
+    "size": 57974
    }
   ],
   "pics": [],
@@ -4881,7 +4881,7 @@
     "name": "haushaltsbuch-vorlage.xlsx",
     "kind": "xlsx",
     "note": 2,
-    "size": 12361
+    "size": 12427
    }
   ],
   "pics": [
@@ -4910,7 +4910,7 @@
     "name": "monthly-budget-template.xlsx",
     "kind": "xlsx",
     "note": 2,
-    "size": 12277
+    "size": 12348
    }
   ],
   "pics": [
@@ -4938,12 +4938,12 @@
    {
     "name": "motivationsschreiben-vorlage.docx",
     "kind": "docx",
-    "size": 10484
+    "size": 11305
    },
    {
     "name": "motivationsschreiben-vorlage.pdf",
     "kind": "pdf",
-    "size": 46553
+    "size": 57455
    }
   ],
   "pics": [],
@@ -4958,12 +4958,12 @@
    {
     "name": "motivation-letter-template.docx",
     "kind": "docx",
-    "size": 10415
+    "size": 11238
    },
    {
     "name": "motivation-letter-template.pdf",
     "kind": "pdf",
-    "size": 42382
+    "size": 53284
    }
   ],
   "pics": [],
@@ -4978,12 +4978,12 @@
    {
     "name": "absichtserklaerung-letter-of-intent-vorlage.docx",
     "kind": "docx",
-    "size": 11356
+    "size": 12173
    },
    {
     "name": "absichtserklaerung-letter-of-intent-vorlage.pdf",
     "kind": "pdf",
-    "size": 103390
+    "size": 114291
    }
   ],
   "pics": [],
@@ -4998,12 +4998,12 @@
    {
     "name": "memorandum-of-understanding-template.docx",
     "kind": "docx",
-    "size": 11310
+    "size": 12127
    },
    {
     "name": "memorandum-of-understanding-template.pdf",
     "kind": "pdf",
-    "size": 102793
+    "size": 113803
    }
   ],
   "pics": [],
@@ -5018,12 +5018,12 @@
    {
     "name": "umzug-checkliste-vorlage.docx",
     "kind": "docx",
-    "size": 11131
+    "size": 11950
    },
    {
     "name": "umzug-checkliste-vorlage.pdf",
     "kind": "pdf",
-    "size": 85033
+    "size": 95937
    }
   ],
   "pics": [],
@@ -5038,12 +5038,12 @@
    {
     "name": "moving-checklist-template.docx",
     "kind": "docx",
-    "size": 11028
+    "size": 11846
    },
    {
     "name": "moving-checklist-template.pdf",
     "kind": "pdf",
-    "size": 84663
+    "size": 95566
    }
   ],
   "pics": [],
@@ -5058,12 +5058,12 @@
    {
     "name": "namensschilder-vorlage.docx",
     "kind": "docx",
-    "size": 10317
+    "size": 11169
    },
    {
     "name": "namensschilder-vorlage.pdf",
     "kind": "pdf",
-    "size": 67209
+    "size": 78325
    }
   ],
   "pics": [],
@@ -5078,12 +5078,12 @@
    {
     "name": "name-tag-template.docx",
     "kind": "docx",
-    "size": 10296
+    "size": 11151
    },
    {
     "name": "name-tag-template.pdf",
     "kind": "pdf",
-    "size": 69461
+    "size": 80566
    }
   ],
   "pics": [],
@@ -5098,12 +5098,12 @@
    {
     "name": "geheimhaltungsvereinbarung-nda-vorlage.docx",
     "kind": "docx",
-    "size": 11490
+    "size": 12306
    },
    {
     "name": "geheimhaltungsvereinbarung-nda-vorlage.pdf",
     "kind": "pdf",
-    "size": 97734
+    "size": 108749
    }
   ],
   "pics": [],
@@ -5118,12 +5118,12 @@
    {
     "name": "nda-template.docx",
     "kind": "docx",
-    "size": 11337
+    "size": 12153
    },
    {
     "name": "nda-template.pdf",
     "kind": "pdf",
-    "size": 91166
+    "size": 102168
    }
   ],
   "pics": [],
@@ -5138,12 +5138,12 @@
    {
     "name": "newsletter-vorlage.docx",
     "kind": "docx",
-    "size": 11230
+    "size": 12049
    },
    {
     "name": "newsletter-vorlage.pdf",
     "kind": "pdf",
-    "size": 108508
+    "size": 119552
    }
   ],
   "pics": [],
@@ -5158,12 +5158,12 @@
    {
     "name": "newsletter-template.docx",
     "kind": "docx",
-    "size": 11086
+    "size": 11913
    },
    {
     "name": "newsletter-template.pdf",
     "kind": "pdf",
-    "size": 102846
+    "size": 113880
    }
   ],
   "pics": [],
@@ -5178,12 +5178,12 @@
    {
     "name": "traueranzeige-vorlage.docx",
     "kind": "docx",
-    "size": 10911
+    "size": 11730
    },
    {
     "name": "traueranzeige-vorlage.pdf",
     "kind": "pdf",
-    "size": 61964
+    "size": 72966
    }
   ],
   "pics": [],
@@ -5198,12 +5198,12 @@
    {
     "name": "obituary-template.docx",
     "kind": "docx",
-    "size": 10671
+    "size": 11490
    },
    {
     "name": "obituary-template.pdf",
     "kind": "pdf",
-    "size": 58982
+    "size": 69993
    }
   ],
   "pics": [],
@@ -5218,12 +5218,12 @@
    {
     "name": "einarbeitungsplan-vorlage.docx",
     "kind": "docx",
-    "size": 11174
+    "size": 11992
    },
    {
     "name": "einarbeitungsplan-vorlage.pdf",
     "kind": "pdf",
-    "size": 97299
+    "size": 108191
    }
   ],
   "pics": [],
@@ -5238,12 +5238,12 @@
    {
     "name": "onboarding-plan-template.docx",
     "kind": "docx",
-    "size": 11101
+    "size": 11922
    },
    {
     "name": "onboarding-plan-template.pdf",
     "kind": "pdf",
-    "size": 94431
+    "size": 105327
    }
   ],
   "pics": [],
@@ -5258,12 +5258,12 @@
    {
     "name": "firmenprofil-one-pager-vorlage.docx",
     "kind": "docx",
-    "size": 11013
+    "size": 11835
    },
    {
     "name": "firmenprofil-one-pager-vorlage.pdf",
     "kind": "pdf",
-    "size": 87379
+    "size": 98268
    }
   ],
   "pics": [],
@@ -5278,12 +5278,12 @@
    {
     "name": "one-pager-template.docx",
     "kind": "docx",
-    "size": 10961
+    "size": 11783
    },
    {
     "name": "one-pager-template.pdf",
     "kind": "pdf",
-    "size": 85941
+    "size": 96832
    }
   ],
   "pics": [],
@@ -5299,13 +5299,13 @@
     "name": "organigramm-vorlage.pptx",
     "kind": "pptx",
     "note": 2,
-    "size": 94931
+    "size": 99910
    },
    {
     "name": "organigramm-vorlage.pdf",
     "kind": "pdf",
     "note": 2,
-    "size": 94343
+    "size": 105745
    }
   ],
   "pics": [
@@ -5332,13 +5332,13 @@
     "name": "org-chart-template.pptx",
     "kind": "pptx",
     "note": 2,
-    "size": 94879
+    "size": 99858
    },
    {
     "name": "org-chart-template.pdf",
     "kind": "pdf",
     "note": 2,
-    "size": 95060
+    "size": 106458
    }
   ],
   "pics": [
@@ -5364,12 +5364,12 @@
    {
     "name": "abwesenheitsnotiz-vorlage.docx",
     "kind": "docx",
-    "size": 10572
+    "size": 11390
    },
    {
     "name": "abwesenheitsnotiz-vorlage.pdf",
     "kind": "pdf",
-    "size": 49066
+    "size": 59979
    }
   ],
   "pics": [],
@@ -5384,12 +5384,12 @@
    {
     "name": "out-of-office-message-template.docx",
     "kind": "docx",
-    "size": 10510
+    "size": 11327
    },
    {
     "name": "out-of-office-message-template.pdf",
     "kind": "pdf",
-    "size": 48136
+    "size": 59043
    }
   ],
   "pics": [],
@@ -5404,12 +5404,12 @@
    {
     "name": "packliste-vorlage.docx",
     "kind": "docx",
-    "size": 10995
+    "size": 11817
    },
    {
     "name": "packliste-vorlage.pdf",
     "kind": "pdf",
-    "size": 84230
+    "size": 95127
    }
   ],
   "pics": [],
@@ -5424,12 +5424,12 @@
    {
     "name": "packing-list-template.docx",
     "kind": "docx",
-    "size": 10934
+    "size": 11754
    },
    {
     "name": "packing-list-template.pdf",
     "kind": "pdf",
-    "size": 82173
+    "size": 93071
    }
   ],
   "pics": [],
@@ -5444,12 +5444,12 @@
    {
     "name": "zahlungserinnerung-mahnung-vorlage.docx",
     "kind": "docx",
-    "size": 10594
+    "size": 11418
    },
    {
     "name": "zahlungserinnerung-mahnung-vorlage.pdf",
     "kind": "pdf",
-    "size": 49815
+    "size": 60821
    }
   ],
   "pics": [],
@@ -5464,12 +5464,12 @@
    {
     "name": "payment-reminder-letter-template.docx",
     "kind": "docx",
-    "size": 10511
+    "size": 11335
    },
    {
     "name": "payment-reminder-letter-template.pdf",
     "kind": "pdf",
-    "size": 46081
+    "size": 57093
    }
   ],
   "pics": [],
@@ -5484,12 +5484,12 @@
    {
     "name": "mitarbeitergespraech-vorlage.docx",
     "kind": "docx",
-    "size": 11275
+    "size": 12092
    },
    {
     "name": "mitarbeitergespraech-vorlage.pdf",
     "kind": "pdf",
-    "size": 109205
+    "size": 120102
    }
   ],
   "pics": [],
@@ -5504,12 +5504,12 @@
    {
     "name": "performance-review-template.docx",
     "kind": "docx",
-    "size": 11225
+    "size": 12049
    },
    {
     "name": "performance-review-template.pdf",
     "kind": "pdf",
-    "size": 107187
+    "size": 118075
    }
   ],
   "pics": [],
@@ -5525,25 +5525,25 @@
     "name": "fotorahmen-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 31459
+    "size": 43402
    },
    {
     "name": "fotorahmen-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1652
+    "size": 1745
    },
    {
     "name": "fotorahmen-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2461
+    "size": 2595
    },
    {
     "name": "fotorahmen-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 7987
+    "size": 8080
    }
   ],
   "pics": [
@@ -5575,31 +5575,31 @@
     "name": "photo-frame-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 29987
+    "size": 41946
    },
    {
     "name": "photo-frame-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1704
+    "size": 1799
    },
    {
     "name": "photo-frame-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2562
+    "size": 2696
    },
    {
     "name": "photo-frame-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 8389
+    "size": 8484
    },
    {
     "name": "photo-frame-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 29890
+    "size": 41837
    }
   ],
   "pics": [
@@ -5631,13 +5631,13 @@
     "name": "pitch-deck-vorlage.pptx",
     "kind": "pptx",
     "note": 10,
-    "size": 193004
+    "size": 197983
    },
    {
     "name": "pitch-deck-vorlage.pdf",
     "kind": "pdf",
     "note": 10,
-    "size": 275440
+    "size": 288970
    }
   ],
   "pics": [
@@ -5704,13 +5704,13 @@
     "name": "pitch-deck-template.pptx",
     "kind": "pptx",
     "note": 10,
-    "size": 193051
+    "size": 198030
    },
    {
     "name": "pitch-deck-template.pdf",
     "kind": "pdf",
     "note": 10,
-    "size": 268371
+    "size": 281900
    }
   ],
   "pics": [
@@ -5777,13 +5777,13 @@
     "name": "portfolio-vorlage.pptx",
     "kind": "pptx",
     "note": 8,
-    "size": 138799
+    "size": 143778
    },
    {
     "name": "portfolio-vorlage.pdf",
     "kind": "pdf",
     "note": 8,
-    "size": 180647
+    "size": 193613
    }
   ],
   "pics": [
@@ -5840,13 +5840,13 @@
     "name": "portfolio-template.pptx",
     "kind": "pptx",
     "note": 8,
-    "size": 138670
+    "size": 143649
    },
    {
     "name": "portfolio-template.pdf",
     "kind": "pdf",
     "note": 8,
-    "size": 176055
+    "size": 189017
    }
   ],
   "pics": [
@@ -5903,19 +5903,19 @@
     "name": "postkarte-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 54265
+    "size": 65676
    },
    {
     "name": "postkarte-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1387
+    "size": 1480
    },
    {
     "name": "postkarte-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2800
+    "size": 2893
    }
   ],
   "pics": [
@@ -5942,25 +5942,25 @@
     "name": "postcard-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 55233
+    "size": 66637
    },
    {
     "name": "postcard-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1463
+    "size": 1558
    },
    {
     "name": "postcard-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2898
+    "size": 2993
    },
    {
     "name": "postcard-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 54890
+    "size": 66299
    }
   ],
   "pics": [
@@ -5986,12 +5986,12 @@
    {
     "name": "generalvollmacht-vorlage.docx",
     "kind": "docx",
-    "size": 10854
+    "size": 11669
    },
    {
     "name": "generalvollmacht-vorlage.pdf",
     "kind": "pdf",
-    "size": 73830
+    "size": 84709
    }
   ],
   "pics": [],
@@ -6006,12 +6006,12 @@
    {
     "name": "general-power-of-attorney-template.docx",
     "kind": "docx",
-    "size": 10851
+    "size": 11668
    },
    {
     "name": "general-power-of-attorney-template.pdf",
     "kind": "pdf",
-    "size": 72606
+    "size": 83478
    }
   ],
   "pics": [],
@@ -6026,12 +6026,12 @@
    {
     "name": "lastenheft-prd-vorlage.docx",
     "kind": "docx",
-    "size": 11951
+    "size": 12772
    },
    {
     "name": "lastenheft-prd-vorlage.pdf",
     "kind": "pdf",
-    "size": 116878
+    "size": 127932
    }
   ],
   "pics": [],
@@ -6046,12 +6046,12 @@
    {
     "name": "product-requirements-document-template.docx",
     "kind": "docx",
-    "size": 11867
+    "size": 12692
    },
    {
     "name": "product-requirements-document-template.pdf",
     "kind": "pdf",
-    "size": 114281
+    "size": 125345
    }
   ],
   "pics": [],
@@ -6066,12 +6066,12 @@
    {
     "name": "pressemitteilung-vorlage.docx",
     "kind": "docx",
-    "size": 10413
+    "size": 11236
    },
    {
     "name": "pressemitteilung-vorlage.pdf",
     "kind": "pdf",
-    "size": 63323
+    "size": 74212
    }
   ],
   "pics": [],
@@ -6086,12 +6086,12 @@
    {
     "name": "press-release-template.docx",
     "kind": "docx",
-    "size": 10376
+    "size": 11199
    },
    {
     "name": "press-release-template.pdf",
     "kind": "pdf",
-    "size": 59494
+    "size": 70379
    }
   ],
   "pics": [],
@@ -6106,12 +6106,12 @@
    {
     "name": "preisliste-vorlage.docx",
     "kind": "docx",
-    "size": 10691
+    "size": 11506
    },
    {
     "name": "preisliste-vorlage.pdf",
     "kind": "pdf",
-    "size": 91375
+    "size": 102271
    }
   ],
   "pics": [],
@@ -6126,12 +6126,12 @@
    {
     "name": "price-list-template.docx",
     "kind": "docx",
-    "size": 10630
+    "size": 11449
    },
    {
     "name": "price-list-template.pdf",
     "kind": "pdf",
-    "size": 87130
+    "size": 98021
    }
   ],
   "pics": [],
@@ -6146,12 +6146,12 @@
    {
     "name": "kurzbiografie-vorlage.docx",
     "kind": "docx",
-    "size": 10691
+    "size": 11511
    },
    {
     "name": "kurzbiografie-vorlage.pdf",
     "kind": "pdf",
-    "size": 52438
+    "size": 63334
    }
   ],
   "pics": [],
@@ -6166,12 +6166,12 @@
    {
     "name": "professional-bio-template.docx",
     "kind": "docx",
-    "size": 10754
+    "size": 11573
    },
    {
     "name": "professional-bio-template.pdf",
     "kind": "pdf",
-    "size": 51950
+    "size": 62862
    }
   ],
   "pics": [],
@@ -6187,7 +6187,7 @@
     "name": "gewinn-und-verlustrechnung-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 9420
+    "size": 9499
    }
   ],
   "pics": [
@@ -6210,7 +6210,7 @@
     "name": "profit-and-loss-statement-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 9385
+    "size": 9459
    }
   ],
   "pics": [
@@ -6232,12 +6232,12 @@
    {
     "name": "proformarechnung-vorlage.docx",
     "kind": "docx",
-    "size": 11337
+    "size": 12156
    },
    {
     "name": "proformarechnung-vorlage.pdf",
     "kind": "pdf",
-    "size": 97382
+    "size": 108288
    }
   ],
   "pics": [],
@@ -6252,12 +6252,12 @@
    {
     "name": "proforma-invoice-template.docx",
     "kind": "docx",
-    "size": 11319
+    "size": 12134
    },
    {
     "name": "proforma-invoice-template.pdf",
     "kind": "pdf",
-    "size": 95598
+    "size": 106498
    }
   ],
   "pics": [],
@@ -6272,12 +6272,12 @@
    {
     "name": "projektplan-vorlage.docx",
     "kind": "docx",
-    "size": 11296
+    "size": 12120
    },
    {
     "name": "projektplan-vorlage.pdf",
     "kind": "pdf",
-    "size": 104337
+    "size": 115331
    }
   ],
   "pics": [],
@@ -6292,12 +6292,12 @@
    {
     "name": "project-plan-template.docx",
     "kind": "docx",
-    "size": 11238
+    "size": 12060
    },
    {
     "name": "project-plan-template.pdf",
     "kind": "pdf",
-    "size": 101288
+    "size": 112293
    }
   ],
   "pics": [],
@@ -6312,12 +6312,12 @@
    {
     "name": "projektantrag-vorlage.docx",
     "kind": "docx",
-    "size": 11334
+    "size": 12154
    },
    {
     "name": "projektantrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 110735
+    "size": 121748
    }
   ],
   "pics": [],
@@ -6332,12 +6332,12 @@
    {
     "name": "project-proposal-template.docx",
     "kind": "docx",
-    "size": 11287
+    "size": 12111
    },
    {
     "name": "project-proposal-template.pdf",
     "kind": "pdf",
-    "size": 105966
+    "size": 116985
    }
   ],
   "pics": [],
@@ -6352,12 +6352,12 @@
    {
     "name": "schuldschein-vorlage.docx",
     "kind": "docx",
-    "size": 11252
+    "size": 12073
    },
    {
     "name": "schuldschein-vorlage.pdf",
     "kind": "pdf",
-    "size": 108342
+    "size": 119239
    }
   ],
   "pics": [],
@@ -6372,12 +6372,12 @@
    {
     "name": "promissory-note-template.docx",
     "kind": "docx",
-    "size": 11215
+    "size": 12037
    },
    {
     "name": "promissory-note-template.pdf",
     "kind": "pdf",
-    "size": 103547
+    "size": 114450
    }
   ],
   "pics": [],
@@ -6393,31 +6393,31 @@
     "name": "kuerbis-schnitzen-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 70152
+    "size": 82199
    },
    {
     "name": "kuerbis-schnitzen-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1336
+    "size": 1429
    },
    {
     "name": "kuerbis-schnitzen-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1747
+    "size": 1840
    },
    {
     "name": "kuerbis-schnitzen-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 1426
+    "size": 1519
    },
    {
     "name": "kuerbis-schnitzen-vorlage-4.svg",
     "kind": "svg",
     "note": 4,
-    "size": 1691
+    "size": 1784
    }
   ],
   "pics": [
@@ -6454,37 +6454,37 @@
     "name": "pumpkin-carving-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 69586
+    "size": 81629
    },
    {
     "name": "pumpkin-carving-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1362
+    "size": 1457
    },
    {
     "name": "pumpkin-carving-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1779
+    "size": 1874
    },
    {
     "name": "pumpkin-carving-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 1452
+    "size": 1547
    },
    {
     "name": "pumpkin-carving-template-4.svg",
     "kind": "svg",
     "note": 4,
-    "size": 1720
+    "size": 1815
    },
    {
     "name": "pumpkin-carving-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 69665
+    "size": 81707
    }
   ],
   "pics": [
@@ -6520,12 +6520,12 @@
    {
     "name": "bestellung-vorlage.docx",
     "kind": "docx",
-    "size": 11015
+    "size": 11834
    },
    {
     "name": "bestellung-vorlage.pdf",
     "kind": "pdf",
-    "size": 82992
+    "size": 93888
    }
   ],
   "pics": [],
@@ -6540,12 +6540,12 @@
    {
     "name": "purchase-order-template.docx",
     "kind": "docx",
-    "size": 10976
+    "size": 11796
    },
    {
     "name": "purchase-order-template.pdf",
     "kind": "pdf",
-    "size": 82173
+    "size": 93069
    }
   ],
   "pics": [],
@@ -6560,18 +6560,18 @@
    {
     "name": "angebot-vorlage.docx",
     "kind": "docx",
-    "size": 11271
+    "size": 12094
    },
    {
     "name": "angebot-vorlage.pdf",
     "kind": "pdf",
-    "size": 105473
+    "size": 116370
    },
    {
     "name": "angebot-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8042
+    "size": 8085
    }
   ],
   "pics": [
@@ -6593,18 +6593,18 @@
    {
     "name": "quote-template.docx",
     "kind": "docx",
-    "size": 11183
+    "size": 12005
    },
    {
     "name": "quote-template.pdf",
     "kind": "pdf",
-    "size": 99981
+    "size": 110876
    },
    {
     "name": "quote-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 7859
+    "size": 7900
    }
   ],
   "pics": [
@@ -6627,7 +6627,7 @@
     "name": "raci-matrix-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8186
+    "size": 8245
    }
   ],
   "pics": [
@@ -6650,7 +6650,7 @@
     "name": "raci-matrix-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8154
+    "size": 8209
    }
   ],
   "pics": [
@@ -6672,12 +6672,12 @@
    {
     "name": "quittung-vorlage.docx",
     "kind": "docx",
-    "size": 10750
+    "size": 11570
    },
    {
     "name": "quittung-vorlage.pdf",
     "kind": "pdf",
-    "size": 81111
+    "size": 92013
    }
   ],
   "pics": [],
@@ -6692,12 +6692,12 @@
    {
     "name": "receipt-template.docx",
     "kind": "docx",
-    "size": 10710
+    "size": 11530
    },
    {
     "name": "receipt-template.pdf",
     "kind": "pdf",
-    "size": 78039
+    "size": 88932
    }
   ],
   "pics": [],
@@ -6712,12 +6712,12 @@
    {
     "name": "empfehlungsschreiben-vorlage.docx",
     "kind": "docx",
-    "size": 10735
+    "size": 11555
    },
    {
     "name": "empfehlungsschreiben-vorlage.pdf",
     "kind": "pdf",
-    "size": 58786
+    "size": 69676
    }
   ],
   "pics": [],
@@ -6732,12 +6732,12 @@
    {
     "name": "letter-of-recommendation-template.docx",
     "kind": "docx",
-    "size": 10653
+    "size": 11467
    },
    {
     "name": "letter-of-recommendation-template.pdf",
     "kind": "pdf",
-    "size": 53918
+    "size": 64807
    }
   ],
   "pics": [],
@@ -6752,12 +6752,12 @@
    {
     "name": "kuendigung-arbeitsvertrag-vorlage.docx",
     "kind": "docx",
-    "size": 10665
+    "size": 11487
    },
    {
     "name": "kuendigung-arbeitsvertrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 59914
+    "size": 70801
    }
   ],
   "pics": [],
@@ -6772,12 +6772,12 @@
    {
     "name": "resignation-letter-template.docx",
     "kind": "docx",
-    "size": 10460
+    "size": 11279
    },
    {
     "name": "resignation-letter-template.pdf",
     "kind": "pdf",
-    "size": 49374
+    "size": 60263
    }
   ],
   "pics": [],
@@ -6792,12 +6792,12 @@
    {
     "name": "lebenslauf-vorlage.docx",
     "kind": "docx",
-    "size": 11168
+    "size": 11988
    },
    {
     "name": "lebenslauf-vorlage.pdf",
     "kind": "pdf",
-    "size": 76517
+    "size": 87423
    }
   ],
   "pics": [],
@@ -6812,12 +6812,12 @@
    {
     "name": "resume-template.docx",
     "kind": "docx",
-    "size": 10998
+    "size": 11816
    },
    {
     "name": "resume-template.pdf",
     "kind": "pdf",
-    "size": 67079
+    "size": 77976
    }
   ],
   "pics": [],
@@ -6833,7 +6833,7 @@
     "name": "risikobewertung-vorlage.xlsx",
     "kind": "xlsx",
     "note": 2,
-    "size": 10107
+    "size": 10195
    }
   ],
   "pics": [
@@ -6862,7 +6862,7 @@
     "name": "risk-assessment-template.xlsx",
     "kind": "xlsx",
     "note": 2,
-    "size": 10036
+    "size": 10127
    }
   ],
   "pics": [
@@ -6890,12 +6890,12 @@
    {
     "name": "ursachenanalyse-8d-report-vorlage.docx",
     "kind": "docx",
-    "size": 11945
+    "size": 12766
    },
    {
     "name": "ursachenanalyse-8d-report-vorlage.pdf",
     "kind": "pdf",
-    "size": 124928
+    "size": 135981
    }
   ],
   "pics": [],
@@ -6910,12 +6910,12 @@
    {
     "name": "root-cause-analysis-template.docx",
     "kind": "docx",
-    "size": 11784
+    "size": 12607
    },
    {
     "name": "root-cause-analysis-template.pdf",
     "kind": "pdf",
-    "size": 121007
+    "size": 132050
    }
   ],
   "pics": [],
@@ -6930,12 +6930,12 @@
    {
     "name": "kaufvertrag-vorlage.docx",
     "kind": "docx",
-    "size": 11005
+    "size": 11826
    },
    {
     "name": "kaufvertrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 93632
+    "size": 104530
    }
   ],
   "pics": [],
@@ -6950,12 +6950,12 @@
    {
     "name": "bill-of-sale-template.docx",
     "kind": "docx",
-    "size": 10810
+    "size": 11626
    },
    {
     "name": "bill-of-sale-template.pdf",
     "kind": "pdf",
-    "size": 87154
+    "size": 98046
    }
   ],
   "pics": [],
@@ -6970,12 +6970,12 @@
    {
     "name": "brief-vom-weihnachtsmann-vorlage.docx",
     "kind": "docx",
-    "size": 10430
+    "size": 11249
    },
    {
     "name": "brief-vom-weihnachtsmann-vorlage.pdf",
     "kind": "pdf",
-    "size": 45717
+    "size": 56704
    }
   ],
   "pics": [],
@@ -6990,12 +6990,12 @@
    {
     "name": "letter-from-santa-template.docx",
     "kind": "docx",
-    "size": 10374
+    "size": 11193
    },
    {
     "name": "letter-from-santa-template.pdf",
     "kind": "pdf",
-    "size": 41961
+    "size": 52946
    }
   ],
   "pics": [],
@@ -7010,12 +7010,12 @@
    {
     "name": "save-the-date-vorlage.docx",
     "kind": "docx",
-    "size": 10041
+    "size": 10859
    },
    {
     "name": "save-the-date-vorlage.pdf",
     "kind": "pdf",
-    "size": 27204
+    "size": 38200
    }
   ],
   "pics": [],
@@ -7030,12 +7030,12 @@
    {
     "name": "save-the-date-template.docx",
     "kind": "docx",
-    "size": 10044
+    "size": 10864
    },
    {
     "name": "save-the-date-template.pdf",
     "kind": "pdf",
-    "size": 27163
+    "size": 38161
    }
   ],
   "pics": [],
@@ -7050,12 +7050,12 @@
    {
     "name": "entschuldigung-schule-vorlage.docx",
     "kind": "docx",
-    "size": 10700
+    "size": 11518
    },
    {
     "name": "entschuldigung-schule-vorlage.pdf",
     "kind": "pdf",
-    "size": 59940
+    "size": 70825
    }
   ],
   "pics": [],
@@ -7070,12 +7070,12 @@
    {
     "name": "school-absence-note-template.docx",
     "kind": "docx",
-    "size": 10574
+    "size": 11395
    },
    {
     "name": "school-absence-note-template.pdf",
     "kind": "pdf",
-    "size": 56785
+    "size": 67673
    }
   ],
   "pics": [],
@@ -7091,13 +7091,13 @@
     "name": "referat-praesentation-vorlage.pptx",
     "kind": "pptx",
     "note": 6,
-    "size": 92013
+    "size": 96992
    },
    {
     "name": "referat-praesentation-vorlage.pdf",
     "kind": "pdf",
     "note": 6,
-    "size": 176382
+    "size": 188828
    }
   ],
   "pics": [
@@ -7144,13 +7144,13 @@
     "name": "school-presentation-template.pptx",
     "kind": "pptx",
     "note": 6,
-    "size": 91995
+    "size": 96974
    },
    {
     "name": "school-presentation-template.pdf",
     "kind": "pdf",
     "note": 6,
-    "size": 174503
+    "size": 186952
    }
   ],
   "pics": [
@@ -7197,7 +7197,7 @@
     "name": "einkaufsliste-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 86451
+    "size": 97964
    }
   ],
   "pics": [
@@ -7224,13 +7224,13 @@
     "name": "shopping-list-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 84122
+    "size": 95652
    },
    {
     "name": "shopping-list-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 84990
+    "size": 96503
    }
   ],
   "pics": [
@@ -7256,12 +7256,12 @@
    {
     "name": "smart-ziele-vorlage.docx",
     "kind": "docx",
-    "size": 11058
+    "size": 11877
    },
    {
     "name": "smart-ziele-vorlage.pdf",
     "kind": "pdf",
-    "size": 91725
+    "size": 102617
    }
   ],
   "pics": [],
@@ -7276,12 +7276,12 @@
    {
     "name": "smart-goals-template.docx",
     "kind": "docx",
-    "size": 11046
+    "size": 11864
    },
    {
     "name": "smart-goals-template.pdf",
     "kind": "pdf",
-    "size": 91184
+    "size": 102079
    }
   ],
   "pics": [],
@@ -7297,25 +7297,25 @@
     "name": "schneeflocke-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 94378
+    "size": 106382
    },
    {
     "name": "schneeflocke-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 11790
+    "size": 11883
    },
    {
     "name": "schneeflocke-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 4402
+    "size": 4495
    },
    {
     "name": "schneeflocke-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 16171
+    "size": 16264
    }
   ],
   "pics": [
@@ -7347,31 +7347,31 @@
     "name": "paper-snowflake-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 90648
+    "size": 102645
    },
    {
     "name": "paper-snowflake-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 11950
+    "size": 12045
    },
    {
     "name": "paper-snowflake-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 4509
+    "size": 4604
    },
    {
     "name": "paper-snowflake-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 16509
+    "size": 16604
    },
    {
     "name": "paper-snowflake-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 90349
+    "size": 102352
    }
   ],
   "pics": [
@@ -7402,12 +7402,12 @@
    {
     "name": "arbeitsanweisung-sop-vorlage.docx",
     "kind": "docx",
-    "size": 11147
+    "size": 11970
    },
    {
     "name": "arbeitsanweisung-sop-vorlage.pdf",
     "kind": "pdf",
-    "size": 92519
+    "size": 103421
    }
   ],
   "pics": [],
@@ -7422,12 +7422,12 @@
    {
     "name": "standard-operating-procedure-template.docx",
     "kind": "docx",
-    "size": 11086
+    "size": 11911
    },
    {
     "name": "standard-operating-procedure-template.pdf",
     "kind": "pdf",
-    "size": 91393
+    "size": 102293
    }
   ],
   "pics": [],
@@ -7443,25 +7443,25 @@
     "name": "stern-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 17471
+    "size": 30312
    },
    {
     "name": "stern-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1424
+    "size": 1517
    },
    {
     "name": "stern-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 4583
+    "size": 4676
    },
    {
     "name": "stern-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 2118
+    "size": 2211
    }
   ],
   "pics": [
@@ -7493,31 +7493,31 @@
     "name": "star-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 17652
+    "size": 30484
    },
    {
     "name": "star-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1458
+    "size": 1553
    },
    {
     "name": "star-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 4653
+    "size": 4748
    },
    {
     "name": "star-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 2190
+    "size": 2285
    },
    {
     "name": "star-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 17471
+    "size": 30312
    }
   ],
   "pics": [
@@ -7548,12 +7548,12 @@
    {
     "name": "statusbericht-projekt-vorlage.docx",
     "kind": "docx",
-    "size": 10768
+    "size": 11589
    },
    {
     "name": "statusbericht-projekt-vorlage.pdf",
     "kind": "pdf",
-    "size": 86975
+    "size": 97871
    }
   ],
   "pics": [],
@@ -7568,12 +7568,12 @@
    {
     "name": "project-status-report-template.docx",
     "kind": "docx",
-    "size": 10725
+    "size": 11548
    },
    {
     "name": "project-status-report-template.pdf",
     "kind": "pdf",
-    "size": 84655
+    "size": 95547
    }
   ],
   "pics": [],
@@ -7589,7 +7589,7 @@
     "name": "storyboard-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 43041
+    "size": 54671
    }
   ],
   "pics": [
@@ -7616,13 +7616,13 @@
     "name": "storyboard-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 42893
+    "size": 54514
    },
    {
     "name": "storyboard-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 42867
+    "size": 54493
    }
   ],
   "pics": [
@@ -7648,12 +7648,12 @@
    {
     "name": "lebenslauf-schueler-vorlage.docx",
     "kind": "docx",
-    "size": 11078
+    "size": 11896
    },
    {
     "name": "lebenslauf-schueler-vorlage.pdf",
     "kind": "pdf",
-    "size": 65006
+    "size": 75899
    }
   ],
   "pics": [],
@@ -7668,12 +7668,12 @@
    {
     "name": "student-resume-template.docx",
     "kind": "docx",
-    "size": 10987
+    "size": 11798
    },
    {
     "name": "student-resume-template.pdf",
     "kind": "pdf",
-    "size": 69047
+    "size": 79939
    }
   ],
   "pics": [],
@@ -7688,12 +7688,12 @@
    {
     "name": "fragebogen-umfrage-vorlage.docx",
     "kind": "docx",
-    "size": 11172
+    "size": 11996
    },
    {
     "name": "fragebogen-umfrage-vorlage.pdf",
     "kind": "pdf",
-    "size": 98025
+    "size": 108926
    }
   ],
   "pics": [],
@@ -7708,12 +7708,12 @@
    {
     "name": "survey-questionnaire-template.docx",
     "kind": "docx",
-    "size": 11108
+    "size": 11929
    },
    {
     "name": "survey-questionnaire-template.pdf",
     "kind": "pdf",
-    "size": 92477
+    "size": 103373
    }
   ],
   "pics": [],
@@ -7729,13 +7729,13 @@
     "name": "swot-analyse-vorlage.pptx",
     "kind": "pptx",
     "note": 2,
-    "size": 74782
+    "size": 79761
    },
    {
     "name": "swot-analyse-vorlage.pdf",
     "kind": "pdf",
     "note": 2,
-    "size": 109927
+    "size": 121275
    }
   ],
   "pics": [
@@ -7762,13 +7762,13 @@
     "name": "swot-analysis-template.pptx",
     "kind": "pptx",
     "note": 2,
-    "size": 74772
+    "size": 79751
    },
    {
     "name": "swot-analysis-template.pdf",
     "kind": "pdf",
     "note": 2,
-    "size": 106982
+    "size": 118325
    }
   ],
   "pics": [
@@ -7795,25 +7795,25 @@
     "name": "t-shirt-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 52022
+    "size": 63701
    },
    {
     "name": "t-shirt-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1321
+    "size": 1414
    },
    {
     "name": "t-shirt-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1320
+    "size": 1413
    },
    {
     "name": "t-shirt-vorlage-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 3001
+    "size": 3094
    }
   ],
   "pics": [
@@ -7845,31 +7845,31 @@
     "name": "t-shirt-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 49783
+    "size": 61453
    },
    {
     "name": "t-shirt-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1332
+    "size": 1427
    },
    {
     "name": "t-shirt-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 1331
+    "size": 1426
    },
    {
     "name": "t-shirt-template-3.svg",
     "kind": "svg",
     "note": 3,
-    "size": 3009
+    "size": 3104
    },
    {
     "name": "t-shirt-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 49785
+    "size": 61455
    }
   ],
   "pics": [
@@ -7900,12 +7900,12 @@
    {
     "name": "dankschreiben-vorlage.docx",
     "kind": "docx",
-    "size": 10607
+    "size": 11428
    },
    {
     "name": "dankschreiben-vorlage.pdf",
     "kind": "pdf",
-    "size": 47884
+    "size": 58793
    }
   ],
   "pics": [],
@@ -7920,12 +7920,12 @@
    {
     "name": "thank-you-letter-template.docx",
     "kind": "docx",
-    "size": 10513
+    "size": 11334
    },
    {
     "name": "thank-you-letter-template.pdf",
     "kind": "pdf",
-    "size": 43695
+    "size": 54604
    }
   ],
   "pics": [],
@@ -7941,13 +7941,13 @@
     "name": "zeitstrahl-vorlage.pptx",
     "kind": "pptx",
     "note": 3,
-    "size": 98538
+    "size": 103517
    },
    {
     "name": "zeitstrahl-vorlage.pdf",
     "kind": "pdf",
     "note": 3,
-    "size": 120819
+    "size": 132459
    }
   ],
   "pics": [
@@ -7979,13 +7979,13 @@
     "name": "timeline-template.pptx",
     "kind": "pptx",
     "note": 3,
-    "size": 98475
+    "size": 103454
    },
    {
     "name": "timeline-template.pdf",
     "kind": "pdf",
     "note": 3,
-    "size": 115521
+    "size": 127162
    }
   ],
   "pics": [
@@ -8017,7 +8017,7 @@
     "name": "stundenzettel-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 9926
+    "size": 9966
    }
   ],
   "pics": [
@@ -8040,7 +8040,7 @@
     "name": "timesheet-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 9906
+    "size": 9946
    }
   ],
   "pics": [
@@ -8063,7 +8063,7 @@
     "name": "stundenplan-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 71127
+    "size": 82532
    }
   ],
   "pics": [
@@ -8090,13 +8090,13 @@
     "name": "class-schedule-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 70826
+    "size": 82236
    },
    {
     "name": "class-schedule-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 70851
+    "size": 82265
    }
   ],
   "pics": [
@@ -8123,7 +8123,7 @@
     "name": "to-do-liste-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 84240
+    "size": 95467
    }
   ],
   "pics": [
@@ -8145,13 +8145,13 @@
     "name": "to-do-list-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 84337
+    "size": 95569
    },
    {
     "name": "to-do-list-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 84343
+    "size": 95570
    }
   ],
   "pics": [
@@ -8172,12 +8172,12 @@
    {
     "name": "reiseplan-vorlage.docx",
     "kind": "docx",
-    "size": 11583
+    "size": 12405
    },
    {
     "name": "reiseplan-vorlage.pdf",
     "kind": "pdf",
-    "size": 108430
+    "size": 119488
    }
   ],
   "pics": [],
@@ -8192,12 +8192,12 @@
    {
     "name": "travel-itinerary-template.docx",
     "kind": "docx",
-    "size": 11529
+    "size": 12353
    },
    {
     "name": "travel-itinerary-template.pdf",
     "kind": "pdf",
-    "size": 105514
+    "size": 116574
    }
   ],
   "pics": [],
@@ -8212,12 +8212,12 @@
    {
     "name": "user-story-vorlage.docx",
     "kind": "docx",
-    "size": 10905
+    "size": 11728
    },
    {
     "name": "user-story-vorlage.pdf",
     "kind": "pdf",
-    "size": 85811
+    "size": 96710
    }
   ],
   "pics": [],
@@ -8232,12 +8232,12 @@
    {
     "name": "user-story-template.docx",
     "kind": "docx",
-    "size": 10834
+    "size": 11655
    },
    {
     "name": "user-story-template.pdf",
     "kind": "pdf",
-    "size": 78582
+    "size": 89472
    }
   ],
   "pics": [],
@@ -8252,12 +8252,12 @@
    {
     "name": "urlaubsantrag-vorlage.docx",
     "kind": "docx",
-    "size": 10710
+    "size": 11534
    },
    {
     "name": "urlaubsantrag-vorlage.pdf",
     "kind": "pdf",
-    "size": 72987
+    "size": 83875
    }
   ],
   "pics": [],
@@ -8272,12 +8272,12 @@
    {
     "name": "leave-request-form-template.docx",
     "kind": "docx",
-    "size": 10710
+    "size": 11528
    },
    {
     "name": "leave-request-form-template.pdf",
     "kind": "pdf",
-    "size": 75626
+    "size": 86509
    }
   ],
   "pics": [],
@@ -8293,7 +8293,7 @@
     "name": "venn-diagramm-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 41699
+    "size": 53102
    }
   ],
   "pics": [
@@ -8320,13 +8320,13 @@
     "name": "venn-diagram-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 40999
+    "size": 52390
    },
    {
     "name": "venn-diagram-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 40713
+    "size": 52115
    }
   ],
   "pics": [
@@ -8353,19 +8353,19 @@
     "name": "vision-board-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 68536
+    "size": 79958
    },
    {
     "name": "vision-board-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1870
+    "size": 1963
    },
    {
     "name": "vision-board-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 3823
+    "size": 3916
    }
   ],
   "pics": [
@@ -8392,25 +8392,25 @@
     "name": "vision-board-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 67222
+    "size": 78644
    },
    {
     "name": "vision-board-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 1867
+    "size": 1962
    },
    {
     "name": "vision-board-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 3843
+    "size": 3938
    },
    {
     "name": "vision-board-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 67137
+    "size": 78560
    }
   ],
   "pics": [
@@ -8437,19 +8437,19 @@
     "name": "steckbrief-gesucht-wanted-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 53821
+    "size": 65194
    },
    {
     "name": "steckbrief-gesucht-wanted-vorlage-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 2208
+    "size": 2301
    },
    {
     "name": "steckbrief-gesucht-wanted-vorlage-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2149
+    "size": 2242
    }
   ],
   "pics": [
@@ -8476,25 +8476,25 @@
     "name": "wanted-poster-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 51396
+    "size": 62780
    },
    {
     "name": "wanted-poster-template-1.svg",
     "kind": "svg",
     "note": 1,
-    "size": 2264
+    "size": 2359
    },
    {
     "name": "wanted-poster-template-2.svg",
     "kind": "svg",
     "note": 2,
-    "size": 2201
+    "size": 2296
    },
    {
     "name": "wanted-poster-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 51404
+    "size": 62784
    }
   ],
   "pics": [
@@ -8520,12 +8520,12 @@
    {
     "name": "hochzeitseinladung-vorlage.docx",
     "kind": "docx",
-    "size": 10636
+    "size": 11454
    },
    {
     "name": "hochzeitseinladung-vorlage.pdf",
     "kind": "pdf",
-    "size": 55262
+    "size": 66508
    }
   ],
   "pics": [],
@@ -8540,12 +8540,12 @@
    {
     "name": "wedding-invitation-template.docx",
     "kind": "docx",
-    "size": 10564
+    "size": 11382
    },
    {
     "name": "wedding-invitation-template.pdf",
     "kind": "pdf",
-    "size": 51164
+    "size": 62422
    }
   ],
   "pics": [],
@@ -8561,7 +8561,7 @@
     "name": "hochzeitsplaner-vorlage.xlsx",
     "kind": "xlsx",
     "note": 3,
-    "size": 13336
+    "size": 13414
    }
   ],
   "pics": [
@@ -8596,7 +8596,7 @@
     "name": "wedding-planner-template.xlsx",
     "kind": "xlsx",
     "note": 3,
-    "size": 13214
+    "size": 13289
    }
   ],
   "pics": [
@@ -8631,7 +8631,7 @@
     "name": "wochenplaner-vorlage.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 59982
+    "size": 71072
    }
   ],
   "pics": [
@@ -8653,13 +8653,13 @@
     "name": "weekly-planner-template.pdf",
     "kind": "pdf",
     "note": "letter",
-    "size": 58454
+    "size": 69547
    },
    {
     "name": "weekly-planner-template-a4.pdf",
     "kind": "pdf",
     "note": "a4",
-    "size": 58482
+    "size": 69575
    }
   ],
   "pics": [
@@ -8680,12 +8680,12 @@
    {
     "name": "widerruf-vorlage.docx",
     "kind": "docx",
-    "size": 10686
+    "size": 11506
    },
    {
     "name": "widerruf-vorlage.pdf",
     "kind": "pdf",
-    "size": 57356
+    "size": 68241
    }
   ],
   "pics": [],
@@ -8701,7 +8701,7 @@
     "name": "dienstplan-vorlage.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8467
+    "size": 8510
    }
   ],
   "pics": [
@@ -8724,7 +8724,7 @@
     "name": "weekly-work-schedule-template.xlsx",
     "kind": "xlsx",
     "note": 1,
-    "size": 8456
+    "size": 8504
    }
   ],
   "pics": [

@@ -607,7 +607,7 @@ Verwendet werden nur Arial, Georgia und Times New Roman. Diese Schriften sind au
 --- en
 ## How the sheets are built
 
-Yellow cells are for you, white and green ones calculate. There are no macros, no hidden sheets and no passwords, so you can look at every formula and change it.
+Yellow cells are for you, white and light blue ones calculate. There are no macros, no hidden sheets and no passwords, so you can look at every formula and change it.
 
 | Task | Template |
 |=|5|5|
@@ -629,7 +629,7 @@ Upload the file to Drive and open it with Google Sheets, or open it directly in 
 --- de
 ## So sind die Tabellen aufgebaut
 
-Gelbe Zellen sind für dich, weiße und grüne rechnen. Es gibt keine Makros, keine versteckten Blätter und keine Passwörter. Du kannst jede Formel ansehen und ändern.
+Gelbe Zellen sind für dich, weiße und hellblaue rechnen. Es gibt keine Makros, keine versteckten Blätter und keine Passwörter. Du kannst jede Formel ansehen und ändern.
 
 | Aufgabe | Vorlage |
 |=|5|5|

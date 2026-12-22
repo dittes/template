@@ -126,7 +126,7 @@ export const SHEETS = {
     for (let i = 1; i <= 31; i++) { const r = 5 + i; const x = ex[i] || [];
       rows.push([c(i === 1 ? '=B3' : `=IF(A${r - 1}="","",IF(MONTH(A${r - 1}+1)=MONTH(B$3),A${r - 1}+1,""))`, null, 'd'), c(`=IF(A${r}="","",CHOOSE(WEEKDAY(A${r},2),${days[lang].map((d) => `"${d}"`).join(',')}))`), inp(x[0] ?? null, 't'), inp(x[1] ?? null, 't'), inp(x[2] ?? null, 'i'), c(`=IF(OR(C${r}="",D${r}=""),0,ROUND((D${r}-C${r}+IF(D${r}<C${r},1,0))*24-E${r}/60,2))`, null, 'n2'), c(`=IF(OR(C${r}="",D${r}=""),0,F$2)`, null, 'n2'), inp(x[3] ?? null)]); }
     rows.push([tot(L('Total', 'Summe')), tot(null), tot(null), tot(null), tot(null), tot('=SUM(F6:F36)', 'n2'), tot('=SUM(G6:G36)', 'n2'), tot(null)], [L('Overtime', 'Überstunden'), null, null, null, null, c('=F37-G37', 'bold', 'n2')], [], [L('Date, employee', 'Datum, Mitarbeiter/in'), null, null, null, L('Date, manager', 'Datum, Vorgesetzte')]);
-    return [{ name: L('Timesheet', 'Stundenzettel'), cols: [20, 14, 10, 18, 13, 10, 10, 26], rows, cf: [{ ref: 'A6:H36', formula: 'AND($A6<>"",WEEKDAY($A6,2)>5)', color: 'e9eeeb' }] }];
+    return [{ name: L('Timesheet', 'Stundenzettel'), cols: [20, 14, 10, 18, 13, 10, 10, 26], rows, cf: [{ ref: 'A6:H36', formula: 'AND($A6<>"",WEEKDAY($A6,2)>5)', color: 'e9ecf3' }] }];
   },
 
   schedule(L, lang) {
@@ -137,7 +137,7 @@ export const SHEETS = {
     for (let i = 0; i < 15; i++) { const r = 6 + i; const x = p[i] || Array(8).fill(null); rows.push([...x.map((v) => inp(v)), c(`=COUNTIF(B${r}:H${r},A$26)*C$26+COUNTIF(B${r}:H${r},A$27)*C$27+COUNTIF(B${r}:H${r},A$28)*C$28`, null, 'n')]); }
     [[E, L('Early', 'Früh')], [La, L('Late', 'Spät')], [N, L('Night', 'Nacht')]].forEach(([k, n], i) => rows.push([tot(`${L('Staff', 'Besetzung')} ${n}`), ...days[lang].map((_, j) => tot(`=COUNTIF(${col(j + 1)}$6:${col(j + 1)}$20,$A$${26 + i})`, 'i')), tot(null)]));
     rows.push([], H(L('Code', 'Kürzel'), L('Shift', 'Schicht'), L('Hours', 'Stunden'), L('Time', 'Zeit')), [inp(E), L('Early', 'Früh'), inp(8, 'n'), '6–14'], [inp(La), L('Late', 'Spät'), inp(8, 'n'), '14–22'], [inp(N), L('Night', 'Nacht'), inp(8, 'n'), '22–6'], [inp(O), L('Day off, leave', 'Frei, Urlaub'), inp(0, 'n')]);
-    return [{ name: L('Schedule', 'Dienstplan'), cols: [22, ...Array(7).fill(11), 10], rows, land: 1, cf: [{ ref: 'B6:H20', formula: `B6=$A$26`, color: 'fdf0b8' }, { ref: 'B6:H20', formula: 'B6=$A$27', color: 'f9d9c4' }, { ref: 'B6:H20', formula: 'B6=$A$28', color: 'cfdcf0' }, { ref: 'B6:H20', formula: 'B6=$A$29', color: 'e3e8e5' }] }];
+    return [{ name: L('Schedule', 'Dienstplan'), cols: [22, ...Array(7).fill(11), 10], rows, land: 1, cf: [{ ref: 'B6:H20', formula: `B6=$A$26`, color: 'fdf0b8' }, { ref: 'B6:H20', formula: 'B6=$A$27', color: 'f9d9c4' }, { ref: 'B6:H20', formula: 'B6=$A$28', color: 'cfdcf0' }, { ref: 'B6:H20', formula: 'B6=$A$29', color: 'e3e6ee' }] }];
   },
 
   gantt(L) {
@@ -146,7 +146,7 @@ export const SHEETS = {
     const rows = [T(L('Gantt chart', 'Gantt-Diagramm'), 5), [L('Show from', 'Anzeigen ab'), inp(s, 'd')], [], [...H(L('Task', 'Aufgabe'), L('Who', 'Wer'), L('Start', 'Beginn'), L('Days', 'Tage'), L('End', 'Ende'), L('Done', 'Fertig')), ...Array.from({ length: n }, (_, i) => c(`=$B$2+${i}`, 'head', 'dd'))]];
     for (let i = 0; i < 25; i++) { const r = 5 + i; const t = tasks[i]; rows.push([inp(t?.[0] ?? null), inp(t?.[1] ?? null), inp(t ? s + t[2] : null, 'd'), inp(t?.[3] ?? null, 'i'), c(`=IF(OR(C${r}="",D${r}=""),"",C${r}+D${r}-1)`, null, 'd'), inp(t?.[4] ?? null, 'p'), ...Array(n).fill(null)]); }
     const ref = `G5:${col(5 + n)}29`;
-    return [{ name: 'Gantt', cols: [26, 9, 12, 7, 12, 8, ...Array(n).fill(3)], rows, land: 1, preview: 14, cf: [{ ref, formula: 'AND($C5<>"",G$4>=$C5,G$4<$C5+ROUND($D5*$F5,0))', color: '0b5a49' }, { ref, formula: 'AND($C5<>"",G$4>=$C5,G$4<$C5+$D5)', color: '8cc7b4' }, { ref, formula: 'WEEKDAY(G$4,2)>5', color: 'eef1ef' }] }];
+    return [{ name: 'Gantt', cols: [26, 9, 12, 7, 12, 8, ...Array(n).fill(3)], rows, land: 1, preview: 14, cf: [{ ref, formula: 'AND($C5<>"",G$4>=$C5,G$4<$C5+ROUND($D5*$F5,0))', color: '3056d3' }, { ref, formula: 'AND($C5<>"",G$4>=$C5,G$4<$C5+$D5)', color: 'a9bcf2' }, { ref, formula: 'WEEKDAY(G$4,2)>5', color: 'eef0f5' }] }];
   },
 
   risk(L) {
