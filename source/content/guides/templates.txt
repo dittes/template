@@ -25,6 +25,8 @@
 
 If the money does not arrive, send a {payment-reminder|payment reminder}. For prepayment use a {proforma-invoice|proforma invoice}, and once you have been paid in cash, a {receipt|receipt}.
 
+For small amounts the {small-invoice|simplified invoice} is quicker, and mistakes are corrected with a {credit-note|credit note}. Enter paid invoices in the {bookkeeping|bookkeeping sheet}.
+
 src: GOV.UK: Invoices, what they must include | https://www.gov.uk/invoicing-and-taking-payment-from-customers/invoices-what-they-must-include
 src: GOV.UK: Late commercial payments | https://www.gov.uk/late-commercial-payments-interest-debt-recovery/charging-interest-commercial-debt
 src: IRS: What kind of records should I keep? | https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep
@@ -61,6 +63,8 @@ Du darfst die Steuer weglassen, wenn dein Umsatz im Vorjahr höchstens 25.000 �
 ## Wenn niemand zahlt
 
 Spätestens 30 Tage nach Fälligkeit und Zugang der Rechnung ist der Kunde in Verzug, Privatleute aber nur, wenn die Rechnung darauf hinweist. Schreib den Satz also hinein. Danach hilft die {payment-reminder|Zahlungserinnerung}. Für Barzahlungen gibt es die {receipt|Quittung}.
+
+Bis 250 € geht es kürzer mit der {small-invoice|Kleinbetragsrechnung}, Fehler hebst du mit der {credit-note|Stornorechnung} auf. Bezahlte Rechnungen trägst du in die {bookkeeping|EÜR-Vorlage} ein.
 
 src: § 14 UStG: Ausstellung von Rechnungen | https://www.gesetze-im-internet.de/ustg_1980/__14.html
 src: § 27 Abs. 38 UStG: Übergangsfristen | https://www.gesetze-im-internet.de/ustg_1980/__27.html
@@ -500,6 +504,8 @@ Do the same on the last day. Deposits are lost over things nobody wrote down at 
 Deposit limits, notice periods and rules on entering a rented room differ from country to country and, in the US, from state to state. Clauses that break them are usually void, even if both sides signed. Look up the rules for your place, and use a local contract for a whole house or flat.
 
 When it is time to leave, the {lease-termination|lease termination letter} does the job.
+
+If you let several rooms or flats, the {rental-tracker|rental tracker} shows who has paid.
 --- de
 ## Vor dem Einzug klären
 
@@ -526,6 +532,8 @@ When it is time to leave, the {lease-termination|lease termination letter} does 
 4. Beide unterschreiben, beide bekommen eine Kopie.
 
 Wer untervermietet, bleibt gegenüber dem eigenen Vermieter für alles verantwortlich, auch für Schäden durch den Untermieter. Zum Auszug passt die {lease-termination|Kündigung des Mietvertrags}.
+
+Wer mehrere Zimmer oder Wohnungen vermietet, sieht in der {rental-tracker|Tabelle für Mieteinnahmen}, wer gezahlt hat.
 
 src: § 551 BGB: Mietsicherheiten | https://www.gesetze-im-internet.de/bgb/__551.html
 src: § 550 BGB: Form des Mietvertrags | https://www.gesetze-im-internet.de/bgb/__550.html
@@ -557,6 +565,8 @@ Rules elsewhere are similar but not the same. US states set their own requiremen
 
 If you own property abroad, have children from different relationships, run a business, want to leave someone out or need a trust, the fee is money well spent.
 
+A will only speaks after death. For the time before it, write a {living-will|living will} too.
+
 src: GOV.UK: Make sure your will is legal | https://www.gov.uk/make-will/make-sure-your-will-is-legal
 --- de
 ## Warum du es abschreiben musst
@@ -585,6 +595,8 @@ Der häufigste Fehler ist, nur Gegenstände zu verteilen und niemanden als Erben
 ## Wann zum Notar
 
 Bei Immobilien, Firma, Patchworkfamilie, Vermögen im Ausland oder wenn jemand anzweifeln könnte, dass du klar entscheiden konntest. Ein notarielles Testament erspart den Erben zudem oft den Erbschein.
+
+Ein Testament wirkt erst nach dem Tod. Für die Zeit davor schreib auch eine {living-will|Patientenverfügung}.
 
 src: § 2247 BGB: Eigenhändiges Testament | https://www.gesetze-im-internet.de/bgb/__2247.html
 src: § 2303 BGB: Pflichtteil | https://www.gesetze-im-internet.de/bgb/__2303.html

@@ -1,0 +1,136 @@
+=== coloring-easter
+cat: coloring
+pop: 88
+print: coloreaster
+--- en
+slug: easter-coloring-pages
+title: Easter Coloring Pages to Print
+kw: easter colouring pages, easter bunny coloring page, easter egg coloring page, chick coloring page, spring coloring pages, easter activity sheet, egg hunt coloring
+desc: Four free Easter coloring pages as PDF: a bunny with a basket, a family of chicks, one big patterned egg and an egg hunt under a tree.
+intro: A bunny with a full basket, chicks fresh from the shell, one giant egg with bands of flowers and hearts, and a hunt with five eggs in the grass.
+tips:
+- The giant egg is a good test for patterns. Try them here before you paint real eggs.
+- Pastels look like spring. Press lightly and go over twice instead of once hard.
+- Cut out finished eggs and hang them on a branch.
+faq:
+? Which page suits small children?
+! The chicks and the hunt have large areas. The giant egg with its narrow bands is better from about six years.
+? How many eggs are hidden in the hunt?
+! Five in the grass and one in the bunny's paws. Let children count before they color.
+--- de
+slug: ostern-ausmalbilder
+title: Ostern Ausmalbilder zum Ausdrucken
+kw: Osterhase Ausmalbild, Osterei Ausmalbild, Küken Ausmalbild, Ostereier zum Ausmalen, Frühling Ausmalbilder, Malvorlage Ostern, Osterkorb
+desc: Vier kostenlose Ausmalbilder für Ostern als PDF: Osterhase mit Korb, Kükenfamilie, großes Osterei mit Muster und Eiersuche im Garten.
+intro: Ein Hase mit vollem Korb, Küken frisch aus der Schale, ein riesiges Ei mit Blumen und Herzen und eine Eiersuche mit fünf Verstecken im Gras.
+tips:
+- Auf dem großen Ei probiert ihr Muster aus, bevor ihr echte Eier bemalt.
+- Zarte Farben wirken nach Frühling. Lieber zweimal leicht malen als einmal fest aufdrücken.
+- Fertige Eier ausschneiden, lochen und an einen Zweig hängen.
+faq:
+? Welches Bild passt für kleine Kinder?
+! Die Küken und die Eiersuche haben große Flächen. Das Ei mit den schmalen Streifen ist eher etwas ab sechs Jahren.
+? Wie viele Eier sind bei der Eiersuche versteckt?
+! Fünf liegen im Gras, eins hält der Hase. Lass die Kinder erst zählen und dann malen.
+=== coloring-halloween
+cat: coloring
+pop: 86
+print: colorhalloween
+--- en
+slug: halloween-coloring-pages
+title: Halloween Coloring Pages to Print
+kw: halloween colouring pages, pumpkin coloring page, ghost coloring page, haunted house coloring page, witch cat coloring, cute halloween coloring, october coloring sheets
+desc: Four free Halloween coloring pages as PDF: pumpkins, a haunted house, a cat in a witch's hat and three friendly ghosts. Fun, not frightening.
+intro: Grinning pumpkins, a crooked house with eyes in the windows, a cat in a witch's hat and three ghosts collecting candy. Everybody smiles, so nobody has bad dreams.
+tips:
+- Color the sky first, from yellow at the bottom to purple at the top. Then even simple figures glow.
+- Leave a thin white edge around moon and windows. It looks like light.
+- Ghosts need shadows, not color. Use pale blue or gray along one side.
+faq:
+? Are the pictures suitable for preschool?
+! Yes. There is no blood and nothing that scares. The ghosts and the pumpkins are easiest, the haunted house has the smallest parts.
+? Can I use a page as an invitation?
+! Print it at 50%, fold the sheet and write date and time inside.
+--- de
+slug: halloween-ausmalbilder
+title: Halloween Ausmalbilder zum Ausdrucken
+kw: Kürbis Ausmalbild, Gespenst Ausmalbild, Spukhaus Ausmalbild, Hexe Katze Ausmalbild, Fledermaus Malvorlage, Halloween Malvorlagen Kinder, Herbst Ausmalbilder
+desc: Vier kostenlose Ausmalbilder für Halloween als PDF: Kürbisse, Spukhaus, Katze mit Hexenhut und drei freundliche Gespenster. Lustig, nicht gruselig.
+intro: Grinsende Kürbisse, ein Spukhaus mit Augen in den Fenstern, eine Katze mit Hexenhut und drei Gespenster beim Süßigkeitensammeln. Alle lachen, also schläft auch jeder gut.
+tips:
+- Malt zuerst den Himmel, unten gelb und oben lila. Davor leuchten selbst einfache Figuren.
+- Lasst um Mond und Fenster einen schmalen weißen Rand. Das sieht aus wie Licht.
+- Gespenster brauchen Schatten statt Farbe: hellblau oder grau an einer Seite entlang.
+faq:
+? Sind die Bilder für den Kindergarten geeignet?
+! Ja, es gibt kein Blut und nichts zum Fürchten. Am einfachsten sind Gespenster und Kürbisse, die kleinsten Teile hat das Spukhaus.
+? Kann ich ein Bild als Einladung nehmen?
+! Druck es mit 50 %, falte das Blatt und schreib Tag und Uhrzeit hinein.
+=== coloring-letters
+cat: coloring
+pop: 91
+print: colorletters
+--- en
+slug: alphabet-coloring-pages
+title: Alphabet Coloring Pages A to Z
+kw: letter coloring pages, abc coloring pages, alphabet colouring sheets, bubble letters to print, preschool alphabet printables, a is for apple, letter of the week
+desc: 26 free alphabet coloring pages as one PDF: capital and small letter with patterns, a picture and the word to color, from Apple to Zeppelin.
+intro: One page for each letter. On top the capital and the small letter filled with dots, stars, hearts or waves, below a picture that starts with it, and the word in open letters.
+tips:
+- Say the sound, not the name of the letter: "mmm" for mouse.
+- Trace the big letter with a finger first, then with a crayon.
+- Print only the letters of your child's name for a door sign.
+faq:
+? Can I print a single letter?
+! Yes. A is page 1, B is page 2 and so on up to Z on page 26. Enter the number under "Pages" in the printer window.
+? For which age are the pages?
+! From about four years for coloring, from five for talking about sounds. Children who already write can copy the word underneath.
+--- de
+slug: buchstaben-ausmalbilder
+title: Buchstaben Ausmalbilder von A bis Z
+kw: ABC Ausmalbilder, Buchstaben zum Ausdrucken, Alphabet Malvorlage, Anlaute Bilder, Buchstaben Vorschule, ABC lernen, Bubble Letters, Türschild Buchstaben
+desc: 27 kostenlose Ausmalbilder zum Alphabet als PDF: großer und kleiner Buchstabe mit Muster, Bild und Wort, von Apfel bis Zeppelin, dazu Ä, Ö, Ü.
+intro: Für jeden Buchstaben ein Blatt. Oben der große und der kleine Buchstabe mit Punkten, Sternen, Herzen oder Wellen, darunter ein passendes Bild und das Wort zum Ausmalen. Ä, Ö und Ü teilen sich die letzte Seite.
+tips:
+- Sprecht den Laut, nicht den Namen: „mmm“ wie Maus, nicht „em“.
+- Fahrt den großen Buchstaben erst mit dem Finger nach, dann mit dem Stift.
+- Druck nur die Buchstaben des Namens und kleb sie als Schild an die Kinderzimmertür.
+faq:
+? Kann ich einen einzelnen Buchstaben drucken?
+! Ja. A ist Seite 1, B ist Seite 2 und so weiter bis Z auf Seite 26. Die Nummer trägst du im Druckfenster unter „Seiten“ ein.
+? Ab welchem Alter passen die Blätter?
+! Zum Ausmalen ab etwa vier Jahren, zum Hören der Anlaute ab fünf. Schulkinder schreiben das Wort auf die Rückseite.
+=== coloring-numbers
+cat: coloring
+pop: 85
+print: colornumbers
+--- en
+slug: number-coloring-pages
+title: Number Coloring Pages 1 to 10
+kw: numbers colouring pages, counting worksheets preschool, 1 to 10 coloring, number printables, kindergarten math coloring, count and color, bubble numbers
+desc: Ten free number coloring pages as PDF: a big digit with a pattern, the matching number of things to count and the word, from one to ten.
+intro: One sun, two butterflies, three tulips, up to ten balloons. Each page shows the digit, the right number of things and the word, so children see, count and color the same number.
+tips:
+- Count aloud and touch each picture. Color one for every number you say.
+- Use real things too: put six buttons on the six apples.
+- Laminate the set and go over it with washable markers.
+faq:
+? Is there a zero?
+! It is part of the ten on the last page. Cover the one with your hand and talk about what zero means.
+? How can I use the pages in class?
+! Give each child another number and let the group line up in order. Then hang the finished row on the wall.
+--- de
+slug: zahlen-ausmalbilder
+title: Zahlen Ausmalbilder von 1 bis 10
+kw: Zahlen zum Ausmalen, Zahlen lernen Vorschule, Zahlen 1 bis 10 zum Ausdrucken, Zählen lernen Arbeitsblatt, Mengen erfassen, Malvorlage Zahlen, Kindergarten Mathe
+desc: Zehn kostenlose Ausmalbilder zu den Zahlen 1 bis 10 als PDF: große Ziffer mit Muster, die passende Menge zum Zählen und das Zahlwort.
+intro: Eine Sonne, zwei Schmetterlinge, drei Tulpen und so weiter bis zu zehn Luftballons. Auf jedem Blatt stehen Ziffer, Menge und Zahlwort zusammen. So sehen, zählen und malen Kinder dieselbe Zahl.
+tips:
+- Zählt laut und tippt jedes Bild an. Für jede gesagte Zahl wird eins ausgemalt.
+- Nehmt echte Dinge dazu, zum Beispiel sechs Knöpfe für die sechs Äpfel.
+- Laminierte Blätter lassen sich mit abwischbaren Stiften immer wieder benutzen.
+faq:
+? Gibt es auch eine Null?
+! Sie steckt in der Zehn auf dem letzten Blatt. Deckt die Eins mit der Hand ab und überlegt, was null bedeutet.
+? Wie setze ich die Blätter in der Gruppe ein?
+! Jedes Kind bekommt eine andere Zahl, dann stellen sich alle in der richtigen Reihenfolge auf. Die fertige Reihe kommt an die Wand.

@@ -599,6 +599,8 @@ Half a page is enough. Go through it together on the second-last day, not on the
 ## Before you switch off
 
 Set up the {out-of-office|out-of-office message}, take yourself off the list for meetings and block the first morning back for reading. If your request is refused, ask which week would work instead. For several people wanting the same week, a {work-schedule|work schedule} makes the gap visible.
+
+Approved requests go into the {vacation-tracker|vacation tracker}, which works out the days left.
 --- de
 ## Urlaubstage richtig zählen
 
@@ -626,6 +628,8 @@ Zwölf freie Tage am Stück für sechs Urlaubstage.
 ## Übergabe auf einer halben Seite
 
 Was läuft, was ist der nächste Schritt, wer darf anrufen, was darf die Vertretung allein entscheiden? Geht es am vorletzten Tag gemeinsam durch. Dann stellst du die {out-of-office|Abwesenheitsnotiz} ein. Wollen mehrere dieselbe Woche frei, zeigt der {work-schedule|Dienstplan} die Lücke.
+
+Genehmigte Anträge kommen in den {vacation-tracker|Urlaubsplaner}, der den Resturlaub ausrechnet.
 
 src: § 7 BUrlG: Zeitpunkt und Übertragung | https://www.gesetze-im-internet.de/burlg/__7.html
 src: § 4 BUrlG: Wartezeit | https://www.gesetze-im-internet.de/burlg/__4.html
@@ -1470,6 +1474,8 @@ Allow no gifts to the person themselves, set a sum above which they must ask, an
 
 Write to the person, ask for the original and inform every bank and office that has seen it. As long as the paper is in circulation, others may rely on it. That is why it is worth keeping a list of who has a copy.
 
+For illness and old age you need more than this: a {health-proxy|medical power of attorney} and a {living-will|living will}.
+
 src: GOV.UK: Lasting power of attorney | https://www.gov.uk/power-of-attorney
 --- de
 ## Welche Vollmacht brauchst du?
@@ -1497,6 +1503,8 @@ Untersag Geschäfte der Person mit sich selbst, leg einen Betrag fest, ab dem si
 ## Widerrufen
 
 Schreib der Person, verlang das Original zurück und informiere Banken und Ämter. Solange die Urkunde im Umlauf ist, dürfen andere darauf vertrauen. Vorsorgevollmachten kannst du im Zentralen Vorsorgeregister eintragen lassen, damit Gerichte sie finden.
+
+Für Krankheit und Alter reicht diese Vollmacht nicht. Dafür gibt es die {health-proxy|Vorsorgevollmacht} und die {living-will|Patientenverfügung}.
 
 src: § 1358 BGB: Gegenseitige Vertretung von Ehegatten | https://www.gesetze-im-internet.de/bgb/__1358.html
 src: § 172 BGB: Vollmachtsurkunde | https://www.gesetze-im-internet.de/bgb/__172.html

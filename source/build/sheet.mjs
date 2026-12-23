@@ -27,7 +27,7 @@ export async function toXlsx(sheets, val, { lang, title }) {
     s.cols.forEach((w, i) => { ws.getColumn(i + 1).width = w + 1; });
     s.rows.forEach((r, y) => r.forEach((raw, x) => {
       const c = norm(raw); const cell = ws.getCell(y + 1, x + 1);
-      if (typeof c.v === 'string' && c.v.startsWith('=')) cell.value = { formula: c.v.slice(1), result: val[si][y][x] ?? '' }; else if (c.v !== null && c.v !== undefined) cell.value = c.v;
+      if (typeof c.v === 'string' && c.v.startsWith('=')) cell.value = { formula: c.v.slice(1).replace(/\bMAXIFS\(/g, '_xlfn.MAXIFS('), result: val[si][y][x] ?? '' }; else if (c.v !== null && c.v !== undefined) cell.value = c.v;
       const f = fmt(c.f, lang); if (f) cell.numFmt = f;
       const big = c.s === 'title'; cell.font = { name: 'Arial', size: big ? 18 : c.s === 'url' ? 7 : 10, bold: ['title', 'head', 'total', 'bold'].includes(c.s), color: argb(big ? '3056D3' : c.s === 'head' ? 'FFFFFF' : c.s === 'sub' ? '5E677B' : c.s === 'url' ? '747D91' : '1B2130') };
       if (c.s === 'head') cell.fill = solid('3056D3'); if (c.s === 'total') cell.fill = solid('E2E9FA'); if (c.s === 'in') cell.fill = solid('FFFBE6');
@@ -36,7 +36,7 @@ export async function toXlsx(sheets, val, { lang, title }) {
       if (big) ws.getRow(y + 1).height = 28;
     }));
     (s.cf || []).forEach((c, i) => ws.addConditionalFormatting({ ref: c.ref, rules: [{ type: 'expression', priority: i + 1, stopIfTrue: true, formulae: [c.formula], style: { fill: { type: 'pattern', pattern: 'solid', bgColor: argb(c.color.toUpperCase()) } } }] }));
-    if (s.list) { const [a, b] = s.list.ref.split(':'); const col = a.replace(/\d/g, ''); for (let i = +a.replace(/\D/g, ''); i <= +b.replace(/\D/g, ''); i++) ws.getCell(`${col}${i}`).dataValidation = { type: 'list', allowBlank: true, formulae: [s.list.src] }; }
+    for (const li of [s.list || []].flat()) { const [a, b] = li.ref.split(':'); const col = a.replace(/\d/g, ''); for (let i = +a.replace(/\D/g, ''); i <= +b.replace(/\D/g, ''); i++) ws.getCell(`${col}${i}`).dataValidation = { type: 'list', allowBlank: true, formulae: [li.src] }; }
   });
   return wb.xlsx.writeBuffer();
 }

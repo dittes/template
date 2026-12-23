@@ -482,11 +482,11 @@ Weiter geht es mit {snowflake|Schneeflocken} fürs Fenster, einem {christmas-tre
 | From nine | {coloring-mandala|Mandalas} 3 and 4 | {coloring-flowers|Flowers} |
 | Adults | {coloring-mandala|Mandalas} 5 and 6 | The unicorn portrait |
 
-In December, {coloring-christmas|Christmas} comes first for everybody.
+The seasons have their own sets: {coloring-easter|Easter}, {coloring-halloween|Halloween} and {coloring-christmas|Christmas}. Before school starts, take the {coloring-letters|alphabet} and the {coloring-numbers|numbers 1 to 10}.
 
 ## Printing without disappointment
 
-Each set is a single PDF with four to six pages. To print only one, enter its number under "Pages" in the printer window. For small hands or for cards, choose two pages per sheet. All lines are vector lines, so they stay sharp even when you enlarge a page to poster size in a copy shop.
+Each set is a single PDF, most with four to six pages. The alphabet has one page per letter. To print only one, enter its number under "Pages" in the printer window. For small hands or for cards, choose two pages per sheet. All lines are vector lines, so they stay sharp even when you enlarge a page to poster size in a copy shop.
 
 ## Coloring in class
 
@@ -501,11 +501,11 @@ Teachers can print a set for the whole class. Put a stack on the table for child
 | Ab neun | {coloring-mandala|Mandalas} 3 und 4 | {coloring-flowers|Blumen} |
 | Erwachsene | {coloring-mandala|Mandalas} 5 und 6 | Das Einhorn-Porträt |
 
-Im Dezember ist für alle {coloring-christmas|Weihnachten} zuerst dran.
+Für die Feste gibt es eigene Bilder: {coloring-easter|Ostern}, {coloring-halloween|Halloween} und {coloring-christmas|Weihnachten}. Vor dem Schulstart passen das {coloring-letters|Alphabet} und die {coloring-numbers|Zahlen von 1 bis 10}.
 
 ## Drucken ohne Ärger
 
-Jedes Thema ist ein PDF mit vier bis sechs Seiten. Für ein einzelnes Bild trägst du im Druckfenster unter „Seiten“ seine Nummer ein. Für Karten wählst du zwei Seiten pro Blatt. Alle Linien sind Vektoren und bleiben auch dann scharf, wenn du ein Bild im Copyshop auf Postergröße bringst.
+Jedes Thema ist ein PDF, meist mit vier bis sechs Seiten. Beim Alphabet hat jeder Buchstabe sein Blatt. Für ein einzelnes Bild trägst du im Druckfenster unter „Seiten“ seine Nummer ein. Für Karten wählst du zwei Seiten pro Blatt. Alle Linien sind Vektoren und bleiben auch dann scharf, wenn du ein Bild im Copyshop auf Postergröße bringst.
 
 ## Ausmalen in Kita und Schule
 

@@ -13,6 +13,9 @@ Most paperwork in a small company follows one sale from first contact to money i
 | get paid for work done | {invoice|Invoice} | Consecutive number, date and payment term |
 | confirm that you have been paid | {receipt|Receipt} | Needed above all for cash |
 | chase an unpaid bill | {payment-reminder|Payment reminder} | Friendly first, then firm with a date |
+| bill a small amount | {small-invoice|Simplified invoice} | No customer address needed |
+| cancel or correct an invoice | {credit-note|Credit note} | Refer to the original number |
+| keep track of customers and offers | {crm|CRM sheet} | Every open deal has a next step |
 
 ## Meetings and decisions
 
@@ -35,6 +38,9 @@ Der meiste Papierkram folgt einem Verkauf vom ersten Kontakt bis zum Geldeingang
 | für deine Leistung bezahlt werden | {invoice|Rechnung} | Pflichtangaben stehen in § 14 UStG |
 | eine Barzahlung bestätigen | {receipt|Quittung} | Unterschrift und Betrag in Worten |
 | an eine offene Rechnung erinnern | {payment-reminder|Zahlungserinnerung und Mahnung} | Erst freundlich, dann mit Frist |
+| bis 250 € abrechnen | {small-invoice|Kleinbetragsrechnung} | Ohne Adresse des Kunden |
+| eine Rechnung aufheben oder ändern | {credit-note|Stornorechnung} | Nummer der alten Rechnung nennen |
+| Kunden und Angebote im Blick behalten | {crm|CRM-Tabelle} | Jede offene Chance hat einen nächsten Schritt |
 
 ## Besprechungen und Abläufe
 
@@ -100,6 +106,7 @@ Anschreiben, Lebenslauf, Zeugnisse, alles zusammen in einer PDF-Datei. Die {appl
 | First day | {employment-contract|Employment contract}, {onboarding-plan|onboarding plan} | Rights, duties and who helps with what |
 | Everyday work | {work-schedule|Work schedule}, {timesheet|timesheet}, {vacation-request|leave request} | Who is here and which hours count |
 | Once or twice a year | {performance-review|Performance review} | What went well and what comes next |
+| All year | {vacation-tracker|Vacation tracker} | Days left and who is away at the same time |
 | Something goes wrong | {warning-letter|Written warning} | Facts, expected change, date |
 | Leaving | {resignation-letter|Resignation letter}, {employment-certificate|employment certificate} | Last day, handover and proof of the job |
 | Letting someone go | {termination-letter|Termination letter} | Notice, final pay, return of property |
@@ -122,6 +129,7 @@ src: GOV.UK: Giving notice | https://www.gov.uk/handing-in-your-notice/giving-no
 | Erster Tag | {employment-contract|Arbeitsvertrag}, {onboarding-plan|Einarbeitungsplan} | Rechte, Pflichten und wer wobei hilft |
 | Alltag | {work-schedule|Dienstplan}, {timesheet|Stundenzettel}, {vacation-request|Urlaubsantrag} | Wer da ist und welche Stunden zählen |
 | Ein- bis zweimal im Jahr | {performance-review|Mitarbeitergespräch} | Was gut lief und was als Nächstes kommt |
+| Das ganze Jahr | {vacation-tracker|Urlaubsplaner} | Resturlaub und wer gleichzeitig fehlt |
 | Es läuft etwas schief | {warning-letter|Abmahnung} | Vorfall, Pflicht, Folgen |
 | Abschied | {resignation-letter|Kündigung}, {arbeitszeugnis|Arbeitszeugnis} | Letzter Tag, Übergabe und Beurteilung |
 | Arbeitgeber kündigt | {termination-letter|Kündigungsschreiben} | Frist, Form und Übergabe |
@@ -208,6 +216,8 @@ src: § 355 BGB: Widerrufsrecht | https://www.gesetze-im-internet.de/bgb/__355.h
 | share an idea safely | {nda|NDA} | Who may see what, and for how long |
 | work as a freelancer | {freelance-contract|Freelance contract} | Rounds of changes and who owns the result |
 | let someone act for you | {power-of-attorney|Power of attorney} | Limits and end date |
+| choose who speaks to doctors for you | {health-proxy|Medical power of attorney} | Deputy, witnesses, local rules |
+| decide on treatment in advance | {living-will|Living will} | Situations as well as treatments |
 
 ## When a template is not enough
 
@@ -235,6 +245,8 @@ These are general samples in plain language, and no lawyer has adapted them to y
 | Fotos von Menschen zeigen | {photo-consent|Fotoeinwilligung} | Jede Verwendung einzeln ankreuzen |
 | Vertrauliches teilen | {nda|Geheimhaltungsvereinbarung} | Was geheim ist und wie lange |
 | für jemanden handeln lassen | {power-of-attorney|Vollmacht} | Umfang und Ende |
+| für Krankheit und Alter vorsorgen | {health-proxy|Vorsorgevollmacht} | Gefährliche Eingriffe ausdrücklich nennen |
+| Behandlungen im Voraus festlegen | {living-will|Patientenverfügung} | Situationen und Maßnahmen konkret |
 
 ## Schriftform, Textform, Notar
 
@@ -267,6 +279,9 @@ src: § 2247 BGB: Eigenhändiges Testament | https://www.gesetze-im-internet.de/
 | How much did I drive for work? | {mileage-log|Mileage log} | Every trip |
 | What must I charge? | {hourly-rate-calculator|Hourly rate calculator} | One year |
 | When do I start to earn? | {break-even|Break-even analysis} | One month |
+| What came in and went out this year? | {bookkeeping|Bookkeeping} | Year, every payment |
+| Who has paid the rent? | {rental-tracker|Rental property tracker} | Year, by month |
+| What do tenants owe for shared costs? | {service-charges|Service charge statement} | One year |
 
 Profit and cash are different things. A business can earn well on paper and still be unable to pay the rent, because customers pay late. If you run a business, use the first two together.
 
@@ -293,6 +308,9 @@ src: IRS: What kind of records should I keep? | https://www.irs.gov/businesses/s
 | Wie viel fahre ich beruflich? | {mileage-log|Fahrtenbuch} | Jede Fahrt |
 | Was muss ich verlangen? | {hourly-rate-calculator|Stundensatz-Rechner} | Ein Jahr |
 | Ab wann verdiene ich etwas? | {break-even|Break-even-Analyse} | Ein Monat |
+| Was trage ich in die Steuererklärung ein? | {bookkeeping|EÜR-Vorlage} | Jahr, jede Zahlung |
+| Wer hat die Miete gezahlt? | {rental-tracker|Mieteinnahmen} | Jahr, nach Monaten |
+| Was müssen Mieter nachzahlen? | {service-charges|Nebenkostenabrechnung} | Ein Jahr |
 
 Gewinn und Geld auf dem Konto sind zweierlei. Eine Firma kann auf dem Papier gut verdienen und trotzdem die Miete nicht zahlen, weil Kunden spät überweisen. Selbstständige nutzen GuV und Liquiditätsplan deshalb am besten zusammen.
 
@@ -320,6 +338,7 @@ src: § 241a HGB: Befreiung von der Buchführung | https://www.gesetze-im-intern
 | Plan | Who does what, and when? | {project-plan|Project plan}, {gantt-chart|Gantt chart}, {raci|RACI matrix} |
 | Risks | What could go wrong? | {risk-register|Risk register} |
 | Work | Where do we stand? | {status-report|Status report}, {user-story|user stories} |
+| Results | Are the numbers right? | {kpi-dashboard|KPI dashboard} |
 | Trouble | Why did it happen? | {root-cause-analysis|Root cause analysis}, {fishbone|fishbone diagram} |
 
 ## How much planning is enough?
@@ -342,6 +361,7 @@ For two people and two weeks, a list with names and dates will do. Take the proj
 | Plan | Wer macht was bis wann? | {project-plan|Projektplan}, {gantt-chart|Gantt-Diagramm}, {raci|RACI-Matrix} |
 | Risiken | Was kann schiefgehen? | {risk-register|Risikobewertung} |
 | Umsetzung | Wo stehen wir? | {status-report|Statusbericht}, {user-story|User Storys} |
+| Ergebnis | Stimmen die Zahlen? | {kpi-dashboard|KPI-Dashboard} |
 | Probleme | Wie kam es dazu? | {root-cause-analysis|Ursachenanalyse}, {fishbone|Fischgrätendiagramm} |
 
 ## Wie viel Planung ist genug?

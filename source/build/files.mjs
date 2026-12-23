@@ -5,12 +5,14 @@ import puppeteer from 'puppeteer-core';
 import { Packer } from 'docx';
 import { parse, toPages } from '../src/blocks.mjs';
 import { buildDocx } from '../src/docx.mjs';
-import { SHEETS } from '../content/sheets.mjs';
+import { SHEETS as BASE } from '../content/sheets.mjs';
+import { MORE } from '../content/sheets-office.mjs';
 import { SLIDES } from '../content/slides.mjs';
 import { PRINTS, MONTHS, holidays } from '../content/prints.mjs';
 import { address, compute, toXlsx, toTable } from './sheet.mjs';
 import { toPptx, toSlideHtml } from './slide.mjs';
 
+const SHEETS = { ...BASE, ...MORE };
 const CHROME = process.env.CHROME || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome';
 const css = fs.readFileSync(new URL('../src/paper.css', import.meta.url), 'utf8');
 const MM = 96 / 25.4; const SIZE = { a4: { w: 210, h: 297 }, letter: { w: 215.9, h: 279.4 } };

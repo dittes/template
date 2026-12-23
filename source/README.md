@@ -18,7 +18,8 @@ npm run serve        # http://localhost:4173
 | --- | --- |
 | `content/docs/*.txt` | All templates: texts in English and German, and the body of letters and forms |
 | `content/guides/*.txt` | Longer guides for topic pages, file types and single templates, with sources |
-| `content/sheets.mjs` | Spreadsheets with formulas |
+| `content/sheets.mjs`, `content/sheets-office.mjs` | Spreadsheets with formulas |
+| `content/coloring.mjs`, `content/coloring-more.mjs` | Coloring pages |
 | `content/slides.mjs` | Presentations |
 | `content/prints.mjs` | Printables, drawn in millimetres |
 | `src/i18n.mjs` | Topics, menu, home page, guide, imprint, privacy |

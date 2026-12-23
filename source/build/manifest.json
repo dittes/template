@@ -605,6 +605,88 @@
    "h": 621
   }
  },
+ "bookkeeping.de": {
+  "files": [
+   {
+    "name": "euer-vorlage-excel.xlsx",
+    "kind": "xlsx",
+    "note": 4,
+    "size": 52144
+   }
+  ],
+  "pics": [
+   {
+    "name": "euer-vorlage-excel-1.webp",
+    "w": 1400,
+    "h": 848,
+    "title": "Übersicht"
+   },
+   {
+    "name": "euer-vorlage-excel-2.webp",
+    "w": 1400,
+    "h": 444,
+    "title": "Buchungen"
+   },
+   {
+    "name": "euer-vorlage-excel-3.webp",
+    "w": 1060,
+    "h": 285,
+    "title": "Anlagen"
+   },
+   {
+    "name": "euer-vorlage-excel-4.webp",
+    "w": 961,
+    "h": 691,
+    "title": "Kategorien"
+   }
+  ],
+  "thumb": {
+   "name": "euer-vorlage-excel.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "bookkeeping.en": {
+  "files": [
+   {
+    "name": "bookkeeping-template.xlsx",
+    "kind": "xlsx",
+    "note": 4,
+    "size": 51526
+   }
+  ],
+  "pics": [
+   {
+    "name": "bookkeeping-template-1.webp",
+    "w": 1400,
+    "h": 848,
+    "title": "Overview"
+   },
+   {
+    "name": "bookkeeping-template-2.webp",
+    "w": 1400,
+    "h": 444,
+    "title": "Journal"
+   },
+   {
+    "name": "bookkeeping-template-3.webp",
+    "w": 1060,
+    "h": 268,
+    "title": "Assets"
+   },
+   {
+    "name": "bookkeeping-template-4.webp",
+    "w": 961,
+    "h": 691,
+    "title": "Categories"
+   }
+  ],
+  "thumb": {
+   "name": "bookkeeping-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
  "bookmark.de": {
   "files": [
    {
@@ -2255,6 +2337,86 @@
    "h": 621
   }
  },
+ "coloring-easter.de": {
+  "files": [
+   {
+    "name": "ostern-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 203260
+   }
+  ],
+  "pics": [
+   {
+    "name": "ostern-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "ostern-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "ostern-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "ostern-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "ostern-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-easter.en": {
+  "files": [
+   {
+    "name": "easter-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 197943
+   },
+   {
+    "name": "easter-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 203260
+   }
+  ],
+  "pics": [
+   {
+    "name": "easter-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "easter-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "easter-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "easter-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "easter-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
  "coloring-flowers.de": {
   "files": [
    {
@@ -2331,6 +2493,391 @@
   ],
   "thumb": {
    "name": "flower-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-halloween.de": {
+  "files": [
+   {
+    "name": "halloween-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 155914
+   }
+  ],
+  "pics": [
+   {
+    "name": "halloween-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "halloween-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "halloween-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "halloween-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "halloween-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-halloween.en": {
+  "files": [
+   {
+    "name": "halloween-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 154795
+   },
+   {
+    "name": "halloween-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 155914
+   }
+  ],
+  "pics": [
+   {
+    "name": "halloween-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "halloween-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "halloween-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "halloween-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "halloween-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-letters.de": {
+  "files": [
+   {
+    "name": "buchstaben-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 1434975
+   }
+  ],
+  "pics": [
+   {
+    "name": "buchstaben-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-5.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-6.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-7.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-8.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-9.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-10.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-11.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-12.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-13.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-14.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-15.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-16.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-17.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-18.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-19.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-20.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-21.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-22.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-23.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-24.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-25.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-26.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "buchstaben-ausmalbilder-27.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "buchstaben-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-letters.en": {
+  "files": [
+   {
+    "name": "alphabet-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 1354445
+   },
+   {
+    "name": "alphabet-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 1355939
+   }
+  ],
+  "pics": [
+   {
+    "name": "alphabet-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-5.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-6.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-7.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-8.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-9.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-10.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-11.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-12.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-13.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-14.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-15.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-16.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-17.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-18.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-19.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-20.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-21.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-22.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-23.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-24.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-25.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "alphabet-coloring-pages-26.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "alphabet-coloring-pages.webp",
    "w": 480,
    "h": 621
   }
@@ -2431,6 +2978,146 @@
   ],
   "thumb": {
    "name": "mandala-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-numbers.de": {
+  "files": [
+   {
+    "name": "zahlen-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 380458
+   }
+  ],
+  "pics": [
+   {
+    "name": "zahlen-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-5.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-6.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-7.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-8.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-9.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "zahlen-ausmalbilder-10.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "zahlen-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-numbers.en": {
+  "files": [
+   {
+    "name": "number-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 372056
+   },
+   {
+    "name": "number-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 372450
+   }
+  ],
+  "pics": [
+   {
+    "name": "number-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-5.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-6.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-7.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-8.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-9.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "number-coloring-pages-10.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "number-coloring-pages.webp",
    "w": 480,
    "h": 621
   }
@@ -3017,6 +3704,128 @@
    "name": "cover-letter-template.webp",
    "w": 480,
    "h": 621
+  }
+ },
+ "credit-note.de": {
+  "files": [
+   {
+    "name": "stornorechnung-vorlage.docx",
+    "kind": "docx",
+    "size": 12089
+   },
+   {
+    "name": "stornorechnung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 90127
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "stornorechnung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "credit-note.en": {
+  "files": [
+   {
+    "name": "credit-note-template.docx",
+    "kind": "docx",
+    "size": 11962
+   },
+   {
+    "name": "credit-note-template.pdf",
+    "kind": "pdf",
+    "size": 87485
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "credit-note-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "crm.de": {
+  "files": [
+   {
+    "name": "crm-vorlage-excel.xlsx",
+    "kind": "xlsx",
+    "note": 4,
+    "size": 41133
+   }
+  ],
+  "pics": [
+   {
+    "name": "crm-vorlage-excel-1.webp",
+    "w": 779,
+    "h": 411,
+    "title": "Übersicht"
+   },
+   {
+    "name": "crm-vorlage-excel-2.webp",
+    "w": 1391,
+    "h": 405,
+    "title": "Chancen"
+   },
+   {
+    "name": "crm-vorlage-excel-3.webp",
+    "w": 1193,
+    "h": 360,
+    "title": "Kontakte"
+   },
+   {
+    "name": "crm-vorlage-excel-4.webp",
+    "w": 927,
+    "h": 359,
+    "title": "Aktivitäten"
+   }
+  ],
+  "thumb": {
+   "name": "crm-vorlage-excel.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "crm.en": {
+  "files": [
+   {
+    "name": "crm-template.xlsx",
+    "kind": "xlsx",
+    "note": 4,
+    "size": 40804
+   }
+  ],
+  "pics": [
+   {
+    "name": "crm-template-1.webp",
+    "w": 779,
+    "h": 411,
+    "title": "Overview"
+   },
+   {
+    "name": "crm-template-2.webp",
+    "w": 1391,
+    "h": 405,
+    "title": "Deals"
+   },
+   {
+    "name": "crm-template-3.webp",
+    "w": 1193,
+    "h": 360,
+    "title": "Contacts"
+   },
+   {
+    "name": "crm-template-4.webp",
+    "w": 927,
+    "h": 359,
+    "title": "Activities"
+   }
+  ],
+  "thumb": {
+   "name": "crm-template.webp",
+   "w": 640,
+   "h": 461
   }
  },
  "crown.de": {
@@ -4813,6 +5622,46 @@
    "h": 679
   }
  },
+ "health-proxy.de": {
+  "files": [
+   {
+    "name": "vorsorgevollmacht-vorlage.docx",
+    "kind": "docx",
+    "size": 13300
+   },
+   {
+    "name": "vorsorgevollmacht-vorlage.pdf",
+    "kind": "pdf",
+    "size": 144394
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "vorsorgevollmacht-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "health-proxy.en": {
+  "files": [
+   {
+    "name": "medical-power-of-attorney-template.docx",
+    "kind": "docx",
+    "size": 12422
+   },
+   {
+    "name": "medical-power-of-attorney-template.pdf",
+    "kind": "pdf",
+    "size": 118124
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "medical-power-of-attorney-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
  "heart.de": {
   "files": [
    {
@@ -5331,6 +6180,64 @@
    "name": "job-offer-letter-template.webp",
    "w": 480,
    "h": 621
+  }
+ },
+ "kpi-dashboard.de": {
+  "files": [
+   {
+    "name": "kpi-dashboard-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 2,
+    "size": 14073
+   }
+  ],
+  "pics": [
+   {
+    "name": "kpi-dashboard-vorlage-1.webp",
+    "w": 1280,
+    "h": 364,
+    "title": "Dashboard"
+   },
+   {
+    "name": "kpi-dashboard-vorlage-2.webp",
+    "w": 1400,
+    "h": 321,
+    "title": "Daten"
+   }
+  ],
+  "thumb": {
+   "name": "kpi-dashboard-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "kpi-dashboard.en": {
+  "files": [
+   {
+    "name": "kpi-dashboard-template.xlsx",
+    "kind": "xlsx",
+    "note": 2,
+    "size": 13940
+   }
+  ],
+  "pics": [
+   {
+    "name": "kpi-dashboard-template-1.webp",
+    "w": 1280,
+    "h": 364,
+    "title": "Dashboard"
+   },
+   {
+    "name": "kpi-dashboard-template-2.webp",
+    "w": 1400,
+    "h": 322,
+    "title": "Data"
+   }
+  ],
+  "thumb": {
+   "name": "kpi-dashboard-template.webp",
+   "w": 640,
+   "h": 461
   }
  },
  "lab-report.de": {
@@ -6026,6 +6933,46 @@
   ],
   "thumb": {
    "name": "lined-paper-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "living-will.de": {
+  "files": [
+   {
+    "name": "patientenverfuegung-vorlage.docx",
+    "kind": "docx",
+    "size": 13176
+   },
+   {
+    "name": "patientenverfuegung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 133022
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "patientenverfuegung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "living-will.en": {
+  "files": [
+   {
+    "name": "living-will-template.docx",
+    "kind": "docx",
+    "size": 12741
+   },
+   {
+    "name": "living-will-template.pdf",
+    "kind": "pdf",
+    "size": 123924
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "living-will-template.webp",
    "w": 480,
    "h": 621
   }
@@ -8576,6 +9523,76 @@
    "h": 621
   }
  },
+ "rental-tracker.de": {
+  "files": [
+   {
+    "name": "mieteinnahmen-vorlage-excel.xlsx",
+    "kind": "xlsx",
+    "note": 3,
+    "size": 18490
+   }
+  ],
+  "pics": [
+   {
+    "name": "mieteinnahmen-vorlage-excel-1.webp",
+    "w": 786,
+    "h": 771,
+    "title": "Übersicht"
+   },
+   {
+    "name": "mieteinnahmen-vorlage-excel-2.webp",
+    "w": 1400,
+    "h": 330,
+    "title": "Mieten"
+   },
+   {
+    "name": "mieteinnahmen-vorlage-excel-3.webp",
+    "w": 1077,
+    "h": 360,
+    "title": "Ausgaben"
+   }
+  ],
+  "thumb": {
+   "name": "mieteinnahmen-vorlage-excel.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "rental-tracker.en": {
+  "files": [
+   {
+    "name": "rental-property-tracker-template.xlsx",
+    "kind": "xlsx",
+    "note": 3,
+    "size": 18306
+   }
+  ],
+  "pics": [
+   {
+    "name": "rental-property-tracker-template-1.webp",
+    "w": 786,
+    "h": 771,
+    "title": "Overview"
+   },
+   {
+    "name": "rental-property-tracker-template-2.webp",
+    "w": 1400,
+    "h": 330,
+    "title": "Rent"
+   },
+   {
+    "name": "rental-property-tracker-template-3.webp",
+    "w": 1077,
+    "h": 360,
+    "title": "Expenses"
+   }
+  ],
+  "thumb": {
+   "name": "rental-property-tracker-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
  "repair-request.de": {
   "files": [
    {
@@ -9276,6 +10293,76 @@
    "h": 360
   }
  },
+ "service-charges.de": {
+  "files": [
+   {
+    "name": "nebenkostenabrechnung-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 3,
+    "size": 13345
+   }
+  ],
+  "pics": [
+   {
+    "name": "nebenkostenabrechnung-vorlage-1.webp",
+    "w": 1099,
+    "h": 759,
+    "title": "Abrechnung"
+   },
+   {
+    "name": "nebenkostenabrechnung-vorlage-2.webp",
+    "w": 776,
+    "h": 576,
+    "title": "Kosten"
+   },
+   {
+    "name": "nebenkostenabrechnung-vorlage-3.webp",
+    "w": 1078,
+    "h": 320,
+    "title": "Mietparteien"
+   }
+  ],
+  "thumb": {
+   "name": "nebenkostenabrechnung-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "service-charges.en": {
+  "files": [
+   {
+    "name": "service-charge-statement-template.xlsx",
+    "kind": "xlsx",
+    "note": 3,
+    "size": 13106
+   }
+  ],
+  "pics": [
+   {
+    "name": "service-charge-statement-template-1.webp",
+    "w": 1099,
+    "h": 759,
+    "title": "Statement"
+   },
+   {
+    "name": "service-charge-statement-template-2.webp",
+    "w": 776,
+    "h": 576,
+    "title": "Costs"
+   },
+   {
+    "name": "service-charge-statement-template-3.webp",
+    "w": 1078,
+    "h": 320,
+    "title": "Tenants"
+   }
+  ],
+  "thumb": {
+   "name": "service-charge-statement-template.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
  "shopping-list.de": {
   "files": [
    {
@@ -9332,6 +10419,46 @@
   ],
   "thumb": {
    "name": "shopping-list-template.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "small-invoice.de": {
+  "files": [
+   {
+    "name": "kleinbetragsrechnung-vorlage.docx",
+    "kind": "docx",
+    "size": 11813
+   },
+   {
+    "name": "kleinbetragsrechnung-vorlage.pdf",
+    "kind": "pdf",
+    "size": 86449
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "kleinbetragsrechnung-vorlage.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "small-invoice.en": {
+  "files": [
+   {
+    "name": "simplified-invoice-template.docx",
+    "kind": "docx",
+    "size": 11770
+   },
+   {
+    "name": "simplified-invoice-template.pdf",
+    "kind": "pdf",
+    "size": 84780
+   }
+  ],
+  "pics": [],
+  "thumb": {
+   "name": "simplified-invoice-template.webp",
    "w": 480,
    "h": 621
   }
@@ -10520,6 +11647,88 @@
    "name": "leave-request-form-template.webp",
    "w": 480,
    "h": 621
+  }
+ },
+ "vacation-tracker.de": {
+  "files": [
+   {
+    "name": "urlaubsplaner-excel-vorlage.xlsx",
+    "kind": "xlsx",
+    "note": 4,
+    "size": 77680
+   }
+  ],
+  "pics": [
+   {
+    "name": "urlaubsplaner-excel-vorlage-1.webp",
+    "w": 1160,
+    "h": 421,
+    "title": "Team"
+   },
+   {
+    "name": "urlaubsplaner-excel-vorlage-2.webp",
+    "w": 1008,
+    "h": 405,
+    "title": "Abwesenheiten"
+   },
+   {
+    "name": "urlaubsplaner-excel-vorlage-3.webp",
+    "w": 1400,
+    "h": 357,
+    "title": "Kalender"
+   },
+   {
+    "name": "urlaubsplaner-excel-vorlage-4.webp",
+    "w": 650,
+    "h": 513,
+    "title": "Feiertage"
+   }
+  ],
+  "thumb": {
+   "name": "urlaubsplaner-excel-vorlage.webp",
+   "w": 640,
+   "h": 461
+  }
+ },
+ "vacation-tracker.en": {
+  "files": [
+   {
+    "name": "vacation-tracker-template.xlsx",
+    "kind": "xlsx",
+    "note": 4,
+    "size": 77754
+   }
+  ],
+  "pics": [
+   {
+    "name": "vacation-tracker-template-1.webp",
+    "w": 1160,
+    "h": 421,
+    "title": "Team"
+   },
+   {
+    "name": "vacation-tracker-template-2.webp",
+    "w": 1008,
+    "h": 405,
+    "title": "Absences"
+   },
+   {
+    "name": "vacation-tracker-template-3.webp",
+    "w": 1400,
+    "h": 357,
+    "title": "Calendar"
+   },
+   {
+    "name": "vacation-tracker-template-4.webp",
+    "w": 650,
+    "h": 516,
+    "title": "Holidays"
+   }
+  ],
+  "thumb": {
+   "name": "vacation-tracker-template.webp",
+   "w": 640,
+   "h": 461
   }
  },
  "venn-diagram.de": {

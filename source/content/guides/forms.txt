@@ -639,6 +639,8 @@ The amount in the sheet is a claim, not tax advice. Your employer or tax office 
 
 Parking, trains and hotels go into the {expense-report|expense report}. Self-employed people can carry the business share over to the {profit-loss|profit and loss statement}.
 
+The yearly total goes into your {bookkeeping|bookkeeping}.
+
 src: IRS: Standard mileage rates | https://www.irs.gov/tax-professionals/standard-mileage-rates
 src: IRS Publication 463: Travel, gift and car expenses | https://www.irs.gov/publications/p463
 src: GOV.UK: Business travel mileage, rules for tax | https://www.gov.uk/expenses-and-benefits-business-travel-mileage/rules-for-tax
@@ -669,6 +671,8 @@ Der Bundesfinanzhof hat 2005 entschieden, dass eine Computerdatei, die sich nach
 Führ diese Tabelle drei Monate zur Probe. Liegt der private Anteil niedrig und war der Wagen günstig, kann das Fahrtenbuch besser sein als die Ein-Prozent-Regel. Rechne es mit deiner Steuerberatung durch. Wechseln kannst du beim selben Fahrzeug normalerweise nur zum Jahresbeginn.
 
 Parken, Bahn und Hotel gehören in die {expense-report|Reisekostenabrechnung}. Selbstständige übernehmen den Betrag in die {profit-loss|Gewinn- und Verlustrechnung}.
+
+Die Jahressumme übernimmst du in die {bookkeeping|EÜR-Vorlage}.
 
 src: BFH, Urteil vom 16.11.2005, VI R 64/04 | https://lexetius.com/2005,3467
 === hourly-rate-calculator

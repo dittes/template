@@ -1,0 +1,520 @@
+=== living-will
+cat: contracts
+pop: 91
+style: plain
+--- en
+slug: living-will-template
+title: Living Will Template (Advance Directive)
+kw: advance directive form, advance decision, living will form free, healthcare directive, end of life wishes, medical directive, refuse treatment form
+desc: Free living will template for Word and PDF: which treatments you accept or refuse, in which situations, with values, witnesses and yearly check.
+intro: Write down which treatment you want if you can no longer say so yourself. The form goes through the situations and treatments that doctors ask about, and leaves room for your own words.
+tips:
+- Talk to your doctor before you tick anything. Ten minutes prevent contradictions.
+- Name situations and treatments. "No machines" is too vague to act on.
+- Many places have their own form or witness rules. Check them before you sign.
+- Give copies to your family, your doctor and the person who speaks for you.
+faq:
+? Is this document legally binding?
+! It depends on where you live. In England and Wales, refusing life-sustaining treatment must be in writing, signed and witnessed, and must say that it applies even if your life is at risk. US states have different rules and often their own forms.
+? Does a living will name someone to decide for me?
+! No. For that you need a medical power of attorney. The two work best together, because no document covers every case.
+? Can I change my mind?
+! At any time. Destroy old copies, tell everyone who has one and sign the new version with a date.
+doc:
+# Living Will
+
+I, **[Your name]**, born on [Your date of birth], living at [Your address], make this declaration of my own free will. It applies if I can no longer make or express decisions about my treatment.
+
+## 1. What matters to me
+What makes life worth living for me, what I fear, my faith, experiences with illness in my family:
+[My values]
+
+## 2. When this applies
+[ ] I am dying from an illness that cannot be cured, even if the time of death is not yet certain.
+[ ] I have permanently lost consciousness and two doctors do not expect me to wake up.
+[ ] I have an advanced brain disease, such as dementia, and can no longer eat or drink even with help.
+[ ] Other: [Other situation]
+
+## 3. Treatments in these situations
+| Treatment | I want it | I refuse it |
+|=|8|3|3|
+| Resuscitation of heart and breathing (CPR) | ☐ | ☐ |
+| Breathing machine | ☐ | ☐ |
+| Artificial food and fluids by tube or drip | ☐ | ☐ |
+| Dialysis | ☐ | ☐ |
+| Antibiotics to prolong life | ☐ | ☐ |
+| Blood and blood products | ☐ | ☐ |
+| Transfer to intensive care | ☐ | ☐ |
+
+[ ] **My refusals apply even if my life is at risk or shortened as a result.**
+
+## 4. Always
+I want relief from pain, breathlessness and fear, and care for my mouth and body.
+[ ] I accept strong medicine that makes me drowsy or might shorten my life.
+[ ] If possible, I want to be cared for at: [Place of care]
+[ ] I would like support from: [Support]
+
+## 5. Organ donation
+[ ] I agree. Treatment needed for donation may continue for a short time.
+[ ] I do not agree.
+[ ] My decision is recorded here: [Organ register]
+
+## 6. People
+Please speak with [Contact person], phone [Contact phone].
+I have signed a medical power of attorney: ☐ yes, for [Healthcare agent] ☐ no
+
+I have thought about this carefully and know that I can change or withdraw it at any time.
+
+sign: Place, date | [Your name]
+
+**Witness.** The person above signed in my presence and appeared to understand the document.
+
+sign: Witness 1: name, address | Witness 2: name, address
+
+**Checked and still valid**
+| Date | Signature |
+|=|3|6|
+| | |
+| | |
+--- de
+slug: patientenverfuegung-vorlage
+title: Patientenverfügung Vorlage
+kw: Patientenverfügung Muster, Patientenverfügung Formular kostenlos, Patientenverfügung zum Ausdrucken, Patientenverfügung Word, Vorsorge Dokumente, lebenserhaltende Maßnahmen
+desc: Kostenlose Patientenverfügung für Word und PDF: Situationen, Behandlungen, Schmerzlinderung, Organspende, Wertvorstellungen und Bestätigung.
+intro: Leg fest, welche Behandlung du willst, wenn du es selbst nicht mehr sagen kannst. Das Formular führt durch die Situationen und Maßnahmen, nach denen Ärztinnen und Ärzte fragen, und lässt Platz für deine eigenen Worte.
+tips:
+- Sprich vor dem Ankreuzen mit deiner Hausärztin oder deinem Hausarzt. Zehn Minuten verhindern Widersprüche.
+- Nenne Situationen und Maßnahmen. Sätze wie „Ich will nicht an Schläuchen hängen“ sind zu ungenau.
+- Beschreib deine Werte in eigenen Worten. Sie helfen, wenn etwas eintritt, woran niemand gedacht hat.
+- Gib Kopien an Vertrauensperson und Praxis und trag einen Hinweis im Portemonnaie.
+faq:
+? Muss eine Patientenverfügung beglaubigt werden?
+! Nein. Sie muss schriftlich vorliegen, du musst volljährig und einwilligungsfähig sein und unterschreiben (§ 1827 BGB). Widerrufen kannst du sie jederzeit, auch mündlich.
+? Reicht das ohne Vorsorgevollmacht?
+! Besser sind beide zusammen. Die Patientenverfügung sagt, was geschehen soll. Die Vollmacht nennt die Person, die das durchsetzt.
+? Muss ich sie regelmäßig erneuern?
+! Vorgeschrieben ist das nicht. Eine neue Unterschrift alle zwei bis drei Jahre zeigt aber, dass alles noch deinem Willen entspricht.
+doc:
+# Patientenverfügung
+
+Ich, **[Dein Name]**, geboren am [Dein Geburtsdatum], wohnhaft [Deine Adresse], bestimme für den Fall, dass ich meinen Willen nicht mehr bilden oder verständlich äußern kann:
+
+## 1. Was mir wichtig ist
+Was mein Leben lebenswert macht, wovor ich Angst habe, mein Glaube, Erfahrungen mit Krankheit in der Familie:
+[Meine Werte]
+
+## 2. Wann diese Verfügung gilt
+[ ] Ich befinde mich aller Wahrscheinlichkeit nach unabwendbar im unmittelbaren Sterbeprozess.
+[ ] Ich habe eine unheilbare, tödlich verlaufende Krankheit im Endstadium, auch wenn der Todeszeitpunkt noch nicht absehbar ist.
+[ ] Ich habe durch eine Gehirnschädigung nach Einschätzung von zwei erfahrenen Ärztinnen oder Ärzten die Fähigkeit, Einsichten zu gewinnen und Entscheidungen zu treffen, aller Wahrscheinlichkeit nach für immer verloren.
+[ ] Ich kann bei weit fortgeschrittener Demenz auch mit Hilfe nicht mehr essen und trinken.
+[ ] Andere Situation: [Andere Situation]
+
+## 3. Behandlungen in diesen Situationen
+| Maßnahme | Ich wünsche sie | Ich lehne sie ab |
+|=|8|3|3|
+| Wiederbelebung von Herz und Atmung | ☐ | ☐ |
+| Künstliche Beatmung | ☐ | ☐ |
+| Künstliche Ernährung | ☐ | ☐ |
+| Künstliche Flüssigkeitszufuhr | ☐ | ☐ |
+| Dialyse | ☐ | ☐ |
+| Antibiotika zur Lebensverlängerung | ☐ | ☐ |
+| Blut und Blutbestandteile | ☐ | ☐ |
+| Verlegung auf die Intensivstation | ☐ | ☐ |
+
+[ ] **Meine Ablehnung gilt auch dann, wenn ich dadurch früher sterbe.**
+
+## 4. In jedem Fall
+Ich wünsche Linderung von Schmerzen, Atemnot, Angst und Durst sowie gute Mund- und Körperpflege.
+[ ] Ich nehme in Kauf, dass starke Mittel mein Bewusstsein dämpfen oder mein Leben ungewollt verkürzen.
+[ ] Wenn möglich, möchte ich betreut werden: [Ort der Betreuung]
+[ ] Ich wünsche Beistand durch: [Beistand]
+
+## 5. Organspende
+[ ] Ich stimme zu. Dafür nötige Maßnahmen dürfen für kurze Zeit auch dann erfolgen, wenn ich sie oben ablehne.
+[ ] Ich stimme nicht zu.
+[ ] Meine Entscheidung steht hier: [Organspendeausweis oder Register]
+
+## 6. Verbindlichkeit und Vertrauensperson
+Mein hier festgelegter Wille soll befolgt werden. Tritt eine Situation ein, die hier nicht geregelt ist, soll mein mutmaßlicher Wille anhand von Abschnitt 1 ermittelt werden.
+Bitte sprecht mit [Vertrauensperson], Telefon [Telefon Vertrauensperson].
+Eine Vorsorgevollmacht habe ich erteilt: ☐ ja, an [Bevollmächtigte Person] ☐ nein
+
+Mir ist bewusst, dass ich diese Verfügung jederzeit ändern oder widerrufen kann. Ich habe sie ohne Druck von außen verfasst.
+
+sign: Ort, Datum | [Dein Name]
+
+**Ärztliche Beratung (freiwillig).** Ich habe mit der oben genannten Person gesprochen. Sie war aus meiner Sicht einwilligungsfähig.
+
+sign: Datum | Unterschrift, Stempel
+
+**Geprüft und weiterhin gültig**
+| Datum | Unterschrift |
+|=|3|6|
+| | |
+| | |
+=== health-proxy
+cat: contracts
+pop: 90
+style: plain
+--- en
+slug: medical-power-of-attorney-template
+title: Medical Power of Attorney Template
+kw: healthcare proxy form, health care power of attorney, durable power of attorney for healthcare, medical proxy, health care agent form, healthcare surrogate
+desc: Free medical power of attorney template for Word and PDF: name a health care agent and a deputy, set limits, with witness and notary section.
+intro: Choose the person who speaks with doctors when you cannot. The form names an agent and a deputy, lists what they may decide and what you want to keep out.
+tips:
+- Ask the person first, and tell them what you would want in a serious illness.
+- Name a deputy. Accidents often involve two people from the same family.
+- Your state or country may require two witnesses, a notary or its own form.
+- Agents should not sign as witnesses.
+faq:
+? What is the difference from a normal power of attorney?
+! This one covers health and care only. Money, contracts and property need a separate financial power of attorney.
+? When does it start?
+! When a doctor finds that you cannot make the decision yourself. As long as you can, you decide, whatever the document says.
+? Do I need a living will as well?
+! It helps a lot. The agent then knows what you want and does not have to guess.
+doc:
+# Medical Power of Attorney
+
+I, **[Your name]**, born on [Your date of birth], living at [Your address], appoint as my health care agent:
+
+| | Agent | Deputy, if the agent is not available |
+|=|2|4|4|
+| Name | [Agent] | [Deputy] |
+| Address | [Agent address] | [Deputy address] |
+| Phone | [Agent phone] | [Deputy phone] |
+| Email | [Agent email] | [Deputy email] |
+| Relationship | [Agent relationship] | [Deputy relationship] |
+
+## 1. When it applies
+My agent may act when my doctor has found that I cannot make or communicate a decision about my care. It remains valid if I become permanently unable to decide.
+
+## 2. What my agent may do
+[ ] Talk to doctors and nurses and read my medical records
+[ ] Agree to, refuse or stop examinations and treatments
+[ ] **Refuse or stop life-sustaining treatment, even if I may die as a result**
+[ ] Choose hospital, care home, hospice or care at home and sign the contracts for it
+[ ] Decide who may visit me
+[ ] Decide about organ donation if I have not done so
+
+## 3. Limits and wishes
+What my agent may not decide, who should be asked, my faith: [Limits]
+I have written a living will: ☐ yes, dated [Living will date] ☐ no
+My agent must follow it. Where it is silent, my agent decides as I would have decided.
+
+## 4. Privacy
+I release my doctors, hospitals and insurers from confidentiality towards my agent.
+
+## 5. End
+I can withdraw this document at any time. It replaces earlier ones. My agent may not pass the power on to anybody else.
+
+sign: Place, date | [Your name]
+
+## 6. Witnesses
+The person signed in our presence, of their own free will. Neither of us is the agent or the deputy.
+
+sign: Witness 1: name, address | Witness 2: name, address
+
+**Accepted by the agent**
+
+sign: Place, date | [Agent]
+
+**Notary, if required**
+[Notary]
+--- de
+slug: vorsorgevollmacht-vorlage
+title: Vorsorgevollmacht Vorlage
+kw: Vorsorgevollmacht Muster, Vorsorgevollmacht Formular kostenlos, Generalvollmacht, Betreuungsverfügung, Vollmacht Gesundheit, Vorsorgevollmacht Word, Vollmacht für Angehörige
+desc: Kostenlose Vorsorgevollmacht für Word und PDF: Gesundheit, Wohnen, Behörden, Vermögen, Ersatzperson und Betreuungsverfügung zum Ankreuzen.
+intro: Bestimme, wer für dich handelt, wenn du es selbst nicht mehr kannst. Du kreuzt an, was die Person regeln darf: Gesundheit, Wohnung, Behörden, Geld. Eine Ersatzperson und die Betreuungsverfügung sind dabei.
+tips:
+- Gib eine solche Vollmacht nur jemandem, dem du ohne Einschränkung vertraust. Sie gilt gegenüber anderen sofort.
+- Kreuze jede Zeile an, mit Ja oder Nein. Lücken laden zu Zweifeln ein.
+- Geh für Konto und Depot zusätzlich zu deiner Bank. Viele Banken verlangen ihr eigenes Formular.
+- Für Grundstücke und Firmen brauchst du einen Notar.
+- Lass die Vollmacht im Zentralen Vorsorgeregister eintragen, damit Gerichte sie finden.
+faq:
+? Können Eheleute nicht ohnehin füreinander entscheiden?
+! Nur im Notfall, nur zu Gesundheitsfragen und höchstens sechs Monate lang (§ 1358 BGB). Konto, Wohnung und Verträge sind nicht dabei.
+? Muss die Vollmacht notariell sein?
+! Meist genügt Schriftform. Notariell beurkundet oder beglaubigt muss sie zum Beispiel sein, wenn es um Immobilien geht. Bei größerem Vermögen ist Beratung immer sinnvoll.
+? Warum stehen gefährliche Eingriffe so ausführlich da?
+! Weil das Gesetz es verlangt. Entscheidungen über lebensgefährliche Eingriffe, über den Verzicht darauf und über freiheitsentziehende Maßnahmen gelten nur, wenn sie ausdrücklich in der Vollmacht genannt sind (§ 1820 Abs. 2 BGB).
+doc:
+# Vorsorgevollmacht
+
+Ich, **[Dein Name]**, geboren am [Dein Geburtsdatum], wohnhaft [Deine Adresse], bevollmächtige:
+
+| | Bevollmächtigte Person | Ersatz, falls die Person ausfällt |
+|=|2|4|4|
+| Name | [Bevollmächtigte Person] | [Ersatzperson] |
+| Geburtsdatum | [Geburtsdatum Person] | [Geburtsdatum Ersatz] |
+| Anschrift | [Anschrift Person] | [Anschrift Ersatz] |
+| Telefon | [Telefon Person] | [Telefon Ersatz] |
+
+Die Vollmacht gilt, solange die Person das Original vorlegen kann. Sie soll eine rechtliche Betreuung vermeiden und bleibt in Kraft, wenn ich geschäftsunfähig werde.
+
+## 1. Gesundheit und Pflege
+| Die Person darf | Ja | Nein |
+|=|10|1|1|
+| in allen Fragen der Gesundheit und Pflege entscheiden und meine Patientenverfügung durchsetzen | ☐ | ☐ |
+| in Untersuchungen, Behandlungen und Eingriffe einwilligen, sie ablehnen oder die Einwilligung widerrufen, **auch wenn ich dadurch sterben oder einen schweren und länger dauernden gesundheitlichen Schaden erleiden könnte** (§ 1829 Abs. 1 und 2 BGB) | ☐ | ☐ |
+| Krankenunterlagen einsehen und mit allen Behandelnden sprechen; ich entbinde sie von der Schweigepflicht | ☐ | ☐ |
+| über meine Unterbringung mit freiheitsentziehender Wirkung entscheiden (§ 1831 Abs. 1 BGB) | ☐ | ☐ |
+| über freiheitsentziehende Maßnahmen wie Bettgitter oder Medikamente in einer Einrichtung entscheiden (§ 1831 Abs. 4 BGB) | ☐ | ☐ |
+| über ärztliche Zwangsmaßnahmen und die Verbringung in ein Krankenhaus dafür entscheiden (§ 1832 BGB) | ☐ | ☐ |
+
+## 2. Wohnen
+| Die Person darf | Ja | Nein |
+|=|10|1|1|
+| meinen Aufenthalt bestimmen und meinen Mietvertrag wahrnehmen oder kündigen | ☐ | ☐ |
+| einen Heimvertrag oder neuen Mietvertrag schließen und meinen Haushalt auflösen | ☐ | ☐ |
+
+## 3. Behörden, Post, Verträge
+| Die Person darf | Ja | Nein |
+|=|10|1|1|
+| mich bei Behörden, Versicherungen, Renten- und Sozialträgern vertreten | ☐ | ☐ |
+| meine Post öffnen und über Telefon, Internet und meine Online-Konten entscheiden | ☐ | ☐ |
+| mich vor Gericht vertreten | ☐ | ☐ |
+
+## 4. Vermögen
+| Die Person darf | Ja | Nein |
+|=|10|1|1|
+| mein Vermögen verwalten, Zahlungen annehmen und leisten | ☐ | ☐ |
+| Verbindlichkeiten eingehen | ☐ | ☐ |
+| über meine Konten verfügen (zusätzlich Formular der Bank) | ☐ | ☐ |
+| Schenkungen in dem Rahmen machen, der einem Betreuer erlaubt ist | ☐ | ☐ |
+| Geschäfte mit sich selbst abschließen (§ 181 BGB) | ☐ | ☐ |
+
+**Nicht erlaubt ist:** [Ausnahmen]
+
+## 5. Weitere Regeln
+[ ] Die Person darf Untervollmacht erteilen.
+[ ] Die Vollmacht gilt über den Tod hinaus.
+[ ] **Betreuungsverfügung:** Sollte trotzdem eine Betreuung nötig werden, bitte ich, die oben genannte Person zu bestellen.
+[Weitere Regelungen]
+
+sign: Ort, Datum | [Dein Name]
+
+sign: Ort, Datum | Bevollmächtigte Person: [Bevollmächtigte Person]
+
+**Beglaubigung (falls nötig)**
+[Beglaubigung]
+=== small-invoice
+cat: business
+pop: 85
+style: modern
+--- en
+slug: simplified-invoice-template
+title: Simplified Invoice Template
+kw: small invoice, simple vat invoice, less detailed vat invoice, till receipt invoice, short invoice template, invoice under 250, cash invoice
+desc: Free simplified invoice for small amounts, for Word and PDF. Half the details of a full invoice: supplier, date, description, total and tax rate.
+intro: For small sums a short invoice is enough in many countries. This one needs no customer address and no separate tax amount, and two of them fit on a page.
+tips:
+- Check the limit first. In the UK it is £250 including VAT.
+- Write the total including tax and the rate next to it.
+- Add the customer's name anyway if they want to claim the cost.
+- Keep a copy, even of the smallest one.
+faq:
+? What may I leave out?
+! Compared with a full VAT invoice in the UK: the customer's name and address, the invoice number and the split into net and VAT. Your name, address and VAT number, the date, a description, the total and the rate must stay.
+? Can I use it in the United States?
+! Yes, as a simple bill. There is no federal rule for small invoices, but most customers expect a number, so fill in that field.
+? What about sales above the limit?
+! Use the full invoice. Do not split one job into two bills to stay below the limit.
+doc:
+# Invoice
+
+|~|3|2|
+| **[Your company=Northfield Studio]** // [Your street=12 Mill Lane] // [Your city=Bristol BS1 4QA] | **Date** [Date=15 January 2027] // **VAT / tax no.** [Tax number] // **No. (optional)** [Invoice number] |
+
+| Description | Quantity | Total incl. tax |
+|=|10|3|4|
+| [Item 1=Passport photos, set of six] | [Qty 1=1] | [Amount 1=18.00] |
+| [Item 2=Retouching] | [Qty 2=2] | [Amount 2=24.00] |
+| [Item 3] | [Qty 3] | [Amount 3] |
+
+|~|5|2|2|
+| | **Total** | **[Total=42.00]** |
+
+The total includes tax at [Tax rate=20%].
+
+[ ] Paid in cash
+[ ] Paid by card
+[ ] Please transfer to [Bank details]
+
+# Invoice
+
+|~|3|2|
+| **[Your company]** // [Your street] // [Your city] | **Date** ____________________ // **VAT / tax no.** [Tax number] // **No. (optional)** _____________ |
+
+| Description | Quantity | Total incl. tax |
+|=|10|3|4|
+| | | |
+| | | |
+| | | |
+
+|~|5|2|2|
+| | **Total** | |
+
+The total includes tax at ______ %.
+--- de
+slug: kleinbetragsrechnung-vorlage
+title: Kleinbetragsrechnung Vorlage (bis 250 €)
+kw: Kleinbetragsrechnung Muster, Rechnung bis 250 Euro, vereinfachte Rechnung, Quittung mit Umsatzsteuer, Bewirtungsbeleg, Barverkauf Rechnung, § 33 UStDV
+desc: Kostenlose Kleinbetragsrechnung bis 250 Euro für Word und PDF mit allen Pflichtangaben nach § 33 UStDV. Kürzer als die normale Rechnung.
+intro: Bis 250 Euro brutto genügt eine kurze Rechnung. Ohne Kundenadresse, ohne Rechnungsnummer und ohne getrennten Steuerbetrag, aber mit Steuersatz. Zwei Stück passen auf eine Seite.
+tips:
+- Die Grenze gilt für den Gesamtbetrag einschließlich Umsatzsteuer.
+- Schreib den Steuersatz dazu, also 19 % oder 7 %. Der Steuerbetrag allein reicht nicht.
+- Als Kleinunternehmer streichst du den Steuersatz und schreibst: „Steuerfrei nach § 19 UStG.“
+- Heb eine Kopie auf, auch bei fünf Euro.
+faq:
+? Welche Angaben sind Pflicht?
+! Dein vollständiger Name und deine Anschrift, das Ausstellungsdatum, Menge und Art der Ware oder Leistung, der Gesamtbetrag und der Steuersatz oder ein Hinweis auf die Steuerbefreiung.
+? Muss eine Kleinbetragsrechnung eine E-Rechnung sein?
+! Nein. Nach § 33 UStDV darfst du sie immer auch auf Papier oder als PDF ausstellen, auch an Firmen.
+? Wann geht die kurze Form nicht?
+! Bei Fernverkäufen ins EU-Ausland, bei innergemeinschaftlichen Lieferungen und wenn der Kunde die Steuer schuldet (§ 13b UStG). Dann brauchst du die vollständige Rechnung.
+doc:
+# Rechnung
+
+|~|3|2|
+| **[Deine Firma=Studio Nordfeld]** // [Deine Straße=Mühlenweg 12] // [Dein Ort=28195 Bremen] | **Datum** [Datum=15.01.2027] // **Nr. (freiwillig)** [Rechnungsnummer] |
+
+| Leistung | Menge | Betrag inkl. USt. |
+|=|10|3|4|
+| [Position 1=Passfotos, Satz mit sechs Bildern] | [Menge 1=1] | [Betrag 1=18,00 €] |
+| [Position 2=Retusche] | [Menge 2=2] | [Betrag 2=24,00 €] |
+| [Position 3] | [Menge 3] | [Betrag 3] |
+
+|~|5|2|2|
+| | **Gesamtbetrag** | **[Gesamtbetrag=42,00 €]** |
+
+Im Gesamtbetrag sind [Steuersatz=19 %] Umsatzsteuer enthalten.
+
+[ ] Bar erhalten
+[ ] Mit Karte bezahlt
+[ ] Bitte überweisen an [Bankverbindung]
+
+# Rechnung
+
+|~|3|2|
+| **[Deine Firma]** // [Deine Straße] // [Dein Ort] | **Datum** ____________________ // **Nr. (freiwillig)** _____________ |
+
+| Leistung | Menge | Betrag inkl. USt. |
+|=|10|3|4|
+| | | |
+| | | |
+| | | |
+
+|~|5|2|2|
+| | **Gesamtbetrag** | |
+
+Im Gesamtbetrag sind ______ % Umsatzsteuer enthalten.
+=== credit-note
+cat: business
+pop: 84
+style: modern
+--- en
+slug: credit-note-template
+title: Credit Note Template
+kw: credit memo template, credit invoice, cancel invoice, refund note, invoice correction, credit note vat, credit note word
+desc: Free credit note template for Word and PDF: refers to the original invoice, states the reason, the amount and the tax that is taken back.
+intro: Sent an invoice with a mistake, or taken goods back? A credit note cancels it in full or in part and keeps your books complete. Never delete an invoice that has left your office.
+tips:
+- Give the credit note its own number from your invoice series.
+- State the number and date of the original invoice. Without them it cannot be matched.
+- Use the same tax rate as on the original.
+- Say what happens with the money: refund, offset or new invoice.
+faq:
+? Credit note or new invoice?
+! For a wrong amount, a return or a discount afterwards, a credit note is enough. If the customer or the whole order was wrong, cancel in full and send a new invoice.
+? How quickly must I issue it?
+! In the UK, a VAT credit note has to follow within 14 days of the price reduction. Elsewhere, do it before you close the month.
+? Is a credit note a payment?
+! No. It reduces what the customer owes. Money only flows if the invoice was already paid.
+doc:
+# Credit Note
+
+|~|3|2|
+| **[Your company=Northfield Studio]** // [Your street=12 Mill Lane] // [Your city=Bristol BS1 4QA] // [Your email=billing@example.com] | **Credit note no.** [Credit note number=2027-014] // **Date** [Credit note date=28 January 2027] // **Tax no.** [Tax number] |
+
+**To**
+[Customer name=Harper & Lowe Ltd]
+[Customer address=48 Station Road, Leeds LS1 5DL]
+
+This credit note refers to invoice **[Original number=2027-001]** dated **[Original date=15 January 2027]**.
+
+[ ] It cancels the invoice in full.
+[ ] It corrects the items below.
+
+**Reason:** [Reason=Four photos were edited instead of six]
+
+| Description | Qty | Unit price | Credit |
+|=|10|3|4|4|
+| [Item 1=Photo editing] | [Qty 1=2] | [Price 1=45.00] | [Amount 1=-90.00] |
+| [Item 2] | [Qty 2] | [Price 2] | [Amount 2] |
+
+|~|5|2|2|
+| | Subtotal | [Subtotal=-90.00] |
+| | Tax [Tax rate=20%] | [Tax amount=-18.00] |
+| | **Total credit** | **[Total=-108.00]** |
+
+[ ] We will refund the amount to your account by [Refund date].
+[ ] Please deduct it from your payment. New amount due: [New amount=1,296.00]
+[ ] You will receive a corrected invoice, no. [New invoice number].
+
+We apologise for the mistake. If you have any questions, please contact [Your email=billing@example.com].
+--- de
+slug: stornorechnung-vorlage
+title: Stornorechnung Vorlage (Rechnungskorrektur)
+kw: Rechnungskorrektur Muster, Rechnung stornieren, Storno Rechnung Word, Korrekturrechnung, Rechnung berichtigen, Gutschrift Vorlage, Minusrechnung
+desc: Kostenlose Stornorechnung für Word und PDF: Bezug zur ursprünglichen Rechnung, Grund, negative Beträge und Umsatzsteuer, ganz oder teilweise.
+intro: Falscher Betrag, falsche Adresse, Ware zurück? Mit der Stornorechnung hebst du eine Rechnung ganz oder teilweise auf, und deine Nummern bleiben lückenlos. Lösche nie eine Rechnung, die schon verschickt ist.
+tips:
+- Vergib eine eigene, fortlaufende Nummer.
+- Nenne Nummer und Datum der ursprünglichen Rechnung. Der Bezug muss eindeutig sein.
+- Schreib „Stornorechnung“ oder „Rechnungskorrektur“ darüber, nicht „Gutschrift“.
+- Nimm denselben Steuersatz wie auf der ursprünglichen Rechnung und setz ein Minus vor alle Beträge.
+faq:
+? Warum nicht einfach „Gutschrift“?
+! Im Umsatzsteuerrecht ist eine Gutschrift eine Rechnung, die der Kunde für dich schreibt (§ 14 UStG). Das Wort sorgt deshalb für Verwechslungen.
+? Stornieren oder nur berichtigen?
+! Fehlt eine Angabe oder ist sie falsch, genügt ein Schreiben, das sich eindeutig auf die Rechnung bezieht und die richtige Angabe nennt (§ 31 Abs. 5 UStDV). Bei falschem Empfänger oder vielen Fehlern ist Storno plus neue Rechnung übersichtlicher.
+? Ich habe zu viel Umsatzsteuer ausgewiesen. Was nun?
+! Dann schuldest du dem Finanzamt den höheren Betrag, bis du die Rechnung berichtigst (§ 14c UStG). Erledige das schnell und behalte einen Nachweis, dass der Kunde die Korrektur bekommen hat.
+doc:
+# Stornorechnung
+
+|~|3|2|
+| **[Deine Firma=Studio Nordfeld]** // [Deine Straße=Mühlenweg 12] // [Dein Ort=28195 Bremen] // [Deine E-Mail=rechnung@example.com] | **Storno-Nr.** [Stornonummer=2027-014] // **Datum** [Stornodatum=28.01.2027] // **Steuernr. / USt-IdNr.** [Steuernummer] |
+
+**An**
+[Kunde=Harms & Lohe GmbH]
+[Kundenadresse=Bahnhofstraße 48, 30159 Hannover]
+
+Diese Stornorechnung bezieht sich auf die Rechnung **[Ursprüngliche Nummer=2027-001]** vom **[Ursprüngliches Datum=15.01.2027]**, Leistung vom [Leistungszeitraum=04. bis 12.01.2027].
+
+[ ] Die Rechnung wird vollständig aufgehoben.
+[ ] Folgende Positionen werden korrigiert.
+
+**Grund:** [Grund=Es wurden vier statt sechs Bilder bearbeitet]
+
+| Leistung | Menge | Einzelpreis | Betrag |
+|=|10|3|4|4|
+| [Position 1=Bildbearbeitung] | [Menge 1=-2] | [Preis 1=45,00 €] | [Betrag 1=-90,00 €] |
+| [Position 2] | [Menge 2] | [Preis 2] | [Betrag 2] |
+
+|~|5|2|2|
+| | Nettobetrag | [Netto=-90,00 €] |
+| | zzgl. [Steuersatz=19 %] USt. | [Umsatzsteuer=-17,10 €] |
+| | **Gesamtbetrag** | **[Gesamtbetrag=-107,10 €]** |
+
+[ ] Wir überweisen den Betrag bis zum [Erstattung bis] auf dein Konto.
+[ ] Bitte zieh ihn von deiner Zahlung ab. Neuer Zahlbetrag: [Neuer Betrag=1.285,20 €]
+[ ] Du erhältst eine neue Rechnung mit der Nr. [Neue Rechnungsnummer].
+
+Bitte entschuldige den Fehler. Bei Fragen erreichst du uns unter [Deine E-Mail=rechnung@example.com].

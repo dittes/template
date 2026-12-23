@@ -1,0 +1,583 @@
+=== bookkeeping
+--- en
+## Your first month, step by step
+
+1. **Set the year** on the overview and rename categories you will use often.
+2. **Collect** all receipts and the bank statement. Number the receipts from 1.
+3. **Enter** each payment on the day the money moved, not on the date of the invoice.
+4. **Compare** the total of the month with your bank balance. If it does not match, look for cash and card payments.
+5. **Close** the month: save a PDF of the overview.
+
+Half an hour a week is enough for most freelancers. Leaving it until the tax return costs days.
+
+## Where does it go?
+
+| Payment | Category | Why |
+|=|4|4|5|
+| Laptop for 1,428 | Asset purchase | You use it for years, so the Assets sheet spreads the cost |
+| Loan instalment | Interest and bank fees | Only the interest. The repayment is not an expense |
+| Lunch with a client | Business meals | Only part of it counts for tax |
+| Money for your rent at home | Private | It is not a cost of the business |
+| Refund from a supplier | The category of the purchase | Enter it as money in, it lowers the expense |
+
+## Deduct at once or spread?
+
+US businesses can often deduct items up to $2,500 per invoice immediately under the de minimis safe harbor, if they choose to in their tax return. Other countries have lower limits. Below your limit use "Small equipment", above it the Assets sheet.
+
+## Go on from here
+
+For a statement by quarter use the {profit-loss|profit and loss statement}, for the months ahead the {cash-flow|cash flow forecast}. Miles belong in the {mileage-log|mileage log}, unpaid bills in a {payment-reminder|payment reminder}.
+
+src: IRS: Instructions for Schedule C, expenses and business meals | https://www.irs.gov/instructions/i1040sc
+--- de
+## So richtest du die Tabelle ein
+
+1. **Jahr** auf der Übersicht eintragen, häufige Kategorien umbenennen.
+2. **Belege** und Kontoauszug sammeln, Belege ab 1 nummerieren.
+3. **Buchen** am Tag, an dem das Geld geflossen ist. Das Rechnungsdatum spielt keine Rolle.
+4. **Vergleichen:** Passt der Monat zum Kontostand? Wenn nicht, fehlen meist Bar- oder Kartenzahlungen.
+5. **Abschließen:** die Übersicht als PDF speichern.
+
+## Wohin mit dieser Zahlung?
+
+| Zahlung | Kategorie | Warum |
+|=|4|4|5|
+| Laptop für 1.200 € netto | Anschaffung | Über 800 € netto, also auf dem Blatt Anlagen abschreiben |
+| Bürostuhl für 200 € netto | Kleine Anschaffungen | Bis 800 € netto sofort abziehbar |
+| Essen mit einem Kunden | Bewirtung | 70 % zählen. Anlass und Teilnehmer auf den Beleg |
+| Wein für eine Kundin, 30 € | Geschenke | Bis 50 € pro Person und Jahr |
+| Kreditrate | Zinsen und Kontogebühren | Nur der Zinsanteil, die Tilgung nicht |
+| Umsatzsteuer aus der Voranmeldung | Umsatzsteuer ans Finanzamt | Ist in der EÜR eine Ausgabe |
+
+## Mit oder ohne Umsatzsteuer?
+
+Kleinunternehmer bist du, wenn dein Umsatz im Vorjahr höchstens 25.000 € betrug und im laufenden Jahr 100.000 € nicht übersteigt. Dann bleibt der Satz auf 0 % und die Zeilen für die Steuer bleiben leer. Alle anderen tragen bei jeder Zahlung 19, 7 oder 0 % ein. Die vereinnahmte Steuer zählt in der EÜR als Einnahme, die gezahlte Vorsteuer als Ausgabe.
+
+## Wer darf eine EÜR machen?
+
+Wer nicht zur doppelten Buchführung verpflichtet ist: Freiberufler immer, Gewerbetreibende unterhalb bestimmter Grenzen. Eine GmbH braucht eine {balance-sheet|Bilanz}.
+
+## Passt gut dazu
+
+Fahrten gehören ins {mileage-log|Fahrtenbuch}, Reisen in die {expense-report|Reisekostenabrechnung}. Ob das Geld in den nächsten Monaten reicht, zeigt der {cash-flow|Liquiditätsplan}.
+
+src: § 4 EStG: Einnahmenüberschuss, Bewirtung, Geschenke | https://www.gesetze-im-internet.de/estg/__4.html
+src: § 6 EStG: Geringwertige Wirtschaftsgüter | https://www.gesetze-im-internet.de/estg/__6.html
+src: § 19 UStG: Kleinunternehmer | https://www.gesetze-im-internet.de/ustg_1980/__19.html
+=== vacation-tracker
+--- en
+## Set it up in ten minutes
+
+1. **Team:** names, working days, days per year and what was carried over.
+2. **Holidays:** delete the ones on which you work.
+3. **Absences:** enter what is already agreed for the year.
+4. **Calendar:** type the number of the month at the top.
+
+## Rules worth writing down
+
+| Question | A rule that works |
+|=|4|7|
+| Who comes first when two want the same week? | School children in the family, then who asked first, then who gave way last time |
+| How early must one ask? | Twice as long as the absence, at least two weeks |
+| How many may be away at once? | Name the minimum staff, not the maximum absence |
+| What happens to days left over? | Carry-over limit and the date by which they must be used |
+
+US federal law does not require paid vacation. It is a matter of the contract, company policy and in some places state law. All the more reason to put the rules on one page.
+
+## Part-time made simple
+
+Four weeks off are four weeks off. Somebody who works three days a week needs 12 days for that, somebody with five days needs 20. So give days in proportion to the working week, and the tracker counts only the days marked with an x.
+
+The request itself goes on the {vacation-request|vacation request form}, the shifts for the rest of the team into the {work-schedule|work schedule}.
+
+src: US Department of Labor: Vacation leave | https://www.dol.gov/general/topic/workhours/vacation_leave
+--- de
+## In zehn Minuten eingerichtet
+
+1. **Team:** Namen, Arbeitstage, Anspruch und Rest aus dem Vorjahr eintragen.
+2. **Feiertage:** die Liste enthält die bundesweiten. Ergänze die deines Landes.
+3. **Abwesenheiten:** alles eintragen, was für das Jahr schon feststeht.
+4. **Kalender:** oben die Zahl des Monats eingeben.
+
+## Wie viel Urlaub steht jemandem zu?
+
+Das Gesetz nennt 24 Werktage und zählt den Samstag mit. Das sind vier Wochen.
+
+| Arbeitstage pro Woche | Mindesturlaub |
+|=|5|5|
+| 6 | 24 |
+| 5 | 20 |
+| 4 | 16 |
+| 3 | 12 |
+| 2 | 8 |
+
+Arbeits- und Tarifverträge geben oft mehr. Wer im Lauf des Jahres anfängt oder in der ersten Jahreshälfte geht, bekommt meist ein Zwölftel pro vollem Monat. Bruchteile ab einem halben Tag werden aufgerundet.
+
+## Was passiert mit dem Resturlaub?
+
+Eigentlich soll der Urlaub im laufenden Jahr genommen werden. Aus dringenden Gründen wandert er bis Ende März ins neue. Weise dein Team im Herbst schriftlich auf offene Tage hin, denn ohne diesen Hinweis verfallen sie in der Regel nicht.
+
+## Wenn zwei dieselbe Woche wollen
+
+Legt die Reihenfolge fest, bevor es Streit gibt: schulpflichtige Kinder, dann der Zeitpunkt des Antrags, dann, wer beim letzten Mal verzichtet hat. Den Antrag selbst gibt es als {vacation-request|Urlaubsantrag}, die Schichten der anderen plant der {work-schedule|Dienstplan}.
+
+src: § 3 BUrlG: Dauer des Urlaubs | https://www.gesetze-im-internet.de/burlg/__3.html
+src: § 5 BUrlG: Teilurlaub | https://www.gesetze-im-internet.de/burlg/__5.html
+src: § 7 BUrlG: Zeitpunkt, Übertragung | https://www.gesetze-im-internet.de/burlg/__7.html
+=== crm
+--- en
+## What the stages mean
+
+| Stage | You are here when … | Move on when … |
+|=|3|5|5|
+| New | somebody has shown interest | you have spoken to each other |
+| In conversation | you know the need and roughly the budget | they ask for a price |
+| Offer sent | the offer is on their desk | they say yes or no |
+| Agreed by word | it is a yes, but nothing is signed | you have a signature |
+| Won or lost | the decision has been made | never, keep it for the statistics |
+
+Change the names on the overview if you sell differently. Keep the last two as they are, because the win rate depends on them.
+
+## A Monday routine
+
+1. Open the Deals sheet and look at red. Call or write today.
+2. Turn yellow into a date.
+3. Look at offers older than three weeks. Ask one question: is this still a topic for you?
+4. Add two new names. A pipeline dries up a few months after you stop.
+
+## Following up without being a pest
+
+Refer to something concrete, offer something useful and make it easy to say no. "Shall I close the file, or shall we talk again in March?" gets more replies than "just checking in". For the wording, use the {formal-email|formal email}, for the price the {quote|quote} and for the order the {invoice|invoice}.
+--- de
+## Was die Phasen bedeuten
+
+| Phase | Hier steht eine Chance, wenn … | Weiter geht es, wenn … |
+|=|3|5|5|
+| Neu | jemand Interesse gezeigt hat | ihr miteinander gesprochen habt |
+| Im Gespräch | du Bedarf und ungefähres Budget kennst | nach einem Preis gefragt wird |
+| Angebot verschickt | das Angebot auf dem Tisch liegt | ein Ja oder Nein kommt |
+| Mündlich zugesagt | es ein Ja gibt, aber keine Unterschrift | unterschrieben ist |
+| Gewonnen oder verloren | die Entscheidung gefallen ist | nie, sie bleibt für die Statistik |
+
+Verkaufst du anders, ändere die Namen auf der Übersicht. Die letzten beiden Zeilen lässt du an ihrem Platz, denn daraus entsteht die Abschlussquote.
+
+## Montags zehn Minuten
+
+1. Blatt Chancen öffnen und nach Rot schauen. Heute anrufen oder schreiben.
+2. Aus Gelb ein Datum machen.
+3. Angebote, die älter als drei Wochen sind, mit einer Frage prüfen: Ist das Thema noch aktuell?
+4. Zwei neue Namen aufnehmen. Wer damit aufhört, merkt es erst Monate später am Umsatz.
+
+## Nachfassen, ohne zu nerven
+
+Bezieh dich auf etwas Konkretes, bring etwas Nützliches mit und mach das Nein leicht. „Soll ich den Vorgang schließen, oder sprechen wir im März noch einmal?“ bekommt mehr Antworten als „Ich wollte mal nachfragen“. Werbung per Mail oder Telefon ist in Deutschland ohne Einwilligung meist nicht erlaubt, ein Rückruf zu einem laufenden Angebot dagegen schon.
+
+Den Preis nennst du im {quote|Angebot}, die Zusage hältst du im {freelance-contract|Vertrag} fest, danach folgt die {invoice|Rechnung}.
+=== kpi-dashboard
+--- en
+## Figures that fit your business
+
+| Business | Result | What you can influence this week |
+|=|3|4|5|
+| Shop, café | Revenue, average receipt | Offers made at the counter, stock that ran out |
+| Online shop | Orders, return rate | Page loading time, reviews answered |
+| Agency, freelancer | Hours billed, open invoices | Offers sent, follow-up calls |
+| Workshop, trade | Jobs finished on time | Quotes out within two days |
+| Club, charity | Members, donations | Thank-you letters sent, new volunteers spoken to |
+
+A good set mixes both columns. Results tell you how it went, the second column tells you what to do.
+
+## Setting targets that help
+
+Take the average of the last six months and add what you honestly believe is possible. A target that is missed every month is ignored after three. If a figure is green for half a year, raise the target or replace it.
+
+## The fifteen-minute review
+
+1. Skip green.
+2. For each red figure one sentence: what happened?
+3. One measure, one name, one date. Put them in the {meeting-minutes|meeting minutes}.
+4. Ask whether each figure has changed a decision this quarter. If not, delete it.
+
+For goals per person use {smart-goals|SMART goals}, for a written summary the {status-report|status report}.
+--- de
+## Kennzahlen, die zu dir passen
+
+| Betrieb | Ergebnis | Was ihr diese Woche beeinflusst |
+|=|3|4|5|
+| Laden, Café | Umsatz, Durchschnittsbon | Empfehlungen an der Theke, ausverkaufte Artikel |
+| Onlineshop | Bestellungen, Retourenquote | Ladezeit, beantwortete Bewertungen |
+| Agentur, Freiberufler | Abgerechnete Stunden, offene Rechnungen | Verschickte Angebote, Rückrufe |
+| Handwerk | Termintreue | Angebote innerhalb von zwei Tagen |
+| Verein | Mitglieder, Spenden | Dankschreiben, Gespräche mit neuen Helfern |
+
+Mische beide Spalten. Ergebnisse sagen, wie es war. Die rechte Spalte sagt, was zu tun ist.
+
+## Ziele, die etwas bewirken
+
+Nimm den Durchschnitt der letzten sechs Monate und leg drauf, was du ehrlich für möglich hältst. Ein Ziel, das jeden Monat verfehlt wird, beachtet nach dem dritten Mal niemand mehr. Ist ein Wert ein halbes Jahr lang grün, heb das Ziel an oder nimm eine andere Kennzahl.
+
+## Besprechung in einer Viertelstunde
+
+1. Grün überspringen.
+2. Zu jeder roten Zahl ein Satz: Was ist passiert?
+3. Eine Maßnahme, ein Name, ein Datum. Alles kommt ins {meeting-minutes|Protokoll}.
+4. Hat die Zahl in diesem Quartal eine Entscheidung verändert? Wenn nicht, streich sie.
+
+Ziele für einzelne Personen formulierst du als {smart-goals|SMART-Ziele}, die Zusammenfassung in Worten übernimmt der {status-report|Statusbericht}. Zahlen zur Leistung einzelner Beschäftigter besprichst du vorher mit dem Betriebsrat, falls es einen gibt.
+=== rental-tracker
+--- en
+## What each flat really earns
+
+**Example:** 780 rent plus 170 for utilities come in. The utilities are passed on, so they are not yours. From the 780 you pay repairs, insurance that is not shared, management and interest. If 143 went into a new tap this quarter, that flat earned 143 less, and the overview shows exactly that.
+
+| Often forgotten | Rule of thumb |
+|=|4|6|
+| Months without a tenant | One month in every two years |
+| Repairs | Save about one monthly rent per year |
+| Your own time | Write the hours down for a year, then decide about a manager |
+
+## Repair or improvement?
+
+A repair keeps things as they were: a new washer, paint, a mended window. An improvement makes the building better or last longer: an extra bathroom, a new roof. In the US, repairs are deducted in the year you pay for them, improvements are depreciated. Note on the receipt what was done, because the invoice often does not say so.
+
+## Late rent: a calm routine
+
+1. Day 3: a short, friendly message. It is usually a mistake.
+2. Day 10: the {payment-reminder|payment reminder} with a date.
+3. Day 20: a talk about instalments, confirmed in writing.
+4. After that, find out about your legal options before you threaten anything.
+
+Rent and deposit belong in the {lease-agreement|lease}, the state of the flat in the {handover-protocol|handover record}, and yearly costs in the {service-charges|service charge statement}.
+
+src: IRS Topic 414: Rental income and expenses | https://www.irs.gov/taxtopics/tc414
+--- de
+## Was eine Wohnung wirklich bringt
+
+**Beispiel:** Es kommen 780 € Kaltmiete und 170 € Nebenkosten herein. Die Nebenkosten reichst du weiter, sie gehören dir nicht. Von den 780 € gehen Reparaturen, Verwaltung und Zinsen ab. Hat im ersten Quartal ein neuer Wasserhahn 143 € gekostet, brachte die Wohnung entsprechend weniger. Genau das zeigt die Übersicht.
+
+| Oft vergessen | Faustregel |
+|=|4|6|
+| Leerstand | Ein Monat alle zwei Jahre |
+| Instandhaltung | Etwa eine Monatsmiete pro Jahr zurücklegen |
+| Eigene Zeit | Ein Jahr lang Stunden notieren, dann über eine Verwaltung entscheiden |
+
+## Umlegen oder selbst tragen?
+
+| Mieter zahlen mit | Du trägst |
+|=|5|5|
+| Grundsteuer, Versicherung, Müll, Wasser | Reparaturen |
+| Hausreinigung, Garten, Hauswart | Verwaltung, Kontogebühren |
+| Heizung, Schornsteinfeger | Zinsen und Tilgung |
+
+Voraussetzung ist immer, dass der {lease-agreement|Mietvertrag} die Umlage vorsieht. Mit den Kreuzen aus dieser Liste ist die {service-charges|Nebenkostenabrechnung} schnell gemacht.
+
+## Miete fehlt: ruhig bleiben
+
+1. Nach drei Werktagen eine kurze, freundliche Nachricht. Oft ist es ein Versehen.
+2. Nach zehn Tagen eine {payment-reminder|Mahnung} mit Datum.
+3. Dann ein Gespräch über Raten, schriftlich bestätigt.
+4. Bevor du eine Kündigung aussprichst, hol dir Rat, etwa beim Eigentümerverband oder in einer Kanzlei.
+
+src: § 2 BetrKV: Aufstellung der Betriebskosten | https://www.gesetze-im-internet.de/betrkv/__2.html
+=== service-charges
+--- en
+## From the bills to the statement
+
+1. **Costs:** add up the bills for the year and enter one total per line.
+2. **Heating:** enter the whole bill once and choose how much is split by meter.
+3. **Tenants:** area, people, meter readings (new minus old) and what they paid in advance.
+4. **Statement:** choose line 1, check it, save it as a PDF. Then line 2.
+5. **Check:** the shares of all tenants together must not be more than the total.
+
+## Example
+
+A flat of 72 m² in a building of 205 m² carries 35.1% of all costs split by area. Of 672 in property tax, that is 236. Because the tenant lived there all year, 365 of 365 days count. Someone who moved in on 1 April has 275 days and pays three quarters.
+
+## When the tenant objects
+
+| Objection | What helps |
+|=|4|6|
+| "Much more than last year" | Put both years side by side and name the cost that rose |
+| "I was away for three months" | Fixed costs continue, metered costs are lower by themselves |
+| "The area is wrong" | Measure together. One square metre is worth less than the argument |
+| "I want to see the bills" | Offer an appointment or copies |
+
+Which costs may be passed on depends on your lease and local law. The {lease-agreement|lease template} has a clause for it, and the {rental-tracker|rental tracker} collects the costs during the year. For the letter that goes with it, take the {formal-letter|formal letter}.
+--- de
+## Was darf in die Abrechnung?
+
+| Umlagefähig, wenn vereinbart | Nicht umlagefähig |
+|=|5|5|
+| Grundsteuer | Verwaltung, Porto, Kontogebühren |
+| Wasser, Abwasser, Müll, Straßenreinigung | Reparaturen und Instandhaltung |
+| Heizung, Warmwasser, Schornsteinfeger | Rechtsschutzversicherung |
+| Aufzug, Hausreinigung, Garten, Allgemeinstrom | Rücklagen |
+| Sach- und Haftpflichtversicherung, Hauswart | Kosten für Leerstand |
+
+Die Betriebskostenverordnung nennt 17 Kostenarten. „Sonstige“ musst du im {lease-agreement|Mietvertrag} einzeln aufzählen.
+
+## Schritt für Schritt
+
+1. **Kosten:** Rechnungen des Jahres addieren, pro Zeile eine Summe.
+2. **Heizung:** Gesamtbetrag einmal eintragen und den Anteil nach Verbrauch wählen, üblich sind 70 %.
+3. **Mietparteien:** Fläche, Personen, Verbrauch (neuer minus alter Zählerstand) und Vorauszahlungen.
+4. **Abrechnung:** Nummer 1 wählen, prüfen, als PDF speichern. Dann Nummer 2.
+5. **Probe:** Alle Anteile zusammen dürfen nicht mehr ergeben als die Gesamtkosten.
+
+## Rechenbeispiel
+
+Eine Wohnung mit 72 m² in einem Haus mit 205 m² trägt 35,1 % der Kosten nach Fläche. Von 672 € Grundsteuer sind das 236,02 €. Wer erst am 1. April einzieht, hat 275 von 365 Tagen und zahlt rund drei Viertel.
+
+## Fristen auf beiden Seiten
+
+- **Du:** zwölf Monate nach Ende des Zeitraums. Für 2026 muss die Abrechnung also bis 31. Dezember 2027 angekommen sein.
+- **Mieter:** Einwände sind bis zwölf Monate nach Zugang möglich. Sie dürfen die Belege einsehen.
+- **Neue Vorauszahlung:** Nach der Abrechnung dürfen beide Seiten sie auf eine angemessene Höhe anpassen.
+
+Während des Jahres sammelt die {rental-tracker|Tabelle für Mieteinnahmen} die Kosten. Das Anschreiben formulierst du mit dem {formal-letter|Geschäftsbrief}.
+
+src: § 556 BGB: Vereinbarungen über Betriebskosten | https://www.gesetze-im-internet.de/bgb/__556.html
+src: § 2 BetrKV: Aufstellung der Betriebskosten | https://www.gesetze-im-internet.de/betrkv/__2.html
+src: § 7 HeizkostenV: Verteilung der Heizkosten | https://www.gesetze-im-internet.de/heizkostenv/__7.html
+=== living-will
+--- en
+## Which document does what?
+
+| Document | Answers the question |
+|=|4|6|
+| Living will (this one) | What should be done, and what not? |
+| {health-proxy|Medical power of attorney} | Who speaks for me? |
+| DNR order | Written by a doctor for the chart: no resuscitation |
+| {last-will|Last will} | Who gets what after my death? |
+
+## Before you tick a box
+
+Ask your doctor what each treatment means for someone in your state of health. Some help for a short time and are a burden for a long one. A breathing machine after an operation is something different from one with no prospect of waking up. That is why the form starts with situations.
+
+Then talk to the people who will be at your bedside. Three questions help:
+
+1. What would a good day look like for me if I were seriously ill?
+2. Which condition would be worse for me than dying?
+3. Who should be there, and who should not?
+
+## Rules differ from place to place
+
+In England and Wales, the document is called an advance decision. For life-sustaining treatment, it needs your signature, a witness and the sentence that it applies even if your life is at risk. In the United States, each state sets its own rules for witnesses, notary and forms. If your state has an official form, use it and take this one as preparation.
+
+## Where to keep it
+
+The best document is useless in a safe. Leave one copy with your agent and one with your doctor, and put a note in your wallet that says where it is. Look at it once a year and sign at the bottom if nothing has changed.
+
+src: NHS: Advance decision to refuse treatment | https://www.nhs.uk/tests-and-treatments/end-of-life-care/planning-ahead/advance-decision-to-refuse-treatment/
+src: MedlinePlus: Advance care directives | https://medlineplus.gov/ency/patientinstructions/000472.htm
+--- de
+## Drei Dokumente, drei Fragen
+
+| Dokument | Beantwortet |
+|=|4|6|
+| Patientenverfügung | Was soll medizinisch geschehen und was nicht? |
+| {health-proxy|Vorsorgevollmacht} | Wer handelt und entscheidet für mich? |
+| Betreuungsverfügung | Wen soll das Gericht einsetzen, falls es doch nötig wird? |
+
+Das {last-will|Testament} regelt erst, was nach dem Tod mit deinem Besitz geschieht.
+
+## So konkret wie möglich
+
+Eine Patientenverfügung bindet, wenn sie auf die Lage passt, in der du dich befindest. Der Bundesgerichtshof hat mehrfach entschieden, dass allgemeine Sätze wie „keine lebensverlängernden Maßnahmen“ allein nicht genügen. Deshalb nennt das Formular erst Situationen und dann einzelne Maßnahmen.
+
+| Zu ungenau | Besser |
+|=|4|6|
+| Ich will in Würde sterben | Keine Wiederbelebung, wenn ich im Sterben liege |
+| Keine Schläuche | Keine künstliche Ernährung bei dauerhaftem Verlust des Bewusstseins |
+| Keine Apparate | Keine Beatmung im Endstadium einer tödlichen Krankheit |
+
+## Drei Gespräche vorher
+
+1. **Arztpraxis:** Was bedeutet jede Maßnahme bei meinem Gesundheitszustand?
+2. **Vertrauensperson:** Kannst du das durchsetzen, auch wenn es dir schwerfällt?
+3. **Familie:** Alle sollten wissen, dass es das Dokument gibt und wo es liegt.
+
+## Aufbewahren und finden
+
+Das Original gehört an einen Ort, den andere kennen, Kopien in die Praxis und zur Vertrauensperson. Im Zentralen Vorsorgeregister kannst du seit 2023 auch eine Patientenverfügung allein eintragen lassen. Die Eintragung kostet einmalig etwa 20 bis 30 Euro.
+
+Ausführliche Textbausteine und eine kostenlose Broschüre gibt es beim Bundesministerium der Justiz. Bei schweren Krankheiten lohnt es sich, das Formular mit diesen Bausteinen zu ergänzen.
+
+src: § 1827 BGB: Patientenverfügung | https://www.gesetze-im-internet.de/bgb/__1827.html
+src: Bundesministerium der Justiz: Broschüre und Textbausteine | https://www.bmjv.de/SharedDocs/Publikationen/DE/Broschueren/Patientenverfuegung.html
+src: Zentrales Vorsorgeregister: Kosten | https://www.vorsorgeregister.de/privatpersonen/kosten
+=== health-proxy
+--- en
+## Choosing the right person
+
+| Ask yourself | Why it matters |
+|=|5|6|
+| Can they stay calm with doctors? | They will have to ask questions and insist |
+| Would they follow my wish even if they disagree? | It is your decision, not theirs |
+| Can they be reached quickly? | Hospitals call at night |
+| Do they get on with the rest of the family? | Conflict at the bedside delays everything |
+
+The oldest child or the spouse is not automatically the best choice. A close friend can do it too. Tell the others why you chose as you did.
+
+## The talk that goes with the form
+
+Set aside an hour. Explain what you want in a serious illness, what you are afraid of and what you believe in. Hand over a copy of your {living-will|living will} and a list with doctor, medicine and insurance. The {medication-list|medication list} is made for this.
+
+## Make it valid where you live
+
+Rules for witnesses vary a lot: some US states ask for two witnesses, some for a notary, some for neither. Many do not allow the agent, or staff of the hospital that treats you, to be a witness. Some states have a form of their own. In England and Wales, you need a registered lasting power of attorney for health and welfare instead.
+
+## Afterwards
+
+Give copies to the agent, the deputy, your doctor and your hospital. If you withdraw the document, tell all of them in writing. For money and contracts use the {power-of-attorney|power of attorney}.
+
+src: MedlinePlus: Advance care directives | https://medlineplus.gov/ency/patientinstructions/000472.htm
+src: Nolo: Requirements for health care directives by state | https://www.nolo.com/legal-encyclopedia/finalization-requirements-health-care-directives.html
+src: GOV.UK: Lasting power of attorney | https://www.gov.uk/power-of-attorney
+--- de
+## Warum Eheleute und Kinder sie auch brauchen
+
+Kinder haben kein Recht, für ihre Eltern zu entscheiden, und Eltern nicht für erwachsene Kinder. Eheleute dürfen es seit 2023 nur im medizinischen Notfall und nur für sechs Monate. Ohne Vollmacht bestellt das Betreuungsgericht jemanden. Das kann ein Angehöriger sein, muss es aber nicht.
+
+## Diese Sätze müssen drinstehen
+
+Für drei Bereiche verlangt das Gesetz, dass die Vollmacht schriftlich ist und sie ausdrücklich nennt:
+
+| Bereich | Beispiel |
+|=|4|6|
+| Gefährliche Eingriffe oder der Verzicht darauf | Herzoperation, Ende der künstlichen Ernährung |
+| Freiheitsentziehung | Bettgitter, geschlossene Station |
+| Ärztliche Zwangsmaßnahmen | Behandlung gegen den geäußerten Willen |
+
+„Ich bevollmächtige meine Tochter in allen Angelegenheiten“ reicht dafür nicht. In besonders schweren Fällen muss zusätzlich das Gericht zustimmen.
+
+## Schutz vor Missbrauch
+
+- Behalte das Original zu Hause und sag der Person, wo es liegt. Ohne Original kann sie nicht handeln.
+- Setz zwei Personen für verschiedene Bereiche ein, etwa Gesundheit und Geld.
+- Verlang einmal im Jahr eine Übersicht über Ausgaben.
+- Bei konkretem Verdacht kann das Gericht jemanden einsetzen, der die bevollmächtigte Person kontrolliert.
+
+## Wann zum Notar oder zur Behörde?
+
+Für Immobilien, Firmenanteile und viele Kredite brauchst du ein Notariat. Betreuungsbehörden beglaubigen Unterschriften unter Vorsorgevollmachten für wenig Geld. Die Eintragung im Vorsorgeregister kostet online ab 24 Euro.
+
+Was medizinisch geschehen soll, steht in der {living-will|Patientenverfügung}. Für Urlaub oder einen Krankenhausaufenthalt genügt die einfache {power-of-attorney|Vollmacht}.
+
+src: § 1820 BGB: Vorsorgevollmacht | https://www.gesetze-im-internet.de/bgb/__1820.html
+src: § 1358 BGB: Notvertretung durch Ehegatten | https://www.gesetze-im-internet.de/bgb/__1358.html
+src: Zentrales Vorsorgeregister: Kosten | https://www.vorsorgeregister.de/privatpersonen/kosten
+=== small-invoice
+--- en
+## Short or full invoice?
+
+| | Simplified | Full |
+|=|5|3|3|
+| Your name, address and VAT number | yes | yes |
+| Date | yes | yes |
+| Description | yes | yes |
+| Total including VAT, with the rate | yes | yes |
+| Invoice number | no | yes |
+| Customer's name and address | no | yes |
+| Net amount and VAT separately | no | yes |
+
+The table shows the rules for VAT-registered businesses in the UK. Exempt items must not appear on a simplified VAT invoice.
+
+## Working out the VAT inside a total
+
+Divide by 6 at a rate of 20%. In a total of 42.00 there are 7.00 of VAT. At 5%, divide by 21. Your customer does the same sum when claiming it back.
+
+## Typical cases
+
+A photo shop, a market stall, a taxi ride, a repair on the spot: the customer pays at once and needs something for the books. Fill in one half of the page, tear it off and keep the other as your copy.
+
+If somebody only wants proof of payment, the {receipt|receipt} is enough. For orders on account take the {invoice|full invoice}, and if something was wrong, the {credit-note|credit note}.
+
+src: GOV.UK: VAT Notice 700/21, simplified invoices | https://www.gov.uk/guidance/record-keeping-for-vat-notice-70021
+--- de
+## Kurz oder vollständig?
+
+| Angabe | Bis 250 € | Darüber |
+|=|6|2|2|
+| Name und Anschrift von dir | ja | ja |
+| Ausstellungsdatum | ja | ja |
+| Menge und Art der Leistung | ja | ja |
+| Gesamtbetrag und Steuersatz | ja | ja |
+| Name und Anschrift des Kunden | nein | ja |
+| Rechnungsnummer | nein | ja |
+| Steuernummer oder USt-IdNr. | nein | ja |
+| Zeitpunkt der Leistung | nein | ja |
+| Netto und Steuerbetrag getrennt | nein | ja |
+
+Freiwillig darfst du alles angeben. Eine Nummer hilft dir selbst beim Ablegen.
+
+## Zwei Steuersätze auf einem Beleg
+
+Verkaufst du ein Buch (7 %) und eine Tasse (19 %), schreib zwei Summen mit je einem Satz darunter. Ein gemeinsamer Betrag ohne Aufteilung genügt nicht, weil der Kunde die Vorsteuer daraus nicht berechnen kann.
+
+## Die Steuer aus dem Betrag herausrechnen
+
+Bei 19 % teilst du durch 1,19. Aus 42,00 € werden 35,29 € netto und 6,71 € Umsatzsteuer. Bei 7 % teilst du durch 1,07.
+
+## Rechnung oder Quittung?
+
+Die {receipt|Quittung} beweist, dass gezahlt wurde. Die Kleinbetragsrechnung nennt zusätzlich den Steuersatz, damit Firmen die Vorsteuer abziehen können. Mit dem Kreuz bei „Bar erhalten“ und einer Unterschrift ist sie beides. Über 250 € nimmst du die {invoice|normale Rechnung}, bei Fehlern die {credit-note|Stornorechnung}.
+
+src: § 33 UStDV: Rechnungen über Kleinbeträge | https://www.gesetze-im-internet.de/ustdv_1980/__33.html
+src: § 14 UStG: Ausstellung von Rechnungen | https://www.gesetze-im-internet.de/ustg_1980/__14.html
+=== credit-note
+--- en
+## Which correction for which mistake?
+
+| What happened | What to send |
+|=|5|6|
+| Quantity or price too high | Credit note for the difference |
+| Customer returns goods | Credit note for those items |
+| Discount agreed afterwards | Credit note over the discount |
+| Wrong customer or company | Full credit note and a new invoice |
+| Amount too low | A second invoice for the difference |
+| Typo without effect on amount or tax | A corrected copy with the same number, if your country allows it |
+
+## Example with numbers
+
+Invoice 2027-001 was 1,404.00. Two photos at 45.00 were billed too many. That is 90.00 plus 18.00 of tax, so 108.00 are credited. The customer still owes 1,296.00. In your books both documents stay: the invoice with plus, the credit note with minus.
+
+## What belongs on it
+
+Your details and the customer's, a number and date of its own, the number and date of the original invoice, the reason, and amount, rate and tax that are taken back. HMRC expects these details on a VAT credit note in the UK, and they make sense everywhere else.
+
+Enter the credit in your {bookkeeping|bookkeeping} in the same category as the sale. If the customer has not paid the rest, a {payment-reminder|payment reminder} follows, and next time the {quote|quote} settles quantities in advance.
+
+src: HMRC: Conditions of a valid credit note | https://www.gov.uk/hmrc-internal-manuals/vat-trader-records/vatrec13040
+src: GOV.UK: VAT guide (Notice 700) | https://www.gov.uk/guidance/vat-guide-notice-700
+--- de
+## Welcher Fehler braucht was?
+
+| Was ist passiert? | Das schickst du |
+|=|5|6|
+| Menge oder Preis zu hoch | Stornorechnung über die Differenz |
+| Ware kommt zurück | Stornorechnung über diese Positionen |
+| Falscher Empfänger | Vollständiges Storno und neue Rechnung |
+| Steuernummer oder Leistungsdatum fehlt | Berichtigung mit der fehlenden Angabe |
+| Zu viel Umsatzsteuer ausgewiesen | Berichtigung, möglichst sofort |
+| Betrag zu niedrig | Zweite Rechnung über den Rest |
+| Rechnung ist noch nicht verschickt | Einfach neu schreiben, die Nummer bleibt |
+
+## Rechenbeispiel
+
+Rechnung 2027-001 lautete über 1.392,30 €. Zwei Bilder zu 45 € wurden zu viel berechnet. Das sind 90,00 € netto und 17,10 € Umsatzsteuer, zusammen 107,10 €. Offen bleiben 1.285,20 €.
+
+## So bleibt die Ablage sauber
+
+1. Die alte Rechnung bleibt, wie sie ist. Schreib nur „storniert durch 2027-014“ dazu.
+2. Leg beide Belege nebeneinander ab.
+3. Buche die Erstattung in der {bookkeeping|EÜR-Tabelle} in derselben Kategorie wie den Umsatz, als Ausgabe.
+4. Hat die Kundschaft schon gezahlt, überweise die Differenz mit beiden Nummern im Verwendungszweck.
+
+## Bei Firmenkunden
+
+Wo die E-Rechnung Pflicht ist, muss auch die Korrektur elektronisch kommen. Diese Vorlage erzeugt keine E-Rechnung. Für Privatkunden und kleine Beträge genügt Papier oder PDF. Mit einem genauen {quote|Angebot} und einem {delivery-note|Lieferschein} brauchst du diese Seite seltener.
+
+src: § 31 UStDV: Angaben in der Rechnung, Berichtigung | https://www.gesetze-im-internet.de/ustdv_1980/__31.html
+src: § 14c UStG: Unrichtiger Steuerausweis | https://www.gesetze-im-internet.de/ustg_1980/__14c.html
+src: § 14 UStG: Ausstellung von Rechnungen | https://www.gesetze-im-internet.de/ustg_1980/__14.html

@@ -1,17 +1,17 @@
 // Spreadsheet models. Each returns a list of sheets: { name, cols, rows, cf, land }.
 // A cell is a value, a "=FORMULA" string, or { v, s: style, f: number format, span }.
-const c = (v, s, f, span) => ({ v, s, f, span });
-const T = (v, span = 6) => [c(v, 'title', null, span)];
-const S = (v, span = 6) => [c(v, 'sub', null, span)];
-const H = (...a) => a.map((v) => c(v, 'head'));
-const inp = (v, f) => c(v, 'in', f);
-const tot = (v, f) => c(v, 'total', f);
+export const c = (v, s, f, span) => ({ v, s, f, span });
+export const T = (v, span = 6) => [c(v, 'title', null, span)];
+export const S = (v, span = 6) => [c(v, 'sub', null, span)];
+export const H = (...a) => a.map((v) => c(v, 'head'));
+export const inp = (v, f) => c(v, 'in', f);
+export const tot = (v, f) => c(v, 'total', f);
 export const serial = (y, m, d) => Math.round((Date.UTC(y, m - 1, d) - Date.UTC(1899, 11, 30)) / 864e5);
-const col = (i) => { let s = ''; i++; while (i) { s = String.fromCharCode(65 + ((i - 1) % 26)) + s; i = Math.floor((i - 1) / 26); } return s; };
+export const col = (i) => { let s = ''; i++; while (i) { s = String.fromCharCode(65 + ((i - 1) % 26)) + s; i = Math.floor((i - 1) / 26); } return s; };
 export const isoWeek = (y, m, d) => { const t = new Date(Date.UTC(y, m, d)); t.setUTCDate(t.getUTCDate() + 3 - ((t.getUTCDay() + 6) % 7)); return 1 + Math.round((t - Date.UTC(t.getUTCFullYear(), 0, 4)) / 6048e5 - 0 + (((new Date(Date.UTC(t.getUTCFullYear(), 0, 4)).getUTCDay() + 6) % 7) - 3) / 7); };
 
-const months = { en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], de: ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'] };
-const days = { en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], de: ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'] };
+export const months = { en: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], de: ['Jan', 'Feb', 'Mär', 'Apr', 'Mai', 'Jun', 'Jul', 'Aug', 'Sep', 'Okt', 'Nov', 'Dez'] };
+export const days = { en: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'], de: ['Mo', 'Di', 'Mi', 'Do', 'Fr', 'Sa', 'So'] };
 
 function invoiceLike(L, lang, kind) {
   const q = kind === 'quote';

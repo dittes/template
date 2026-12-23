@@ -1,0 +1,240 @@
+=== bookkeeping
+cat: finance
+pop: 94
+sheet: books
+--- en
+slug: bookkeeping-template
+title: Bookkeeping Template for Excel
+kw: accounting template, excel accounting, small business bookkeeping, income and expense tracker, general ledger, self-employed accounting, schedule c worksheet
+desc: Free bookkeeping template for Excel and Google Sheets: journal, 19 expense categories, depreciation and a monthly profit overview for small businesses.
+intro: Enter each payment once in the journal. The overview sorts it by month and category, spreads the cost of equipment over the years and shows your profit, both as cash and as it counts for tax.
+tips:
+- Rename the categories before your first entry. The names change on every sheet.
+- Write the receipt number on the paper or in the file name, so that every line can be proved.
+- Choose "Private" for money you take out or put in. It never touches your profit.
+- Leave the tax rate at 0 if you do not have to separate VAT or sales tax.
+faq:
+? Is this double-entry bookkeeping?
+! No. It is a cash book with categories, which is enough for many freelancers and small firms. Companies that must prepare a balance sheet need accounting software or an accountant.
+? How many entries fit in?
+! 500 payments a year. If you need more, copy the last rows of the journal down and extend the ranges, or start one file per half-year.
+? What does the column "Counts" mean?
+! It is the amount that goes into the tax calculation. Business meals are set to 50%, the usual share in the US. Change the share on the Categories sheet if your country has other rules.
+--- de
+slug: euer-vorlage-excel
+title: EÜR Vorlage für Excel (Buchhaltung)
+kw: Einnahmenüberschussrechnung Vorlage, EÜR Excel kostenlos, Buchhaltung Excel Vorlage, Einnahmen Ausgaben Selbstständige, Anlage EÜR, Kassenbuch, Kleinunternehmer Buchhaltung
+desc: Kostenlose EÜR-Vorlage für Excel: Buchungen eintragen, Einnahmen, Ausgaben, Umsatzsteuer und Abschreibung werden monatlich ausgewertet.
+intro: Trag jede Zahlung einmal ein. Die Übersicht sortiert nach Monat und Kategorie, trennt Umsatzsteuer und Vorsteuer, verteilt größere Anschaffungen auf die Jahre und zeigt deinen Überschuss.
+tips:
+- Benenne die Kategorien vor der ersten Buchung um. Die Namen ändern sich auf allen Blättern.
+- Schreib die Belegnummer auf den Beleg oder in den Dateinamen. Dann lässt sich jede Zeile nachweisen.
+- Als Kleinunternehmer lässt du den USt-Satz auf 0 % und buchst alles brutto.
+- Zahlungen ans Finanzamt aus der Voranmeldung bekommen ihre eigene Kategorie und keinen Steuersatz.
+faq:
+? Ersetzt die Tabelle die Anlage EÜR?
+! Nein. Die Anlage EÜR schickst du elektronisch ans Finanzamt. Die Tabelle liefert dir die Summen, die du dort einträgst.
+? Reicht Excel für die Buchführung?
+! Zum Überblick ja. Das Finanzamt verlangt aber, dass Aufzeichnungen nicht unbemerkt geändert werden können. Das leistet eine Excel-Datei allein nicht. Bewahre alle Belege auf und sprich mit deiner Steuerberatung oder nutze ein Buchhaltungsprogramm, wenn viele Buchungen anfallen.
+? Warum zählt Bewirtung nur zu 70 %?
+! So steht es in § 4 Abs. 5 EStG. Die gezahlte Vorsteuer bleibt davon getrennt. Der Anteil steht auf dem Blatt Kategorien.
+=== vacation-tracker
+cat: work
+pop: 88
+sheet: leave
+--- en
+slug: vacation-tracker-template
+title: Vacation Tracker Template for Excel
+kw: pto tracker, leave tracker, employee vacation tracker, absence tracker, time off tracker, staff holiday planner, pto spreadsheet, sick day tracker
+desc: Free vacation and PTO tracker for Excel and Google Sheets: 25 people, part-time weeks, public holidays, days left and a month calendar in color.
+intro: Enter who is away from when to when. The sheet counts only the days that person really works, leaves out public holidays and shows what is left, with a calendar for the whole team.
+tips:
+- Mark the working week of each person with an x. Then part-time weeks are counted correctly.
+- Enter requests as "requested" right away. The calendar shows them in yellow, so clashes become visible.
+- Split an absence that runs over New Year into two lines.
+- Keep sick days in a separate copy if the whole team can open the file.
+faq:
+? How many people fit in?
+! 25 people and 300 absences a year. For a second team, save a copy of the file.
+? Does it calculate PTO accrual?
+! It works with a yearly allowance and a carry-over. If your staff earn time off per pay period, enter what has been earned so far in "Days per year" and update it each month.
+? Which holidays are included?
+! The US federal holidays for 2027, with observed dates. Replace them on the Holidays sheet if you work elsewhere or do not close on all of them.
+--- de
+slug: urlaubsplaner-excel-vorlage
+title: Urlaubsplaner Excel Vorlage für Teams
+kw: Urlaubsplaner 2027, Urlaubsübersicht Mitarbeiter, Abwesenheitsplaner, Urlaubskalender Excel, Urlaubsliste, Fehlzeiten Excel, Personalplaner
+desc: Kostenloser Urlaubsplaner für Excel: 25 Personen, Teilzeit, Feiertage, Resturlaub und farbiger Monatskalender fürs Team. Auch für Google Sheets.
+intro: Trag ein, wer von wann bis wann fehlt. Gezählt werden nur die Tage, an denen die Person wirklich arbeitet, Feiertage fallen heraus. Resturlaub und Teamkalender entstehen von selbst.
+tips:
+- Setz für jede Person ein x unter ihre Arbeitstage. Dann stimmt die Rechnung auch bei Teilzeit.
+- Trag Anträge sofort als „beantragt“ ein. Der Kalender zeigt sie gelb, und Überschneidungen fallen auf.
+- Ergänze die Feiertage deines Bundeslands, etwa Fronleichnam oder den Reformationstag.
+- Teile Urlaub über den Jahreswechsel in zwei Zeilen auf.
+faq:
+? Was bedeutet die Spalte „Gesetzl. Minimum“?
+! Vier Wochen Urlaub pro Jahr: bei fünf Arbeitstagen 20 Tage, bei drei Tagen 12. Liegt der Anspruch darunter, wird das Feld rot.
+? Darf das ganze Team Krankheitstage sehen?
+! Besser nicht. Gesundheitsdaten sind besonders geschützt. Teile nur den Kalender oder führe Krankheit in einer eigenen Datei, zu der nur Berechtigte Zugang haben.
+? Funktioniert der Planer auch 2028?
+! Ja. Ändere auf dem ersten Blatt das Jahr, tausche die Feiertage aus und leere die Abwesenheiten.
+=== crm
+cat: business
+pop: 87
+sheet: crm
+--- en
+slug: crm-template
+title: CRM Template for Excel
+kw: sales pipeline template, sales tracker, crm spreadsheet, lead tracker, customer database excel, google sheets crm, contact list, sales funnel
+desc: Free CRM template for Excel and Google Sheets: contacts, deals by stage, next steps with overdue warning, activity log and weighted sales forecast.
+intro: Contacts, deals and conversations in four linked sheets. The overview shows what is in each stage, what is likely to come in and which follow-up you have forgotten.
+tips:
+- Give every open deal a next step and a date. Deals without one turn yellow, late ones red.
+- Adjust the chances on the overview once you have closed twenty deals and know your real rate.
+- Write down what was said within the hour, in one sentence.
+- Move lost deals to "Lost" instead of deleting them. The reasons are worth more than the row.
+faq:
+? When is a spreadsheet no longer enough?
+! When more than two or three people work in it at the same time, or when you want emails to be filed automatically. Up to about a hundred open deals, a sheet is quicker than any software.
+? What is the weighted value?
+! The value multiplied by the chance of its stage. An offer over 4,800 with a 50% chance counts as 2,400. Added up, this is an honest forecast.
+? Can I import existing contacts?
+! Yes. Copy the columns from your list and paste them as values into the yellow fields of the Contacts sheet.
+--- de
+slug: crm-vorlage-excel
+title: CRM Vorlage für Excel (Vertriebsliste)
+kw: Kundendatenbank Excel, Vertriebsliste, Sales Pipeline Vorlage, Kundenliste Excel, Akquise Liste, Angebotsverfolgung, Google Sheets CRM, Leads verwalten
+desc: Kostenlose CRM-Vorlage für Excel: Kontakte, Verkaufschancen nach Phase, nächste Schritte mit Warnung, Gesprächsnotizen und Umsatzprognose.
+intro: Kontakte, Verkaufschancen und Gespräche auf vier verbundenen Blättern. Die Übersicht zeigt, was in welcher Phase steckt, was wahrscheinlich hereinkommt und wo du das Nachfassen vergessen hast.
+tips:
+- Jede offene Chance braucht einen nächsten Schritt mit Datum. Ohne Termin wird das Feld gelb, verspätet rot.
+- Passe die Wahrscheinlichkeiten an, sobald du nach etwa zwanzig Abschlüssen deine echte Quote kennst.
+- Notiere Gespräche noch in derselben Stunde, ein Satz genügt.
+- Setz verlorene Chancen auf „Verloren“, statt sie zu löschen. Aus den Gründen lernst du am meisten.
+faq:
+? Ab wann reicht eine Tabelle nicht mehr?
+! Wenn mehr als zwei oder drei Personen gleichzeitig darin arbeiten oder E-Mails automatisch abgelegt werden sollen. Bis etwa hundert offene Chancen bist du mit der Tabelle schneller als mit jeder Software.
+? Was muss ich beim Datenschutz beachten?
+! Speichere nur, was du für die Geschäftsbeziehung brauchst, schütze die Datei mit einem Passwort und lösche Kontakte, die das verlangen oder aus denen nichts geworden ist. Private Notizen über Personen gehören nicht hinein.
+? Was ist der gewichtete Wert?
+! Auftragswert mal Wahrscheinlichkeit. Ein Angebot über 4.800 € mit 50 % zählt 2.400 €. Zusammengezählt ergibt das eine ehrliche Prognose.
+=== kpi-dashboard
+cat: projects
+pop: 84
+sheet: kpi
+--- en
+slug: kpi-dashboard-template
+title: KPI Dashboard Template for Excel
+kw: kpi template, kpi tracker, metrics dashboard, performance dashboard excel, scorecard template, monthly kpi report, business dashboard google sheets
+desc: Free KPI dashboard for Excel and Google Sheets: up to 15 figures with target, trend, year to date and traffic light. One data sheet, one page to show.
+intro: Type in one number per figure and month. The dashboard compares it with the target and the month before and colors it green, yellow or red, even when lower is better.
+tips:
+- Start with five figures. Nobody looks at fifteen every month.
+- Pick at least one you can influence this week, not only results such as revenue.
+- Set "lower" for figures such as complaints or waiting time, then green really means good.
+- Change the month at the top to look back at earlier reports.
+faq:
+? When is a figure yellow?
+! From 90% of the target it is "close", below that it is "off target". You can change the limit in the Status column.
+? Sum or average for the year?
+! Use the sum for things you count, such as orders, and the average for rates, prices and times.
+? Can I show the dashboard in a meeting?
+! Yes. The first sheet fits on one landscape page. Print it or save it as a PDF.
+--- de
+slug: kpi-dashboard-vorlage
+title: KPI Dashboard Vorlage für Excel
+kw: Kennzahlen Excel Vorlage, KPI Vorlage, Dashboard Excel kostenlos, Kennzahlensystem, Management Cockpit, Controlling Vorlage, Monatsbericht Kennzahlen
+desc: Kostenloses KPI-Dashboard für Excel: bis zu 15 Kennzahlen mit Ziel, Vormonat, Jahreswert und Ampel. Ein Blatt für Daten, eins zum Zeigen.
+intro: Trag pro Kennzahl und Monat eine Zahl ein. Das Dashboard vergleicht mit Ziel und Vormonat und färbt grün, gelb oder rot, auch wenn niedrige Werte die besseren sind.
+tips:
+- Fang mit fünf Kennzahlen an. Fünfzehn schaut sich niemand jeden Monat an.
+- Nimm mindestens eine dazu, die ihr diese Woche beeinflussen könnt, nicht nur Ergebnisse wie den Umsatz.
+- Stell bei Reklamationen oder Wartezeit „niedriger“ ein, dann heißt Grün wirklich gut.
+- Mit der Monatszahl oben blätterst du zu früheren Berichten zurück.
+faq:
+? Ab wann wird eine Kennzahl gelb?
+! Ab 90 % des Ziels steht dort „knapp“, darunter „verfehlt“. Die Grenze kannst du in der Spalte Stand ändern.
+? Summe oder Mittelwert fürs Jahr?
+! Die Summe passt für alles, was gezählt wird, zum Beispiel Aufträge. Für Quoten, Preise und Zeiten nimmst du den Mittelwert.
+? Kann ich das Dashboard in der Besprechung zeigen?
+! Ja. Das erste Blatt passt quer auf eine Seite, zum Drucken oder als PDF.
+=== rental-tracker
+cat: finance
+pop: 83
+sheet: rental
+--- en
+slug: rental-property-tracker-template
+title: Rental Property Tracker Template
+kw: rental income spreadsheet, landlord spreadsheet, rent tracker excel, rental expense worksheet, property management template, rent roll, rent payment log
+desc: Free rental property tracker for Excel and Google Sheets: rent received per month, open amounts in red, expenses by category and the result per unit.
+intro: See at a glance who has paid, what is still open and what each flat really earns. Room for twelve units and 300 expenses a year.
+tips:
+- Set "Rent due up to month" on the first of each month. Missing payments turn red at once.
+- Keep the deposit in its own account. It is not income as long as you may have to return it.
+- Put an x behind costs that tenants share, so that they are easy to find for the yearly statement.
+- Photograph receipts on the day and name them with date and amount.
+faq:
+? What if the rent changes in the middle of the year?
+! Enter the new rent and note the old one in the tenant field, or use a second line for the unit from the month of the change.
+? Does the file calculate my tax?
+! No, but the second table groups the expenses in a way that you can carry over to your tax return. Repayment of the loan itself is not an expense, only the interest is.
+? Can I use it for holiday lets?
+! For long lets it works better. With changing guests you need a line per booking.
+--- de
+slug: mieteinnahmen-vorlage-excel
+title: Mieteinnahmen Excel Vorlage für Vermieter
+kw: Mietverwaltung Excel, Mieteingang Tabelle, Vermieter Excel Tabelle, Mieterliste, Hausverwaltung Excel kostenlos, Ausgaben Vermietung, Anlage V
+desc: Kostenlose Excel-Vorlage für Vermieter: Mieteingänge pro Monat, offene Beträge in Rot, Ausgaben nach Kategorie und Ergebnis je Wohnung.
+intro: Auf einen Blick siehst du, wer gezahlt hat, was offen ist und was jede Wohnung wirklich bringt. Platz für zwölf Wohnungen und 300 Ausgaben im Jahr.
+tips:
+- Stell am Monatsanfang „Miete fällig bis Monat“ weiter. Fehlende Zahlungen werden sofort rot.
+- Leg die Kaution getrennt von deinem Vermögen an. Sie gehört nicht zu den Einnahmen.
+- Setz ein x hinter alle Kosten, die umgelegt werden. Das spart Zeit bei der Nebenkostenabrechnung.
+- Fotografiere Belege am selben Tag und benenne sie mit Datum und Betrag.
+faq:
+? Was mache ich bei einer Mieterhöhung mitten im Jahr?
+! Trag die neue Miete ein und notiere die alte beim Namen, oder nimm ab dem Monat der Änderung eine zweite Zeile für die Wohnung.
+? Hilft die Tabelle bei der Anlage V?
+! Ja, sie sammelt Einnahmen und Ausgaben nach Kategorien. Die Tilgung des Kredits zählt nicht dazu, nur die Zinsen. Die Abschreibung des Gebäudes berechnet die Vorlage nicht.
+? Kann ich mehrere Häuser verwalten?
+! Ja, bis zwölf Wohnungen in einer Datei. Schreib die Adresse zur Wohnung oder leg pro Haus eine Kopie an.
+=== service-charges
+cat: finance
+pop: 89
+sheet: charges
+--- en
+slug: service-charge-statement-template
+title: Service Charge Statement for Tenants (Excel)
+kw: utility bill split, tenant utility statement, operating cost statement, cam reconciliation small building, split utilities between tenants, landlord utility calculator
+desc: Free Excel template that splits the yearly costs of a building between tenants by area, people, units or meter and prints one statement per flat.
+intro: Enter the costs of the building once and the tenants once. Then choose a line number, and the statement for that flat is ready, with share, advance payments and the balance.
+tips:
+- Check the lease first. Only costs named there can be passed on.
+- Use dates if somebody moved in or out. Area and units are then counted by day.
+- Print one statement per tenant: change the line number, save as PDF, next.
+- Offer to show the bills. Most disputes end there.
+faq:
+? Which key should I use for which cost?
+! Area for insurance and property tax, people for waste, units for cleaning and shared light, meters for heat and water. What the lease says comes first.
+? Who pays for an empty flat?
+! You do. The template counts the whole area for the whole year, so the share of an empty flat stays with the landlord.
+? Can I leave costs out?
+! Yes. Enter 0, or type over the name with a cost of your own.
+--- de
+slug: nebenkostenabrechnung-vorlage
+title: Nebenkostenabrechnung Vorlage für Excel
+kw: Betriebskostenabrechnung Muster, Nebenkostenabrechnung Excel kostenlos, Nebenkosten berechnen, Umlageschlüssel, Heizkostenabrechnung, Vermieter Abrechnung Mieter
+desc: Kostenlose Nebenkostenabrechnung für Excel: Kosten nach Fläche, Personen, Wohnungen oder Zähler verteilen, eine fertige Abrechnung je Mietpartei.
+intro: Trag die Kosten des Hauses und die Mietparteien einmal ein. Dann wählst du eine laufende Nummer, und die Abrechnung für diese Wohnung steht da: Anteil, Vorauszahlungen, Nachzahlung oder Guthaben.
+tips:
+- Prüf zuerst den Mietvertrag. Umlegen darfst du nur, was vereinbart ist und in der Betriebskostenverordnung steht.
+- Verwaltung und Reparaturen gehören nicht hinein.
+- Trag bei Ein- und Auszug die Daten ein. Fläche und Wohnungen zählen dann tagegenau.
+- Schick die Abrechnung so, dass du den Zugang nachweisen kannst.
+faq:
+? Bis wann muss die Abrechnung beim Mieter sein?
+! Spätestens zwölf Monate nach Ende des Abrechnungszeitraums (§ 556 BGB). Danach kannst du in der Regel keine Nachzahlung mehr verlangen, ein Guthaben musst du trotzdem auszahlen.
+? Wie werden Heizkosten verteilt?
+! Mindestens 50 und höchstens 70 % nach Verbrauch, der Rest nach Fläche (§ 7 Heizkostenverordnung). Den Anteil stellst du auf dem Blatt Kosten ein. Rechnet ein Messdienst ab, übernimmst du dessen Beträge.
+? Wer zahlt für eine leere Wohnung?
+! Du selbst. Die Vorlage rechnet mit der Gesamtfläche für das ganze Jahr, der Anteil für Leerstand bleibt also bei dir. Bei der Verteilung nach Personen oder Zähler musst du ihn selbst prüfen.
