@@ -2015,6 +2015,666 @@
    "h": 621
   }
  },
+ "coloring-animals.de": {
+  "files": [
+   {
+    "name": "tiere-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 144185
+   }
+  ],
+  "pics": [
+   {
+    "name": "tiere-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "tiere-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "tiere-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "tiere-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "tiere-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-animals.en": {
+  "files": [
+   {
+    "name": "animal-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 142778
+   },
+   {
+    "name": "animal-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 144185
+   }
+  ],
+  "pics": [
+   {
+    "name": "animal-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "animal-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "animal-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "animal-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "animal-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-christmas.de": {
+  "files": [
+   {
+    "name": "weihnachten-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 163474
+   }
+  ],
+  "pics": [
+   {
+    "name": "weihnachten-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "weihnachten-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "weihnachten-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "weihnachten-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "weihnachten-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-christmas.en": {
+  "files": [
+   {
+    "name": "christmas-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 163348
+   },
+   {
+    "name": "christmas-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 163474
+   }
+  ],
+  "pics": [
+   {
+    "name": "christmas-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "christmas-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "christmas-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "christmas-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "christmas-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-dinosaur.de": {
+  "files": [
+   {
+    "name": "dinosaurier-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 108721
+   }
+  ],
+  "pics": [
+   {
+    "name": "dinosaurier-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "dinosaurier-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "dinosaurier-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "dinosaurier-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "dinosaurier-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-dinosaur.en": {
+  "files": [
+   {
+    "name": "dinosaur-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 108601
+   },
+   {
+    "name": "dinosaur-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 108721
+   }
+  ],
+  "pics": [
+   {
+    "name": "dinosaur-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "dinosaur-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "dinosaur-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "dinosaur-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "dinosaur-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-flowers.de": {
+  "files": [
+   {
+    "name": "blumen-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 292562
+   }
+  ],
+  "pics": [
+   {
+    "name": "blumen-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "blumen-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "blumen-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "blumen-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "blumen-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-flowers.en": {
+  "files": [
+   {
+    "name": "flower-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 292356
+   },
+   {
+    "name": "flower-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 292562
+   }
+  ],
+  "pics": [
+   {
+    "name": "flower-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "flower-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "flower-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "flower-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "flower-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-mandala.de": {
+  "files": [
+   {
+    "name": "mandala-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 178132
+   }
+  ],
+  "pics": [
+   {
+    "name": "mandala-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "mandala-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "mandala-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "mandala-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "mandala-ausmalbilder-5.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "mandala-ausmalbilder-6.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "mandala-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-mandala.en": {
+  "files": [
+   {
+    "name": "mandala-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 178020
+   },
+   {
+    "name": "mandala-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 178132
+   }
+  ],
+  "pics": [
+   {
+    "name": "mandala-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "mandala-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "mandala-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "mandala-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "mandala-coloring-pages-5.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "mandala-coloring-pages-6.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "mandala-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-sea.de": {
+  "files": [
+   {
+    "name": "meerestiere-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 221772
+   }
+  ],
+  "pics": [
+   {
+    "name": "meerestiere-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "meerestiere-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "meerestiere-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "meerestiere-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "meerestiere-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-sea.en": {
+  "files": [
+   {
+    "name": "ocean-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 218845
+   },
+   {
+    "name": "ocean-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 221772
+   }
+  ],
+  "pics": [
+   {
+    "name": "ocean-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "ocean-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "ocean-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "ocean-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "ocean-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-unicorn.de": {
+  "files": [
+   {
+    "name": "einhorn-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 173481
+   }
+  ],
+  "pics": [
+   {
+    "name": "einhorn-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "einhorn-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "einhorn-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "einhorn-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "einhorn-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-unicorn.en": {
+  "files": [
+   {
+    "name": "unicorn-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 172029
+   },
+   {
+    "name": "unicorn-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 173481
+   }
+  ],
+  "pics": [
+   {
+    "name": "unicorn-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "unicorn-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "unicorn-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "unicorn-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "unicorn-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
+ "coloring-vehicles.de": {
+  "files": [
+   {
+    "name": "fahrzeuge-ausmalbilder.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 188653
+   }
+  ],
+  "pics": [
+   {
+    "name": "fahrzeuge-ausmalbilder-1.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "fahrzeuge-ausmalbilder-2.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "fahrzeuge-ausmalbilder-3.webp",
+    "w": 720,
+    "h": 1018
+   },
+   {
+    "name": "fahrzeuge-ausmalbilder-4.webp",
+    "w": 720,
+    "h": 1018
+   }
+  ],
+  "thumb": {
+   "name": "fahrzeuge-ausmalbilder.webp",
+   "w": 480,
+   "h": 679
+  }
+ },
+ "coloring-vehicles.en": {
+  "files": [
+   {
+    "name": "vehicle-coloring-pages.pdf",
+    "kind": "pdf",
+    "note": "letter",
+    "size": 188470
+   },
+   {
+    "name": "vehicle-coloring-pages-a4.pdf",
+    "kind": "pdf",
+    "note": "a4",
+    "size": 188653
+   }
+  ],
+  "pics": [
+   {
+    "name": "vehicle-coloring-pages-1.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "vehicle-coloring-pages-2.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "vehicle-coloring-pages-3.webp",
+    "w": 720,
+    "h": 932
+   },
+   {
+    "name": "vehicle-coloring-pages-4.webp",
+    "w": 720,
+    "h": 932
+   }
+  ],
+  "thumb": {
+   "name": "vehicle-coloring-pages.webp",
+   "w": 480,
+   "h": 621
+  }
+ },
  "comic-strip.de": {
   "files": [
    {
@@ -8456,6 +9116,162 @@
   ],
   "thumb": {
    "name": "school-presentation-template.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "seed-pitch-deck.de": {
+  "files": [
+   {
+    "name": "seed-pitch-deck-vorlage.pptx",
+    "kind": "pptx",
+    "note": 11,
+    "size": 235274
+   },
+   {
+    "name": "seed-pitch-deck-vorlage.pdf",
+    "kind": "pdf",
+    "note": 11,
+    "size": 397875
+   }
+  ],
+  "pics": [
+   {
+    "name": "seed-pitch-deck-vorlage-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-6.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-7.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-8.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-9.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-10.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-vorlage-11.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "seed-pitch-deck-vorlage.webp",
+   "w": 640,
+   "h": 360
+  }
+ },
+ "seed-pitch-deck.en": {
+  "files": [
+   {
+    "name": "seed-pitch-deck-template.pptx",
+    "kind": "pptx",
+    "note": 11,
+    "size": 234778
+   },
+   {
+    "name": "seed-pitch-deck-template.pdf",
+    "kind": "pdf",
+    "note": 11,
+    "size": 381224
+   }
+  ],
+  "pics": [
+   {
+    "name": "seed-pitch-deck-template-1.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-2.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-3.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-4.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-5.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-6.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-7.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-8.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-9.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-10.webp",
+    "w": 960,
+    "h": 540
+   },
+   {
+    "name": "seed-pitch-deck-template-11.webp",
+    "w": 960,
+    "h": 540
+   }
+  ],
+  "thumb": {
+   "name": "seed-pitch-deck-template.webp",
    "w": 640,
    "h": 360
   }

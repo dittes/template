@@ -413,7 +413,7 @@ Drucke mit 100 % auf DIN A4. Seiten, die du oft brauchst, steckst du in eine Kla
 | You are … | Take | Number of slides |
 |=|5|4|3|
 | reporting to colleagues or customers | {business-presentation|Business presentation} | 8 layouts |
-| looking for money for a start-up | {pitch-deck|Pitch deck} | 10 |
+| looking for money for a start-up | {seed-pitch-deck|Seed pitch deck}, or the {pitch-deck|general pitch deck} | 11 or 10 |
 | showing your work | {portfolio|Portfolio} | 8 |
 | speaking in class | {school-presentation|School presentation} | 6 |
 | explaining when things happen | {timeline|Timeline and roadmap} | 3 |
@@ -437,7 +437,7 @@ Upload the .pptx file to Google Drive and open it with Google Slides, or double-
 | Du … | Nimm | Folien |
 |=|5|4|3|
 | berichtest im Team oder bei Kunden | {business-presentation|Präsentation} | 8 Layouts |
-| suchst Geld für eine Gründung | {pitch-deck|Pitch Deck} | 10 |
+| suchst Geld für eine Gründung | {seed-pitch-deck|Seed Pitch Deck} oder das {pitch-deck|allgemeine Pitch Deck} | 11 oder 10 |
 | zeigst deine Arbeiten | {portfolio|Portfolio} | 8 |
 | hältst ein Referat | {school-presentation|Schulpräsentation} | 6 |
 | erklärst, was wann passiert | {timeline|Zeitstrahl und Roadmap} | 3 |
@@ -754,7 +754,7 @@ Put a page you use every week into a clear sleeve and write on it with a whitebo
 
 ## Good first picks
 
-{calendar-2027|Calendar 2027} for the wall, {weekly-planner|weekly planner} for the desk, {meal-planner|meal planner} for the kitchen, {snowflake|snowflakes} for the window and {bingo|bingo} for a rainy afternoon.
+{calendar-2027|Calendar 2027} for the wall, {weekly-planner|weekly planner} for the desk, {meal-planner|meal planner} for the kitchen, {snowflake|snowflakes} for the window and {coloring-animals|animal coloring pages} for a rainy afternoon.
 --- de
 ## Damit die Größe stimmt
 
@@ -773,4 +773,4 @@ Was du jede Woche brauchst, kommt in eine Klarsichthülle und wird mit einem Whi
 
 ## Gut zum Anfangen
 
-{calendar-2027|Kalender 2027} für die Wand, {weekly-planner|Wochenplaner} für den Schreibtisch, {meal-planner|Essensplan} für die Küche, {snowflake|Schneeflocken} fürs Fenster und {bingo|Bingo} für einen verregneten Nachmittag.
+{calendar-2027|Kalender 2027} für die Wand, {weekly-planner|Wochenplaner} für den Schreibtisch, {meal-planner|Essensplan} für die Küche, {snowflake|Schneeflocken} fürs Fenster und {coloring-animals|Tier-Ausmalbilder} für einen verregneten Nachmittag.

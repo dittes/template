@@ -12,7 +12,7 @@ export async function toPptx(slides, title) {
   // The small address sits on the slide master, so it can be changed in one place.
   for (const [n, color] of [['LIGHT', '747d91'], ['DARK', 'dbe4fc']]) p.defineSlideMaster({ title: n, background: { color: 'ffffff' }, objects: [{ text: { text: 'template.cool', options: { ...URL_AT, fontFace: 'Arial', fontSize: 9, color, align: 'right', valign: 'middle', margin: 0 } } }] });
   for (const s of slides) {
-    const sl = p.addSlide({ masterName: dark(s) ? 'DARK' : 'LIGHT' }); if (s.bg) sl.background = { color: s.bg };
+    const sl = p.addSlide({ masterName: dark(s) ? 'DARK' : 'LIGHT' }); if (s.bg) sl.background = { color: s.bg }; if (s.notes) sl.addNotes(s.notes);
     for (const e of s.el) {
       if (e.k === 'line') { const o = { x: Math.min(e.x1, e.x2), y: Math.min(e.y1, e.y2), w: Math.abs(e.x2 - e.x1), h: Math.abs(e.y2 - e.y1), line: { color: e.color, width: e.w, ...(e.arrow ? { endArrowType: 'triangle' } : {}) } }; if (e.x2 < e.x1) o.flipH = true; if (e.y2 < e.y1) o.flipV = true; sl.addShape('line', o); continue; }
       if (e.k === 'chart') { sl.addChart('bar', [{ name: e.name, labels: e.labels, values: e.values }], { x: e.x, y: e.y, w: e.w, h: e.h, barDir: 'col', chartColors: ['3056d3'], showValue: true, dataLabelColor: '1b2130', dataLabelFontSize: 14, dataLabelFormatCode: '0', catAxisLabelFontSize: 14, valAxisHidden: true, valGridLine: { style: 'none' }, barGapWidthPct: 45, showLegend: false, altText: e.name }); continue; }

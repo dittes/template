@@ -1,5 +1,6 @@
 // Printables, drawn in millimetres. Each entry returns pages { w, h, svg } for the paper it is given.
 import { isoWeek } from './sheets.mjs';
+import { COLORING } from './coloring.mjs';
 const G = '#3056d3'; const Y = '#f2c230'; const INK = '#1b2130'; const GREY = '#747d91'; const HAIR = '#b9c1d2'; const SOFT = '#ebeffb';
 const FIVE = ['#d5ebe2', '#fdf0b8', '#f9d9c4', '#d3e0f3', '#e6d9ee'];
 const r2 = (n) => Math.round(n * 100) / 100;
@@ -59,6 +60,7 @@ const FACES = [
 ];
 
 export const PRINTS = {
+  ...COLORING,
   calendar(L, lang, S) {
     const hol = holidays(lang); const pages = [];
     const y = new Page(S); y.text(14, 26, '2027', 17, { bold: true, fill: G });

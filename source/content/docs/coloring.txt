@@ -1,0 +1,312 @@
+=== seed-pitch-deck
+cat: slides
+pop: 86
+slides: seed
+--- en
+slug: seed-pitch-deck-template
+title: Seed Pitch Deck Template (YC Structure)
+kw: y combinator pitch deck, yc pitch deck template, seed round deck, seed deck, startup fundraising deck, investor deck seed, demo day deck
+desc: Free seed round pitch deck for PowerPoint and Google Slides in the slide order Y Combinator recommends, with a worked example and speaker notes.
+intro: Eleven simple slides for a first funding round, in the order Y Combinator recommends. A made-up phone service for clinics shows what a good answer looks like, and the notes under each slide say what belongs there.
+tips:
+- Write the ten headlines first. Read alone, they should tell the whole story.
+- Open the notes below each slide: that is where the instructions are, so nothing has to be deleted before you present.
+- One slide per topic is ideal, three are the limit. Only the title always stays at one.
+- Delete the second traction slide if you do not have three numbers worth showing.
+faq:
+? How is this different from the general pitch deck?
+! This one is for a seed round: more weight on traction and on what you have understood, no comparison table, and an example filled in from start to finish. The general deck has empty layouts for any kind of pitch.
+? Is this an official Y Combinator file?
+! No. The order follows a public article by Aaron Harris in the YC library. Layout, example and notes are ours, and there is no connection to Y Combinator.
+? What if I have no traction yet?
+! Show what you learned instead, such as interviews, a waiting list or a paid pilot. An honest small number is better than a large meaningless one.
+--- de
+slug: seed-pitch-deck-vorlage
+title: Seed Pitch Deck Vorlage (YC-Aufbau)
+kw: Y Combinator Pitch Deck, YC Pitch Deck, Seed Runde Präsentation, Seed Deck, Startup Finanzierung Präsentation, Investoren Deck, Demo Day
+desc: Kostenlose Pitch-Deck-Vorlage für die Seed-Runde: Folien in der Reihenfolge, die Y Combinator empfiehlt, mit Beispiel und Notizen. PowerPoint.
+intro: Elf schlichte Folien für die erste Finanzierungsrunde, in der Reihenfolge, die Y Combinator empfiehlt. Ein erfundener Telefondienst für Arztpraxen zeigt, wie gute Antworten aussehen. In den Notizen steht, was auf die Folie gehört.
+tips:
+- Schreib zuerst nur die zehn Überschriften. Hintereinander gelesen müssen sie die ganze Geschichte erzählen.
+- Öffne die Notizen unter den Folien: Dort stehen die Anleitungen, also musst du vor dem Termin nichts löschen.
+- Eine Folie pro Thema ist ideal, drei sind die Grenze. Nur der Titel bleibt immer einzeln.
+- Lösche die zweite Traction-Folie, wenn du keine drei guten Zahlen hast.
+faq:
+? Was ist anders als beim allgemeinen Pitch Deck?
+! Dieses hier ist für die Seed-Runde: mehr Gewicht auf Traction und auf eurer besonderen Einsicht, keine Vergleichstabelle, dafür ein durchgehend ausgefülltes Beispiel. Das allgemeine Deck hat leere Layouts für jeden Pitch.
+? Ist das eine offizielle Datei von Y Combinator?
+! Nein. Die Reihenfolge folgt einem öffentlichen Artikel von Aaron Harris in der YC-Bibliothek. Gestaltung, Beispiel und Notizen sind von uns, eine Verbindung zu Y Combinator besteht nicht.
+? Was, wenn wir noch keine Traction haben?
+! Zeig, was ihr gelernt habt: Gespräche, eine Warteliste, einen bezahlten Piloten. Eine ehrliche kleine Zahl ist besser als eine große ohne Aussage.
+=== coloring-mandala
+cat: coloring
+pop: 90
+print: colormandala
+--- en
+slug: mandala-coloring-pages
+title: Mandala Coloring Pages to Print
+kw: mandala colouring pages, adult coloring pages, printable mandala, easy mandala, detailed mandala, mandala for kids, coloring sheets for adults
+desc: Six free mandala coloring pages as PDF, from large petals for children to fine rings for adults. One page per sheet, Letter and A4.
+intro: Six mandalas that get finer from page to page. The first two have large fields for children and thick pens, the last two are for a quiet evening with sharp pencils.
+tips:
+- Pick three or four colors first and repeat them ring by ring. That looks calmer than using every pencil in the box.
+- Start in the middle and turn the paper, not your hand.
+- Color all matching shapes of a ring before you move on.
+faq:
+? Which page suits which age?
+! Pages 1 and 2 work from about five years. Pages 3 and 4 suit older children, pages 5 and 6 need patience and a fine point.
+? Can I use felt-tip pens?
+! Yes, on pages 1 to 4. For the fine pages, take fineliners or pencils, because thick pens cover the small shapes.
+--- de
+slug: mandala-ausmalbilder
+title: Mandala Ausmalbilder zum Ausdrucken
+kw: Mandala zum Ausmalen, Mandala Vorlage, Mandala Malvorlage, Mandala für Kinder, Mandala für Erwachsene, einfaches Mandala, schwieriges Mandala
+desc: Sechs kostenlose Mandalas zum Ausmalen als PDF: von großen Blüten für Kinder bis zu feinen Ringen für Erwachsene. Druckfertig für A4.
+intro: Sechs Mandalas, die von Seite zu Seite feiner werden. Die ersten beiden haben große Felder für Kinder und dicke Stifte, die letzten beiden sind für einen ruhigen Abend mit gespitzten Buntstiften.
+tips:
+- Such dir zuerst drei oder vier Farben aus und wiederhole sie Ring für Ring. Das wirkt ruhiger als der ganze Stiftekasten.
+- Fang in der Mitte an und dreh das Blatt, nicht die Hand.
+- Male erst alle gleichen Formen eines Rings aus, dann kommt der nächste.
+faq:
+? Welche Seite passt zu welchem Alter?
+! Seite 1 und 2 gehen ab etwa fünf Jahren. Seite 3 und 4 sind für ältere Kinder, Seite 5 und 6 brauchen Geduld und eine feine Spitze.
+? Kann ich Filzstifte nehmen?
+! Ja, für Seite 1 bis 4. Für die feinen Seiten eignen sich Fineliner oder Buntstifte, weil dicke Stifte die kleinen Formen zudecken.
+=== coloring-flowers
+cat: coloring
+pop: 82
+print: colorflowers
+--- en
+slug: flower-coloring-pages
+title: Flower Coloring Pages to Print
+kw: flower colouring pages, floral coloring sheet, sunflower coloring page, rose coloring page, bouquet coloring page, flower wreath, spring coloring pages
+desc: Four free flower coloring pages as PDF: a vase, sunflowers with a bee, a wreath for a name or greeting and a sheet full of blossoms.
+intro: A bunch of flowers in a patterned vase, a sunflower field with a bee, a wreath and a page packed with blossoms. The wreath is empty in the middle, so it can turn into a card or a door sign.
+tips:
+- Color the petals from the center outwards and press a little harder at the center. The flower gets depth at once.
+- Use two greens for the leaves, one warm and one cool.
+- Write a name or greeting in the wreath before you start coloring.
+faq:
+? Which page is the easiest?
+! The sunflower field. It has the largest shapes. The page full of blossoms takes several evenings.
+? How do I turn the wreath into a card?
+! Print it at 50% and it fits on half a sheet. Write inside the ring, color it, cut it out and glue it to folded card.
+--- de
+slug: blumen-ausmalbilder
+title: Blumen Ausmalbilder zum Ausdrucken
+kw: Blumen Malvorlage, Blumen zum Ausmalen, Sonnenblume Ausmalbild, Rose Ausmalbild, Blumenstrauß Malvorlage, Blumenkranz, Ausmalbilder Frühling
+desc: Vier kostenlose Blumen-Ausmalbilder als PDF: Vase, Sonnenblumen mit Biene, ein Kranz für Namen oder Grüße und ein Blatt voller Blüten.
+intro: Ein Strauß in einer gemusterten Vase, ein Sonnenblumenfeld mit Biene, ein Kranz und eine Seite voller Blüten. Der Kranz ist in der Mitte leer und wird so zur Karte oder zum Türschild.
+tips:
+- Male Blütenblätter von innen nach außen und drück innen etwas fester auf. So bekommt die Blüte sofort Tiefe.
+- Nimm für die Blätter zwei Grüntöne, einen warmen und einen kühlen.
+- Schreib Namen oder Gruß in den Kranz, bevor du mit dem Ausmalen anfängst.
+faq:
+? Welche Seite ist am einfachsten?
+! Das Sonnenblumenfeld, denn es hat die größten Flächen. Das Blatt voller Blüten beschäftigt dich mehrere Abende.
+? Wie wird aus dem Kranz eine Karte?
+! Drucke ihn mit 50 %, dann passt er auf ein halbes Blatt. In die Mitte schreiben, ausmalen, ausschneiden und auf gefalteten Karton kleben.
+=== coloring-animals
+cat: coloring
+pop: 90
+print: coloranimals
+--- en
+slug: animal-coloring-pages
+title: Animal Coloring Pages to Print
+kw: animal colouring pages, cat coloring page, fox coloring page, owl coloring page, elephant coloring page, cute animal coloring sheets, coloring pages for kids
+desc: Four free animal coloring pages as PDF: a cat in the garden, a fox in the wood, an owl with patterned feathers and an elephant with a balloon.
+intro: Cat, fox, owl and elephant, each in its own scene with something to discover around it. The outlines are bold and the shapes large. Only the owl has small feathers for children who like patterns.
+tips:
+- Start with the animal and do the background last, so tired hands do not matter.
+- Give the owl a pattern: one color per row of feathers.
+- Rub colored pencil gently with a paper tissue for a soft sky.
+faq:
+? From what age are the pictures suitable?
+! Cat, fox and elephant from about three or four years, the owl from about six.
+? Do the animals have to have their real colors?
+! No. Let the child decide. A blue fox often starts a better conversation than a red one.
+--- de
+slug: tiere-ausmalbilder
+title: Tiere Ausmalbilder zum Ausdrucken
+kw: Tier Ausmalbilder, Katze Ausmalbild, Fuchs Ausmalbild, Eule Ausmalbild, Elefant Ausmalbild, Malvorlagen Tiere, Ausmalbilder für Kinder
+desc: Vier kostenlose Tier-Ausmalbilder als PDF: Katze im Garten, Fuchs im Wald, Eule mit gemusterten Federn und Elefant mit Luftballon.
+intro: Katze, Fuchs, Eule und Elefant, jedes Tier in seiner eigenen Szene mit etwas zum Entdecken. Die Linien sind kräftig, die Flächen groß. Nur die Eule hat kleine Federn für Kinder, die gern Muster malen.
+tips:
+- Fang mit dem Tier an und lass den Hintergrund für zuletzt. Dann macht es nichts, wenn die Hand müde wird.
+- Gib der Eule ein Muster: eine Farbe pro Federreihe.
+- Verreibe Buntstift vorsichtig mit einem Taschentuch, das ergibt einen weichen Himmel.
+faq:
+? Ab welchem Alter sind die Bilder geeignet?
+! Katze, Fuchs und Elefant ab etwa drei oder vier Jahren, die Eule ab etwa sechs.
+? Müssen die Tiere ihre echten Farben haben?
+! Nein, das darf das Kind entscheiden. Über einen blauen Fuchs lässt sich oft besser reden als über einen roten.
+=== coloring-sea
+cat: coloring
+pop: 76
+print: colorsea
+--- en
+slug: ocean-coloring-pages
+title: Ocean Animal Coloring Pages
+kw: under the sea coloring pages, sea animals colouring, fish coloring page, whale coloring page, turtle coloring page, octopus coloring page, seahorse
+desc: Four free ocean coloring pages as PDF: a whale in the waves, a turtle over the reef, a laughing octopus and a big fish with a seahorse.
+intro: A whale between the waves, a turtle over the reef, an octopus with eight curly arms and a large fish with a small seahorse. Good for a rainy holiday or a sea week in class.
+tips:
+- Color the water in layers, light at the top and darker towards the sea bed.
+- Leave the bubbles white. They look wet when everything around them is blue.
+- Watercolor works well here: outline in wax crayon first and the paint runs off it.
+faq:
+? Which printer paper holds watercolor?
+! From about 160 g/m². Normal paper buckles. Tape the edges to the table until the sheet is dry.
+? Can I make an aquarium from the pages?
+! Yes. Cut out the animals, hang them on thread in a shoe box with a blue inside, and add seaweed made of crepe paper.
+--- de
+slug: meerestiere-ausmalbilder
+title: Meerestiere Ausmalbilder zum Ausdrucken
+kw: Unterwasserwelt Ausmalbilder, Fische zum Ausmalen, Wal Ausmalbild, Schildkröte Ausmalbild, Oktopus Ausmalbild, Seepferdchen, Meer Malvorlage
+desc: Vier kostenlose Ausmalbilder mit Meerestieren als PDF: Wal in den Wellen, Schildkröte am Riff, lachender Oktopus, Fisch mit Seepferdchen.
+intro: Ein Wal zwischen den Wellen, eine Schildkröte über dem Riff, ein Oktopus mit acht geringelten Armen und ein großer Fisch mit kleinem Seepferdchen. Gut für einen Regentag im Urlaub oder die Projektwoche Meer.
+tips:
+- Male das Wasser in Schichten, oben hell und zum Boden hin dunkler.
+- Lass die Luftblasen weiß. Wenn ringsum alles blau ist, sehen sie nass aus.
+- Wasserfarbe passt hier gut: erst die Linien mit Wachsmalstift nachziehen, dann perlt die Farbe daran ab.
+faq:
+? Welches Papier verträgt Wasserfarbe?
+! Ab etwa 160 g/m². Normales Papier wellt sich. Klebe die Ränder am Tisch fest, bis das Blatt trocken ist.
+? Kann man aus den Bildern ein Aquarium bauen?
+! Ja. Tiere ausschneiden, an Fäden in einen innen blauen Schuhkarton hängen und Algen aus Krepppapier dazukleben.
+=== coloring-dinosaur
+cat: coloring
+pop: 86
+print: colordino
+--- en
+slug: dinosaur-coloring-pages
+title: Dinosaur Coloring Pages to Print
+kw: dinosaur colouring pages, t rex coloring page, triceratops coloring page, stegosaurus coloring page, long neck dinosaur, dino coloring sheets
+desc: Four free dinosaur coloring pages as PDF: T. rex, triceratops, stegosaurus and a long-necked dinosaur with volcanoes, palms and eggs.
+intro: T. rex, triceratops, stegosaurus and a friendly long-neck, with volcanoes, palms and an egg or two. Bold lines and large shapes for small hands, more plates and spots for those who like details.
+tips:
+- Nobody knows the exact color of a T. rex, so every choice is right.
+- Color the spots first and the skin around them afterwards. The edges stay cleaner.
+- Let older children add footprints, a baby dinosaur or a meteor.
+faq:
+? Did these four live at the same time?
+! No. Stegosaurus and the giant long-necks such as Brachiosaurus belong to the Jurassic, T. rex and Triceratops to the end of the Cretaceous, some 80 million years later.
+? Can I use the pages for a birthday party?
+! Yes. Print one per child, add the name and use the finished pictures as place mats. A clear sleeve protects them from juice.
+--- de
+slug: dinosaurier-ausmalbilder
+title: Dinosaurier Ausmalbilder zum Ausdrucken
+kw: Dino Ausmalbilder, T-Rex Ausmalbild, Triceratops Ausmalbild, Stegosaurus Ausmalbild, Langhals Dinosaurier, Dino Malvorlage, Dinosaurier zum Ausmalen
+desc: Vier kostenlose Dino-Ausmalbilder als PDF: T-Rex, Triceratops, Stegosaurus und Langhals mit Vulkan, Palmen und Ei. Druckfertig für A4.
+intro: T-Rex, Triceratops, Stegosaurus und ein freundlicher Langhals, dazu Vulkane, Palmen und das eine oder andere Ei. Kräftige Linien und große Flächen für kleine Hände, Platten und Flecken für alle, die gern genau malen.
+tips:
+- Die genaue Farbe des T-Rex kennt niemand. Jede Wahl ist also richtig.
+- Male zuerst die Flecken und dann die Haut drumherum. So bleiben die Ränder sauber.
+- Größere Kinder können Fußspuren, ein Dino-Baby oder einen Meteor dazuzeichnen.
+faq:
+? Haben die vier zur selben Zeit gelebt?
+! Nein. Stegosaurus und riesige Langhälse wie Brachiosaurus gehören in den Jura, T-Rex und Triceratops ans Ende der Kreidezeit, rund 80 Millionen Jahre später.
+? Kann ich die Bilder für einen Kindergeburtstag nehmen?
+! Ja. Drucke eins pro Kind, schreib den Namen dazu und nimm die fertigen Bilder als Platzdeckchen. Eine Klarsichthülle schützt vor Saftflecken.
+=== coloring-unicorn
+cat: coloring
+pop: 87
+print: colorunicorn
+--- en
+slug: unicorn-coloring-pages
+title: Unicorn Coloring Pages to Print
+kw: unicorn colouring pages, cute unicorn coloring sheet, unicorn with rainbow, castle coloring page, sleeping unicorn, fairy tale coloring pages, princess castle
+desc: Four free unicorn coloring pages as PDF: a foal with a rainbow, a portrait with flowers, a castle in the clouds and a sleeping unicorn.
+intro: A unicorn foal in front of a rainbow, a portrait with flowers in the mane, a castle on the clouds and a unicorn asleep on the moon. The portrait is the one for older children and grown-ups.
+tips:
+- Color each lock of the mane in a different shade of one color. It looks like shine.
+- Rainbow order from the outside: red, orange, yellow, green, blue, violet.
+- Put glitter glue on the horn at the very end and let it dry flat.
+faq:
+? Which page is good for a very small child?
+! The castle and the foal have the largest shapes. The portrait has a mane with many strands.
+? Can I use the unicorn for an invitation?
+! Yes. Print the foal at 50%, color it and glue it to folded card. The birthday invitation on this site has the text for it.
+--- de
+slug: einhorn-ausmalbilder
+title: Einhorn Ausmalbilder zum Ausdrucken
+kw: Einhorn Malvorlage, Einhorn zum Ausmalen, Einhorn mit Regenbogen, Schloss Ausmalbild, schlafendes Einhorn, Märchen Ausmalbilder, Prinzessinnenschloss
+desc: Vier kostenlose Einhorn-Ausmalbilder als PDF: Fohlen mit Regenbogen, Porträt mit Blumen, Schloss in den Wolken und schlafendes Einhorn.
+intro: Ein Einhornfohlen vor dem Regenbogen, ein Porträt mit Blumen in der Mähne, ein Schloss auf den Wolken und ein Einhorn, das auf dem Mond schläft. Das Porträt ist auch etwas für Große.
+tips:
+- Male jede Strähne der Mähne in einem anderen Ton derselben Farbe. Das glänzt richtig.
+- Die Reihenfolge im Regenbogen von außen: Rot, Orange, Gelb, Grün, Blau, Violett.
+- Glitzerkleber kommt ganz zum Schluss auf das Horn. Danach liegend trocknen lassen.
+faq:
+? Welches Bild passt für ganz kleine Kinder?
+! Schloss und Fohlen haben die größten Flächen. Beim Porträt besteht die Mähne aus vielen Strähnen.
+? Kann ich das Einhorn für eine Einladung verwenden?
+! Ja. Drucke das Fohlen mit 50 %, male es aus und kleb es auf gefalteten Karton. Den Text dazu hat unsere Geburtstagseinladung.
+=== coloring-vehicles
+cat: coloring
+pop: 80
+print: colorvehicles
+--- en
+slug: vehicle-coloring-pages
+title: Vehicle Coloring Pages: Truck, Train, Rocket
+kw: fire truck coloring page, excavator coloring page, train coloring page, rocket coloring page, space coloring page, construction coloring pages, car colouring
+desc: Four free vehicle coloring pages as PDF: fire truck, steam train, digger on a building site and a rocket between planets. Letter and A4.
+intro: A fire truck in town, a steam train in the mountains, a digger on the building site and a rocket among planets. Wheels, hoses, tracks and ladders are drawn clearly enough to talk about them.
+tips:
+- Use a ruler for the ladder and the tracks if you want sharp edges.
+- Shade the lower half of each wheel darker and it looks round.
+- Ask the child what happens next: who called the fire truck, and where is the rocket going?
+faq:
+? Which picture is the easiest?
+! The rocket. It has the largest areas and few small parts. The fire truck and the train have the most details.
+? What color should the fire truck be?
+! Red is common in Germany and Britain, but there are yellow, white and lime green ones too. Look at the ones in your town.
+--- de
+slug: fahrzeuge-ausmalbilder
+title: Fahrzeuge Ausmalbilder: Feuerwehr, Bagger, Zug
+kw: Feuerwehr Ausmalbild, Bagger Ausmalbild, Zug Ausmalbild, Lokomotive zum Ausmalen, Rakete Ausmalbild, Weltraum Ausmalbild, Baustelle Malvorlage
+desc: Vier kostenlose Ausmalbilder mit Fahrzeugen als PDF: Feuerwehrauto, Dampflok, Bagger auf der Baustelle und Rakete zwischen Planeten.
+intro: Ein Feuerwehrauto in der Stadt, eine Dampflok in den Bergen, ein Bagger auf der Baustelle und eine Rakete im All. Räder, Schlauch, Ketten und Leiter sind so deutlich, dass man darüber reden kann.
+tips:
+- Für scharfe Kanten an Leiter und Schienen hilft ein Lineal.
+- Male die untere Hälfte der Räder dunkler, dann wirken sie rund.
+- Frag dein Kind, wie es weitergeht: Wer hat die Feuerwehr gerufen, und wohin fliegt die Rakete?
+faq:
+? Welches Bild ist am einfachsten?
+! Die Rakete, denn sie hat große Flächen und wenige Kleinteile. Feuerwehr und Lok haben die meisten Einzelheiten.
+? Welche Farbe hat ein Feuerwehrauto?
+! In Deutschland meistens Rot, oft mit weißen oder leuchtend gelben Streifen. Schaut bei der Feuerwehr in eurem Ort nach.
+=== coloring-christmas
+cat: coloring
+pop: 92
+print: colorchristmas
+--- en
+slug: christmas-coloring-pages
+title: Christmas Coloring Pages to Print
+kw: christmas colouring pages, santa coloring page, snowman coloring page, reindeer coloring page, christmas tree coloring page, advent coloring, winter coloring pages
+desc: Four free Christmas coloring pages as PDF: Santa with his sack, a snowman with a bird, a decorated tree and a reindeer. Letter and A4.
+intro: Santa with his sack, a snowman with a little bird on his arm, a decorated tree with presents and a reindeer in a scarf. Enough to fill the time until the bell rings.
+tips:
+- Leave white areas white. Snow, beard and fur trim come alive when the background is light blue.
+- Use gold or silver pens only at the end, on baubles, stars and ribbons.
+- Sign and date the picture on the back. It is fun to compare next year.
+faq:
+? Can I use the pictures as Christmas cards?
+! Yes. Print at 50%, color, cut out and glue to folded card. Or print two pages per sheet in the printer window.
+? Which page keeps children busy the longest?
+! The tree, with its garlands, baubles, window, wreath and four presents. The reindeer is the quickest.
+--- de
+slug: weihnachten-ausmalbilder
+title: Weihnachten Ausmalbilder zum Ausdrucken
+kw: Weihnachtsbilder zum Ausmalen, Weihnachtsmann Ausmalbild, Schneemann Ausmalbild, Rentier Ausmalbild, Tannenbaum Ausmalbild, Advent Malvorlage, Winter Ausmalbilder
+desc: Vier kostenlose Ausmalbilder für Weihnachten als PDF: Weihnachtsmann mit Sack, Schneemann, geschmückter Baum und Rentier. Für A4.
+intro: Der Weihnachtsmann mit seinem Sack, ein Schneemann mit einem kleinen Vogel auf dem Arm, ein geschmückter Baum mit Geschenken und ein Rentier mit Schal. Damit geht die Zeit bis zur Bescherung schneller vorbei.
+tips:
+- Lass Weißes weiß. Schnee, Bart und Pelzrand leuchten, wenn der Hintergrund hellblau ist.
+- Gold- und Silberstifte kommen zuletzt dran, für Kugeln, Sterne und Schleifen.
+- Schreib Namen und Datum auf die Rückseite. Der Vergleich im nächsten Jahr macht Spaß.
+faq:
+? Kann ich die Bilder als Weihnachtskarten verschicken?
+! Ja. Mit 50 % drucken, ausmalen, ausschneiden und auf gefalteten Karton kleben. Oder du stellst im Druckfenster zwei Seiten pro Blatt ein.
+? Welches Bild beschäftigt Kinder am längsten?
+! Der Baum mit Lichterkette, Kugeln, Fenster, Kranz und vier Geschenken. Am schnellsten fertig ist das Rentier.

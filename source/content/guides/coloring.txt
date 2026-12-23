@@ -1,0 +1,512 @@
+=== seed-pitch-deck
+--- en
+## What each slide has to answer
+
+| Slide | The question behind it | Example line |
+|=|3|5|6|
+| Title | What do you do, in one sentence? | We answer the phone for small clinics |
+| Problem | Who suffers, how often, at what cost? | One call in three is missed |
+| Solution | What does the customer get? | The appointment is in the calendar |
+| Traction | Is it working already? | Revenue up sixfold in six months |
+| Insight | What do you know that others miss? | 82% of calls are the same seven questions |
+| Business model | Who pays how much? | 300 a month, 240 stays |
+| Market | How big can it get? | 180,000 clinics times 3,600 a year |
+| Team | Why you? | One ran a clinic, one built phone systems |
+| Ask | How much, and what will it achieve? | 1.2 million for 400 clinics in a year |
+
+The order comes from the seed deck article in the Y Combinator library, linked below. The example is invented. Swap a slide if your story needs it: a team with a rare background can come second.
+
+## From blank page to finished deck
+
+1. Tell the story out loud to a friend in two minutes, without slides.
+2. Write one sentence per slide, using what they understood and dropping what they asked about twice.
+3. Add one piece of proof under each sentence: a number, a picture, a quotation.
+4. Put everything else in the notes or behind the last slide.
+5. Show each slide for a few seconds to somebody who does not know the company. If they cannot say what it means, make it simpler.
+
+Kevin Hale of Y Combinator names three tests for a slide: legible, simple, obvious. That is why this template has large type, plain colors and no animation.
+
+## Two versions of the same deck
+
+| | On stage or in a call | Sent by email |
+|=|3|5|5|
+| Words | Very few, you explain the rest | A sentence more per slide |
+| File | PowerPoint | PDF without speaker notes |
+| Length | Follow the time you are given | Can be read in three minutes |
+
+Remove your notes before you send the PowerPoint file. In PowerPoint, "Inspect Document" finds them.
+
+## Numbers that must agree
+
+The revenue in the chart, the amount per customer and the number of customers are multiplied in the reader's head. In the example, 40 clinics at 300 make 12,000 a month. Check yours, and take the plan for the coming year from the {cash-flow|cash flow forecast}. For a first contact, a {one-pager|one-pager} is easier to forward, and the {pitch-deck|general pitch deck} suits other occasions, such as a contest or a bank.
+
+src: Aaron Harris, Y Combinator: How to build your seed round pitch deck | https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck
+src: Kevin Hale, Y Combinator: How to design a better pitch deck | https://www.ycombinator.com/blog/how-to-design-a-better-pitch-deck
+--- de
+## Welche Frage jede Folie beantwortet
+
+| Folie | Die Frage dahinter | Beispielsatz |
+|=|3|5|6|
+| Titel | Was macht ihr, in einem Satz? | Wir gehen für kleine Praxen ans Telefon |
+| Problem | Wer leidet, wie oft, was kostet es? | Jeder dritte Anruf geht verloren |
+| Lösung | Was bekommt der Kunde? | Der Termin steht im Kalender |
+| Traction | Funktioniert es schon? | Umsatz in sechs Monaten versechsfacht |
+| Einsicht | Was wisst ihr, was andere übersehen? | 82 % der Anrufe sind sieben Fragen |
+| Geschäftsmodell | Wer zahlt wie viel? | 300 € im Monat, 240 € bleiben |
+| Markt | Wie groß kann es werden? | 180.000 Praxen mal 3.600 € im Jahr |
+| Team | Warum gerade ihr? | Eine führte eine Praxis, einer baute Telefonsysteme |
+| Bedarf | Wie viel, und was ist damit erreicht? | 1,2 Mio. € für 400 Praxen in einem Jahr |
+
+Die Reihenfolge stammt aus dem Artikel über Seed-Decks in der Bibliothek von Y Combinator, unten verlinkt. Das Beispiel ist erfunden. Tausch Folien, wenn eure Geschichte das braucht: Ein Team mit seltener Erfahrung darf an zweiter Stelle stehen.
+
+## Vom leeren Blatt zum fertigen Deck
+
+1. Erzähl die Geschichte jemandem in zwei Minuten, ohne Folien.
+2. Schreib pro Folie einen Satz. Nimm die Worte, die verstanden wurden, und streich, was zweimal nachgefragt wurde.
+3. Stell unter jeden Satz einen Beleg: eine Zahl, ein Bild, ein Zitat.
+4. Alles andere kommt in die Notizen oder hinter die letzte Folie.
+5. Zeig jede Folie ein paar Sekunden lang jemandem, der die Firma nicht kennt. Kann die Person nicht sagen, worum es geht, mach sie einfacher.
+
+Kevin Hale von Y Combinator nennt drei Prüfsteine für eine Folie: lesbar, einfach, sofort verständlich. Darum hat diese Vorlage große Schrift, ruhige Farben und keine Animationen.
+
+## Zwei Fassungen vom selben Deck
+
+| | Auf der Bühne oder im Gespräch | Per Mail |
+|=|3|5|5|
+| Text | Sehr wenig, den Rest sagt ihr | Ein Satz mehr pro Folie |
+| Datei | PowerPoint | PDF ohne Notizen |
+| Länge | Nach der vorgegebenen Zeit | In drei Minuten gelesen |
+
+Lösch die Notizen, bevor du die PowerPoint-Datei verschickst. In PowerPoint findet sie „Dokument prüfen“.
+
+## Zahlen, die zusammenpassen müssen
+
+Umsatz im Diagramm, Preis pro Kunde und Zahl der Kunden rechnet jeder im Kopf nach. Im Beispiel ergeben 40 Praxen mal 300 € genau 12.000 € im Monat. Prüf das bei euch und nimm die Planung für das nächste Jahr aus dem {cash-flow|Liquiditätsplan}. Für den ersten Kontakt lässt sich ein {one-pager|One-Pager} leichter weiterleiten. Für Wettbewerbe oder die Bank passt das {pitch-deck|allgemeine Pitch Deck} besser.
+
+src: Aaron Harris, Y Combinator: How to build your seed round pitch deck (Englisch) | https://www.ycombinator.com/library/2u-how-to-build-your-seed-round-pitch-deck
+src: Kevin Hale, Y Combinator: How to design a better pitch deck (Englisch) | https://www.ycombinator.com/blog/how-to-design-a-better-pitch-deck
+=== coloring-mandala
+--- en
+## The six pages
+
+| Page | Level | Good for |
+|=|2|3|6|
+| 1 and 2 | Easy | Children, thick pencils, ten to twenty minutes |
+| 3 and 4 | Medium | Older children and a break from the screen |
+| 5 and 6 | Fine | Sharp pencils or fineliners, more than one evening |
+
+## Three color plans that always work
+
+- **Neighbors:** blue, turquoise and green. Quiet, hard to get wrong.
+- **Opposites:** mostly violet, with yellow in a few small shapes. The small shapes shine.
+- **One color:** a single pencil, pressed lightly outside and firmly in the middle.
+
+Try the plan on the edge of the paper first. Then color one ring completely before you decide on the next.
+
+## Does it really calm you down?
+
+Partly. In a small study from 2005, students felt less anxious after coloring a mandala than after drawing freely, and a repeat in 2012 came to a similar result. Other comparisons found no advantage of mandalas over other pictures. So color what you like: the quiet time counts, and it does not replace treatment.
+
+For more pages with patterns, take the {coloring-flowers|flower pages}. If you want to draw your own, start from {circles|circles} and {graph-paper|graph paper}.
+
+src: Replication record for Curry and Kasser (2005), FORRT | https://forrt.org/flora-replication-atlas/doi/10.1080/07421656.2005.10129441/
+--- de
+## Die sechs Seiten
+
+| Seite | Stufe | Passt für |
+|=|2|3|6|
+| 1 und 2 | Leicht | Kinder, dicke Stifte, zehn bis zwanzig Minuten |
+| 3 und 4 | Mittel | Größere Kinder und eine Pause vom Bildschirm |
+| 5 und 6 | Fein | Spitze Buntstifte oder Fineliner, mehr als ein Abend |
+
+## Drei Farbpläne, die immer gelingen
+
+- **Nachbarn:** Blau, Türkis und Grün. Ruhig und kaum falsch zu machen.
+- **Gegensätze:** überwiegend Violett, dazu Gelb in wenigen kleinen Formen. Genau die leuchten dann.
+- **Eine Farbe:** ein einziger Stift, außen leicht und innen kräftig aufgedrückt.
+
+Probier den Plan zuerst am Blattrand aus. Male dann einen Ring ganz fertig, bevor du über den nächsten entscheidest.
+
+## Beruhigt das wirklich?
+
+Zum Teil. In einer kleinen Studie von 2005 waren Studierende nach dem Ausmalen eines Mandalas weniger angespannt als nach freiem Zeichnen, eine Wiederholung von 2012 kam zu einem ähnlichen Ergebnis. Andere Vergleiche fanden keinen Vorteil gegenüber anderen Bildern. Male also, was dir gefällt: Es zählt die ruhige Zeit, und eine Behandlung ersetzt sie nicht.
+
+Noch mehr Muster haben die {coloring-flowers|Blumenbilder}. Für eigene Mandalas eignen sich {circles|Kreise} und {graph-paper|kariertes Papier} als Grundlage.
+
+src: Eintrag zur Wiederholung der Studie von Curry und Kasser (2005), FORRT (Englisch) | https://forrt.org/flora-replication-atlas/doi/10.1080/07421656.2005.10129441/
+=== coloring-flowers
+--- en
+## Which color belongs to which flower?
+
+| Flower | In the garden | Try this |
+|=|2|4|4|
+| Sunflower | Yellow, brown center | Orange at the base of each petal |
+| Rose | Red, pink, white, yellow | Darkest between the petals |
+| Poppy | Red with a black center | Leave a thin white edge |
+| Tulip | Almost every color except true blue | Two-colored stripes from the bottom up |
+| Daisy | White with a yellow center | Light grey shadow at the center |
+
+## Making petals look round
+
+1. Color the whole petal very lightly.
+2. Add a second layer from the center to the middle of the petal.
+3. Add a third layer only at the very bottom.
+4. Go over everything with a white or cream pencil. The layers melt together.
+
+## What to do with the finished pages
+
+The wreath becomes a door sign, a {birthday-invitation|birthday invitation} or a Mother's Day card. The full page of blossoms makes good wrapping paper for a small present, or line an {envelope|envelope} with it. The vase looks best in a plain frame: Letter fits an 8.5 × 11 inch frame without cutting.
+--- de
+## Welche Farbe hat welche Blume?
+
+| Blume | Im Garten | Probier das |
+|=|2|4|4|
+| Sonnenblume | Gelb mit brauner Mitte | Orange am Ansatz der Blätter |
+| Rose | Rot, Rosa, Weiß, Gelb | Am dunkelsten zwischen den Blättern |
+| Mohn | Rot mit schwarzer Mitte | Einen schmalen weißen Rand stehen lassen |
+| Tulpe | Fast alles außer echtem Blau | Zwei Farben in Streifen von unten nach oben |
+| Gänseblümchen | Weiß mit gelber Mitte | Hellgrauer Schatten um die Mitte |
+
+## So wirken Blütenblätter rund
+
+1. Male das ganze Blatt sehr zart aus.
+2. Lege eine zweite Schicht vom Ansatz bis zur Hälfte darüber.
+3. Die dritte Schicht kommt nur ganz unten hin.
+4. Geh mit einem weißen oder cremefarbenen Stift über alles. Dann verschmelzen die Schichten.
+
+## Was aus den fertigen Bildern wird
+
+Der Kranz wird zum Türschild, zur {birthday-invitation|Geburtstagseinladung} oder zur Karte für den Muttertag. Die Seite voller Blüten ist schönes Geschenkpapier für etwas Kleines oder das Futter für einen {envelope|Briefumschlag}. Die Vase wirkt am besten in einem schlichten Rahmen: Das Blatt passt ohne Schneiden in einen Rahmen für A4.
+=== coloring-animals
+--- en
+## Questions that turn coloring into a conversation
+
+| Picture | Ask |
+|=|2|7|
+| Cat | What is it looking at, and what does it want to do next? |
+| Fox | Where does it sleep, and who lives next door in the wood? |
+| Owl | What does it hear at night that we do not? |
+| Elephant | Who gave it the balloon? |
+
+A child who is coloring often talks more freely than one sitting opposite you. Join in with a page of your own.
+
+## Choosing the right pens
+
+| Age | Pens | Paper |
+|=|2|5|4|
+| 3 to 4 | Thick wax crayons or three-sided pencils | Normal paper, taped to the table |
+| 5 to 6 | Colored pencils, washable felt-tips | Normal paper with a sheet underneath |
+| From 7 | Pencils in many shades, fineliners | 120 g/m² does not show through |
+
+Coloring over the line is normal at three and four. Praise the choice of color instead of neat edges.
+
+## More to do with the animals
+
+Print one picture twice, color both differently and let the children find ten differences. Or cut a colored animal into six pieces for a puzzle. For a group, {bingo|bingo} with animal names works well, and a finished picture is a good step on the {reward-chart|reward chart}.
+--- de
+## Fragen, aus denen ein Gespräch wird
+
+| Bild | Frag dein Kind |
+|=|2|7|
+| Katze | Wohin schaut sie, und was hat sie gleich vor? |
+| Fuchs | Wo schläft er, und wer wohnt im Wald nebenan? |
+| Eule | Was hört sie nachts, das wir nicht hören? |
+| Elefant | Von wem hat er den Luftballon? |
+
+Beim Malen erzählen Kinder oft mehr, als wenn man ihnen gegenübersitzt. Mal einfach ein eigenes Blatt mit.
+
+## Die richtigen Stifte
+
+| Alter | Stifte | Papier |
+|=|2|5|4|
+| 3 bis 4 | Dicke Wachsmaler oder dreikantige Buntstifte | Normales Papier, am Tisch festgeklebt |
+| 5 bis 6 | Buntstifte, auswaschbare Filzstifte | Normales Papier mit Unterlage |
+| Ab 7 | Buntstifte in vielen Tönen, Fineliner | 120 g/m² drückt nicht durch |
+
+Mit drei und vier Jahren über den Rand zu malen ist normal. Lob lieber die Farbwahl als saubere Kanten.
+
+## Noch mehr mit den Tieren
+
+Druck ein Bild zweimal, malt beide verschieden aus und sucht zehn Unterschiede. Oder schneide ein ausgemaltes Tier in sechs Teile, fertig ist das Puzzle. Für eine Gruppe passt {bingo|Bingo} mit Tiernamen, und ein fertiges Bild ist ein gutes Feld auf dem {reward-chart|Belohnungsplan}.
+=== coloring-sea
+--- en
+## Facts to tell while you color
+
+- **Whale:** it breathes air. What we see as a fountain is its warm breath.
+- **Turtle:** it cannot pull its head and flippers into its shell the way a tortoise does.
+- **Octopus:** it has eight arms, three hearts and blue blood.
+- **Seahorse:** the father carries the eggs in a pouch until the young hatch.
+
+## The water in four steps
+
+1. Wax crayon along all outlines, so the paint stays where it should.
+2. Light blue over the whole background with a wide, wet brush.
+3. While it is still wet, darker blue at the bottom edge. The colors run into each other.
+4. A pinch of salt on the wet paint. Rub it off when dry, and it leaves small stars like plankton.
+
+Put newspaper underneath and let the page lie flat overnight.
+
+## A sea week for class or holidays
+
+| Day | Do |
+|=|2|7|
+| Monday | Whale: how long is it? Mark 25 metres in the playground with chalk |
+| Tuesday | Turtle: talk about litter on beaches |
+| Wednesday | Octopus: cut spiral arms from paper |
+| Thursday | Fish and seahorse: build the shoe box aquarium |
+| Friday | Hang everything up and invite the parents |
+
+A {lesson-plan|lesson plan} keeps the week in order, the {coloring-animals|land animals} are good for comparison.
+--- de
+## Zum Erzählen beim Malen
+
+- **Wal:** Er atmet Luft. Die Fontäne, die wir sehen, ist sein warmer Atem.
+- **Meeresschildkröte:** Sie kann Kopf und Flossen nicht in den Panzer ziehen wie eine Landschildkröte.
+- **Oktopus:** Er hat acht Arme, drei Herzen und blaues Blut.
+- **Seepferdchen:** Der Vater trägt die Eier in einem Beutel, bis die Jungen schlüpfen.
+
+## Das Wasser in vier Schritten
+
+1. Alle Linien mit Wachsmalstift nachziehen, damit die Farbe bleibt, wo sie soll.
+2. Hellblau mit breitem, nassem Pinsel über den ganzen Hintergrund.
+3. Solange es nass ist, dunkleres Blau an den unteren Rand setzen. Die Töne laufen ineinander.
+4. Eine Prise Salz auf die nasse Farbe streuen. Trocken abgerieben bleiben kleine Sterne zurück, fast wie Plankton.
+
+Leg Zeitung darunter und lass das Blatt über Nacht flach liegen.
+
+## Projektwoche Meer
+
+| Tag | Das macht ihr |
+|=|2|7|
+| Montag | Wal: Wie lang ist er? 25 Meter mit Kreide auf den Schulhof malen |
+| Dienstag | Schildkröte: über Müll am Strand sprechen |
+| Mittwoch | Oktopus: Spiralarme aus Papier schneiden |
+| Donnerstag | Fisch und Seepferdchen: Aquarium im Schuhkarton bauen |
+| Freitag | Alles aufhängen und die Eltern einladen |
+
+Den Ablauf hält ein {lesson-plan|Unterrichtsentwurf} fest, zum Vergleich passen die {coloring-animals|Landtiere}.
+=== coloring-dinosaur
+--- en
+## Who is who?
+
+| Dinosaur | Look for | Ate | Lived in the |
+|=|3|5|2|3|
+| Long-neck | A neck as long as a tree, small head | Plants | Jurassic |
+| Stegosaurus | Plates on the back, spikes on the tail | Plants | Jurassic |
+| Triceratops | Three horns and a frill | Plants | Cretaceous |
+| T. rex | Huge head, tiny arms | Meat | Cretaceous |
+
+T. rex lived closer in time to us than to Stegosaurus. That surprises most adults too.
+
+## What color were they?
+
+For a few feathered dinosaurs, scientists have found traces of pigment. Blacks, greys and reddish browns can be read from them, many other colors cannot. For the four in this set nobody knows, so use what makes sense: camouflage in the forest, stripes for a warning, or bright spots to impress.
+
+## Dinosaur party with four sheets
+
+1. Color a picture and cut it out along the body.
+2. Glue it to cardboard and tape a stick to the back: a puppet.
+3. Hide paper eggs in the garden, one color for each child.
+4. Finish with a certificate for young explorers, made from the {certificate|certificate template}.
+
+The {birthday-invitation|birthday invitation} tells everyone when it starts, and {bunting|bunting} in green and orange does the decorating.
+
+src: Natural History Museum, London: Late Jurassic dinosaurs | https://www.nhm.ac.uk/discover/dino-directory/timeline/late-jurassic/gallery.html
+src: Natural History Museum of Utah: How we came to see dinosaurs in color | https://nhmu.utah.edu/articles/how-we-came-see-dinosaurs-color
+--- de
+## Wer ist wer?
+
+| Dinosaurier | Daran erkennst du ihn | Fraß | Lebte in |
+|=|3|5|2|3|
+| Langhals | Hals so lang wie ein Baum, kleiner Kopf | Pflanzen | Jura |
+| Stegosaurus | Platten auf dem Rücken, Stacheln am Schwanz | Pflanzen | Jura |
+| Triceratops | Drei Hörner und ein Nackenschild | Pflanzen | Kreidezeit |
+| T-Rex | Riesiger Kopf, winzige Arme | Fleisch | Kreidezeit |
+
+Der T-Rex lebte zeitlich näher bei uns als beim Stegosaurus. Das überrascht auch die meisten Erwachsenen.
+
+## Welche Farbe hatten sie?
+
+Bei einigen gefiederten Dinosauriern haben Forschende Spuren von Farbstoff gefunden. Schwarz, Grau und Rotbraun lassen sich daran ablesen, viele andere Farben nicht. Bei den vieren auf diesen Blättern weiß es niemand. Überleg also, was sinnvoll wäre: Tarnung im Wald, Streifen als Warnung oder bunte Flecken zum Angeben.
+
+## Dino-Geburtstag mit vier Blättern
+
+1. Bild ausmalen und am Körper entlang ausschneiden.
+2. Auf Karton kleben, hinten einen Holzstab befestigen: fertig ist die Stabpuppe.
+3. Papiereier im Garten verstecken, für jedes Kind eine Farbe.
+4. Zum Schluss gibt es eine Forscherurkunde aus der {certificate|Urkunden-Vorlage}.
+
+Wann es losgeht, steht in der {birthday-invitation|Geburtstagseinladung}, und eine {bunting|Wimpelkette} in Grün und Orange schmückt das Zimmer.
+
+src: Natural History Museum London: Dinosaurier des Oberjura (Englisch) | https://www.nhm.ac.uk/discover/dino-directory/timeline/late-jurassic/gallery.html
+src: Natural History Museum of Utah: Farben der Dinosaurier (Englisch) | https://nhmu.utah.edu/articles/how-we-came-see-dinosaurs-color
+=== coloring-unicorn
+--- en
+## Ideas for the four pictures
+
+| Picture | Colors | Extra |
+|=|3|5|4|
+| Foal and rainbow | Pastel mane, strong rainbow | Cotton wool on the clouds |
+| Portrait | Three shades of one color per strand | Glitter on the horn |
+| Castle | Warm walls, dark blue roofs | Yellow light in every window |
+| Asleep on the moon | Night blue all around, moon left white | Glow-in-the-dark stars |
+
+## A mane that shines
+
+Take three pencils of one color family: light, medium, dark. Color each strand lightly with the light one. Go along the edges with the medium one and use the dark one only where strands disappear behind each other. Leave a narrow white stripe in the middle. That is the shine.
+
+## A unicorn story in four pictures
+
+Lay the sheets side by side and let your child put them in order. Where does the unicorn live? Whom does it meet under the rainbow? What does it dream of on the moon? Write one sentence below each picture on {lined-paper|lined paper}, staple everything together, and the first book is finished.
+
+For the party, cut a {crown|crown} to match and hang up {bunting|bunting} in the colors of the mane.
+--- de
+## Ideen für die vier Bilder
+
+| Bild | Farben | Dazu |
+|=|3|5|4|
+| Fohlen mit Regenbogen | Zarte Mähne, kräftiger Regenbogen | Watte auf die Wolken kleben |
+| Porträt | Drei Töne einer Farbe pro Strähne | Glitzer auf das Horn |
+| Schloss | Warme Mauern, dunkelblaue Dächer | Gelbes Licht in jedes Fenster |
+| Schlafend auf dem Mond | Ringsum Nachtblau, der Mond bleibt weiß | Leuchtsterne dazukleben |
+
+## Eine Mähne, die glänzt
+
+Nimm drei Stifte aus einer Farbfamilie: hell, mittel, dunkel. Male jede Strähne zart mit dem hellen aus. Zieh mit dem mittleren an den Rändern entlang, und nimm den dunklen nur dort, wo eine Strähne hinter der nächsten verschwindet. In der Mitte bleibt ein schmaler Streifen weiß. Das ist der Glanz.
+
+## Eine Geschichte in vier Bildern
+
+Leg die Blätter nebeneinander und lass dein Kind die Reihenfolge bestimmen. Wo wohnt das Einhorn? Wen trifft es unter dem Regenbogen? Wovon träumt es auf dem Mond? Schreibt unter jedes Bild einen Satz auf {lined-paper|liniertes Papier}, heftet alles zusammen, und das erste eigene Buch ist fertig.
+
+Zum Geburtstag passen eine selbst gebastelte {crown|Krone} und eine {bunting|Wimpelkette} in den Farben der Mähne.
+=== coloring-vehicles
+--- en
+## Find the parts
+
+| Vehicle | Can you find … |
+|=|2|7|
+| Fire truck | The ladder, the hose reel, the siren, two firefighters |
+| Steam train | The chimney, the cowcatcher, the coupling rod, the driver |
+| Digger | The bucket with its teeth, the tracks, the exhaust, the traffic cones |
+| Rocket | The porthole, the fins, the ringed planet, the astronaut |
+
+Color each part you find in its own color. At the end you can explain the whole machine.
+
+## Metal, smoke and fire
+
+- **Metal** looks real with grey plus a touch of blue and a white stripe at the top.
+- **Smoke** needs hardly any color: grey at the bottom edge of the cloud is enough.
+- **Fire** is lightest inside. Yellow in the middle, then orange, red outside.
+- **Rubber** is dark grey rather than black, so that the tread stays visible.
+
+## Build a street on the floor
+
+Color several fire trucks, cut them out and glue them to folded card so that they stand. A strip of black paper with white dashes becomes the road, a {box|small box} with windows becomes a house. Two children can plan an operation: who calls, who drives, who holds the ladder?
+--- de
+## Such die Teile
+
+| Fahrzeug | Findest du … |
+|=|2|7|
+| Feuerwehr | die Leiter, die Schlauchtrommel, das Blaulicht, zwei Feuerwehrleute |
+| Dampflok | den Schornstein, den Schienenräumer, die Kuppelstange, die Person am Regler |
+| Bagger | die Schaufel mit den Zähnen, die Ketten, den Auspuff, die Pylonen |
+| Rakete | das Bullauge, die Flossen, den Planeten mit Ring, den Astronauten |
+
+Gib jedem gefundenen Teil eine eigene Farbe. Am Ende kannst du die ganze Maschine erklären.
+
+## Metall, Rauch und Feuer
+
+- **Metall** wirkt echt mit Grau, einem Hauch Blau und einem weißen Streifen oben.
+- **Rauch** braucht kaum Farbe: etwas Grau an der Unterseite der Wolke genügt.
+- **Feuer** ist innen am hellsten. Gelb in die Mitte, dann Orange, außen Rot.
+- **Gummi** malst du dunkelgrau statt schwarz, dann bleibt das Profil sichtbar.
+
+## Eine Straße auf dem Fußboden
+
+Malt mehrere Feuerwehrautos aus, schneidet sie aus und klebt sie auf gefalteten Karton, damit sie stehen. Ein Streifen schwarzes Papier mit weißen Strichen ist die Straße, eine {box|kleine Schachtel} mit Fenstern das Haus. Zu zweit lässt sich ein Einsatz planen: Wer ruft an, wer fährt, wer hält die Leiter?
+=== coloring-christmas
+--- en
+## Four pictures, four Sundays
+
+Color one page on each Sunday of Advent and hang them side by side. Start with the snowman, because it suits all of winter, and keep the tree for the last Sunday. If you began late, all four make a cosy afternoon.
+
+## Colors that look like Christmas
+
+| Mood | Take | Use it for |
+|=|3|5|4|
+| Classic | Red, dark green, gold | Santa and the tree |
+| Frosty | Light blue, silver, white | Snowman |
+| Natural | Brown, cream, dark red | Reindeer and gifts |
+
+Snow is never pure white next to white. A little light blue on the shaded side makes it stand out.
+
+## Turn them into something
+
+1. **Card:** print at 50%, color, glue to folded card.
+2. **Gift tag:** print at 25%, cut out, punch a hole, add string.
+3. **Window picture:** rub a little cooking oil on the back of the finished page. The paper becomes translucent.
+4. **Place card:** write the guest's name on one of the parcels.
+
+Go on with {snowflake|snowflakes} for the window, a {christmas-tree|Christmas tree to cut out} and the {christmas-wish-list|wish list}.
+--- de
+## Vier Bilder, vier Sonntage
+
+Malt an jedem Advent ein Blatt aus und hängt sie nebeneinander. Den Anfang macht der Schneemann, denn er passt den ganzen Winter, der Baum kommt am vierten Advent dran. Wer spät dran ist, macht aus allen vieren einen gemütlichen Nachmittag.
+
+## Farben, die nach Weihnachten aussehen
+
+| Stimmung | Nimm | Passt zu |
+|=|3|5|4|
+| Klassisch | Rot, Dunkelgrün, Gold | Weihnachtsmann und Baum |
+| Frostig | Hellblau, Silber, Weiß | Schneemann |
+| Natürlich | Braun, Creme, Dunkelrot | Rentier und Päckchen |
+
+Weißer Schnee auf weißem Papier fällt nicht auf. Etwas Hellblau auf der Schattenseite hebt ihn heraus.
+
+## Mach etwas daraus
+
+1. **Karte:** mit 50 % drucken, ausmalen, auf gefalteten Karton kleben.
+2. **Geschenkanhänger:** mit 25 % drucken, ausschneiden, lochen, Faden durchziehen.
+3. **Fensterbild:** die Rückseite des fertigen Blatts dünn mit Speiseöl einreiben. Das Papier wird durchscheinend.
+4. **Tischkarte:** den Namen des Gastes auf eins der Päckchen schreiben.
+
+Weiter geht es mit {snowflake|Schneeflocken} fürs Fenster, einem {christmas-tree|Tannenbaum zum Ausschneiden} und dem {christmas-wish-list|Wunschzettel}.
+=== cat:coloring
+--- en
+## Which set for whom?
+
+| Who is coloring | Start with | Then |
+|=|4|4|4|
+| Three to five years | {coloring-animals|Animals}: cat, fox, elephant | {coloring-dinosaur|Dinosaurs} |
+| Five to eight years | {coloring-unicorn|Unicorns} or {coloring-vehicles|vehicles} | {coloring-sea|Ocean} |
+| From nine | {coloring-mandala|Mandalas} 3 and 4 | {coloring-flowers|Flowers} |
+| Adults | {coloring-mandala|Mandalas} 5 and 6 | The unicorn portrait |
+
+In December, {coloring-christmas|Christmas} comes first for everybody.
+
+## Printing without disappointment
+
+Each set is a single PDF with four to six pages. To print only one, enter its number under "Pages" in the printer window. For small hands or for cards, choose two pages per sheet. All lines are vector lines, so they stay sharp even when you enlarge a page to poster size in a copy shop.
+
+## Coloring in class
+
+Teachers can print a set for the whole class. Put a stack on the table for children who finish early, together with {bingo|bingo}. For quiet mornings, one page per week in the {weekly-planner|weekly planner} is a nice ritual.
+--- de
+## Welches Thema für wen?
+
+| Wer malt | Zuerst | Danach |
+|=|4|4|4|
+| Drei bis fünf Jahre | {coloring-animals|Tiere}: Katze, Fuchs, Elefant | {coloring-dinosaur|Dinosaurier} |
+| Fünf bis acht Jahre | {coloring-unicorn|Einhorn} oder {coloring-vehicles|Fahrzeuge} | {coloring-sea|Meerestiere} |
+| Ab neun | {coloring-mandala|Mandalas} 3 und 4 | {coloring-flowers|Blumen} |
+| Erwachsene | {coloring-mandala|Mandalas} 5 und 6 | Das Einhorn-Porträt |
+
+Im Dezember ist für alle {coloring-christmas|Weihnachten} zuerst dran.
+
+## Drucken ohne Ärger
+
+Jedes Thema ist ein PDF mit vier bis sechs Seiten. Für ein einzelnes Bild trägst du im Druckfenster unter „Seiten“ seine Nummer ein. Für Karten wählst du zwei Seiten pro Blatt. Alle Linien sind Vektoren und bleiben auch dann scharf, wenn du ein Bild im Copyshop auf Postergröße bringst.
+
+## Ausmalen in Kita und Schule
+
+Ein Thema darf für die ganze Gruppe ausgedruckt werden. Leg einen Stapel für alle bereit, die früher fertig sind, zusammen mit {bingo|Bingo}. Ein Bild pro Woche im {weekly-planner|Wochenplaner} ist ein schönes Ritual für ruhige Vormittage.

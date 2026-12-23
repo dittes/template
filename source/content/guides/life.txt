@@ -740,7 +740,7 @@ Take the number of customers you could really reach, multiply it by what they pa
 
 What if a large company copies it? How do you win a customer, and what does it cost? Why now? What do customers use today? Who has left and why? What will the money be spent on? When will you need more? Who owns how much? What is the greatest danger? What do you do if we say no?
 
-Prepare a slide for each and keep them behind the last one. The figures come from the {cash-flow|cash flow forecast}, details from the {business-plan|business plan}. For the first email, a {one-pager|one-pager} is enough.
+Prepare a slide for each and keep them behind the last one. The figures come from the {cash-flow|cash flow forecast}, details from the {business-plan|business plan}. For the first email, a {one-pager|one-pager} is enough. Raising a seed round? The {seed-pitch-deck|seed pitch deck} follows the order Y Combinator recommends and comes filled in.
 --- de
 ## Titel, die die Botschaft tragen
 
@@ -767,7 +767,7 @@ Bereite zu jeder eine Folie vor und leg sie hinter die letzte.
 
 ## Wer kommt infrage?
 
-Business Angels für die erste Runde, danach Fonds. Daneben gibt es Förderung, etwa EXIST für Gründungen aus Hochschulen. Zahlen liefert der {cash-flow|Liquiditätsplan}, Einzelheiten der {business-plan|Businessplan}. Für die erste Mail reicht ein {one-pager|One-Pager}.
+Business Angels für die erste Runde, danach Fonds. Daneben gibt es Förderung, etwa EXIST für Gründungen aus Hochschulen. Zahlen liefert der {cash-flow|Liquiditätsplan}, Einzelheiten der {business-plan|Businessplan}. Für die erste Mail reicht ein {one-pager|One-Pager}. Geht es um eine Seed-Runde, nimm das ausgefüllte {seed-pitch-deck|Seed Pitch Deck} im Aufbau von Y Combinator.
 === timeline
 --- en
 ## Which slide for which purpose?
