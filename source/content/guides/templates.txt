@@ -54,7 +54,14 @@ Unter Unternehmen in Deutschland ist die E-Rechnung in einem strukturierten Form
 - Kleinbetragsrechnungen und Rechnungen von Kleinunternehmern dürfen weiterhin als sonstige Rechnung kommen, also auf Papier oder als PDF.
 - Rechnungen an Privatleute sind nicht betroffen.
 
-Diese Vorlage erzeugt Word, Excel und PDF, keine E-Rechnung. Für Geschäftskunden brauchst du nach Ablauf der Fristen ein Rechnungsprogramm, das XRechnung oder ZUGFeRD ausgibt.
+**So erstellst du hier eine E-Rechnung:** Fülle das Formular neben der Vorschau aus und öffne darunter „E-Rechnung erstellen“. Dort lädst du eine der beiden Fassungen:
+
+| Fassung | Was es ist | Passt für |
+|---|---|---|
+| ZUGFeRD-PDF | ein normales PDF mit eingebetteten Rechnungsdaten nach EN 16931 | Firmenkunden, die ihre Rechnung auch ansehen wollen |
+| XRechnung | eine reine XML-Datei in Version 3.0 | Behörden und Kunden, die sie ausdrücklich verlangen |
+
+Beide entstehen in deinem Browser. Das Formular deckt den einfachen Fall ab: Kunde in Deutschland, Beträge in Euro, ein Steuersatz pro Rechnung oder Kleinunternehmer. Für Anzahlungen, Rabatte, Reverse Charge, gemischte Steuersätze oder die Korrektur einer E-Rechnung brauchst du ein Rechnungsprogramm. Die Word- und Excel-Dateien und das gewöhnliche PDF sind keine E-Rechnungen. Bewahre die Originaldatei auf, nicht nur einen Ausdruck.
 
 ## Kleinunternehmer?
 

@@ -10,7 +10,7 @@ for (const [u, h] of Object.entries(pages)) {
   if (/\{[a-z][\w-]*(\||<|\u0001)|\u0001/.test((one(h, /<section class="guide[^"]*">([\s\S]*?)<\/section>/) || '') + (h.match(/<td>[^<]*\{[a-z][^<]*</)?.[0] || ''))) say('broken guide link');
   if (u === '/404.html') continue;
   const lang = one(h, /<html lang="(\w+)"/); if (u !== '/' && lang !== u.slice(1, 3)) say('wrong language');
-  const t = one(h, /<title>([^<]*)/); const d = one(h, /name="description" content="([^"]*)/); if (t.length > 65) say(`title ${t.length} characters: ${t}`); if (d.length > 175 || d.length < 50) say(`description ${d.length} characters`);
+  const t = one(h, /<title>([^<]*)/); const d = one(h, /name="description" content="([^"]*)/); if (t.replace(/&amp;/g, '&').length > 65) say(`title ${t.length} characters: ${t}`); if (d.length > 175 || d.length < 50) say(`description ${d.length} characters`);
   if (seen.t[t]) say(`same title as ${seen.t[t]}`); if (seen.d[d]) say(`same description as ${seen.d[d]}`); seen.t[t] = u; seen.d[d] = u;
   if ((h.match(/<h1[ >]/g) || []).length !== 1) say('needs exactly one h1'); if (one(h, /rel="canonical" href="([^"]*)/) !== S + u) say('canonical is wrong'); if (/undefined|\[object|NaN/.test(h.replace(/<script[\s\S]*?<\/script>/g, ''))) say('contains undefined');
   const alt = [...h.matchAll(/hreflang="([\w-]+)" href="([^"]*)/g)].filter((m) => m[2].startsWith(S)); if (alt.length) { if (!alt.some((a) => a[1] === lang && a[2] === S + u)) !(u === '/' && alt.some((a) => a[1] === 'x-default' && a[2] === S + u)) && say('hreflang does not name itself'); for (const a of alt) { const p = pages[a[2].slice(S.length)]; if (!p || !p.includes(`href="${S}${u}"`)) say(`hreflang not returned by ${a[2]}`); } }

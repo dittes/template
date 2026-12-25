@@ -6,7 +6,7 @@ The website in the folder above is built from this folder. GitHub Pages serves t
 npm install          # once
 npm run files        # downloads, previews, then the pages (macOS with Google Chrome, or set CHROME)
 npm run build        # only pages, scripts and styles
-npm test             # links, language pairs, titles, sitemap, thin or near-duplicate pages
+npm test             # calculations, e-invoice, links, language pairs, titles, sitemap, thin or near-duplicate pages
 npm run serve        # http://localhost:4173
 ```
 
@@ -25,6 +25,20 @@ npm run serve        # http://localhost:4173
 | `src/i18n.mjs` | Topics, menu, home page, guide, imprint, privacy |
 | `src/` | Ant Design shell (left menu, search), form next to the sheet, page markup, styles |
 | `build/` | Build scripts. `manifest.json`, `dates.json` and `output.json` are written by the build |
+
+## The form next to the sheet
+
+Everything happens in the visitor's browser, there is no server.
+
+| File | What it does |
+| --- | --- |
+| `src/Editor.jsx` | The form: fields, item rows, downloads |
+| `src/calc.mjs` | Amounts, tax and totals. `CALC` lists the templates that calculate and the names of their fields |
+| `src/pdf.mjs`, `src/pdf-files.mjs`, `pdf-fonts/` | The filled form as a PDF. The fonts cover Latin letters only; for anything else the form suggests printing |
+| `src/einvoice.mjs` | ZUGFeRD PDF and XRechnung XML for the German invoice: customer in Germany, euros, 19 % or 7 % or small business (§ 19 UStG) |
+| `src/store.mjs` | Keeps entries for the open tab, or on the device after ticking the box. The privacy page in `src/i18n.mjs` describes exactly this, so change both together |
+
+The e-invoice follows XRechnung 3.0. Look for a new version every year at xeinkauf.de. To check files with an official validator, run `node build/test-einvoice.mjs some-folder` and open the samples it writes there in one, for example Mustang.
 
 ## Addresses
 

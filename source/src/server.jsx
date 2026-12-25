@@ -10,6 +10,7 @@ import { Filter } from './Filter.jsx';
 import { guideHtml } from './guide.mjs';
 import { parse, toPages } from './blocks.mjs';
 
+const CATS_AS_FORMAT = new Set(['slides']); // its free title would repeat the PowerPoint page
 const KIND = { docx: 'Word', xlsx: 'Excel', pptx: 'PowerPoint', pdf: 'PDF', svg: 'SVG' };
 export const url = (t, lang) => `${LANGS[lang].base}${CATS[t.cat][lang][1]}/${t[lang].slug}/`;
 export const kinds = (t, m) => [...new Set(m.files.map((f) => f.kind))];
@@ -28,13 +29,22 @@ const Crumbs = ({ items }) => <Breadcrumb items={items.map(([x, href]) => ({ tit
 const crumbLd = (items, self) => ({ '@type': 'BreadcrumbList', itemListElement: items.map(([name, href], i) => ({ '@type': 'ListItem', position: i + 1, name, item: SITE + (href || self) })) });
 const Footer = ({ lang }) => { const t = T[lang]; const b = LANGS[lang].base; return <footer><nav aria-label="Footer">{['guide', 'about', 'imprint', 'privacy'].map((k) => <a key={k} href={`${b}${PAGES[k][lang]}/`}>{t[k]}</a>)}</nav></footer>; };
 
-function page({ lang, path, alt, title, desc, body, active, ld = [], og, data = {}, index, noindex, assets }) {
+// The line people see in Google: what it is, that it is free, and which files there are. Takes the longest version that fits.
+const KW = { docx: /\bWord\b/, xlsx: /\bExcel\b/, pptx: /PowerPoint/, pdf: /\bPDF\b/ };
+export function seoTitle(title, ks, lang, einvoice) {
+  const names = ['docx', 'xlsx', 'pptx', 'pdf'].filter((k) => ks.includes(k)); const rest = names.filter((k) => !KW[k].test(title)).map((k) => KIND[k]); const join = (a) => (a.length > 1 ? `${a.slice(0, -1).join(', ')} & ${a.at(-1)}` : a[0] || ''); const all = rest.length < names.length ? '' : join(rest); // a title that names a file type says enough
+  const base = title.replace(/ \((?:Printable|Deutsch)\)$/, ''); const free = lang === 'de' ? `${base} kostenlos` : /^Free /.test(base) ? base : `Free ${base}`;
+  const list = lang === 'de' ? [einvoice && `${free}: ${join([...rest, 'E-Rechnung'])}`, all && (base.includes(':') ? `${free} (${all})` : `${free}: ${all}`), all && rest.length > 1 && `${free} (${rest[0]})`, free] : [all && (/\)$/.test(free) ? `${free}: ${all}` : `${free} (${all})`), free, base];
+  return list.filter(Boolean).find((x) => x.length <= 62) || title;
+}
+
+function page({ seo, lang, path, alt, title, desc, body, active, ld = [], og, data = {}, index, noindex, assets }) {
   const html = renderToStaticMarkup(<Theme>{body}<Footer lang={lang} /></Theme>)
     .replace('<!--editor-->', () => (data.editor ? renderToString(<Editor {...data.editor} />, { identifierPrefix: 'e' }) : ''))
     .replace('<!--filter-->', () => (data.filter ? renderToString(<Filter {...data.filter} />, { identifierPrefix: 'f' }) : ''));
   const shell = { lang, active, alt: alt?.[lang === 'en' ? 'de' : 'en'], index };
   const app = renderToString(<Shell {...shell} html={html} />, { identifierPrefix: 's' });
-  const e = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); const full = title.length < 46 ? `${title} | template.cool` : title; const self = SITE + path;
+  const e = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;'); const name = seo || title; const full = name.length < 46 ? `${name} | template.cool` : name; const self = SITE + path;
   const langs = alt && Object.keys(alt).length > 1 ? [...Object.entries(alt).map(([l, u]) => `<link rel="alternate" hreflang="${l}" href="${SITE}${u}">`), `<link rel="alternate" hreflang="x-default" href="${SITE}${alt.en === LANGS.en.base ? '/' : alt.en}">`].join('') : '';
   const json = (o) => JSON.stringify(o).replace(/</g, '\\u003c'); const image = `${SITE}/img/${og || (lang === 'de' ? 'og-de.jpg' : 'og-en.jpg')}`;
   return `<!doctype html>
@@ -64,7 +74,7 @@ export function render({ templates, man, assets, guides }) {
       </> });
 
     // Topics and file types
-    const listing = (key, c, l, path, alt) => { const cr = [home, [c[2]]]; out[path] = page({ ...common, path, alt, active: key, title: c[2], desc: c[3], ld: [crumbLd(cr, path), { '@type': 'CollectionPage', name: c[2], url: SITE + path, inLanguage: lang, mainEntity: itemList(l) }], body: <><Crumbs items={cr} /><h1>{c[2]}</h1><p className="lead">{c[4]}</p><Grid list={l} lang={lang} man={man} eager={6} H="h2" />{G(`cat:${key}`)}</> }); };
+    const listing = (key, c, l, path, alt) => { const cr = [home, [c[2]]]; out[path] = page({ ...common, path, alt, active: key, title: c[2], seo: /^(Free|Kostenlos)/.test(c[2]) || CATS_AS_FORMAT.has(key) ? undefined : `${lang === 'de' ? 'Kostenlose' : 'Free'} ${c[2]}`, desc: c[3], ld: [crumbLd(cr, path), { '@type': 'CollectionPage', name: c[2], url: SITE + path, inLanguage: lang, mainEntity: itemList(l) }], body: <><Crumbs items={cr} /><h1>{c[2]}</h1><p className="lead">{c[4]}</p><Grid list={l} lang={lang} man={man} eager={6} H="h2" />{G(`cat:${key}`)}</> }); };
     for (const [k, c] of Object.entries(CATS)) listing(k, c[lang], list.filter((x) => x.cat === k), `${b}${c[lang][1]}/`, alts((l) => `${LANGS[l].base}${c[l][1]}/`));
     for (const [k, c] of Object.entries(FORMATS)) listing(k, c[lang], list.filter((x) => filterKeys(x, M(x)).includes(k)), `${b}${c[lang][1]}/`, alts((l) => `${LANGS[l].base}${c[l][1]}/`));
 
@@ -83,15 +93,15 @@ export function render({ templates, man, assets, guides }) {
       const count = x.slides ? t.slidesN(m.pics.length) : x.print && m.pics.length > 1 ? t.pagesN(m.pics.length) : x.sheet && !x.print && m.pics.length > 1 ? t.sheetsN(m.pics.length) : null;
       const name = (f) => KIND[f.kind] + (f.note === 'letter' ? ' (US Letter)' : f.note === 'a4' && lang === 'en' ? ' (A4)' : '');
       const buttons = files.map((f, i) => <Button key={f.name} type={i ? 'default' : 'primary'} size="large" href={`/files/${f.name}`} download icon={<DownloadOutlined />}><span>{name(f)}</span><small>{kb(f.size, lang)}</small></Button>);
-      const editor = c.doc ? { lang, doc: c.doc, style: x.style || 'plain', land: !!x.land, title: c.title, slug: c.slug } : null;
+      const editor = c.doc ? { id: x.id, lang, doc: c.doc, style: x.style || 'plain', land: !!x.land, title: c.title, slug: c.slug } : null;
       const big = m.pics[0] || m.thumb;
-      out[path] = page({ ...common, path, active: x.cat, og: `${c.slug}-og.jpg`, alt: alts((l) => url(x, l), ['en', 'de'].filter((l) => x[l])), title: c.title, desc: c.desc, data: editor ? { editor } : {},
+      out[path] = page({ ...common, path, active: x.cat, og: `${c.slug}-og.jpg`, alt: alts((l) => url(x, l), ['en', 'de'].filter((l) => x[l])), title: c.title, seo: seoTitle(c.title, ks, lang, x.id === 'invoice' && lang === 'de'), desc: c.desc, data: editor ? { editor } : {},
         ld: [crumbLd(cr, path), { '@type': 'WebPage', name: c.title, description: c.desc, url: SITE + path, inLanguage: lang, isPartOf: { '@id': `${SITE}/#site` }, primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE}/img/${c.slug}-og.jpg`, width: 1200, height: 630 } }],
         body: <>
           <Crumbs items={cr} /><h1>{c.title}</h1><p className="lead">{c.intro}</p>
           <div className="dl"><div className="dl-b">{buttons}</div>
             {svgs.length > 0 && <p className="svgs">{t.single}: {svgs.map((f) => <a key={f.name} href={`/files/${f.name}`} download aria-label={`SVG ${f.note}`}>{f.note}</a>)}</p>}
-            {count && <p className="free"><Tag>{count}</Tag></p>}</div>
+            {count && <p className="free"><Tag>{count}</Tag></p>}{editor && <p className="free"><a href="#editor">{t.orFill}</a></p>}</div>
           <div className={editor ? 'work' : 'work solo'}>
             <section className="desk mat" aria-label={t.preview}>
               {editor ? <div className={`paper ${editor.style}${editor.land ? ' land' : ''}`} lang={lang} id="paper" dangerouslySetInnerHTML={{ __html: toPages(parse(c.doc), editor.style) }} />

@@ -67,7 +67,7 @@ faq:
 ? Welche Angaben muss eine Rechnung enthalten?
 ! Name und Anschrift beider Seiten, Steuernummer oder USt-IdNr., Rechnungsdatum, fortlaufende Rechnungsnummer, Menge und Art der Leistung, Leistungszeitpunkt, Nettobetrag, Steuersatz und Steuerbetrag. Für Rechnungen bis 250 Euro brutto gelten Erleichterungen.
 ? Reicht eine Word- oder PDF-Rechnung noch, oder brauche ich eine E-Rechnung?
-! An Privatkunden darfst du weiter Papier oder PDF schicken. Zwischen inländischen Unternehmen wird die E-Rechnung schrittweise Pflicht: ab 2027 für Aussteller mit mehr als 800.000 Euro Vorjahresumsatz, ab 2028 grundsätzlich für alle. Kleinunternehmer sind vom Ausstellen ausgenommen. Diese Vorlage erzeugt keine E-Rechnung.
+! An Privatkunden darfst du weiter Papier oder PDF schicken. Zwischen inländischen Unternehmen wird die E-Rechnung schrittweise Pflicht: ab 2027 für Aussteller mit mehr als 800.000 Euro Vorjahresumsatz, ab 2028 grundsätzlich für alle. Kleinunternehmer sind vom Ausstellen ausgenommen. Mit dem Formular auf dieser Seite kannst du eine E-Rechnung als ZUGFeRD-PDF oder XRechnung erstellen. Die Word- und Excel-Dateien und das gewöhnliche PDF sind keine E-Rechnungen.
 ? Muss ich die Rechnung unterschreiben?
 ! Nein. Eine Unterschrift ist auf Rechnungen nicht vorgeschrieben.
 doc:
